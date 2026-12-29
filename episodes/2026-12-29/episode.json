@@ -1,0 +1,3175 @@
+{
+  "date": "2026-12-29",
+  "episode": 17,
+  "title": "Catching Your Train Without the Panic",
+  "topic": "travel",
+  "level": "intermediate",
+  "duration_sec": 926,
+  "audio": "audio.mp3",
+  "summary_zh": "坐火车出行时赶车、换乘、遇到延误怎么用英语从容应对：提前留足缓冲时间，延误时说清新情况并给出下一步计划。",
+  "sentences": [
+    {
+      "id": 1,
+      "speaker": "Emma",
+      "en": "Hello, and welcome back.",
+      "zh": "你好，欢迎回来。",
+      "start": 0.0,
+      "end": 1.7
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "en": "I am Emma.",
+      "zh": "我是 Emma。",
+      "start": 2.1,
+      "end": 2.7
+    },
+    {
+      "id": 3,
+      "speaker": "Lily",
+      "en": "And I am Lily.",
+      "zh": "我是 Lily。",
+      "start": 2.7,
+      "end": 4.0
+    },
+    {
+      "id": 4,
+      "speaker": "Lily",
+      "en": "Emma, have you ever run through a train station with a suitcase bouncing behind you?",
+      "zh": "Emma，你有没有拖着行李箱在火车站里狂奔过，箱子还在身后蹦来蹦去？",
+      "start": 4.6,
+      "end": 9.5
+    },
+    {
+      "id": 5,
+      "speaker": "Emma",
+      "en": "Oh, yes.",
+      "zh": "哦，当然有。",
+      "start": 9.6,
+      "end": 10.4
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "en": "Once, in a station I did not know, I ran up the wrong stairs, then down the wrong stairs, and my train left without me.",
+      "zh": "有一次，在一个我不熟悉的车站，我跑上了错误的楼梯，又跑下了错误的楼梯，然后我的火车就没等我，开走了。",
+      "start": 10.7,
+      "end": 18.4
+    },
+    {
+      "id": 7,
+      "speaker": "Lily",
+      "en": "That is the worst feeling.",
+      "zh": "那样的感觉最糟糕了。",
+      "start": 18.5,
+      "end": 19.9
+    },
+    {
+      "id": 8,
+      "speaker": "Lily",
+      "en": "You can see the train.",
+      "zh": "你能看见火车。",
+      "start": 20.3,
+      "end": 21.9
+    },
+    {
+      "id": 9,
+      "speaker": "Lily",
+      "en": "You can almost touch the train.",
+      "zh": "你几乎能摸到火车。",
+      "start": 22.0,
+      "end": 23.9
+    },
+    {
+      "id": 10,
+      "speaker": "Lily",
+      "en": "And then, goodbye.",
+      "zh": "然后，就只能说再见了。",
+      "start": 23.9,
+      "end": 25.2
+    },
+    {
+      "id": 11,
+      "speaker": "Emma",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 25.7,
+      "end": 26.0
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "en": "So today we are going to make train travel calmer.",
+      "zh": "所以今天，我们要让坐火车出行变得更从容。",
+      "start": 26.4,
+      "end": 29.3
+    },
+    {
+      "id": 13,
+      "speaker": "Emma",
+      "en": "We will learn natural English for catching a train, changing trains, and dealing with a delay.",
+      "zh": "我们会学习赶火车、换乘火车和应对晚点时自然的英语说法。",
+      "start": 29.3,
+      "end": 34.8
+    },
+    {
+      "id": 14,
+      "speaker": "Lily",
+      "en": "This is travel English, but it is also daily life English.",
+      "zh": "这是旅行英语，但也是日常生活英语。",
+      "start": 35.2,
+      "end": 39.5
+    },
+    {
+      "id": 15,
+      "speaker": "Lily",
+      "en": "Trains, subways, buses, even a flight.",
+      "zh": "火车、地铁、公交车，甚至坐飞机。",
+      "start": 40.0,
+      "end": 42.8
+    },
+    {
+      "id": 16,
+      "speaker": "Lily",
+      "en": "The same expressions help everywhere.",
+      "zh": "同样的表达在任何地方都管用。",
+      "start": 43.2,
+      "end": 45.3
+    },
+    {
+      "id": 17,
+      "speaker": "Emma",
+      "en": "Right.",
+      "zh": "没错。",
+      "start": 46.0,
+      "end": 46.3
+    },
+    {
+      "id": 18,
+      "speaker": "Emma",
+      "en": "Today we will learn seven key expressions.",
+      "zh": "今天我们会学七个关键表达。",
+      "start": 46.3,
+      "end": 48.9
+    },
+    {
+      "id": 19,
+      "speaker": "Emma",
+      "en": "Then we will do a role-play at a busy station, where Lily has to change trains and her first train is delayed.",
+      "zh": "然后我们会在一个繁忙的车站做角色扮演，Lily 需要换乘火车，而她的第一趟火车晚点了。",
+      "start": 49.4,
+      "end": 55.9
+    },
+    {
+      "id": 20,
+      "speaker": "Lily",
+      "en": "I hope role-play Lily is calmer than real Lily.",
+      "zh": "我希望角色扮演里的 Lily 比真实的 Lily 更冷静。",
+      "start": 55.9,
+      "end": 60.3
+    },
+    {
+      "id": 21,
+      "speaker": "Emma",
+      "en": "She will be, because she will know the words.",
+      "zh": "她会的，因为她会知道该怎么说。",
+      "start": 60.5,
+      "end": 63.1
+    },
+    {
+      "id": 22,
+      "speaker": "Emma",
+      "en": "Let us start with expression number one.",
+      "zh": "我们从第一个表达开始。",
+      "start": 63.5,
+      "end": 65.9
+    },
+    {
+      "id": 23,
+      "speaker": "Emma",
+      "en": "Catch a train.",
+      "zh": "赶火车。",
+      "start": 66.3,
+      "end": 67.1
+    },
+    {
+      "id": 24,
+      "speaker": "Lily",
+      "en": "Catch.",
+      "zh": "赶上。",
+      "start": 67.8,
+      "end": 68.1
+    },
+    {
+      "id": 25,
+      "speaker": "Lily",
+      "en": "Like catching a ball?",
+      "zh": "就像接球一样吗？",
+      "start": 68.1,
+      "end": 69.8
+    },
+    {
+      "id": 26,
+      "speaker": "Emma",
+      "en": "Yes, that picture helps.",
+      "zh": "对，这个画面很有帮助。",
+      "start": 69.9,
+      "end": 71.4
+    },
+    {
+      "id": 27,
+      "speaker": "Emma",
+      "en": "To catch a train means to arrive in time and get on the train before it leaves.",
+      "zh": "赶火车的意思是及时赶到，并在火车开走前上车。",
+      "start": 71.8,
+      "end": 76.7
+    },
+    {
+      "id": 28,
+      "speaker": "Lily",
+      "en": "So I can say, I need to catch the nine o'clock train.",
+      "zh": "所以我可以说，我需要赶九点钟的火车。",
+      "start": 77.0,
+      "end": 80.9
+    },
+    {
+      "id": 29,
+      "speaker": "Emma",
+      "en": "Perfect.",
+      "zh": "非常好。",
+      "start": 81.5,
+      "end": 81.8
+    },
+    {
+      "id": 30,
+      "speaker": "Emma",
+      "en": "And the opposite is miss a train.",
+      "zh": "相反的说法是错过火车。",
+      "start": 81.8,
+      "end": 83.7
+    },
+    {
+      "id": 31,
+      "speaker": "Emma",
+      "en": "To miss a train means you arrive too late, and the train leaves without you.",
+      "zh": "错过火车的意思是你到得太晚，火车没等你就开走了。",
+      "start": 83.7,
+      "end": 88.1
+    },
+    {
+      "id": 32,
+      "speaker": "Lily",
+      "en": "Ouch.",
+      "zh": "哎呀。",
+      "start": 88.3,
+      "end": 88.6
+    },
+    {
+      "id": 33,
+      "speaker": "Lily",
+      "en": "I missed my train this morning, so I took the next one.",
+      "zh": "我今天早上错过了火车，所以坐了下一趟。",
+      "start": 89.1,
+      "end": 92.5
+    },
+    {
+      "id": 34,
+      "speaker": "Emma",
+      "en": "Very natural.",
+      "zh": "非常自然。",
+      "start": 92.7,
+      "end": 93.5
+    },
+    {
+      "id": 35,
+      "speaker": "Emma",
+      "en": "Notice we say catch the train, and miss the train.",
+      "zh": "注意，我们说赶火车，也说错过火车。",
+      "start": 93.9,
+      "end": 97.0
+    },
+    {
+      "id": 36,
+      "speaker": "Emma",
+      "en": "We can also catch a bus, catch a flight, or miss a bus.",
+      "zh": "我们也可以赶公交车、赶飞机，或者错过公交车。",
+      "start": 97.4,
+      "end": 101.0
+    },
+    {
+      "id": 37,
+      "speaker": "Lily",
+      "en": "What about a person?",
+      "zh": "那人呢？",
+      "start": 101.2,
+      "end": 102.1
+    },
+    {
+      "id": 38,
+      "speaker": "Lily",
+      "en": "Can I catch my friend?",
+      "zh": "我能赶上我的朋友吗？",
+      "start": 102.4,
+      "end": 103.8
+    },
+    {
+      "id": 39,
+      "speaker": "Emma",
+      "en": "You can, and it means something a little different.",
+      "zh": "可以，不过意思有点不同。",
+      "start": 103.9,
+      "end": 106.5
+    },
+    {
+      "id": 40,
+      "speaker": "Emma",
+      "en": "Let me catch you later means let me talk to you later.",
+      "zh": "“回头再找你聊”的意思是晚点再跟你说话。",
+      "start": 106.9,
+      "end": 109.9
+    },
+    {
+      "id": 41,
+      "speaker": "Emma",
+      "en": "But today, catch a train is our travel meaning.",
+      "zh": "但今天，赶火车是我们要讲的旅行含义。",
+      "start": 109.9,
+      "end": 113.7
+    },
+    {
+      "id": 42,
+      "speaker": "Lily",
+      "en": "Good.",
+      "zh": "好的。",
+      "start": 114.1,
+      "end": 114.4
+    },
+    {
+      "id": 43,
+      "speaker": "Lily",
+      "en": "So, what time is your train?",
+      "zh": "那么，你的火车是几点？",
+      "start": 114.6,
+      "end": 116.2
+    },
+    {
+      "id": 44,
+      "speaker": "Lily",
+      "en": "I want to catch the early one, because the later one is always crowded.",
+      "zh": "我想赶早一点的那趟，因为晚一点的那趟总是很挤。",
+      "start": 117.0,
+      "end": 120.9
+    },
+    {
+      "id": 45,
+      "speaker": "Emma",
+      "en": "Beautiful sentence.",
+      "zh": "这句话说得真好。",
+      "start": 121.6,
+      "end": 122.1
+    },
+    {
+      "id": 46,
+      "speaker": "Emma",
+      "en": "Now expression number two.",
+      "zh": "现在是第二个表达。",
+      "start": 122.9,
+      "end": 124.3
+    },
+    {
+      "id": 47,
+      "speaker": "Emma",
+      "en": "Give yourself plenty of time.",
+      "zh": "给自己留出充足的时间。",
+      "start": 124.8,
+      "end": 126.7
+    },
+    {
+      "id": 48,
+      "speaker": "Lily",
+      "en": "Give yourself plenty of time.",
+      "zh": "给自己留出充足的时间。",
+      "start": 126.8,
+      "end": 128.7
+    },
+    {
+      "id": 49,
+      "speaker": "Lily",
+      "en": "Plenty means a lot, right?",
+      "zh": "“充足”的意思是很多，对吗？",
+      "start": 129.0,
+      "end": 131.1
+    },
+    {
+      "id": 50,
+      "speaker": "Emma",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 131.5,
+      "end": 131.8
+    },
+    {
+      "id": 51,
+      "speaker": "Emma",
+      "en": "Plenty of time means more than enough time.",
+      "zh": "充足的时间意思是绰绰有余的时间。",
+      "start": 132.0,
+      "end": 134.3
+    },
+    {
+      "id": 52,
+      "speaker": "Emma",
+      "en": "To give yourself plenty of time means to plan extra minutes, so a small problem does not become a big problem.",
+      "zh": "给自己留出充足的时间，意思是多预留几分钟，这样小问题就不会变成大问题。",
+      "start": 134.6,
+      "end": 141.4
+    },
+    {
+      "id": 53,
+      "speaker": "Lily",
+      "en": "For example, give yourself plenty of time to get to the station.",
+      "zh": "例如，去车站要给自己留出充足的时间。",
+      "start": 141.8,
+      "end": 145.6
+    },
+    {
+      "id": 54,
+      "speaker": "Lily",
+      "en": "Traffic can be slow.",
+      "zh": "路上可能会堵车。",
+      "start": 146.1,
+      "end": 147.1
+    },
+    {
+      "id": 55,
+      "speaker": "Emma",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 147.9,
+      "end": 148.2
+    },
+    {
+      "id": 56,
+      "speaker": "Emma",
+      "en": "You can also say, leave yourself some extra time.",
+      "zh": "你也可以说，给自己留一些额外时间。",
+      "start": 148.3,
+      "end": 151.2
+    },
+    {
+      "id": 57,
+      "speaker": "Emma",
+      "en": "Or, leave a little buffer.",
+      "zh": "或者，留一点缓冲时间。",
+      "start": 151.2,
+      "end": 153.1
+    },
+    {
+      "id": 58,
+      "speaker": "Lily",
+      "en": "Buffer.",
+      "zh": "缓冲时间。",
+      "start": 153.8,
+      "end": 154.1
+    },
+    {
+      "id": 59,
+      "speaker": "Lily",
+      "en": "That is a useful word.",
+      "zh": "这个词很有用。",
+      "start": 154.1,
+      "end": 155.7
+    },
+    {
+      "id": 60,
+      "speaker": "Lily",
+      "en": "A buffer is extra time between two things.",
+      "zh": "缓冲时间是两件事之间的额外时间。",
+      "start": 156.1,
+      "end": 159.3
+    },
+    {
+      "id": 61,
+      "speaker": "Emma",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 159.6,
+      "end": 159.9
+    },
+    {
+      "id": 62,
+      "speaker": "Emma",
+      "en": "If your train leaves at ten, and you arrive at the station at nine thirty, you have a thirty minute buffer.",
+      "zh": "如果你的火车十点出发，你九点半到达车站，你就有三十分钟的缓冲时间。",
+      "start": 160.1,
+      "end": 165.9
+    },
+    {
+      "id": 63,
+      "speaker": "Lily",
+      "en": "That sounds relaxed.",
+      "zh": "听起来很放松。",
+      "start": 166.2,
+      "end": 167.4
+    },
+    {
+      "id": 64,
+      "speaker": "Lily",
+      "en": "I usually arrive with a three minute buffer, and then I run.",
+      "zh": "我通常只留三分钟缓冲时间，然后就开始跑。",
+      "start": 167.4,
+      "end": 171.7
+    },
+    {
+      "id": 65,
+      "speaker": "Emma",
+      "en": "Many people do.",
+      "zh": "很多人都这样。",
+      "start": 172.1,
+      "end": 172.8
+    },
+    {
+      "id": 66,
+      "speaker": "Emma",
+      "en": "But a buffer is cheaper than a new ticket.",
+      "zh": "但缓冲时间比一张新票便宜。",
+      "start": 173.0,
+      "end": 175.2
+    },
+    {
+      "id": 67,
+      "speaker": "Emma",
+      "en": "Remember, give yourself plenty of time, especially in a new city.",
+      "zh": "记住，要给自己留出充足的时间，尤其是在一座陌生的城市。",
+      "start": 175.7,
+      "end": 179.1
+    },
+    {
+      "id": 68,
+      "speaker": "Lily",
+      "en": "And at the airport, too.",
+      "zh": "在机场也一样。",
+      "start": 179.2,
+      "end": 181.0
+    },
+    {
+      "id": 69,
+      "speaker": "Lily",
+      "en": "Give yourself plenty of time for security.",
+      "zh": "给安检留出充足的时间。",
+      "start": 181.0,
+      "end": 183.6
+    },
+    {
+      "id": 70,
+      "speaker": "Emma",
+      "en": "Perfect.",
+      "zh": "非常好。",
+      "start": 184.5,
+      "end": 184.8
+    },
+    {
+      "id": 71,
+      "speaker": "Emma",
+      "en": "Expression number three.",
+      "zh": "第三个表达。",
+      "start": 185.0,
+      "end": 186.0
+    },
+    {
+      "id": 72,
+      "speaker": "Emma",
+      "en": "Keep an eye on something.",
+      "zh": "留意某件事。",
+      "start": 186.5,
+      "end": 187.8
+    },
+    {
+      "id": 73,
+      "speaker": "Lily",
+      "en": "Keep an eye on.",
+      "zh": "留意。",
+      "start": 188.3,
+      "end": 189.4
+    },
+    {
+      "id": 74,
+      "speaker": "Lily",
+      "en": "Do I keep my real eye on the board?",
+      "zh": "我要把真正的眼睛放在指示牌上吗？",
+      "start": 189.6,
+      "end": 192.1
+    },
+    {
+      "id": 75,
+      "speaker": "Emma",
+      "en": "Not your real eye, but your attention.",
+      "zh": "不是你的真眼睛，而是你的注意力。",
+      "start": 192.1,
+      "end": 194.6
+    },
+    {
+      "id": 76,
+      "speaker": "Emma",
+      "en": "To keep an eye on something means to watch it carefully, again and again, so you notice any change.",
+      "zh": "留意某件事的意思是仔细地一遍遍看着它，这样你就能注意到任何变化。",
+      "start": 195.1,
+      "end": 201.3
+    },
+    {
+      "id": 77,
+      "speaker": "Lily",
+      "en": "At the station, I keep an eye on the departure board.",
+      "zh": "在车站，我会留意出发信息牌。",
+      "start": 201.7,
+      "end": 205.3
+    },
+    {
+      "id": 78,
+      "speaker": "Emma",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 205.5,
+      "end": 205.9
+    },
+    {
+      "id": 79,
+      "speaker": "Emma",
+      "en": "The departure board shows the trains, the times, and the platforms.",
+      "zh": "出发信息牌会显示列车、时间和站台。",
+      "start": 206.4,
+      "end": 209.7
+    },
+    {
+      "id": 80,
+      "speaker": "Emma",
+      "en": "Platform is the place where you wait and get on the train.",
+      "zh": "站台是你等车和上车的地方。",
+      "start": 210.3,
+      "end": 213.3
+    },
+    {
+      "id": 81,
+      "speaker": "Lily",
+      "en": "In some places, people say track instead of platform.",
+      "zh": "在有些地方，人们说轨道而不说站台。",
+      "start": 213.6,
+      "end": 217.1
+    },
+    {
+      "id": 82,
+      "speaker": "Lily",
+      "en": "Track five, platform five.",
+      "zh": "五号轨道，五号站台。",
+      "start": 217.4,
+      "end": 219.3
+    },
+    {
+      "id": 83,
+      "speaker": "Lily",
+      "en": "Both can mean the place where the train stops.",
+      "zh": "两者都可以指火车停靠的地方。",
+      "start": 219.3,
+      "end": 222.1
+    },
+    {
+      "id": 84,
+      "speaker": "Emma",
+      "en": "That is right.",
+      "zh": "没错。",
+      "start": 222.5,
+      "end": 223.1
+    },
+    {
+      "id": 85,
+      "speaker": "Emma",
+      "en": "So you can say, keep an eye on the board.",
+      "zh": "所以你可以说，留意信息牌。",
+      "start": 223.3,
+      "end": 225.4
+    },
+    {
+      "id": 86,
+      "speaker": "Emma",
+      "en": "Our platform might change.",
+      "zh": "我们的站台可能会变。",
+      "start": 225.6,
+      "end": 226.8
+    },
+    {
+      "id": 87,
+      "speaker": "Lily",
+      "en": "And keep an eye on your bags, too.",
+      "zh": "也要留意你的包。",
+      "start": 226.8,
+      "end": 229.3
+    },
+    {
+      "id": 88,
+      "speaker": "Emma",
+      "en": "Very important.",
+      "zh": "非常重要。",
+      "start": 229.7,
+      "end": 230.3
+    },
+    {
+      "id": 89,
+      "speaker": "Emma",
+      "en": "Keep an eye on your luggage, keep an eye on the time, keep an eye on the announcements.",
+      "zh": "留意你的行李，留意时间，留意广播通知。",
+      "start": 230.5,
+      "end": 234.9
+    },
+    {
+      "id": 90,
+      "speaker": "Lily",
+      "en": "Announcements are the messages we hear in the station.",
+      "zh": "广播通知是我们在车站听到的消息。",
+      "start": 235.3,
+      "end": 238.3
+    },
+    {
+      "id": 91,
+      "speaker": "Lily",
+      "en": "Please listen for announcements about delays.",
+      "zh": "请留意有关晚点的广播通知。",
+      "start": 238.7,
+      "end": 241.2
+    },
+    {
+      "id": 92,
+      "speaker": "Emma",
+      "en": "Lovely.",
+      "zh": "很好。",
+      "start": 241.8,
+      "end": 242.1
+    },
+    {
+      "id": 93,
+      "speaker": "Emma",
+      "en": "Now expression number four.",
+      "zh": "现在是第四个表达。",
+      "start": 242.3,
+      "end": 243.8
+    },
+    {
+      "id": 94,
+      "speaker": "Emma",
+      "en": "Change trains.",
+      "zh": "换乘火车。",
+      "start": 244.3,
+      "end": 244.8
+    },
+    {
+      "id": 95,
+      "speaker": "Lily",
+      "en": "Change trains.",
+      "zh": "换乘火车。",
+      "start": 244.8,
+      "end": 246.1
+    },
+    {
+      "id": 96,
+      "speaker": "Lily",
+      "en": "Like changing clothes?",
+      "zh": "就像换衣服一样吗？",
+      "start": 246.1,
+      "end": 248.2
+    },
+    {
+      "id": 97,
+      "speaker": "Emma",
+      "en": "A little.",
+      "zh": "有一点像。",
+      "start": 248.2,
+      "end": 249.0
+    },
+    {
+      "id": 98,
+      "speaker": "Emma",
+      "en": "To change trains means to get off one train and get on another train, because your first train does not go all the way to your final city.",
+      "zh": "换乘火车的意思是从一趟火车下来，再上另一趟火车，因为你的第一趟火车不能直达最终目的地城市。",
+      "start": 249.0,
+      "end": 257.3
+    },
+    {
+      "id": 99,
+      "speaker": "Lily",
+      "en": "So I take a train to the big station, then I change trains there, and then I go to the small town.",
+      "zh": "所以我先坐火车到大站，然后在那里换乘，再去那个小镇。",
+      "start": 257.5,
+      "end": 264.4
+    },
+    {
+      "id": 100,
+      "speaker": "Emma",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 265.2,
+      "end": 265.5
+    },
+    {
+      "id": 101,
+      "speaker": "Emma",
+      "en": "Another word is transfer.",
+      "zh": "另一个词是换乘。",
+      "start": 265.7,
+      "end": 267.1
+    },
+    {
+      "id": 102,
+      "speaker": "Emma",
+      "en": "Transfer is a little more formal.",
+      "zh": "“换乘”这个说法稍微正式一点。",
+      "start": 267.6,
+      "end": 269.2
+    },
+    {
+      "id": 103,
+      "speaker": "Emma",
+      "en": "You transfer at the central station.",
+      "zh": "你在中央车站换乘。",
+      "start": 269.8,
+      "end": 271.6
+    },
+    {
+      "id": 104,
+      "speaker": "Lily",
+      "en": "Where do I change trains?",
+      "zh": "我在哪里换乘火车？",
+      "start": 271.6,
+      "end": 273.5
+    },
+    {
+      "id": 105,
+      "speaker": "Lily",
+      "en": "That is a great question to ask.",
+      "zh": "这是个很好的问题。",
+      "start": 274.0,
+      "end": 276.2
+    },
+    {
+      "id": 106,
+      "speaker": "Emma",
+      "en": "It is.",
+      "zh": "是的。",
+      "start": 276.5,
+      "end": 277.1
+    },
+    {
+      "id": 107,
+      "speaker": "Emma",
+      "en": "You can ask a worker, excuse me, where do I change trains for the airport?",
+      "zh": "你可以问工作人员：不好意思，去机场我在哪里换乘火车？",
+      "start": 277.2,
+      "end": 281.7
+    },
+    {
+      "id": 108,
+      "speaker": "Lily",
+      "en": "And they might say, change at the next stop, and follow the signs for platform two.",
+      "zh": "他们可能会说，在下一站换乘，然后跟着指示牌去二号站台。",
+      "start": 282.0,
+      "end": 287.6
+    },
+    {
+      "id": 109,
+      "speaker": "Emma",
+      "en": "Perfect.",
+      "zh": "非常好。",
+      "start": 288.1,
+      "end": 288.4
+    },
+    {
+      "id": 110,
+      "speaker": "Emma",
+      "en": "A stop is a place where the train stops.",
+      "zh": "站点是火车停靠的地方。",
+      "start": 288.6,
+      "end": 291.0
+    },
+    {
+      "id": 111,
+      "speaker": "Emma",
+      "en": "The next stop, the last stop, your stop.",
+      "zh": "下一站、最后一站、你到站的那一站。",
+      "start": 291.3,
+      "end": 294.3
+    },
+    {
+      "id": 112,
+      "speaker": "Lily",
+      "en": "I always worry I will miss my stop.",
+      "zh": "我总是担心会坐过站。",
+      "start": 294.8,
+      "end": 297.2
+    },
+    {
+      "id": 113,
+      "speaker": "Lily",
+      "en": "I sit there, watching every sign.",
+      "zh": "我坐在那里，看着每一个指示牌。",
+      "start": 297.7,
+      "end": 300.1
+    },
+    {
+      "id": 114,
+      "speaker": "Emma",
+      "en": "Then keep an eye on the signs, and give yourself a buffer.",
+      "zh": "那就留意指示牌，并给自己留出缓冲时间。",
+      "start": 300.8,
+      "end": 303.3
+    },
+    {
+      "id": 115,
+      "speaker": "Emma",
+      "en": "See, our expressions are already working together.",
+      "zh": "看，我们的表达已经开始配合使用了。",
+      "start": 303.7,
+      "end": 306.7
+    },
+    {
+      "id": 116,
+      "speaker": "Lily",
+      "en": "They are.",
+      "zh": "是的。",
+      "start": 306.9,
+      "end": 307.6
+    },
+    {
+      "id": 117,
+      "speaker": "Lily",
+      "en": "Expression number five, please.",
+      "zh": "请讲第五个表达。",
+      "start": 308.1,
+      "end": 309.7
+    },
+    {
+      "id": 118,
+      "speaker": "Emma",
+      "en": "Be delayed.",
+      "zh": "晚点。",
+      "start": 310.7,
+      "end": 311.6
+    },
+    {
+      "id": 119,
+      "speaker": "Lily",
+      "en": "Delayed.",
+      "zh": "晚点了。",
+      "start": 311.8,
+      "end": 312.5
+    },
+    {
+      "id": 120,
+      "speaker": "Lily",
+      "en": "The train is late.",
+      "zh": "火车迟到了。",
+      "start": 312.7,
+      "end": 314.2
+    },
+    {
+      "id": 121,
+      "speaker": "Emma",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 314.4,
+      "end": 314.9
+    },
+    {
+      "id": 122,
+      "speaker": "Emma",
+      "en": "To be delayed means to be later than planned.",
+      "zh": "晚点的意思是比计划的时间晚。",
+      "start": 315.3,
+      "end": 317.9
+    },
+    {
+      "id": 123,
+      "speaker": "Emma",
+      "en": "The train is delayed by twenty minutes.",
+      "zh": "火车晚点了二十分钟。",
+      "start": 318.2,
+      "end": 320.5
+    },
+    {
+      "id": 124,
+      "speaker": "Lily",
+      "en": "Delayed by twenty minutes.",
+      "zh": "晚点了二十分钟。",
+      "start": 320.8,
+      "end": 322.4
+    },
+    {
+      "id": 125,
+      "speaker": "Lily",
+      "en": "By tells us how much later.",
+      "zh": "这里的说法告诉我们晚了多久。",
+      "start": 322.7,
+      "end": 324.7
+    },
+    {
+      "id": 126,
+      "speaker": "Emma",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 324.9,
+      "end": 325.3
+    },
+    {
+      "id": 127,
+      "speaker": "Emma",
+      "en": "We can also say, there is a twenty minute delay.",
+      "zh": "我们也可以说，有二十分钟的延误。",
+      "start": 325.4,
+      "end": 328.8
+    },
+    {
+      "id": 128,
+      "speaker": "Emma",
+      "en": "Delay is the noun, delayed is the describing word.",
+      "zh": "“延误”是名词，“晚点的”是形容词。",
+      "start": 329.8,
+      "end": 333.2
+    },
+    {
+      "id": 129,
+      "speaker": "Lily",
+      "en": "So, sorry, my train was delayed, so I will be a little late.",
+      "zh": "所以，不好意思，我的火车晚点了，我会稍微迟到一点。",
+      "start": 333.8,
+      "end": 338.6
+    },
+    {
+      "id": 130,
+      "speaker": "Emma",
+      "en": "Perfect, and very polite.",
+      "zh": "非常好，而且很有礼貌。",
+      "start": 339.0,
+      "end": 340.2
+    },
+    {
+      "id": 131,
+      "speaker": "Emma",
+      "en": "You explain, you say sorry, and you give a new time.",
+      "zh": "你作出解释，说声抱歉，再给出新的时间。",
+      "start": 340.6,
+      "end": 343.6
+    },
+    {
+      "id": 132,
+      "speaker": "Lily",
+      "en": "What if I do not know the new time?",
+      "zh": "如果我不知道新的时间怎么办？",
+      "start": 344.0,
+      "end": 346.6
+    },
+    {
+      "id": 133,
+      "speaker": "Emma",
+      "en": "Then say, my train is delayed.",
+      "zh": "那就说，我的火车晚点了。",
+      "start": 346.8,
+      "end": 348.9
+    },
+    {
+      "id": 134,
+      "speaker": "Emma",
+      "en": "I will let you know when I arrive.",
+      "zh": "我到的时候会告诉你。",
+      "start": 349.2,
+      "end": 351.2
+    },
+    {
+      "id": 135,
+      "speaker": "Emma",
+      "en": "Let you know means tell you.",
+      "zh": "“告诉你”就是让你知道的意思。",
+      "start": 351.6,
+      "end": 353.5
+    },
+    {
+      "id": 136,
+      "speaker": "Lily",
+      "en": "I will let you know.",
+      "zh": "我会告诉你。",
+      "start": 353.5,
+      "end": 354.8
+    },
+    {
+      "id": 137,
+      "speaker": "Lily",
+      "en": "That is so useful.",
+      "zh": "这太有用了。",
+      "start": 354.9,
+      "end": 356.1
+    },
+    {
+      "id": 138,
+      "speaker": "Lily",
+      "en": "I will let you know when I get there.",
+      "zh": "我到那里的时候会告诉你。",
+      "start": 356.5,
+      "end": 358.7
+    },
+    {
+      "id": 139,
+      "speaker": "Emma",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 358.7,
+      "end": 359.2
+    },
+    {
+      "id": 140,
+      "speaker": "Emma",
+      "en": "And if the delay is long, you can ask, is there another train I can take?",
+      "zh": "如果晚点时间很长，你可以问，还有别的火车我可以坐吗？",
+      "start": 359.6,
+      "end": 364.0
+    },
+    {
+      "id": 141,
+      "speaker": "Lily",
+      "en": "Or, can I take the next train with this ticket?",
+      "zh": "或者，我能用这张票坐下一趟火车吗？",
+      "start": 364.7,
+      "end": 367.3
+    },
+    {
+      "id": 142,
+      "speaker": "Emma",
+      "en": "Excellent question.",
+      "zh": "这个问题问得很好。",
+      "start": 367.5,
+      "end": 368.3
+    },
+    {
+      "id": 143,
+      "speaker": "Emma",
+      "en": "At a real station, always ask before you buy a new ticket.",
+      "zh": "在真正的车站，买新票之前一定要先问一下。",
+      "start": 368.6,
+      "end": 372.4
+    },
+    {
+      "id": 144,
+      "speaker": "Emma",
+      "en": "Sometimes your ticket is still fine.",
+      "zh": "有时候你的票仍然有效。",
+      "start": 372.8,
+      "end": 374.4
+    },
+    {
+      "id": 145,
+      "speaker": "Lily",
+      "en": "Good advice.",
+      "zh": "好建议。",
+      "start": 374.8,
+      "end": 375.3
+    },
+    {
+      "id": 146,
+      "speaker": "Lily",
+      "en": "Expression number six.",
+      "zh": "第六个表达。",
+      "start": 376.1,
+      "end": 377.1
+    },
+    {
+      "id": 147,
+      "speaker": "Emma",
+      "en": "Make it in time.",
+      "zh": "及时赶到。",
+      "start": 377.3,
+      "end": 378.9
+    },
+    {
+      "id": 148,
+      "speaker": "Lily",
+      "en": "Make it.",
+      "zh": "赶到了。",
+      "start": 379.1,
+      "end": 379.9
+    },
+    {
+      "id": 149,
+      "speaker": "Lily",
+      "en": "I made it.",
+      "zh": "我赶到了。",
+      "start": 379.9,
+      "end": 380.8
+    },
+    {
+      "id": 150,
+      "speaker": "Lily",
+      "en": "I am here.",
+      "zh": "我到了。",
+      "start": 380.8,
+      "end": 381.7
+    },
+    {
+      "id": 151,
+      "speaker": "Emma",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 382.0,
+      "end": 382.3
+    },
+    {
+      "id": 152,
+      "speaker": "Emma",
+      "en": "To make it in time means to arrive before it is too late.",
+      "zh": "及时赶到的意思是在太晚之前到达。",
+      "start": 382.9,
+      "end": 386.7
+    },
+    {
+      "id": 153,
+      "speaker": "Emma",
+      "en": "You succeed.",
+      "zh": "你成功了。",
+      "start": 387.0,
+      "end": 387.6
+    },
+    {
+      "id": 154,
+      "speaker": "Emma",
+      "en": "You are not too late.",
+      "zh": "你没有太晚。",
+      "start": 387.6,
+      "end": 389.3
+    },
+    {
+      "id": 155,
+      "speaker": "Lily",
+      "en": "We made it in time for the train, but only just.",
+      "zh": "我们及时赶上了火车，但只是勉强赶上。",
+      "start": 389.6,
+      "end": 393.4
+    },
+    {
+      "id": 156,
+      "speaker": "Emma",
+      "en": "Only just means almost too late.",
+      "zh": "只是勉强的意思是差点就太晚了。",
+      "start": 393.5,
+      "end": 395.8
+    },
+    {
+      "id": 157,
+      "speaker": "Emma",
+      "en": "You had one minute, maybe two minutes.",
+      "zh": "你只有一分钟，也许两分钟。",
+      "start": 396.0,
+      "end": 398.1
+    },
+    {
+      "id": 158,
+      "speaker": "Lily",
+      "en": "And just in time means at the last good moment.",
+      "zh": "而正好赶上，意思是在最后合适的时刻到达。",
+      "start": 398.6,
+      "end": 402.5
+    },
+    {
+      "id": 159,
+      "speaker": "Lily",
+      "en": "We arrived just in time.",
+      "zh": "我们正好及时赶到了。",
+      "start": 403.1,
+      "end": 404.8
+    },
+    {
+      "id": 160,
+      "speaker": "Emma",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 405.0,
+      "end": 405.3
+    },
+    {
+      "id": 161,
+      "speaker": "Emma",
+      "en": "Just in time is happy and a little exciting.",
+      "zh": "正好赶上让人开心，还有点刺激。",
+      "start": 405.6,
+      "end": 408.3
+    },
+    {
+      "id": 162,
+      "speaker": "Emma",
+      "en": "In plenty of time is calm and relaxed.",
+      "zh": "时间充裕则让人平静放松。",
+      "start": 409.0,
+      "end": 412.0
+    },
+    {
+      "id": 163,
+      "speaker": "Lily",
+      "en": "I prefer plenty of time.",
+      "zh": "我更喜欢时间充裕。",
+      "start": 412.2,
+      "end": 414.0
+    },
+    {
+      "id": 164,
+      "speaker": "Lily",
+      "en": "My heart prefers plenty of time.",
+      "zh": "我的心脏也更喜欢时间充裕。",
+      "start": 414.3,
+      "end": 416.7
+    },
+    {
+      "id": 165,
+      "speaker": "Emma",
+      "en": "Mine too.",
+      "zh": "我也是。",
+      "start": 416.8,
+      "end": 417.4
+    },
+    {
+      "id": 166,
+      "speaker": "Emma",
+      "en": "You can also say, will we make it in time?",
+      "zh": "你也可以问，我们能及时赶到吗？",
+      "start": 417.6,
+      "end": 420.1
+    },
+    {
+      "id": 167,
+      "speaker": "Emma",
+      "en": "And the answer, yes, if we walk quickly.",
+      "zh": "回答是，能，如果我们走快一点。",
+      "start": 420.3,
+      "end": 423.2
+    },
+    {
+      "id": 168,
+      "speaker": "Emma",
+      "en": "Or, no, we will miss this one, but there is another train in twenty minutes.",
+      "zh": "或者，不能，我们会错过这一趟，但二十分钟后还有另一趟火车。",
+      "start": 423.6,
+      "end": 427.7
+    },
+    {
+      "id": 169,
+      "speaker": "Lily",
+      "en": "That second answer is kind.",
+      "zh": "第二种回答很体贴。",
+      "start": 428.3,
+      "end": 429.8
+    },
+    {
+      "id": 170,
+      "speaker": "Lily",
+      "en": "It gives a plan, not only bad news.",
+      "zh": "它给出了一个计划，而不只是坏消息。",
+      "start": 430.3,
+      "end": 432.9
+    },
+    {
+      "id": 171,
+      "speaker": "Emma",
+      "en": "Very true.",
+      "zh": "确实如此。",
+      "start": 433.2,
+      "end": 434.0
+    },
+    {
+      "id": 172,
+      "speaker": "Emma",
+      "en": "Now expression number seven, our last one.",
+      "zh": "现在是第七个表达，也是最后一个。",
+      "start": 434.5,
+      "end": 437.1
+    },
+    {
+      "id": 173,
+      "speaker": "Emma",
+      "en": "Better safe than sorry.",
+      "zh": "小心无大错。",
+      "start": 437.8,
+      "end": 438.7
+    },
+    {
+      "id": 174,
+      "speaker": "Lily",
+      "en": "Better safe than sorry.",
+      "zh": "小心无大错。",
+      "start": 438.9,
+      "end": 440.2
+    },
+    {
+      "id": 175,
+      "speaker": "Lily",
+      "en": "I love this one.",
+      "zh": "我喜欢这个表达。",
+      "start": 440.5,
+      "end": 441.8
+    },
+    {
+      "id": 176,
+      "speaker": "Lily",
+      "en": "It sounds like advice from a grandmother.",
+      "zh": "听起来像奶奶给的建议。",
+      "start": 442.3,
+      "end": 445.6
+    },
+    {
+      "id": 177,
+      "speaker": "Emma",
+      "en": "It does, and grandmothers are often right.",
+      "zh": "的确如此，而且奶奶们常常是对的。",
+      "start": 445.8,
+      "end": 447.5
+    },
+    {
+      "id": 178,
+      "speaker": "Emma",
+      "en": "Better safe than sorry means it is better to be careful now than to feel sorry later.",
+      "zh": "小心无大错的意思是，现在小心一点，比以后后悔要好。",
+      "start": 447.8,
+      "end": 452.8
+    },
+    {
+      "id": 179,
+      "speaker": "Lily",
+      "en": "For example, I will arrive early.",
+      "zh": "例如，我会早点到。",
+      "start": 452.9,
+      "end": 455.4
+    },
+    {
+      "id": 180,
+      "speaker": "Lily",
+      "en": "Better safe than sorry.",
+      "zh": "小心无大错。",
+      "start": 456.1,
+      "end": 457.1
+    },
+    {
+      "id": 181,
+      "speaker": "Emma",
+      "en": "Perfect.",
+      "zh": "非常好。",
+      "start": 457.7,
+      "end": 458.0
+    },
+    {
+      "id": 182,
+      "speaker": "Emma",
+      "en": "Or, take a photo of your ticket.",
+      "zh": "或者，给你的票拍张照片。",
+      "start": 458.2,
+      "end": 460.0
+    },
+    {
+      "id": 183,
+      "speaker": "Emma",
+      "en": "Better safe than sorry.",
+      "zh": "小心无大错。",
+      "start": 460.6,
+      "end": 461.4
+    },
+    {
+      "id": 184,
+      "speaker": "Lily",
+      "en": "Or, check the platform twice.",
+      "zh": "或者，把站台确认两遍。",
+      "start": 461.6,
+      "end": 463.4
+    },
+    {
+      "id": 185,
+      "speaker": "Lily",
+      "en": "Better safe than sorry.",
+      "zh": "小心无大错。",
+      "start": 464.1,
+      "end": 464.9
+    },
+    {
+      "id": 186,
+      "speaker": "Emma",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 465.2,
+      "end": 465.5
+    },
+    {
+      "id": 187,
+      "speaker": "Emma",
+      "en": "It is a short, friendly way to explain why you are being careful.",
+      "zh": "这是一个简短友好的说法，用来解释你为什么这么小心。",
+      "start": 465.9,
+      "end": 469.7
+    },
+    {
+      "id": 188,
+      "speaker": "Lily",
+      "en": "Now, before the role-play, can we learn a few ticket words?",
+      "zh": "现在，在角色扮演之前，我们能学几个买票用词吗？",
+      "start": 470.0,
+      "end": 474.1
+    },
+    {
+      "id": 189,
+      "speaker": "Lily",
+      "en": "Window seat, aisle seat, that kind of thing.",
+      "zh": "靠窗座位、靠过道座位，那一类词。",
+      "start": 474.8,
+      "end": 477.2
+    },
+    {
+      "id": 190,
+      "speaker": "Emma",
+      "en": "Of course.",
+      "zh": "当然可以。",
+      "start": 477.4,
+      "end": 478.0
+    },
+    {
+      "id": 191,
+      "speaker": "Emma",
+      "en": "A window seat is next to the window.",
+      "zh": "靠窗座位在窗户旁边。",
+      "start": 478.4,
+      "end": 480.3
+    },
+    {
+      "id": 192,
+      "speaker": "Emma",
+      "en": "An aisle seat is next to the aisle, the path where people walk.",
+      "zh": "靠过道座位在过道旁边，过道就是人们走路的通道。",
+      "start": 481.0,
+      "end": 484.1
+    },
+    {
+      "id": 193,
+      "speaker": "Lily",
+      "en": "I like a window seat on a long trip.",
+      "zh": "长途旅行时，我喜欢靠窗座位。",
+      "start": 484.4,
+      "end": 486.6
+    },
+    {
+      "id": 194,
+      "speaker": "Lily",
+      "en": "I watch the fields and the rivers.",
+      "zh": "我会看田野和河流。",
+      "start": 487.6,
+      "end": 489.1
+    },
+    {
+      "id": 195,
+      "speaker": "Emma",
+      "en": "And I like an aisle seat, because I can stand up easily.",
+      "zh": "而我喜欢靠过道座位，因为我可以轻松站起来。",
+      "start": 489.7,
+      "end": 492.8
+    },
+    {
+      "id": 196,
+      "speaker": "Emma",
+      "en": "Neither is better.",
+      "zh": "两者没有哪个更好。",
+      "start": 493.2,
+      "end": 494.0
+    },
+    {
+      "id": 197,
+      "speaker": "Emma",
+      "en": "It is your choice.",
+      "zh": "看你自己的选择。",
+      "start": 494.3,
+      "end": 495.2
+    },
+    {
+      "id": 198,
+      "speaker": "Lily",
+      "en": "One way and round trip.",
+      "zh": "单程和往返。",
+      "start": 495.4,
+      "end": 497.1
+    },
+    {
+      "id": 199,
+      "speaker": "Lily",
+      "en": "One way means you go, and you do not come back on the same ticket.",
+      "zh": "单程就是你只去，不用同一张票回来。",
+      "start": 497.1,
+      "end": 501.5
+    },
+    {
+      "id": 200,
+      "speaker": "Lily",
+      "en": "Round trip means you go and you return.",
+      "zh": "往返就是你去一趟，再回来。",
+      "start": 502.0,
+      "end": 504.6
+    },
+    {
+      "id": 201,
+      "speaker": "Emma",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 505.0,
+      "end": 505.3
+    },
+    {
+      "id": 202,
+      "speaker": "Emma",
+      "en": "A one way ticket to the city, please.",
+      "zh": "请给我一张去市里的单程票。",
+      "start": 505.5,
+      "end": 507.4
+    },
+    {
+      "id": 203,
+      "speaker": "Emma",
+      "en": "Or, a round trip ticket, coming back on Sunday.",
+      "zh": "或者，一张往返票，周日回来。",
+      "start": 507.6,
+      "end": 510.4
+    },
+    {
+      "id": 204,
+      "speaker": "Lily",
+      "en": "And luggage.",
+      "zh": "还有行李。",
+      "start": 511.2,
+      "end": 511.6
+    },
+    {
+      "id": 205,
+      "speaker": "Lily",
+      "en": "My big bag is luggage.",
+      "zh": "我的大包就是行李。",
+      "start": 512.0,
+      "end": 513.7
+    },
+    {
+      "id": 206,
+      "speaker": "Lily",
+      "en": "A small bag I carry is a carry on bag, on a plane.",
+      "zh": "我随身带的小包，在飞机上叫随身行李。",
+      "start": 514.7,
+      "end": 518.2
+    },
+    {
+      "id": 207,
+      "speaker": "Emma",
+      "en": "On a train, you often put your luggage on a rack, above your seat or near the door.",
+      "zh": "在火车上，你通常把行李放在行李架上，就在座位上方或车门附近。",
+      "start": 518.4,
+      "end": 523.7
+    },
+    {
+      "id": 208,
+      "speaker": "Lily",
+      "en": "Keep an eye on it, though.",
+      "zh": "不过，要盯着它一点。",
+      "start": 524.0,
+      "end": 525.5
+    },
+    {
+      "id": 209,
+      "speaker": "Emma",
+      "en": "Always.",
+      "zh": "一直都要。",
+      "start": 525.5,
+      "end": 526.1
+    },
+    {
+      "id": 210,
+      "speaker": "Lily",
+      "en": "Emma, before we travel, can we talk about buying a ticket?",
+      "zh": "Emma，在我们出发旅行之前，能聊聊买票吗？",
+      "start": 526.4,
+      "end": 530.4
+    },
+    {
+      "id": 211,
+      "speaker": "Lily",
+      "en": "That moment at the window always makes me nervous.",
+      "zh": "在售票窗口的那一刻总是让我紧张。",
+      "start": 531.0,
+      "end": 534.1
+    },
+    {
+      "id": 212,
+      "speaker": "Emma",
+      "en": "Of course.",
+      "zh": "当然可以。",
+      "start": 534.4,
+      "end": 534.9
+    },
+    {
+      "id": 213,
+      "speaker": "Emma",
+      "en": "The good news is, you only need a few short sentences.",
+      "zh": "好消息是，你只需要几句简短的话。",
+      "start": 535.2,
+      "end": 538.2
+    },
+    {
+      "id": 214,
+      "speaker": "Emma",
+      "en": "A one way ticket to the central station, please.",
+      "zh": "请给我一张去中央车站的单程票。",
+      "start": 539.0,
+      "end": 541.3
+    },
+    {
+      "id": 215,
+      "speaker": "Lily",
+      "en": "A one way ticket to the central station, please.",
+      "zh": "请给我一张去中央车站的单程票。",
+      "start": 541.4,
+      "end": 544.7
+    },
+    {
+      "id": 216,
+      "speaker": "Lily",
+      "en": "And if I come back on Sunday?",
+      "zh": "那如果我周日回来呢？",
+      "start": 545.6,
+      "end": 546.9
+    },
+    {
+      "id": 217,
+      "speaker": "Emma",
+      "en": "Then say, a round trip ticket, please.",
+      "zh": "那就说，请给我一张往返票。",
+      "start": 547.0,
+      "end": 549.5
+    },
+    {
+      "id": 218,
+      "speaker": "Emma",
+      "en": "I am coming back on Sunday.",
+      "zh": "我周日回来。",
+      "start": 550.3,
+      "end": 551.4
+    },
+    {
+      "id": 219,
+      "speaker": "Lily",
+      "en": "What about the time?",
+      "zh": "那时间呢？",
+      "start": 551.4,
+      "end": 552.9
+    },
+    {
+      "id": 220,
+      "speaker": "Lily",
+      "en": "I want the early train, not the crowded one.",
+      "zh": "我想要早一点的火车，不要拥挤的那班。",
+      "start": 553.3,
+      "end": 556.4
+    },
+    {
+      "id": 221,
+      "speaker": "Emma",
+      "en": "Say, the nine o'clock train, please.",
+      "zh": "就说，请给我九点的那班火车。",
+      "start": 556.7,
+      "end": 558.8
+    },
+    {
+      "id": 222,
+      "speaker": "Emma",
+      "en": "Or, is there an earlier train?",
+      "zh": "或者，有更早的火车吗？",
+      "start": 559.1,
+      "end": 561.1
+    },
+    {
+      "id": 223,
+      "speaker": "Lily",
+      "en": "Is there an earlier train?",
+      "zh": "有更早的火车吗？",
+      "start": 561.2,
+      "end": 563.2
+    },
+    {
+      "id": 224,
+      "speaker": "Lily",
+      "en": "That is a kind question.",
+      "zh": "这是一个很友好的问法。",
+      "start": 563.5,
+      "end": 565.2
+    },
+    {
+      "id": 225,
+      "speaker": "Lily",
+      "en": "And, is there a later train?",
+      "zh": "还有，有更晚的火车吗？",
+      "start": 566.0,
+      "end": 567.9
+    },
+    {
+      "id": 226,
+      "speaker": "Emma",
+      "en": "Yes.",
+      "zh": "有。",
+      "start": 567.9,
+      "end": 568.4
+    },
+    {
+      "id": 227,
+      "speaker": "Emma",
+      "en": "Earlier and later are very useful travel words.",
+      "zh": "更早和更晚是非常有用的旅行词。",
+      "start": 569.2,
+      "end": 572.0
+    },
+    {
+      "id": 228,
+      "speaker": "Emma",
+      "en": "An earlier train, a later train, the next train, the last train.",
+      "zh": "更早的火车、更晚的火车、下一班火车、最后一班火车。",
+      "start": 572.6,
+      "end": 576.7
+    },
+    {
+      "id": 229,
+      "speaker": "Lily",
+      "en": "The last train.",
+      "zh": "最后一班火车。",
+      "start": 576.8,
+      "end": 578.2
+    },
+    {
+      "id": 230,
+      "speaker": "Lily",
+      "en": "That one is scary.",
+      "zh": "那班很吓人。",
+      "start": 578.4,
+      "end": 579.7
+    },
+    {
+      "id": 231,
+      "speaker": "Lily",
+      "en": "If you miss the last train, you sleep at the station.",
+      "zh": "如果你错过最后一班火车，就得睡在车站了。",
+      "start": 580.2,
+      "end": 582.9
+    },
+    {
+      "id": 232,
+      "speaker": "Emma",
+      "en": "Or you pay a lot for a taxi.",
+      "zh": "或者你要花很多钱打出租车。",
+      "start": 583.1,
+      "end": 584.7
+    },
+    {
+      "id": 233,
+      "speaker": "Emma",
+      "en": "So for the last train, really give yourself plenty of time.",
+      "zh": "所以赶最后一班火车时，一定要给自己留出充足的时间。",
+      "start": 585.2,
+      "end": 589.0
+    },
+    {
+      "id": 234,
+      "speaker": "Lily",
+      "en": "Better safe than sorry.",
+      "zh": "宁可小心一点，也别后悔。",
+      "start": 589.7,
+      "end": 590.9
+    },
+    {
+      "id": 235,
+      "speaker": "Emma",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 591.2,
+      "end": 591.5
+    },
+    {
+      "id": 236,
+      "speaker": "Emma",
+      "en": "Now, what if you are not sure about your platform?",
+      "zh": "现在，如果你不确定自己的站台怎么办？",
+      "start": 592.1,
+      "end": 594.9
+    },
+    {
+      "id": 237,
+      "speaker": "Emma",
+      "en": "What can you ask?",
+      "zh": "你可以问什么？",
+      "start": 595.5,
+      "end": 596.2
+    },
+    {
+      "id": 238,
+      "speaker": "Lily",
+      "en": "Excuse me, is this the right platform for the central station?",
+      "zh": "不好意思，这是去中央车站的正确站台吗？",
+      "start": 596.6,
+      "end": 600.9
+    },
+    {
+      "id": 239,
+      "speaker": "Emma",
+      "en": "Perfect question.",
+      "zh": "问得非常好。",
+      "start": 601.1,
+      "end": 601.8
+    },
+    {
+      "id": 240,
+      "speaker": "Emma",
+      "en": "Is this the right platform?",
+      "zh": "这是正确的站台吗？",
+      "start": 602.2,
+      "end": 603.5
+    },
+    {
+      "id": 241,
+      "speaker": "Emma",
+      "en": "Is this the right train?",
+      "zh": "这是正确的火车吗？",
+      "start": 603.8,
+      "end": 605.5
+    },
+    {
+      "id": 242,
+      "speaker": "Emma",
+      "en": "Is this the right stop?",
+      "zh": "这是正确的站吗？",
+      "start": 605.5,
+      "end": 606.6
+    },
+    {
+      "id": 243,
+      "speaker": "Lily",
+      "en": "Right means correct here.",
+      "zh": "这里的 right 是正确的意思。",
+      "start": 607.2,
+      "end": 608.7
+    },
+    {
+      "id": 244,
+      "speaker": "Lily",
+      "en": "Not right and left.",
+      "zh": "不是右和左的右。",
+      "start": 609.1,
+      "end": 610.1
+    },
+    {
+      "id": 245,
+      "speaker": "Emma",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 610.6,
+      "end": 610.9
+    },
+    {
+      "id": 246,
+      "speaker": "Emma",
+      "en": "Correct.",
+      "zh": "正确。",
+      "start": 611.2,
+      "end": 611.5
+    },
+    {
+      "id": 247,
+      "speaker": "Emma",
+      "en": "And people are usually happy to help.",
+      "zh": "而且人们通常很乐意帮忙。",
+      "start": 611.8,
+      "end": 613.5
+    },
+    {
+      "id": 248,
+      "speaker": "Emma",
+      "en": "A short question and a smile go a long way.",
+      "zh": "一句简短的询问加一个微笑，就能起很大的作用。",
+      "start": 613.7,
+      "end": 616.5
+    },
+    {
+      "id": 249,
+      "speaker": "Lily",
+      "en": "Go a long way.",
+      "zh": "起很大的作用。",
+      "start": 616.7,
+      "end": 617.9
+    },
+    {
+      "id": 250,
+      "speaker": "Lily",
+      "en": "That means a small thing helps a lot.",
+      "zh": "这意味着一件小事能帮上大忙。",
+      "start": 618.1,
+      "end": 621.0
+    },
+    {
+      "id": 251,
+      "speaker": "Emma",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 621.2,
+      "end": 621.7
+    },
+    {
+      "id": 252,
+      "speaker": "Emma",
+      "en": "Politeness goes a long way, in every country.",
+      "zh": "在任何国家，有礼貌都大有帮助。",
+      "start": 622.1,
+      "end": 625.0
+    },
+    {
+      "id": 253,
+      "speaker": "Lily",
+      "en": "What about the subway?",
+      "zh": "那地铁呢？",
+      "start": 625.3,
+      "end": 626.5
+    },
+    {
+      "id": 254,
+      "speaker": "Lily",
+      "en": "Is it the same English?",
+      "zh": "也是同样的英语吗？",
+      "start": 626.8,
+      "end": 628.4
+    },
+    {
+      "id": 255,
+      "speaker": "Emma",
+      "en": "Almost the same.",
+      "zh": "几乎一样。",
+      "start": 628.6,
+      "end": 629.5
+    },
+    {
+      "id": 256,
+      "speaker": "Emma",
+      "en": "You catch a subway, you miss a subway, you change trains in the subway station.",
+      "zh": "你赶地铁、错过地铁、在地铁站换乘。",
+      "start": 629.7,
+      "end": 635.8
+    },
+    {
+      "id": 257,
+      "speaker": "Emma",
+      "en": "In some cities people say metro, and in London they say the tube, but change trains works everywhere.",
+      "zh": "在有些城市人们说 metro，在伦敦人们说 the tube，但 change trains 在哪里都管用。",
+      "start": 635.8,
+      "end": 641.9
+    },
+    {
+      "id": 258,
+      "speaker": "Lily",
+      "en": "And a bus?",
+      "zh": "那公交车呢？",
+      "start": 642.9,
+      "end": 643.6
+    },
+    {
+      "id": 259,
+      "speaker": "Emma",
+      "en": "Catch a bus, miss a bus, get on the bus, get off the bus.",
+      "zh": "赶公交车、错过公交车、上公交车、下公交车。",
+      "start": 643.9,
+      "end": 647.9
+    },
+    {
+      "id": 260,
+      "speaker": "Emma",
+      "en": "Get on and get off are the travel pair.",
+      "zh": "上车和下车是旅行中的一对表达。",
+      "start": 648.0,
+      "end": 650.4
+    },
+    {
+      "id": 261,
+      "speaker": "Emma",
+      "en": "Get on the train, get off at your stop.",
+      "zh": "上火车，在你的那一站下车。",
+      "start": 650.7,
+      "end": 652.8
+    },
+    {
+      "id": 262,
+      "speaker": "Lily",
+      "en": "Get off at your stop.",
+      "zh": "在你的那一站下车。",
+      "start": 653.1,
+      "end": 654.4
+    },
+    {
+      "id": 263,
+      "speaker": "Lily",
+      "en": "Not get down.",
+      "zh": "不是 get down。",
+      "start": 654.6,
+      "end": 656.0
+    },
+    {
+      "id": 264,
+      "speaker": "Lily",
+      "en": "I used to say get down, and people looked confused.",
+      "zh": "我以前常说 get down，人们听了都很困惑。",
+      "start": 656.2,
+      "end": 659.1
+    },
+    {
+      "id": 265,
+      "speaker": "Emma",
+      "en": "That is a common mistake, and now you know.",
+      "zh": "这是一个常见的错误，现在你知道了。",
+      "start": 659.4,
+      "end": 662.0
+    },
+    {
+      "id": 266,
+      "speaker": "Emma",
+      "en": "Get on, get off.",
+      "zh": "上车，下车。",
+      "start": 662.4,
+      "end": 663.9
+    },
+    {
+      "id": 267,
+      "speaker": "Emma",
+      "en": "Simple and clear.",
+      "zh": "简单又清楚。",
+      "start": 664.0,
+      "end": 664.7
+    },
+    {
+      "id": 268,
+      "speaker": "Lily",
+      "en": "One more worry.",
+      "zh": "还有一个担心。",
+      "start": 664.7,
+      "end": 666.1
+    },
+    {
+      "id": 269,
+      "speaker": "Lily",
+      "en": "What if I get on the wrong train?",
+      "zh": "如果我上了错误的火车怎么办？",
+      "start": 666.7,
+      "end": 668.9
+    },
+    {
+      "id": 270,
+      "speaker": "Emma",
+      "en": "Then do not panic.",
+      "zh": "那就不要慌。",
+      "start": 669.4,
+      "end": 670.5
+    },
+    {
+      "id": 271,
+      "speaker": "Emma",
+      "en": "Get off at the next stop, check the board, and ask for help.",
+      "zh": "在下一站下车，看一下信息牌，然后寻求帮助。",
+      "start": 671.0,
+      "end": 674.5
+    },
+    {
+      "id": 272,
+      "speaker": "Emma",
+      "en": "Excuse me, I took the wrong train.",
+      "zh": "不好意思，我坐错火车了。",
+      "start": 675.0,
+      "end": 676.8
+    },
+    {
+      "id": 273,
+      "speaker": "Emma",
+      "en": "How do I get back?",
+      "zh": "我该怎么回去？",
+      "start": 676.9,
+      "end": 677.8
+    },
+    {
+      "id": 274,
+      "speaker": "Lily",
+      "en": "How do I get back?",
+      "zh": "我该怎么回去？",
+      "start": 677.8,
+      "end": 679.3
+    },
+    {
+      "id": 275,
+      "speaker": "Lily",
+      "en": "That is calm and clear.",
+      "zh": "这样说既冷静又清楚。",
+      "start": 679.7,
+      "end": 681.7
+    },
+    {
+      "id": 276,
+      "speaker": "Emma",
+      "en": "And it happens to everyone.",
+      "zh": "而且这种事每个人都会遇到。",
+      "start": 682.0,
+      "end": 683.7
+    },
+    {
+      "id": 277,
+      "speaker": "Emma",
+      "en": "Even local people take the wrong train sometimes.",
+      "zh": "就连当地人有时也会坐错火车。",
+      "start": 684.2,
+      "end": 686.6
+    },
+    {
+      "id": 278,
+      "speaker": "Lily",
+      "en": "That makes me feel better.",
+      "zh": "这让我感觉好多了。",
+      "start": 686.8,
+      "end": 688.1
+    },
+    {
+      "id": 279,
+      "speaker": "Lily",
+      "en": "Travel English is not about being perfect.",
+      "zh": "旅行英语不是要做到完美。",
+      "start": 688.7,
+      "end": 691.3
+    },
+    {
+      "id": 280,
+      "speaker": "Lily",
+      "en": "It is about staying calm and asking clearly.",
+      "zh": "而是要保持冷静，清楚地提问。",
+      "start": 691.3,
+      "end": 695.1
+    },
+    {
+      "id": 281,
+      "speaker": "Emma",
+      "en": "Beautifully said.",
+      "zh": "说得太好了。",
+      "start": 695.8,
+      "end": 696.6
+    },
+    {
+      "id": 282,
+      "speaker": "Emma",
+      "en": "That is true for all English, really.",
+      "zh": "说真的，这对所有英语都适用。",
+      "start": 696.8,
+      "end": 699.3
+    },
+    {
+      "id": 283,
+      "speaker": "Emma",
+      "en": "Now, are you ready for the role-play?",
+      "zh": "现在，你准备好角色扮演了吗？",
+      "start": 699.8,
+      "end": 701.7
+    },
+    {
+      "id": 284,
+      "speaker": "Lily",
+      "en": "I am ready.",
+      "zh": "我准备好了。",
+      "start": 702.1,
+      "end": 702.9
+    },
+    {
+      "id": 285,
+      "speaker": "Lily",
+      "en": "Set the scene for me.",
+      "zh": "给我设定一下场景吧。",
+      "start": 703.2,
+      "end": 704.6
+    },
+    {
+      "id": 286,
+      "speaker": "Emma",
+      "en": "It is Saturday morning.",
+      "zh": "这是一个周六的早上。",
+      "start": 704.9,
+      "end": 705.9
+    },
+    {
+      "id": 287,
+      "speaker": "Emma",
+      "en": "You are traveling to visit your sister in a smaller town.",
+      "zh": "你要去一个小一点的镇上看你的姐姐。",
+      "start": 706.2,
+      "end": 709.4
+    },
+    {
+      "id": 288,
+      "speaker": "Emma",
+      "en": "You take a train to the central station, then you change trains there.",
+      "zh": "你先坐火车到中央车站，然后在那里换乘。",
+      "start": 709.8,
+      "end": 713.6
+    },
+    {
+      "id": 289,
+      "speaker": "Emma",
+      "en": "I will play two people.",
+      "zh": "我来扮演两个人。",
+      "start": 714.0,
+      "end": 715.1
+    },
+    {
+      "id": 290,
+      "speaker": "Emma",
+      "en": "First, I am the station worker.",
+      "zh": "首先，我是车站工作人员。",
+      "start": 715.4,
+      "end": 717.4
+    },
+    {
+      "id": 291,
+      "speaker": "Emma",
+      "en": "Later, I am your sister, on the phone.",
+      "zh": "之后，我是你的姐姐，在电话里。",
+      "start": 717.4,
+      "end": 720.1
+    },
+    {
+      "id": 292,
+      "speaker": "Lily",
+      "en": "And my first train is delayed, right?",
+      "zh": "我的第一班火车延误了，对吗？",
+      "start": 720.9,
+      "end": 723.4
+    },
+    {
+      "id": 293,
+      "speaker": "Emma",
+      "en": "It is delayed by fifteen minutes.",
+      "zh": "延误了十五分钟。",
+      "start": 723.6,
+      "end": 725.4
+    },
+    {
+      "id": 294,
+      "speaker": "Emma",
+      "en": "But you gave yourself plenty of time, so do not panic.",
+      "zh": "但你给自己留了充足的时间，所以不要慌。",
+      "start": 725.6,
+      "end": 729.6
+    },
+    {
+      "id": 295,
+      "speaker": "Lily",
+      "en": "No panic.",
+      "zh": "不慌。",
+      "start": 730.1,
+      "end": 730.5
+    },
+    {
+      "id": 296,
+      "speaker": "Lily",
+      "en": "Calm Lily.",
+      "zh": "冷静的 Lily。",
+      "start": 730.9,
+      "end": 731.6
+    },
+    {
+      "id": 297,
+      "speaker": "Lily",
+      "en": "Let us go.",
+      "zh": "我们开始吧。",
+      "start": 732.0,
+      "end": 732.5
+    },
+    {
+      "id": 298,
+      "speaker": "Emma",
+      "en": "Good morning.",
+      "zh": "早上好。",
+      "start": 733.0,
+      "end": 733.3
+    },
+    {
+      "id": 299,
+      "speaker": "Emma",
+      "en": "Can I help you?",
+      "zh": "我能帮你什么吗？",
+      "start": 733.6,
+      "end": 734.4
+    },
+    {
+      "id": 300,
+      "speaker": "Lily",
+      "en": "Good morning.",
+      "zh": "早上好。",
+      "start": 734.6,
+      "end": 735.2
+    },
+    {
+      "id": 301,
+      "speaker": "Lily",
+      "en": "Excuse me, I need to catch the ten o'clock train to the central station.",
+      "zh": "不好意思，我需要赶十点去中央车站的火车。",
+      "start": 735.7,
+      "end": 740.2
+    },
+    {
+      "id": 302,
+      "speaker": "Lily",
+      "en": "Which platform is it?",
+      "zh": "在哪个站台？",
+      "start": 740.8,
+      "end": 742.3
+    },
+    {
+      "id": 303,
+      "speaker": "Emma",
+      "en": "Platform four.",
+      "zh": "四号站台。",
+      "start": 742.4,
+      "end": 742.6
+    },
+    {
+      "id": 304,
+      "speaker": "Emma",
+      "en": "Keep an eye on the board, because the platform can change.",
+      "zh": "留意一下信息牌，因为站台可能会变。",
+      "start": 743.5,
+      "end": 746.3
+    },
+    {
+      "id": 305,
+      "speaker": "Lily",
+      "en": "Platform four.",
+      "zh": "四号站台。",
+      "start": 746.3,
+      "end": 746.8
+    },
+    {
+      "id": 306,
+      "speaker": "Lily",
+      "en": "Thank you.",
+      "zh": "谢谢。",
+      "start": 747.6,
+      "end": 748.1
+    },
+    {
+      "id": 307,
+      "speaker": "Lily",
+      "en": "And where do I change trains for the smaller town?",
+      "zh": "那我去那个小镇，在哪里换乘？",
+      "start": 748.7,
+      "end": 751.8
+    },
+    {
+      "id": 308,
+      "speaker": "Emma",
+      "en": "You change trains at the central station.",
+      "zh": "你在中央车站换乘。",
+      "start": 752.3,
+      "end": 754.3
+    },
+    {
+      "id": 309,
+      "speaker": "Emma",
+      "en": "Follow the signs, and check the board when you arrive.",
+      "zh": "跟着指示牌走，到了之后看一下信息牌。",
+      "start": 754.7,
+      "end": 757.3
+    },
+    {
+      "id": 310,
+      "speaker": "Lily",
+      "en": "Thank you so much.",
+      "zh": "太感谢你了。",
+      "start": 757.7,
+      "end": 758.6
+    },
+    {
+      "id": 311,
+      "speaker": "Lily",
+      "en": "I gave myself plenty of time today, so I can walk slowly.",
+      "zh": "我今天给自己留了充足的时间，所以可以慢慢走。",
+      "start": 758.6,
+      "end": 763.0
+    },
+    {
+      "id": 312,
+      "speaker": "Emma",
+      "en": "That is smart.",
+      "zh": "这很明智。",
+      "start": 763.3,
+      "end": 764.3
+    },
+    {
+      "id": 313,
+      "speaker": "Emma",
+      "en": "Better safe than sorry.",
+      "zh": "宁可小心一点，也别后悔。",
+      "start": 764.9,
+      "end": 765.7
+    },
+    {
+      "id": 314,
+      "speaker": "Emma",
+      "en": "Have a good trip.",
+      "zh": "祝你旅途愉快。",
+      "start": 766.2,
+      "end": 766.8
+    },
+    {
+      "id": 315,
+      "speaker": "Lily",
+      "en": "Thank you.",
+      "zh": "谢谢。",
+      "start": 767.1,
+      "end": 767.8
+    },
+    {
+      "id": 316,
+      "speaker": "Lily",
+      "en": "Oh, wait.",
+      "zh": "哦，等一下。",
+      "start": 768.0,
+      "end": 768.3
+    },
+    {
+      "id": 317,
+      "speaker": "Lily",
+      "en": "The board just changed.",
+      "zh": "信息牌刚刚变了。",
+      "start": 768.7,
+      "end": 769.9
+    },
+    {
+      "id": 318,
+      "speaker": "Lily",
+      "en": "My train is delayed by fifteen minutes.",
+      "zh": "我的火车延误了十五分钟。",
+      "start": 770.2,
+      "end": 772.7
+    },
+    {
+      "id": 319,
+      "speaker": "Emma",
+      "en": "Do not worry.",
+      "zh": "不用担心。",
+      "start": 772.7,
+      "end": 773.9
+    },
+    {
+      "id": 320,
+      "speaker": "Emma",
+      "en": "You still have a good buffer at the central station.",
+      "zh": "你在中央车站仍然有充足的缓冲时间。",
+      "start": 774.2,
+      "end": 776.3
+    },
+    {
+      "id": 321,
+      "speaker": "Emma",
+      "en": "You should make it in time for your second train.",
+      "zh": "你应该能及时赶上第二班火车。",
+      "start": 776.7,
+      "end": 778.7
+    },
+    {
+      "id": 322,
+      "speaker": "Lily",
+      "en": "That is good to hear.",
+      "zh": "听到这个真好。",
+      "start": 779.2,
+      "end": 780.4
+    },
+    {
+      "id": 323,
+      "speaker": "Lily",
+      "en": "I will let my sister know.",
+      "zh": "我会告诉我姐姐的。",
+      "start": 780.8,
+      "end": 782.2
+    },
+    {
+      "id": 324,
+      "speaker": "Lily",
+      "en": "Thank you again.",
+      "zh": "再次感谢你。",
+      "start": 782.6,
+      "end": 783.0
+    },
+    {
+      "id": 325,
+      "speaker": "Emma",
+      "en": "You are welcome.",
+      "zh": "不客气。",
+      "start": 783.2,
+      "end": 784.2
+    },
+    {
+      "id": 326,
+      "speaker": "Emma",
+      "en": "And now, I am your sister, and your phone is ringing.",
+      "zh": "现在，我是你的姐姐，你的电话响了。",
+      "start": 784.3,
+      "end": 787.4
+    },
+    {
+      "id": 327,
+      "speaker": "Lily",
+      "en": "Hi, it is me.",
+      "zh": "嗨，是我。",
+      "start": 787.5,
+      "end": 788.9
+    },
+    {
+      "id": 328,
+      "speaker": "Lily",
+      "en": "I am at the station.",
+      "zh": "我在车站。",
+      "start": 789.3,
+      "end": 790.5
+    },
+    {
+      "id": 329,
+      "speaker": "Lily",
+      "en": "My first train is delayed by fifteen minutes.",
+      "zh": "我的第一班火车延误了十五分钟。",
+      "start": 790.9,
+      "end": 794.1
+    },
+    {
+      "id": 330,
+      "speaker": "Emma",
+      "en": "Oh no.",
+      "zh": "哦，不。",
+      "start": 794.3,
+      "end": 795.2
+    },
+    {
+      "id": 331,
+      "speaker": "Emma",
+      "en": "Will you miss your second train?",
+      "zh": "你会错过第二班火车吗？",
+      "start": 795.5,
+      "end": 797.2
+    },
+    {
+      "id": 332,
+      "speaker": "Lily",
+      "en": "I do not think so.",
+      "zh": "我觉得不会。",
+      "start": 797.3,
+      "end": 798.8
+    },
+    {
+      "id": 333,
+      "speaker": "Lily",
+      "en": "I gave myself plenty of time, so I should still make it in time.",
+      "zh": "我给自己留了充足的时间，所以应该还是能及时赶上。",
+      "start": 799.1,
+      "end": 803.1
+    },
+    {
+      "id": 334,
+      "speaker": "Emma",
+      "en": "Good.",
+      "zh": "那就好。",
+      "start": 803.5,
+      "end": 803.8
+    },
+    {
+      "id": 335,
+      "speaker": "Emma",
+      "en": "Keep an eye on the board when you change trains.",
+      "zh": "换乘时留意一下信息牌。",
+      "start": 804.0,
+      "end": 806.2
+    },
+    {
+      "id": 336,
+      "speaker": "Emma",
+      "en": "The platform is sometimes different.",
+      "zh": "站台有时会不一样。",
+      "start": 806.7,
+      "end": 808.2
+    },
+    {
+      "id": 337,
+      "speaker": "Lily",
+      "en": "I will.",
+      "zh": "我会的。",
+      "start": 808.5,
+      "end": 808.9
+    },
+    {
+      "id": 338,
+      "speaker": "Lily",
+      "en": "And I will let you know when I get on the second train.",
+      "zh": "我上了第二班火车时，会告诉你的。",
+      "start": 809.2,
+      "end": 812.2
+    },
+    {
+      "id": 339,
+      "speaker": "Emma",
+      "en": "Perfect.",
+      "zh": "太好了。",
+      "start": 812.9,
+      "end": 813.2
+    },
+    {
+      "id": 340,
+      "speaker": "Emma",
+      "en": "I will meet you at the station.",
+      "zh": "我会在车站接你。",
+      "start": 813.3,
+      "end": 814.7
+    },
+    {
+      "id": 341,
+      "speaker": "Emma",
+      "en": "Window seat or aisle seat today?",
+      "zh": "今天是靠窗座位还是靠过道座位？",
+      "start": 815.5,
+      "end": 816.8
+    },
+    {
+      "id": 342,
+      "speaker": "Lily",
+      "en": "Window seat.",
+      "zh": "靠窗座位。",
+      "start": 817.2,
+      "end": 817.6
+    },
+    {
+      "id": 343,
+      "speaker": "Lily",
+      "en": "I want to watch the river.",
+      "zh": "我想看河。",
+      "start": 818.0,
+      "end": 819.4
+    },
+    {
+      "id": 344,
+      "speaker": "Lily",
+      "en": "And my luggage is on the rack, right above me.",
+      "zh": "我的行李在行李架上，就在我正上方。",
+      "start": 819.4,
+      "end": 822.7
+    },
+    {
+      "id": 345,
+      "speaker": "Emma",
+      "en": "Lovely.",
+      "zh": "太好了。",
+      "start": 823.2,
+      "end": 823.5
+    },
+    {
+      "id": 346,
+      "speaker": "Emma",
+      "en": "See you soon.",
+      "zh": "一会儿见。",
+      "start": 823.5,
+      "end": 824.2
+    },
+    {
+      "id": 347,
+      "speaker": "Emma",
+      "en": "Travel safe.",
+      "zh": "路上小心。",
+      "start": 824.5,
+      "end": 825.0
+    },
+    {
+      "id": 348,
+      "speaker": "Lily",
+      "en": "See you soon.",
+      "zh": "一会儿见。",
+      "start": 825.4,
+      "end": 825.9
+    },
+    {
+      "id": 349,
+      "speaker": "Lily",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 826.0,
+      "end": 826.2
+    },
+    {
+      "id": 350,
+      "speaker": "Emma",
+      "en": "And that is the end of our role-play.",
+      "zh": "这就是我们角色扮演的结尾了。",
+      "start": 826.6,
+      "end": 828.6
+    },
+    {
+      "id": 351,
+      "speaker": "Emma",
+      "en": "Lily, you were so calm.",
+      "zh": "Lily，你刚才太冷静了。",
+      "start": 829.1,
+      "end": 830.7
+    },
+    {
+      "id": 352,
+      "speaker": "Lily",
+      "en": "I was.",
+      "zh": "是的。",
+      "start": 830.8,
+      "end": 831.5
+    },
+    {
+      "id": 353,
+      "speaker": "Lily",
+      "en": "The words helped.",
+      "zh": "那些表达帮了忙。",
+      "start": 831.7,
+      "end": 832.7
+    },
+    {
+      "id": 354,
+      "speaker": "Lily",
+      "en": "Delayed, buffer, make it in time.",
+      "zh": "延误、缓冲时间、及时赶上。",
+      "start": 832.9,
+      "end": 835.1
+    },
+    {
+      "id": 355,
+      "speaker": "Lily",
+      "en": "I had a plan, so I did not panic.",
+      "zh": "我有计划，所以没有慌。",
+      "start": 835.5,
+      "end": 837.8
+    },
+    {
+      "id": 356,
+      "speaker": "Emma",
+      "en": "That is the secret.",
+      "zh": "这就是秘诀。",
+      "start": 838.2,
+      "end": 839.1
+    },
+    {
+      "id": 357,
+      "speaker": "Emma",
+      "en": "Travel problems feel smaller when you can name them and ask a clear question.",
+      "zh": "当你能说出旅行问题并清楚地提问时，问题就会显得小一些。",
+      "start": 839.7,
+      "end": 844.1
+    },
+    {
+      "id": 358,
+      "speaker": "Lily",
+      "en": "Can we do a quick recap?",
+      "zh": "我们能快速回顾一下吗？",
+      "start": 844.4,
+      "end": 845.7
+    },
+    {
+      "id": 359,
+      "speaker": "Lily",
+      "en": "I want to hear all seven expressions one more time.",
+      "zh": "我想再听一遍全部七个表达。",
+      "start": 846.2,
+      "end": 849.2
+    },
+    {
+      "id": 360,
+      "speaker": "Emma",
+      "en": "Of course.",
+      "zh": "当然可以。",
+      "start": 849.3,
+      "end": 849.9
+    },
+    {
+      "id": 361,
+      "speaker": "Emma",
+      "en": "Number one, catch a train, and miss a train.",
+      "zh": "第一个，赶火车，还有错过火车。",
+      "start": 850.1,
+      "end": 853.7
+    },
+    {
+      "id": 362,
+      "speaker": "Emma",
+      "en": "I need to catch the early train.",
+      "zh": "我需要赶早班火车。",
+      "start": 854.1,
+      "end": 855.7
+    },
+    {
+      "id": 363,
+      "speaker": "Emma",
+      "en": "Oh no, I missed my train.",
+      "zh": "哦，不，我错过火车了。",
+      "start": 855.9,
+      "end": 857.8
+    },
+    {
+      "id": 364,
+      "speaker": "Lily",
+      "en": "Number two, give yourself plenty of time.",
+      "zh": "第二个，给自己留出充足的时间。",
+      "start": 858.2,
+      "end": 861.0
+    },
+    {
+      "id": 365,
+      "speaker": "Lily",
+      "en": "Give yourself plenty of time to get to the station.",
+      "zh": "给自己留出充足的时间去车站。",
+      "start": 861.3,
+      "end": 863.7
+    },
+    {
+      "id": 366,
+      "speaker": "Emma",
+      "en": "Number three, keep an eye on something.",
+      "zh": "第三个，留意某样东西。",
+      "start": 864.2,
+      "end": 866.6
+    },
+    {
+      "id": 367,
+      "speaker": "Emma",
+      "en": "Keep an eye on the departure board and your luggage.",
+      "zh": "留意出发信息牌和你的行李。",
+      "start": 867.1,
+      "end": 869.6
+    },
+    {
+      "id": 368,
+      "speaker": "Lily",
+      "en": "Number four, change trains, or transfer.",
+      "zh": "第四个，换乘，或者说转乘。",
+      "start": 870.2,
+      "end": 873.0
+    },
+    {
+      "id": 369,
+      "speaker": "Lily",
+      "en": "Where do I change trains for the airport?",
+      "zh": "去机场，我在哪里换乘？",
+      "start": 873.7,
+      "end": 875.8
+    },
+    {
+      "id": 370,
+      "speaker": "Emma",
+      "en": "Number five, be delayed.",
+      "zh": "第五个，延误。",
+      "start": 876.3,
+      "end": 878.0
+    },
+    {
+      "id": 371,
+      "speaker": "Emma",
+      "en": "My train was delayed by twenty minutes.",
+      "zh": "我的火车延误了二十分钟。",
+      "start": 878.5,
+      "end": 880.8
+    },
+    {
+      "id": 372,
+      "speaker": "Lily",
+      "en": "Number six, make it in time, and just in time.",
+      "zh": "第六个，及时赶上，还有刚好赶上。",
+      "start": 881.2,
+      "end": 884.9
+    },
+    {
+      "id": 373,
+      "speaker": "Lily",
+      "en": "We made it in time, but only just.",
+      "zh": "我们及时赶上了，但只是勉强赶上。",
+      "start": 885.3,
+      "end": 887.8
+    },
+    {
+      "id": 374,
+      "speaker": "Emma",
+      "en": "And number seven, better safe than sorry.",
+      "zh": "第七个，宁可小心一点，也别后悔。",
+      "start": 888.3,
+      "end": 890.6
+    },
+    {
+      "id": 375,
+      "speaker": "Emma",
+      "en": "Arrive early.",
+      "zh": "早点到。",
+      "start": 890.9,
+      "end": 891.8
+    },
+    {
+      "id": 376,
+      "speaker": "Emma",
+      "en": "Better safe than sorry.",
+      "zh": "宁可小心一点，也别后悔。",
+      "start": 892.3,
+      "end": 893.4
+    },
+    {
+      "id": 377,
+      "speaker": "Lily",
+      "en": "I have a small challenge for our listeners.",
+      "zh": "我给听众们一个小挑战。",
+      "start": 893.6,
+      "end": 895.6
+    },
+    {
+      "id": 378,
+      "speaker": "Lily",
+      "en": "This week, when you travel, say one sentence out loud in English.",
+      "zh": "这周你出行时，大声用英语说一句话。",
+      "start": 896.4,
+      "end": 900.6
+    },
+    {
+      "id": 379,
+      "speaker": "Lily",
+      "en": "I need to catch my train.",
+      "zh": "我需要赶我的火车。",
+      "start": 900.9,
+      "end": 902.7
+    },
+    {
+      "id": 380,
+      "speaker": "Lily",
+      "en": "Or, I will give myself plenty of time.",
+      "zh": "或者，我会给自己留出充足的时间。",
+      "start": 902.7,
+      "end": 905.8
+    },
+    {
+      "id": 381,
+      "speaker": "Emma",
+      "en": "Out loud is important.",
+      "zh": "大声说出来很重要。",
+      "start": 905.8,
+      "end": 907.0
+    },
+    {
+      "id": 382,
+      "speaker": "Emma",
+      "en": "Your mouth needs practice, not only your ears.",
+      "zh": "你的嘴巴需要练习，不只是耳朵。",
+      "start": 907.5,
+      "end": 909.9
+    },
+    {
+      "id": 383,
+      "speaker": "Lily",
+      "en": "And if your train is delayed, remember, you can say, I will let you know when I arrive.",
+      "zh": "如果你的火车延误了，记住，你可以说，我到了会告诉你的。",
+      "start": 910.5,
+      "end": 915.7
+    },
+    {
+      "id": 384,
+      "speaker": "Emma",
+      "en": "Beautiful.",
+      "zh": "太好了。",
+      "start": 916.5,
+      "end": 916.8
+    },
+    {
+      "id": 385,
+      "speaker": "Emma",
+      "en": "Thank you for listening today, friends.",
+      "zh": "朋友们，谢谢你们今天的收听。",
+      "start": 916.9,
+      "end": 918.4
+    },
+    {
+      "id": 386,
+      "speaker": "Lily",
+      "en": "Travel safe, give yourself a buffer, and we will see you tomorrow.",
+      "zh": "路上小心，给自己留一点缓冲时间，我们明天见。",
+      "start": 918.9,
+      "end": 922.9
+    },
+    {
+      "id": 387,
+      "speaker": "Emma",
+      "en": "See you tomorrow.",
+      "zh": "明天见。",
+      "start": 923.2,
+      "end": 924.0
+    },
+    {
+      "id": 388,
+      "speaker": "Emma",
+      "en": "Bye for now.",
+      "zh": "先拜拜啦。",
+      "start": 924.3,
+      "end": 925.0
+    },
+    {
+      "id": 389,
+      "speaker": "Lily",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 925.0,
+      "end": 925.3
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "catch a train / miss a train",
+      "meaning_zh": "赶上火车 / 错过火车",
+      "example_en": "I need to catch the nine o'clock train.",
+      "example_zh": "我需要赶上九点的火车。"
+    },
+    {
+      "phrase": "give yourself plenty of time / leave a buffer",
+      "meaning_zh": "给自己留足时间 / 留一点缓冲时间",
+      "example_en": "Give yourself plenty of time to get to the station.",
+      "example_zh": "去车站要给自己留足时间。"
+    },
+    {
+      "phrase": "keep an eye on something",
+      "meaning_zh": "留意、盯着某样东西防变化",
+      "example_en": "Keep an eye on the departure board. Our platform might change.",
+      "example_zh": "留意出发信息屏，我们的站台可能会变。"
+    },
+    {
+      "phrase": "change trains / transfer",
+      "meaning_zh": "换乘",
+      "example_en": "Where do I change trains for the airport?",
+      "example_zh": "去机场在哪里换乘？"
+    },
+    {
+      "phrase": "be delayed by ...",
+      "meaning_zh": "延误了多久",
+      "example_en": "My train was delayed by twenty minutes.",
+      "example_zh": "我的火车延误了二十分钟。"
+    },
+    {
+      "phrase": "make it in time / just in time",
+      "meaning_zh": "及时赶到 / 刚好赶上",
+      "example_en": "We made it in time for the train, but only just.",
+      "example_zh": "我们及时赶上了火车，但也只是刚好赶上。"
+    },
+    {
+      "phrase": "better safe than sorry",
+      "meaning_zh": "小心点总比事后后悔好",
+      "example_en": "I will arrive early. Better safe than sorry.",
+      "example_zh": "我会早点到，小心点总比事后后悔好。"
+    }
+  ],
+  "shadowing": [
+    "I need to catch the nine o'clock train.",
+    "Give yourself plenty of time to get to the station.",
+    "Excuse me, where do I change trains for the airport?",
+    "My first train is delayed by fifteen minutes.",
+    "I will let you know when I arrive."
+  ]
+}
