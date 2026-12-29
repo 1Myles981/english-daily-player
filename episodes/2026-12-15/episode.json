@@ -1,0 +1,2807 @@
+{
+ "date": "2026-12-15",
+ "episode": 3,
+ "title": "Feeling Under the Weather: Talking to a Doctor",
+ "topic": "health",
+ "level": "intermediate",
+ "duration_sec": 936,
+ "audio": "audio.mp3",
+ "summary_zh": "冬天身体不舒服、去诊所看医生：怎么跟医生说症状、怎么在药房买药，医生交代休息和复查时怎么听懂。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, hello, and welcome back to your daily English podcast.",
+   "zh": "你好，你好，欢迎回到你的每日英语播客。",
+   "start": 0.0,
+   "end": 3.8
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 4.1,
+   "end": 4.9
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 5.2,
+   "end": 6.1
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "It is great to see you again.",
+   "zh": "很高兴再次见到你。",
+   "start": 6.6,
+   "end": 8.2
+  },
+  {
+   "id": 5,
+   "speaker": "Lily",
+   "en": "Well, to hear you again.",
+   "zh": "嗯，是再次听到你。",
+   "start": 8.5,
+   "end": 9.9
+  },
+  {
+   "id": 6,
+   "speaker": "Lily",
+   "en": "You know what I mean.",
+   "zh": "你懂我的意思。",
+   "start": 10.2,
+   "end": 10.7
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "We are happy you are here.",
+   "zh": "我们很高兴你在这里。",
+   "start": 10.9,
+   "end": 12.3
+  },
+  {
+   "id": 8,
+   "speaker": "Emma",
+   "en": "And Lily, I have to ask, how are you feeling today?",
+   "zh": "Lily，我得问问，你今天感觉怎么样？",
+   "start": 12.7,
+   "end": 15.7
+  },
+  {
+   "id": 9,
+   "speaker": "Emma",
+   "en": "You sound a little tired.",
+   "zh": "你听起来有点累。",
+   "start": 16.0,
+   "end": 17.4
+  },
+  {
+   "id": 10,
+   "speaker": "Lily",
+   "en": "Oh, thank you for noticing.",
+   "zh": "哦，谢谢你注意到。",
+   "start": 17.8,
+   "end": 19.1
+  },
+  {
+   "id": 11,
+   "speaker": "Lily",
+   "en": "I am okay, but I did not sleep very well last night.",
+   "zh": "我还好，但我昨晚没睡好。",
+   "start": 19.8,
+   "end": 23.8
+  },
+  {
+   "id": 12,
+   "speaker": "Lily",
+   "en": "My throat feels a little dry, and I keep coughing.",
+   "zh": "我的喉咙感觉有点干，而且我一直在咳嗽。",
+   "start": 24.3,
+   "end": 27.3
+  },
+  {
+   "id": 13,
+   "speaker": "Emma",
+   "en": "Oh no.",
+   "zh": "哦，不。",
+   "start": 27.8,
+   "end": 28.3
+  },
+  {
+   "id": 14,
+   "speaker": "Emma",
+   "en": "That is actually perfect for today's episode, because today we are talking about health.",
+   "zh": "这其实对今天的节目来说太完美了，因为今天我们聊的是健康。",
+   "start": 28.3,
+   "end": 33.9
+  },
+  {
+   "id": 15,
+   "speaker": "Emma",
+   "en": "Specifically, how to talk about feeling sick, and how to explain your symptoms to a doctor in English.",
+   "zh": "具体来说，怎么谈论生病的感觉，以及怎么用英语向医生解释你的症状。",
+   "start": 34.4,
+   "end": 39.9
+  },
+  {
+   "id": 16,
+   "speaker": "Lily",
+   "en": "This is such a useful topic.",
+   "zh": "这是一个非常有用的话题。",
+   "start": 40.2,
+   "end": 41.9
+  },
+  {
+   "id": 17,
+   "speaker": "Lily",
+   "en": "Because when you feel sick in another country, or when you talk to a doctor who speaks English, your brain suddenly forgets every word.",
+   "zh": "因为当你在另一个国家生病时，或者当你和一位说英语的医生交谈时，你的大脑会突然忘记每一个词。",
+   "start": 42.2,
+   "end": 50.8
+  },
+  {
+   "id": 18,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 51.1,
+   "end": 51.5
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "You know the words when you are healthy.",
+   "zh": "你健康的时候知道这些词。",
+   "start": 52.0,
+   "end": 53.6
+  },
+  {
+   "id": 20,
+   "speaker": "Emma",
+   "en": "Then you get a fever, and suddenly you can only point at your throat and say, uh, pain, here.",
+   "zh": "然后你发烧了，突然你只能指着喉咙说，呃，疼，这里。",
+   "start": 54.1,
+   "end": 60.1
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "That was me once in an airport.",
+   "zh": "我有一次在机场就是这样。",
+   "start": 60.4,
+   "end": 62.2
+  },
+  {
+   "id": 22,
+   "speaker": "Lily",
+   "en": "I pointed at my head, then at my stomach, and the poor nurse had to guess everything.",
+   "zh": "我指了指头，又指了指肚子，可怜的护士不得不猜一切。",
+   "start": 62.8,
+   "end": 68.8
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "So today, we will give you clear, natural expressions for that moment.",
+   "zh": "所以今天，我们会给你在那个时刻用的清楚、自然的表达。",
+   "start": 69.2,
+   "end": 73.2
+  },
+  {
+   "id": 24,
+   "speaker": "Emma",
+   "en": "Seven expressions you can use at a clinic, at a pharmacy, or even when you call your manager to say you need a day off.",
+   "zh": "七个你可以在诊所、药房使用，甚至在打电话给经理说你需要请一天假时使用的表达。",
+   "start": 73.7,
+   "end": 80.0
+  },
+  {
+   "id": 25,
+   "speaker": "Lily",
+   "en": "And at the end, we will do a role-play.",
+   "zh": "最后，我们会做一个角色扮演。",
+   "start": 80.2,
+   "end": 82.5
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "I will be the patient, and Emma will be the doctor.",
+   "zh": "我来当病人，Emma 来当医生。",
+   "start": 82.9,
+   "end": 85.8
+  },
+  {
+   "id": 27,
+   "speaker": "Emma",
+   "en": "A very kind doctor, I promise.",
+   "zh": "一位非常友善的医生，我保证。",
+   "start": 85.8,
+   "end": 87.9
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "Now, let us start with our first expression, and it is one of my favorites in all of English.",
+   "zh": "现在，让我们从第一个表达开始，它是我在整个英语里最喜欢的表达之一。",
+   "start": 88.6,
+   "end": 94.3
+  },
+  {
+   "id": 29,
+   "speaker": "Emma",
+   "en": "To feel under the weather.",
+   "zh": "身体有点不舒服（to feel under the weather）。",
+   "start": 94.9,
+   "end": 96.6
+  },
+  {
+   "id": 30,
+   "speaker": "Lily",
+   "en": "Under the weather.",
+   "zh": "身体有点不舒服。",
+   "start": 96.9,
+   "end": 97.6
+  },
+  {
+   "id": 31,
+   "speaker": "Lily",
+   "en": "I love this one too, because it sounds so strange the first time you hear it.",
+   "zh": "我也喜欢这个，因为第一次听到时它听起来太奇怪了。",
+   "start": 98.1,
+   "end": 102.9
+  },
+  {
+   "id": 32,
+   "speaker": "Lily",
+   "en": "Under the weather?",
+   "zh": "在天气下面？",
+   "start": 103.2,
+   "end": 104.0
+  },
+  {
+   "id": 33,
+   "speaker": "Lily",
+   "en": "Like, standing under a rain cloud?",
+   "zh": "就像站在雨云下面？",
+   "start": 104.3,
+   "end": 106.3
+  },
+  {
+   "id": 34,
+   "speaker": "Emma",
+   "en": "That is a great picture, actually.",
+   "zh": "其实，那是一个很好的画面。",
+   "start": 106.6,
+   "end": 108.3
+  },
+  {
+   "id": 35,
+   "speaker": "Emma",
+   "en": "When you feel under the weather, you feel a little sick.",
+   "zh": "当你感觉身体不舒服时，你感觉有点生病。",
+   "start": 108.8,
+   "end": 111.3
+  },
+  {
+   "id": 36,
+   "speaker": "Emma",
+   "en": "Not seriously sick, not in the hospital.",
+   "zh": "不是病得很严重，不是在医院里。",
+   "start": 111.6,
+   "end": 113.8
+  },
+  {
+   "id": 37,
+   "speaker": "Emma",
+   "en": "Just not quite right.",
+   "zh": "就是感觉不太对劲。",
+   "start": 113.8,
+   "end": 115.4
+  },
+  {
+   "id": 38,
+   "speaker": "Emma",
+   "en": "Tired, weak, maybe a headache, maybe a cold is coming.",
+   "zh": "疲倦、虚弱，也许头疼，也许感冒要来了。",
+   "start": 115.8,
+   "end": 119.4
+  },
+  {
+   "id": 39,
+   "speaker": "Lily",
+   "en": "So for example, I am feeling a bit under the weather today, so I will stay home and rest.",
+   "zh": "比如，我今天身体有点不舒服，所以我会待在家里休息。",
+   "start": 119.8,
+   "end": 125.9
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 126.2,
+   "end": 126.5
+  },
+  {
+   "id": 41,
+   "speaker": "Emma",
+   "en": "Or, she sounded under the weather on the phone, so I told her to take the day off.",
+   "zh": "或者，她在电话里听起来身体不舒服，所以我让她请一天假。",
+   "start": 126.9,
+   "end": 131.4
+  },
+  {
+   "id": 42,
+   "speaker": "Lily",
+   "en": "Notice we often say, a bit under the weather, or, a little under the weather.",
+   "zh": "请注意，我们经常说有点不舒服（a bit under the weather），或者稍微有点不舒服（a little under the weather）。",
+   "start": 131.5,
+   "end": 136.9
+  },
+  {
+   "id": 43,
+   "speaker": "Lily",
+   "en": "It is a soft, polite way to say, I do not feel well.",
+   "zh": "这是说“我感觉不好”的一种温和、礼貌的方式。",
+   "start": 137.3,
+   "end": 141.4
+  },
+  {
+   "id": 44,
+   "speaker": "Emma",
+   "en": "Yes, and that is why people use it at work.",
+   "zh": "是的，这就是为什么人们在工作中用它。",
+   "start": 141.4,
+   "end": 143.7
+  },
+  {
+   "id": 45,
+   "speaker": "Emma",
+   "en": "You do not need to give your manager every detail.",
+   "zh": "你不需要告诉经理每一个细节。",
+   "start": 144.2,
+   "end": 146.9
+  },
+  {
+   "id": 46,
+   "speaker": "Emma",
+   "en": "You can simply say, sorry, I am feeling under the weather today.",
+   "zh": "你可以简单地说，对不起，我今天身体有点不舒服。",
+   "start": 147.5,
+   "end": 151.2
+  },
+  {
+   "id": 47,
+   "speaker": "Emma",
+   "en": "Everyone understands.",
+   "zh": "每个人都明白。",
+   "start": 151.7,
+   "end": 152.6
+  },
+  {
+   "id": 48,
+   "speaker": "Lily",
+   "en": "That is expression number one.",
+   "zh": "这是第一个表达。",
+   "start": 153.0,
+   "end": 154.7
+  },
+  {
+   "id": 49,
+   "speaker": "Lily",
+   "en": "Under the weather, feeling a little sick.",
+   "zh": "身体不舒服，感觉有点生病。",
+   "start": 155.1,
+   "end": 157.4
+  },
+  {
+   "id": 50,
+   "speaker": "Lily",
+   "en": "Now, Emma, what happens when that little feeling becomes a real cold or the flu?",
+   "zh": "现在，Emma，当那种小小的感觉变成真正的感冒或流感时会发生什么？",
+   "start": 158.0,
+   "end": 163.5
+  },
+  {
+   "id": 51,
+   "speaker": "Emma",
+   "en": "Then we use our second expression.",
+   "zh": "那我们就用第二个表达。",
+   "start": 163.8,
+   "end": 165.6
+  },
+  {
+   "id": 52,
+   "speaker": "Emma",
+   "en": "To come down with something.",
+   "zh": "像是感冒/流感要来了（to come down with something）。",
+   "start": 166.1,
+   "end": 167.7
+  },
+  {
+   "id": 53,
+   "speaker": "Lily",
+   "en": "Come down with.",
+   "zh": "要生病了（come down with）。",
+   "start": 168.1,
+   "end": 168.9
+  },
+  {
+   "id": 54,
+   "speaker": "Lily",
+   "en": "For example, I think I am coming down with a cold.",
+   "zh": "比如，我觉得我好像要感冒了。",
+   "start": 168.9,
+   "end": 172.6
+  },
+  {
+   "id": 55,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 172.9,
+   "end": 173.2
+  },
+  {
+   "id": 56,
+   "speaker": "Emma",
+   "en": "To come down with a cold, or to come down with the flu, means you are starting to get sick.",
+   "zh": "要感冒了，或者要得流感了，意思是你开始生病了。",
+   "start": 173.6,
+   "end": 179.1
+  },
+  {
+   "id": 57,
+   "speaker": "Emma",
+   "en": "The sickness is arriving, step by step.",
+   "zh": "疾病正一步一步地到来。",
+   "start": 179.4,
+   "end": 181.8
+  },
+  {
+   "id": 58,
+   "speaker": "Lily",
+   "en": "I like the image there too.",
+   "zh": "我也喜欢那里的画面。",
+   "start": 182.0,
+   "end": 183.5
+  },
+  {
+   "id": 59,
+   "speaker": "Lily",
+   "en": "The cold is coming down on you, like weather coming down from the sky.",
+   "zh": "感冒正降临到你身上，就像天气从天上降下来一样。",
+   "start": 183.9,
+   "end": 188.5
+  },
+  {
+   "id": 60,
+   "speaker": "Emma",
+   "en": "That is a nice way to remember it.",
+   "zh": "这是记住它的好方法。",
+   "start": 188.9,
+   "end": 190.8
+  },
+  {
+   "id": 61,
+   "speaker": "Emma",
+   "en": "And notice the grammar.",
+   "zh": "请注意语法。",
+   "start": 191.1,
+   "end": 192.0
+  },
+  {
+   "id": 62,
+   "speaker": "Emma",
+   "en": "We say, come down with a cold.",
+   "zh": "我们说，要感冒了（come down with a cold）。",
+   "start": 192.6,
+   "end": 194.5
+  },
+  {
+   "id": 63,
+   "speaker": "Emma",
+   "en": "Come down with the flu.",
+   "zh": "要得流感了（come down with the flu）。",
+   "start": 194.8,
+   "end": 196.0
+  },
+  {
+   "id": 64,
+   "speaker": "Emma",
+   "en": "Come down with a fever, sometimes too.",
+   "zh": "有时也说，要发烧了（come down with a fever）。",
+   "start": 196.4,
+   "end": 198.4
+  },
+  {
+   "id": 65,
+   "speaker": "Lily",
+   "en": "Can you give us a work example?",
+   "zh": "你能给我们一个工作中的例子吗？",
+   "start": 198.4,
+   "end": 200.6
+  },
+  {
+   "id": 66,
+   "speaker": "Lily",
+   "en": "Because our listeners may need this one on a Monday morning.",
+   "zh": "因为我们的听众可能在周一早上需要这个。",
+   "start": 200.9,
+   "end": 204.3
+  },
+  {
+   "id": 67,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 204.7,
+   "end": 205.0
+  },
+  {
+   "id": 68,
+   "speaker": "Emma",
+   "en": "Sorry, I cannot come to the office today.",
+   "zh": "对不起，我今天不能来办公室了。",
+   "start": 205.6,
+   "end": 208.3
+  },
+  {
+   "id": 69,
+   "speaker": "Emma",
+   "en": "I think I am coming down with something.",
+   "zh": "我觉得我好像要生病了。",
+   "start": 208.7,
+   "end": 210.5
+  },
+  {
+   "id": 70,
+   "speaker": "Lily",
+   "en": "Coming down with something.",
+   "zh": "好像要生病了。",
+   "start": 210.8,
+   "end": 211.9
+  },
+  {
+   "id": 71,
+   "speaker": "Lily",
+   "en": "That something is useful when you do not know exactly what it is yet.",
+   "zh": "当你还不确切知道那是什么时，something 这个词很有用。",
+   "start": 212.3,
+   "end": 216.6
+  },
+  {
+   "id": 72,
+   "speaker": "Lily",
+   "en": "Maybe a cold, maybe the flu, you are not sure.",
+   "zh": "也许是感冒，也许是流感，你不确定。",
+   "start": 217.0,
+   "end": 220.1
+  },
+  {
+   "id": 73,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 220.3,
+   "end": 220.6
+  },
+  {
+   "id": 74,
+   "speaker": "Emma",
+   "en": "And a doctor will ask you questions to find out what that something is.",
+   "zh": "医生会问你问题，弄清那个 something 是什么。",
+   "start": 220.8,
+   "end": 225.4
+  },
+  {
+   "id": 75,
+   "speaker": "Emma",
+   "en": "Which brings us to symptoms.",
+   "zh": "这就把我们带到了症状。",
+   "start": 225.8,
+   "end": 227.1
+  },
+  {
+   "id": 76,
+   "speaker": "Emma",
+   "en": "Lily, you mentioned your throat this morning.",
+   "zh": "Lily，你今天早上提到了你的喉咙。",
+   "start": 227.1,
+   "end": 229.9
+  },
+  {
+   "id": 77,
+   "speaker": "Emma",
+   "en": "How would you describe that to a doctor?",
+   "zh": "你会怎么向医生描述呢？",
+   "start": 230.3,
+   "end": 232.4
+  },
+  {
+   "id": 78,
+   "speaker": "Lily",
+   "en": "I would say, I have a sore throat.",
+   "zh": "我会说，我喉咙痛。",
+   "start": 232.8,
+   "end": 234.9
+  },
+  {
+   "id": 79,
+   "speaker": "Lily",
+   "en": "Sore means it hurts, it feels raw and painful, especially when I swallow.",
+   "zh": "sore 的意思是疼，感觉粗糙、疼痛，尤其是吞咽的时候。",
+   "start": 235.5,
+   "end": 240.7
+  },
+  {
+   "id": 80,
+   "speaker": "Emma",
+   "en": "A sore throat.",
+   "zh": "喉咙痛。",
+   "start": 241.1,
+   "end": 241.7
+  },
+  {
+   "id": 81,
+   "speaker": "Emma",
+   "en": "That is a key symptom phrase.",
+   "zh": "这是一个关键的症状短语。",
+   "start": 241.9,
+   "end": 243.8
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "And what about your cough?",
+   "zh": "你的咳嗽呢？",
+   "start": 244.3,
+   "end": 245.5
+  },
+  {
+   "id": 83,
+   "speaker": "Lily",
+   "en": "I have a cough.",
+   "zh": "我咳嗽。",
+   "start": 245.8,
+   "end": 246.9
+  },
+  {
+   "id": 84,
+   "speaker": "Lily",
+   "en": "Or, I have been coughing since last night.",
+   "zh": "或者，我从昨晚就一直在咳嗽。",
+   "start": 246.9,
+   "end": 250.2
+  },
+  {
+   "id": 85,
+   "speaker": "Lily",
+   "en": "And my nose is blocked, so I also have a stuffy nose.",
+   "zh": "我的鼻子堵了，所以我也鼻塞。",
+   "start": 250.2,
+   "end": 254.5
+  },
+  {
+   "id": 86,
+   "speaker": "Emma",
+   "en": "A stuffy nose.",
+   "zh": "鼻塞。",
+   "start": 254.8,
+   "end": 255.5
+  },
+  {
+   "id": 87,
+   "speaker": "Emma",
+   "en": "That means air cannot move through your nose easily.",
+   "zh": "那意思是空气不能轻易地通过你的鼻子。",
+   "start": 255.5,
+   "end": 258.7
+  },
+  {
+   "id": 88,
+   "speaker": "Emma",
+   "en": "A sore throat, a cough, a stuffy nose, a headache.",
+   "zh": "喉咙痛、咳嗽、鼻塞、头疼。",
+   "start": 259.4,
+   "end": 262.4
+  },
+  {
+   "id": 89,
+   "speaker": "Emma",
+   "en": "These are the building blocks.",
+   "zh": "这些是基本构件。",
+   "start": 263.0,
+   "end": 264.4
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "A doctor needs to hear these simple phrases.",
+   "zh": "医生需要听到这些简单的短语。",
+   "start": 264.7,
+   "end": 266.7
+  },
+  {
+   "id": 91,
+   "speaker": "Lily",
+   "en": "And one more very important symptom is fever.",
+   "zh": "还有一个非常重要的症状是发烧。",
+   "start": 267.1,
+   "end": 270.2
+  },
+  {
+   "id": 92,
+   "speaker": "Lily",
+   "en": "In English, we do not usually say, I have fever.",
+   "zh": "在英语里，我们通常不说 I have fever。",
+   "start": 271.0,
+   "end": 274.6
+  },
+  {
+   "id": 93,
+   "speaker": "Lily",
+   "en": "We have a special expression, and that is number three today.",
+   "zh": "我们有一个专门的表达，这就是今天的第三个。",
+   "start": 275.2,
+   "end": 279.1
+  },
+  {
+   "id": 94,
+   "speaker": "Lily",
+   "en": "To run a fever.",
+   "zh": "发烧（to run a fever）。",
+   "start": 279.7,
+   "end": 281.3
+  },
+  {
+   "id": 95,
+   "speaker": "Lily",
+   "en": "Wait, run a fever?",
+   "zh": "等等，run a fever？",
+   "start": 281.6,
+   "end": 282.9
+  },
+  {
+   "id": 96,
+   "speaker": "Lily",
+   "en": "Like running a race?",
+   "zh": "就像跑一场比赛？",
+   "start": 283.3,
+   "end": 284.7
+  },
+  {
+   "id": 97,
+   "speaker": "Emma",
+   "en": "I know, it sounds funny.",
+   "zh": "我知道，这听起来很有趣。",
+   "start": 284.7,
+   "end": 286.3
+  },
+  {
+   "id": 98,
+   "speaker": "Emma",
+   "en": "But to run a fever simply means your body temperature is high.",
+   "zh": "但发烧（to run a fever）只是意味着你的体温很高。",
+   "start": 286.5,
+   "end": 290.4
+  },
+  {
+   "id": 99,
+   "speaker": "Emma",
+   "en": "You have a fever.",
+   "zh": "你发烧了。",
+   "start": 290.9,
+   "end": 291.8
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "For example, she is running a fever, so she needs to rest.",
+   "zh": "比如，她在发烧，所以她需要休息。",
+   "start": 292.4,
+   "end": 296.0
+  },
+  {
+   "id": 101,
+   "speaker": "Lily",
+   "en": "Or, I ran a fever last night, but I feel a little better this morning.",
+   "zh": "或者，我昨晚发烧了，但今天早上感觉好一点了。",
+   "start": 296.2,
+   "end": 301.3
+  },
+  {
+   "id": 102,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 301.6,
+   "end": 301.9
+  },
+  {
+   "id": 103,
+   "speaker": "Emma",
+   "en": "Ran is the past tense.",
+   "zh": "ran 是过去式。",
+   "start": 302.4,
+   "end": 303.9
+  },
+  {
+   "id": 104,
+   "speaker": "Emma",
+   "en": "I ran a fever last night.",
+   "zh": "我昨晚发烧了。",
+   "start": 304.4,
+   "end": 306.0
+  },
+  {
+   "id": 105,
+   "speaker": "Emma",
+   "en": "And a doctor might ask, have you been running a fever?",
+   "zh": "医生可能会问，你一直在发烧吗？",
+   "start": 306.4,
+   "end": 309.6
+  },
+  {
+   "id": 106,
+   "speaker": "Lily",
+   "en": "That is a very common doctor question.",
+   "zh": "这是医生一个非常常见的问题。",
+   "start": 309.9,
+   "end": 312.1
+  },
+  {
+   "id": 107,
+   "speaker": "Lily",
+   "en": "Have you been running a fever?",
+   "zh": "你一直在发烧吗？",
+   "start": 312.6,
+   "end": 313.8
+  },
+  {
+   "id": 108,
+   "speaker": "Lily",
+   "en": "And you can answer, yes, since yesterday evening.",
+   "zh": "你可以回答，是的，从昨天晚上开始。",
+   "start": 313.8,
+   "end": 316.9
+  },
+  {
+   "id": 109,
+   "speaker": "Lily",
+   "en": "Or, no, my temperature is normal.",
+   "zh": "或者，不，我的体温正常。",
+   "start": 317.3,
+   "end": 319.5
+  },
+  {
+   "id": 110,
+   "speaker": "Emma",
+   "en": "Temperature.",
+   "zh": "体温。",
+   "start": 319.8,
+   "end": 320.2
+  },
+  {
+   "id": 111,
+   "speaker": "Emma",
+   "en": "That is another useful word.",
+   "zh": "这是另一个有用的词。",
+   "start": 320.5,
+   "end": 322.0
+  },
+  {
+   "id": 112,
+   "speaker": "Emma",
+   "en": "My temperature is normal.",
+   "zh": "我的体温正常。",
+   "start": 322.7,
+   "end": 324.3
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "Or, my temperature is thirty eight point five degrees.",
+   "zh": "或者，我的体温是三十八点五度。",
+   "start": 324.7,
+   "end": 328.1
+  },
+  {
+   "id": 114,
+   "speaker": "Lily",
+   "en": "Let us practice that number, because numbers feel hard when you are sick.",
+   "zh": "让我们练习一下这个数字，因为生病时数字感觉很难。",
+   "start": 328.5,
+   "end": 332.8
+  },
+  {
+   "id": 115,
+   "speaker": "Lily",
+   "en": "Thirty eight point five degrees.",
+   "zh": "三十八点五度。",
+   "start": 333.2,
+   "end": 335.4
+  },
+  {
+   "id": 116,
+   "speaker": "Emma",
+   "en": "Good.",
+   "zh": "好。",
+   "start": 335.8,
+   "end": 336.1
+  },
+  {
+   "id": 117,
+   "speaker": "Emma",
+   "en": "And doctors also love one special question.",
+   "zh": "医生也喜欢一个特别的问题。",
+   "start": 336.4,
+   "end": 339.1
+  },
+  {
+   "id": 118,
+   "speaker": "Emma",
+   "en": "How long has this been going on?",
+   "zh": "这种情况持续多久了？",
+   "start": 339.8,
+   "end": 341.6
+  },
+  {
+   "id": 119,
+   "speaker": "Lily",
+   "en": "How long has this been going on?",
+   "zh": "这种情况持续多久了？",
+   "start": 341.6,
+   "end": 343.8
+  },
+  {
+   "id": 120,
+   "speaker": "Lily",
+   "en": "Meaning, when did it start?",
+   "zh": "意思是，它是什么时候开始的？",
+   "start": 344.0,
+   "end": 345.7
+  },
+  {
+   "id": 121,
+   "speaker": "Lily",
+   "en": "How many days have you felt this way?",
+   "zh": "你这样感觉有几天了？",
+   "start": 346.2,
+   "end": 348.0
+  },
+  {
+   "id": 122,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "是的。",
+   "start": 348.3,
+   "end": 348.6
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "And your answer can be simple.",
+   "zh": "你的回答可以很简单。",
+   "start": 348.7,
+   "end": 350.2
+  },
+  {
+   "id": 124,
+   "speaker": "Emma",
+   "en": "It started two days ago.",
+   "zh": "两天前开始的。",
+   "start": 350.7,
+   "end": 352.2
+  },
+  {
+   "id": 125,
+   "speaker": "Emma",
+   "en": "Or, it started last night.",
+   "zh": "或者，昨晚开始的。",
+   "start": 352.4,
+   "end": 354.5
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "Or, I have felt like this since Monday.",
+   "zh": "或者，我从周一开始就这样感觉了。",
+   "start": 354.5,
+   "end": 357.5
+  },
+  {
+   "id": 127,
+   "speaker": "Lily",
+   "en": "Since Monday.",
+   "zh": "从周一开始。",
+   "start": 357.8,
+   "end": 358.6
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "Since last night.",
+   "zh": "从昨晚开始。",
+   "start": 359.0,
+   "end": 360.0
+  },
+  {
+   "id": 129,
+   "speaker": "Lily",
+   "en": "Two days ago.",
+   "zh": "两天前。",
+   "start": 360.5,
+   "end": 361.3
+  },
+  {
+   "id": 130,
+   "speaker": "Lily",
+   "en": "Those little time phrases help the doctor a lot.",
+   "zh": "那些小小的时间短语对医生帮助很大。",
+   "start": 362.0,
+   "end": 365.0
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "They really do.",
+   "zh": "确实如此。",
+   "start": 365.4,
+   "end": 366.3
+  },
+  {
+   "id": 132,
+   "speaker": "Emma",
+   "en": "Okay, so you are under the weather, you are coming down with something, you have a sore throat, and you might be running a fever.",
+   "zh": "好，所以你身体不舒服，你好像要生病了，你喉咙痛，你可能在发烧。",
+   "start": 366.6,
+   "end": 373.1
+  },
+  {
+   "id": 133,
+   "speaker": "Emma",
+   "en": "What do you do next?",
+   "zh": "接下来你做什么？",
+   "start": 373.5,
+   "end": 374.5
+  },
+  {
+   "id": 134,
+   "speaker": "Lily",
+   "en": "Well, sometimes you go to a pharmacy first.",
+   "zh": "嗯，有时你先去药房。",
+   "start": 374.9,
+   "end": 377.7
+  },
+  {
+   "id": 135,
+   "speaker": "Lily",
+   "en": "And in a pharmacy, there are two kinds of medicine.",
+   "zh": "在药房里，有两种药。",
+   "start": 378.3,
+   "end": 381.3
+  },
+  {
+   "id": 136,
+   "speaker": "Lily",
+   "en": "Some medicine needs a doctor's permission, and some medicine you can simply buy.",
+   "zh": "有些药需要医生的许可，有些药你可以简单地买。",
+   "start": 381.9,
+   "end": 387.0
+  },
+  {
+   "id": 137,
+   "speaker": "Emma",
+   "en": "And that gives us expression number four.",
+   "zh": "这给了我们第四个表达。",
+   "start": 387.3,
+   "end": 389.0
+  },
+  {
+   "id": 138,
+   "speaker": "Emma",
+   "en": "Over the counter.",
+   "zh": "非处方药（over the counter）。",
+   "start": 389.5,
+   "end": 390.2
+  },
+  {
+   "id": 139,
+   "speaker": "Lily",
+   "en": "Over the counter.",
+   "zh": "非处方药。",
+   "start": 390.5,
+   "end": 391.3
+  },
+  {
+   "id": 140,
+   "speaker": "Lily",
+   "en": "The counter is the long table in a shop where you pay.",
+   "zh": "counter 是商店里你付款的那张长桌子。",
+   "start": 391.7,
+   "end": 395.2
+  },
+  {
+   "id": 141,
+   "speaker": "Lily",
+   "en": "So over the counter medicine is medicine you can buy directly, without a doctor's note.",
+   "zh": "所以非处方药是你可以直接买的药，不需要医生的条子。",
+   "start": 395.7,
+   "end": 401.0
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 401.3,
+   "end": 401.6
+  },
+  {
+   "id": 143,
+   "speaker": "Emma",
+   "en": "Cough medicine, cold medicine, medicine for a headache.",
+   "zh": "止咳药、感冒药、治头疼的药。",
+   "start": 402.2,
+   "end": 405.0
+  },
+  {
+   "id": 144,
+   "speaker": "Emma",
+   "en": "In many places, you can buy those over the counter.",
+   "zh": "在很多地方，你可以不用处方买到那些。",
+   "start": 405.6,
+   "end": 407.7
+  },
+  {
+   "id": 145,
+   "speaker": "Lily",
+   "en": "For example, you can buy this cough medicine over the counter.",
+   "zh": "比如，这种止咳药不用处方就能买。",
+   "start": 408.1,
+   "end": 411.8
+  },
+  {
+   "id": 146,
+   "speaker": "Lily",
+   "en": "You do not need a prescription.",
+   "zh": "你不需要处方。",
+   "start": 412.3,
+   "end": 413.7
+  },
+  {
+   "id": 147,
+   "speaker": "Emma",
+   "en": "Prescription.",
+   "zh": "处方（prescription）。",
+   "start": 414.2,
+   "end": 414.7
+  },
+  {
+   "id": 148,
+   "speaker": "Emma",
+   "en": "Let us pause on that word, because it is important and a little long.",
+   "zh": "让我们在这个词上停留一下，因为它很重要，而且有点长。",
+   "start": 415.2,
+   "end": 419.9
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "Prescription.",
+   "zh": "处方。",
+   "start": 420.4,
+   "end": 421.0
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "It is the official paper, or the official message, from a doctor that says which medicine you need.",
+   "zh": "它是医生开的官方纸张，或者官方消息，说明你需要什么药。",
+   "start": 421.9,
+   "end": 428.7
+  },
+  {
+   "id": 151,
+   "speaker": "Lily",
+   "en": "Prescription.",
+   "zh": "处方。",
+   "start": 428.9,
+   "end": 429.4
+  },
+  {
+   "id": 152,
+   "speaker": "Lily",
+   "en": "And at the pharmacy, we say, I need to fill a prescription.",
+   "zh": "在药房，我们说，我需要按处方取药（fill a prescription）。",
+   "start": 430.0,
+   "end": 433.5
+  },
+  {
+   "id": 153,
+   "speaker": "Lily",
+   "en": "That means, please give me the medicine the doctor ordered for me.",
+   "zh": "那意思是，请给我医生为我开的药。",
+   "start": 434.2,
+   "end": 438.0
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "To fill a prescription.",
+   "zh": "按处方取药。",
+   "start": 438.2,
+   "end": 439.2
+  },
+  {
+   "id": 155,
+   "speaker": "Emma",
+   "en": "That is a bonus phrase for today.",
+   "zh": "这是今天的额外短语。",
+   "start": 439.6,
+   "end": 441.2
+  },
+  {
+   "id": 156,
+   "speaker": "Emma",
+   "en": "The pharmacist fills your prescription, and then explains how to take the medicine.",
+   "zh": "药剂师按你的处方取药，然后解释怎么服用。",
+   "start": 441.8,
+   "end": 446.6
+  },
+  {
+   "id": 157,
+   "speaker": "Lily",
+   "en": "And how to take it is important too.",
+   "zh": "怎么服用也很重要。",
+   "start": 446.8,
+   "end": 448.9
+  },
+  {
+   "id": 158,
+   "speaker": "Lily",
+   "en": "Twice a day.",
+   "zh": "一天两次。",
+   "start": 449.5,
+   "end": 450.2
+  },
+  {
+   "id": 159,
+   "speaker": "Lily",
+   "en": "After meals.",
+   "zh": "饭后。",
+   "start": 450.5,
+   "end": 451.2
+  },
+  {
+   "id": 160,
+   "speaker": "Lily",
+   "en": "Before bed.",
+   "zh": "睡前。",
+   "start": 451.5,
+   "end": 452.1
+  },
+  {
+   "id": 161,
+   "speaker": "Lily",
+   "en": "With water.",
+   "zh": "用水送服。",
+   "start": 452.5,
+   "end": 453.0
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "是的。",
+   "start": 453.0,
+   "end": 453.5
+  },
+  {
+   "id": 163,
+   "speaker": "Emma",
+   "en": "A pharmacist might say, take one tablet twice a day, after meals.",
+   "zh": "药剂师可能会说，一天两次，一次一片，饭后吃。",
+   "start": 454.0,
+   "end": 458.3
+  },
+  {
+   "id": 164,
+   "speaker": "Emma",
+   "en": "Tablet is the small, hard piece of medicine.",
+   "zh": "药片是那种小而硬的药块。",
+   "start": 458.9,
+   "end": 461.7
+  },
+  {
+   "id": 165,
+   "speaker": "Emma",
+   "en": "One tablet, two tablets.",
+   "zh": "一片，两片。",
+   "start": 462.2,
+   "end": 463.6
+  },
+  {
+   "id": 166,
+   "speaker": "Lily",
+   "en": "Take one tablet twice a day, after meals.",
+   "zh": "一天两次，一次一片，饭后吃。",
+   "start": 463.9,
+   "end": 467.8
+  },
+  {
+   "id": 167,
+   "speaker": "Lily",
+   "en": "That is a sentence worth practicing out loud, slowly.",
+   "zh": "这是一句值得慢慢大声练习的话。",
+   "start": 468.4,
+   "end": 472.3
+  },
+  {
+   "id": 168,
+   "speaker": "Emma",
+   "en": "Very good.",
+   "zh": "非常好。",
+   "start": 472.7,
+   "end": 473.1
+  },
+  {
+   "id": 169,
+   "speaker": "Emma",
+   "en": "Now, medicine is only half of getting better.",
+   "zh": "现在，药物只是康复的一半。",
+   "start": 473.5,
+   "end": 476.2
+  },
+  {
+   "id": 170,
+   "speaker": "Emma",
+   "en": "The other half is rest, and English has two warm expressions for that.",
+   "zh": "另一半是休息，英语里有两个温暖的表达来说明这一点。",
+   "start": 476.7,
+   "end": 481.3
+  },
+  {
+   "id": 171,
+   "speaker": "Emma",
+   "en": "That is number five today.",
+   "zh": "这是今天的第五个。",
+   "start": 481.6,
+   "end": 483.1
+  },
+  {
+   "id": 172,
+   "speaker": "Lily",
+   "en": "Get plenty of rest, and take it easy.",
+   "zh": "多休息，放松别硬撑（get plenty of rest, and take it easy）。",
+   "start": 483.4,
+   "end": 485.9
+  },
+  {
+   "id": 173,
+   "speaker": "Emma",
+   "en": "Get plenty of rest means sleep a lot, stay in bed, do not work hard.",
+   "zh": "多休息的意思是多睡觉，待在床上，不要辛苦工作。",
+   "start": 486.2,
+   "end": 491.2
+  },
+  {
+   "id": 174,
+   "speaker": "Emma",
+   "en": "Plenty means a lot, more than enough.",
+   "zh": "plenty 的意思是很多，多于足够。",
+   "start": 491.6,
+   "end": 494.2
+  },
+  {
+   "id": 175,
+   "speaker": "Lily",
+   "en": "And take it easy means relax, slow down, do not push yourself.",
+   "zh": "放松别硬撑的意思是放松、慢下来、不要勉强自己。",
+   "start": 494.6,
+   "end": 499.9
+  },
+  {
+   "id": 176,
+   "speaker": "Lily",
+   "en": "A doctor might say, take it easy for a few days.",
+   "zh": "医生可能会说，接下来几天放松休息。",
+   "start": 500.5,
+   "end": 503.5
+  },
+  {
+   "id": 177,
+   "speaker": "Emma",
+   "en": "Or a friend might say it when you leave work early.",
+   "zh": "或者朋友在你提前离开工作时可能会这么说。",
+   "start": 503.9,
+   "end": 506.6
+  },
+  {
+   "id": 178,
+   "speaker": "Emma",
+   "en": "Go home, drink some water, and take it easy.",
+   "zh": "回家，喝点水，放松休息。",
+   "start": 507.1,
+   "end": 509.4
+  },
+  {
+   "id": 179,
+   "speaker": "Lily",
+   "en": "I like take it easy because you can use it in many places.",
+   "zh": "我喜欢 take it easy，因为你可以在很多地方用它。",
+   "start": 509.4,
+   "end": 513.3
+  },
+  {
+   "id": 180,
+   "speaker": "Lily",
+   "en": "After a long week, take it easy this weekend.",
+   "zh": "忙碌的一周之后，这个周末放松一下。",
+   "start": 514.0,
+   "end": 516.3
+  },
+  {
+   "id": 181,
+   "speaker": "Lily",
+   "en": "After you are sick, take it easy for a few days.",
+   "zh": "生病之后，接下来几天放松休息。",
+   "start": 516.8,
+   "end": 519.6
+  },
+  {
+   "id": 182,
+   "speaker": "Emma",
+   "en": "It is kind advice in three small words.",
+   "zh": "这是用三个小词表达的善意建议。",
+   "start": 519.9,
+   "end": 522.5
+  },
+  {
+   "id": 183,
+   "speaker": "Emma",
+   "en": "Now, what if you rest, you take your medicine, and you still feel bad after three days?",
+   "zh": "现在，如果你休息了，吃了药，三天后仍然感觉不好呢？",
+   "start": 522.9,
+   "end": 528.0
+  },
+  {
+   "id": 184,
+   "speaker": "Lily",
+   "en": "Then you need to talk to the doctor again.",
+   "zh": "那你需要再次和医生交谈。",
+   "start": 528.3,
+   "end": 530.4
+  },
+  {
+   "id": 185,
+   "speaker": "Lily",
+   "en": "And that is expression number six.",
+   "zh": "这是第六个表达。",
+   "start": 530.7,
+   "end": 533.2
+  },
+  {
+   "id": 186,
+   "speaker": "Lily",
+   "en": "To follow up.",
+   "zh": "后续跟进、复查（to follow up）。",
+   "start": 533.6,
+   "end": 534.5
+  },
+  {
+   "id": 187,
+   "speaker": "Emma",
+   "en": "To follow up means to check again later, to continue the conversation.",
+   "zh": "后续跟进的意思是之后再检查，继续对话。",
+   "start": 534.7,
+   "end": 538.3
+  },
+  {
+   "id": 188,
+   "speaker": "Emma",
+   "en": "A doctor might say, follow up with me in three days if you are not better.",
+   "zh": "医生可能会说，如果你没有好转，三天后跟我复查。",
+   "start": 538.8,
+   "end": 542.9
+  },
+  {
+   "id": 189,
+   "speaker": "Lily",
+   "en": "Follow up with me in three days.",
+   "zh": "三天后跟我复查。",
+   "start": 543.1,
+   "end": 545.2
+  },
+  {
+   "id": 190,
+   "speaker": "Lily",
+   "en": "Or, please come back and follow up next week.",
+   "zh": "或者，请下周回来复查。",
+   "start": 545.5,
+   "end": 548.8
+  },
+  {
+   "id": 191,
+   "speaker": "Emma",
+   "en": "And this expression is also gold at work.",
+   "zh": "这个表达在工作中也是金子。",
+   "start": 549.2,
+   "end": 551.5
+  },
+  {
+   "id": 192,
+   "speaker": "Emma",
+   "en": "Follow up with a client.",
+   "zh": "跟进一位客户。",
+   "start": 552.0,
+   "end": 553.1
+  },
+  {
+   "id": 193,
+   "speaker": "Emma",
+   "en": "Follow up on an email.",
+   "zh": "跟进一封邮件。",
+   "start": 553.6,
+   "end": 554.7
+  },
+  {
+   "id": 194,
+   "speaker": "Emma",
+   "en": "Follow up on a problem until it is solved.",
+   "zh": "跟进一个问题，直到它被解决。",
+   "start": 555.0,
+   "end": 558.0
+  },
+  {
+   "id": 195,
+   "speaker": "Lily",
+   "en": "Oh, that is true.",
+   "zh": "哦，没错。",
+   "start": 558.3,
+   "end": 559.5
+  },
+  {
+   "id": 196,
+   "speaker": "Lily",
+   "en": "In an office, follow up means do not forget, check again, keep the work moving.",
+   "zh": "在办公室里，跟进的意思是不要忘记、再检查、让工作继续推进。",
+   "start": 559.9,
+   "end": 565.0
+  },
+  {
+   "id": 197,
+   "speaker": "Emma",
+   "en": "Same idea at the clinic.",
+   "zh": "在诊所里也是同样的想法。",
+   "start": 565.0,
+   "end": 566.4
+  },
+  {
+   "id": 198,
+   "speaker": "Emma",
+   "en": "Do not forget your health.",
+   "zh": "不要忘记你的健康。",
+   "start": 566.8,
+   "end": 568.2
+  },
+  {
+   "id": 199,
+   "speaker": "Emma",
+   "en": "Check again.",
+   "zh": "再检查。",
+   "start": 568.5,
+   "end": 569.0
+  },
+  {
+   "id": 200,
+   "speaker": "Emma",
+   "en": "Follow up.",
+   "zh": "复查。",
+   "start": 569.5,
+   "end": 570.1
+  },
+  {
+   "id": 201,
+   "speaker": "Lily",
+   "en": "Okay, and our last expression today is one you hope you never need, but you must understand it.",
+   "zh": "好，我们今天的最后一个表达是你希望永远不需要，但必须理解的一个。",
+   "start": 570.3,
+   "end": 576.5
+  },
+  {
+   "id": 202,
+   "speaker": "Lily",
+   "en": "If it gets worse, come back right away.",
+   "zh": "如果加重了，马上回来。",
+   "start": 577.0,
+   "end": 579.3
+  },
+  {
+   "id": 203,
+   "speaker": "Emma",
+   "en": "If it gets worse.",
+   "zh": "如果加重了。",
+   "start": 579.6,
+   "end": 580.4
+  },
+  {
+   "id": 204,
+   "speaker": "Emma",
+   "en": "Worse means more bad, more serious.",
+   "zh": "worse 的意思是更糟、更严重。",
+   "start": 580.9,
+   "end": 583.2
+  },
+  {
+   "id": 205,
+   "speaker": "Emma",
+   "en": "If your fever gets worse, if the pain gets worse, come back right away.",
+   "zh": "如果你的发烧加重了，如果疼痛加重了，马上回来。",
+   "start": 583.8,
+   "end": 588.2
+  },
+  {
+   "id": 206,
+   "speaker": "Lily",
+   "en": "Right away means immediately, now, do not wait.",
+   "zh": "马上（right away）的意思是立刻、现在、不要等。",
+   "start": 588.4,
+   "end": 592.1
+  },
+  {
+   "id": 207,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "是的。",
+   "start": 592.1,
+   "end": 592.6
+  },
+  {
+   "id": 208,
+   "speaker": "Emma",
+   "en": "Doctors say this at the end of many visits.",
+   "zh": "医生在很多次就诊结束时都会这么说。",
+   "start": 593.1,
+   "end": 595.3
+  },
+  {
+   "id": 209,
+   "speaker": "Emma",
+   "en": "Take this medicine, get plenty of rest, and if it gets worse, come back right away.",
+   "zh": "吃这种药，多休息，如果加重了，马上回来。",
+   "start": 596.0,
+   "end": 600.5
+  },
+  {
+   "id": 210,
+   "speaker": "Lily",
+   "en": "That sentence uses three of today's expressions in one breath.",
+   "zh": "那句话一口气用了今天的三个表达。",
+   "start": 600.8,
+   "end": 604.6
+  },
+  {
+   "id": 211,
+   "speaker": "Lily",
+   "en": "Get plenty of rest.",
+   "zh": "多休息。",
+   "start": 605.2,
+   "end": 606.3
+  },
+  {
+   "id": 212,
+   "speaker": "Lily",
+   "en": "If it gets worse.",
+   "zh": "如果加重了。",
+   "start": 606.7,
+   "end": 607.5
+  },
+  {
+   "id": 213,
+   "speaker": "Lily",
+   "en": "Come back right away.",
+   "zh": "马上回来。",
+   "start": 608.0,
+   "end": 609.1
+  },
+  {
+   "id": 214,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 609.3,
+   "end": 609.6
+  },
+  {
+   "id": 215,
+   "speaker": "Emma",
+   "en": "And notice, that is also a kind sentence.",
+   "zh": "请注意，那也是一句善意的话。",
+   "start": 609.9,
+   "end": 612.3
+  },
+  {
+   "id": 216,
+   "speaker": "Emma",
+   "en": "The doctor is saying, I am here if you need me.",
+   "zh": "医生在说，如果你需要我，我在这里。",
+   "start": 612.9,
+   "end": 615.8
+  },
+  {
+   "id": 217,
+   "speaker": "Lily",
+   "en": "Okay, Emma, I think I am ready.",
+   "zh": "好，Emma，我想我准备好了。",
+   "start": 616.0,
+   "end": 618.6
+  },
+  {
+   "id": 218,
+   "speaker": "Lily",
+   "en": "But before the role-play, can we talk about one more practical thing?",
+   "zh": "但在角色扮演之前，我们能谈谈另一件实际的事情吗？",
+   "start": 619.0,
+   "end": 623.6
+  },
+  {
+   "id": 219,
+   "speaker": "Lily",
+   "en": "Making an appointment.",
+   "zh": "预约。",
+   "start": 624.0,
+   "end": 624.9
+  },
+  {
+   "id": 220,
+   "speaker": "Emma",
+   "en": "Oh, yes.",
+   "zh": "哦，是的。",
+   "start": 625.4,
+   "end": 625.9
+  },
+  {
+   "id": 221,
+   "speaker": "Emma",
+   "en": "Before you see a doctor, you usually make an appointment.",
+   "zh": "在你看医生之前，你通常要预约。",
+   "start": 626.5,
+   "end": 629.5
+  },
+  {
+   "id": 222,
+   "speaker": "Emma",
+   "en": "That means you book a time to see the doctor.",
+   "zh": "那意思是你预订一个看医生的时间。",
+   "start": 630.0,
+   "end": 632.2
+  },
+  {
+   "id": 223,
+   "speaker": "Lily",
+   "en": "I would like to make an appointment for tomorrow morning, please.",
+   "zh": "我想约明天上午的号，可以吗？",
+   "start": 632.4,
+   "end": 636.0
+  },
+  {
+   "id": 224,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 636.4,
+   "end": 636.7
+  },
+  {
+   "id": 225,
+   "speaker": "Emma",
+   "en": "And the clinic might ask, what is the appointment for?",
+   "zh": "诊所可能会问，预约是为了什么？",
+   "start": 637.2,
+   "end": 640.1
+  },
+  {
+   "id": 226,
+   "speaker": "Emma",
+   "en": "And you can say, I have a sore throat and I am running a fever.",
+   "zh": "你可以说，我喉咙痛，而且在发烧。",
+   "start": 640.6,
+   "end": 644.3
+  },
+  {
+   "id": 227,
+   "speaker": "Lily",
+   "en": "Simple, clear, and honest.",
+   "zh": "简单、清楚、诚实。",
+   "start": 644.6,
+   "end": 646.4
+  },
+  {
+   "id": 228,
+   "speaker": "Lily",
+   "en": "I love it.",
+   "zh": "我喜欢。",
+   "start": 646.9,
+   "end": 647.5
+  },
+  {
+   "id": 229,
+   "speaker": "Lily",
+   "en": "No long story needed.",
+   "zh": "不需要长篇大论。",
+   "start": 647.5,
+   "end": 649.1
+  },
+  {
+   "id": 230,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 649.3,
+   "end": 649.6
+  },
+  {
+   "id": 231,
+   "speaker": "Emma",
+   "en": "Doctors and nurses hear these phrases every day.",
+   "zh": "医生和护士每天都听到这些短语。",
+   "start": 650.2,
+   "end": 652.4
+  },
+  {
+   "id": 232,
+   "speaker": "Emma",
+   "en": "Simple English is good English, especially when you are sick.",
+   "zh": "简单的英语就是好的英语，尤其是在你生病的时候。",
+   "start": 652.8,
+   "end": 656.4
+  },
+  {
+   "id": 233,
+   "speaker": "Lily",
+   "en": "Alright, role-play time.",
+   "zh": "好，角色扮演时间。",
+   "start": 656.8,
+   "end": 657.8
+  },
+  {
+   "id": 234,
+   "speaker": "Lily",
+   "en": "I am the patient.",
+   "zh": "我是病人。",
+   "start": 658.2,
+   "end": 659.3
+  },
+  {
+   "id": 235,
+   "speaker": "Lily",
+   "en": "I woke up this morning feeling terrible, and now I am sitting in a small clinic.",
+   "zh": "我今天早上醒来感觉很糟，现在我坐在一家小诊所里。",
+   "start": 659.8,
+   "end": 665.0
+  },
+  {
+   "id": 236,
+   "speaker": "Emma",
+   "en": "And I am Doctor Lee.",
+   "zh": "我是 Lee 医生。",
+   "start": 665.3,
+   "end": 666.4
+  },
+  {
+   "id": 237,
+   "speaker": "Emma",
+   "en": "I will ask you questions, and you answer with today's expressions.",
+   "zh": "我会问你问题，你用今天的表达回答。",
+   "start": 666.9,
+   "end": 670.2
+  },
+  {
+   "id": 238,
+   "speaker": "Emma",
+   "en": "Ready?",
+   "zh": "准备好了吗？",
+   "start": 670.7,
+   "end": 671.0
+  },
+  {
+   "id": 239,
+   "speaker": "Lily",
+   "en": "Ready.",
+   "zh": "准备好了。",
+   "start": 671.1,
+   "end": 671.4
+  },
+  {
+   "id": 240,
+   "speaker": "Lily",
+   "en": "A little nervous, a little coughy, but ready.",
+   "zh": "有点紧张，有点想咳嗽，但准备好了。",
+   "start": 671.8,
+   "end": 674.6
+  },
+  {
+   "id": 241,
+   "speaker": "Emma",
+   "en": "Good morning, Lily.",
+   "zh": "早上好，Lily。",
+   "start": 674.9,
+   "end": 675.5
+  },
+  {
+   "id": 242,
+   "speaker": "Emma",
+   "en": "Please, have a seat.",
+   "zh": "请坐。",
+   "start": 675.5,
+   "end": 677.0
+  },
+  {
+   "id": 243,
+   "speaker": "Emma",
+   "en": "What brings you in today?",
+   "zh": "今天是什么让你来的？",
+   "start": 677.6,
+   "end": 678.7
+  },
+  {
+   "id": 244,
+   "speaker": "Lily",
+   "en": "Good morning, Doctor Lee.",
+   "zh": "早上好，Lee 医生。",
+   "start": 679.0,
+   "end": 680.5
+  },
+  {
+   "id": 245,
+   "speaker": "Lily",
+   "en": "I am feeling under the weather.",
+   "zh": "我身体有点不舒服。",
+   "start": 681.0,
+   "end": 683.4
+  },
+  {
+   "id": 246,
+   "speaker": "Lily",
+   "en": "I think I am coming down with something.",
+   "zh": "我觉得我好像要生病了。",
+   "start": 683.8,
+   "end": 686.0
+  },
+  {
+   "id": 247,
+   "speaker": "Emma",
+   "en": "I am sorry to hear that.",
+   "zh": "听到这个我很遗憾。",
+   "start": 686.3,
+   "end": 687.5
+  },
+  {
+   "id": 248,
+   "speaker": "Emma",
+   "en": "What are your symptoms?",
+   "zh": "你的症状是什么？",
+   "start": 688.1,
+   "end": 688.8
+  },
+  {
+   "id": 249,
+   "speaker": "Lily",
+   "en": "I have a sore throat, and I have been coughing since last night.",
+   "zh": "我喉咙痛，从昨晚就一直在咳嗽。",
+   "start": 689.2,
+   "end": 693.4
+  },
+  {
+   "id": 250,
+   "speaker": "Lily",
+   "en": "My nose is stuffy too.",
+   "zh": "我的鼻子也堵了。",
+   "start": 693.9,
+   "end": 695.4
+  },
+  {
+   "id": 251,
+   "speaker": "Emma",
+   "en": "How long has this been going on?",
+   "zh": "这种情况持续多久了？",
+   "start": 695.6,
+   "end": 697.3
+  },
+  {
+   "id": 252,
+   "speaker": "Lily",
+   "en": "It started two days ago, but last night it got worse.",
+   "zh": "两天前开始的，但昨晚加重了。",
+   "start": 697.6,
+   "end": 701.7
+  },
+  {
+   "id": 253,
+   "speaker": "Lily",
+   "en": "I could not sleep very well.",
+   "zh": "我睡得不太好。",
+   "start": 702.1,
+   "end": 704.1
+  },
+  {
+   "id": 254,
+   "speaker": "Emma",
+   "en": "Have you been running a fever?",
+   "zh": "你一直在发烧吗？",
+   "start": 704.1,
+   "end": 705.9
+  },
+  {
+   "id": 255,
+   "speaker": "Lily",
+   "en": "Yes.",
+   "zh": "是的。",
+   "start": 706.2,
+   "end": 706.5
+  },
+  {
+   "id": 256,
+   "speaker": "Lily",
+   "en": "Last night my temperature was thirty eight point five degrees.",
+   "zh": "昨晚我的体温是三十八点五度。",
+   "start": 706.8,
+   "end": 710.4
+  },
+  {
+   "id": 257,
+   "speaker": "Lily",
+   "en": "This morning it is a little lower.",
+   "zh": "今天早上低一点了。",
+   "start": 710.9,
+   "end": 713.3
+  },
+  {
+   "id": 258,
+   "speaker": "Emma",
+   "en": "Okay.",
+   "zh": "好。",
+   "start": 713.7,
+   "end": 714.0
+  },
+  {
+   "id": 259,
+   "speaker": "Emma",
+   "en": "Let me listen to your chest and check your throat.",
+   "zh": "让我听听你的胸部，检查一下你的喉咙。",
+   "start": 714.1,
+   "end": 716.5
+  },
+  {
+   "id": 260,
+   "speaker": "Emma",
+   "en": "Please open your mouth and say, ah.",
+   "zh": "请张开嘴，说，啊。",
+   "start": 716.9,
+   "end": 719.4
+  },
+  {
+   "id": 261,
+   "speaker": "Lily",
+   "en": "Ah.",
+   "zh": "啊。",
+   "start": 719.6,
+   "end": 719.9
+  },
+  {
+   "id": 262,
+   "speaker": "Lily",
+   "en": "Sorry, I need to cough again.",
+   "zh": "对不起，我又需要咳嗽了。",
+   "start": 720.2,
+   "end": 722.2
+  },
+  {
+   "id": 263,
+   "speaker": "Emma",
+   "en": "That is fine, take your time.",
+   "zh": "没关系，慢慢来。",
+   "start": 722.5,
+   "end": 723.6
+  },
+  {
+   "id": 264,
+   "speaker": "Emma",
+   "en": "Your throat looks red, and your chest sounds clear.",
+   "zh": "你的喉咙看起来发红，你的胸部听起来很清楚。",
+   "start": 724.1,
+   "end": 727.0
+  },
+  {
+   "id": 265,
+   "speaker": "Emma",
+   "en": "This looks like a common cold, maybe a mild flu.",
+   "zh": "这看起来像普通感冒，也许是轻微流感。",
+   "start": 727.5,
+   "end": 730.2
+  },
+  {
+   "id": 266,
+   "speaker": "Lily",
+   "en": "Do I need a prescription, Doctor?",
+   "zh": "医生，我需要处方吗？",
+   "start": 730.5,
+   "end": 733.3
+  },
+  {
+   "id": 267,
+   "speaker": "Emma",
+   "en": "Not yet.",
+   "zh": "还不需要。",
+   "start": 733.3,
+   "end": 734.2
+  },
+  {
+   "id": 268,
+   "speaker": "Emma",
+   "en": "You can buy cough medicine and fever medicine over the counter at the pharmacy next door.",
+   "zh": "你可以在隔壁药房不用处方买止咳药和退烧药。",
+   "start": 734.6,
+   "end": 739.3
+  },
+  {
+   "id": 269,
+   "speaker": "Lily",
+   "en": "Over the counter.",
+   "zh": "不用处方。",
+   "start": 739.5,
+   "end": 740.2
+  },
+  {
+   "id": 270,
+   "speaker": "Lily",
+   "en": "Okay.",
+   "zh": "好。",
+   "start": 740.6,
+   "end": 740.9
+  },
+  {
+   "id": 271,
+   "speaker": "Lily",
+   "en": "And how should I take it?",
+   "zh": "我应该怎么服用呢？",
+   "start": 741.3,
+   "end": 743.2
+  },
+  {
+   "id": 272,
+   "speaker": "Emma",
+   "en": "Take one tablet twice a day, after meals.",
+   "zh": "一天两次，一次一片，饭后吃。",
+   "start": 743.4,
+   "end": 746.0
+  },
+  {
+   "id": 273,
+   "speaker": "Emma",
+   "en": "Drink plenty of water, and get plenty of rest.",
+   "zh": "多喝水，多休息。",
+   "start": 746.6,
+   "end": 749.4
+  },
+  {
+   "id": 274,
+   "speaker": "Lily",
+   "en": "Should I go to work tomorrow?",
+   "zh": "我明天应该去上班吗？",
+   "start": 749.6,
+   "end": 751.0
+  },
+  {
+   "id": 275,
+   "speaker": "Lily",
+   "en": "I have an important meeting in the morning.",
+   "zh": "我上午有一个重要的会议。",
+   "start": 751.6,
+   "end": 753.8
+  },
+  {
+   "id": 276,
+   "speaker": "Emma",
+   "en": "I would take it easy for two or three days.",
+   "zh": "我会放松休息两三天。",
+   "start": 754.2,
+   "end": 756.1
+  },
+  {
+   "id": 277,
+   "speaker": "Emma",
+   "en": "If you go to work while you are running a fever, you will feel worse, and your coworkers might get sick too.",
+   "zh": "如果你在发烧时去上班，你会感觉更糟，你的同事也可能会生病。",
+   "start": 756.6,
+   "end": 762.2
+  },
+  {
+   "id": 278,
+   "speaker": "Lily",
+   "en": "You are right.",
+   "zh": "你说得对。",
+   "start": 762.2,
+   "end": 763.2
+  },
+  {
+   "id": 279,
+   "speaker": "Lily",
+   "en": "I will call my manager and explain.",
+   "zh": "我会打电话给我的经理解释。",
+   "start": 763.5,
+   "end": 765.6
+  },
+  {
+   "id": 280,
+   "speaker": "Lily",
+   "en": "I will say I am under the weather and need to rest.",
+   "zh": "我会说我身体不舒服，需要休息。",
+   "start": 766.3,
+   "end": 769.8
+  },
+  {
+   "id": 281,
+   "speaker": "Emma",
+   "en": "That is a good plan.",
+   "zh": "这是一个好计划。",
+   "start": 770.1,
+   "end": 771.2
+  },
+  {
+   "id": 282,
+   "speaker": "Emma",
+   "en": "And please follow up with me in three days.",
+   "zh": "请三天后跟我复查。",
+   "start": 771.5,
+   "end": 773.5
+  },
+  {
+   "id": 283,
+   "speaker": "Emma",
+   "en": "If you feel better, a short message is fine.",
+   "zh": "如果你感觉好转了，发一条简短的消息就行。",
+   "start": 773.9,
+   "end": 775.8
+  },
+  {
+   "id": 284,
+   "speaker": "Lily",
+   "en": "Follow up in three days.",
+   "zh": "三天后复查。",
+   "start": 776.0,
+   "end": 777.3
+  },
+  {
+   "id": 285,
+   "speaker": "Lily",
+   "en": "Got it.",
+   "zh": "明白了。",
+   "start": 777.5,
+   "end": 777.9
+  },
+  {
+   "id": 286,
+   "speaker": "Lily",
+   "en": "And if I do not feel better?",
+   "zh": "如果我没有感觉好转呢？",
+   "start": 778.0,
+   "end": 780.4
+  },
+  {
+   "id": 287,
+   "speaker": "Emma",
+   "en": "If it gets worse, come back right away.",
+   "zh": "如果加重了，马上回来。",
+   "start": 780.6,
+   "end": 782.6
+  },
+  {
+   "id": 288,
+   "speaker": "Emma",
+   "en": "Especially if your fever goes up, or breathing becomes difficult.",
+   "zh": "尤其是如果你的体温升高，或者呼吸变得困难。",
+   "start": 782.9,
+   "end": 786.5
+  },
+  {
+   "id": 289,
+   "speaker": "Lily",
+   "en": "Thank you, Doctor Lee.",
+   "zh": "谢谢你，Lee 医生。",
+   "start": 786.7,
+   "end": 787.6
+  },
+  {
+   "id": 290,
+   "speaker": "Lily",
+   "en": "I feel calmer already.",
+   "zh": "我已经感觉平静多了。",
+   "start": 788.0,
+   "end": 789.7
+  },
+  {
+   "id": 291,
+   "speaker": "Emma",
+   "en": "You are welcome, Lily.",
+   "zh": "不客气，Lily。",
+   "start": 790.0,
+   "end": 791.2
+  },
+  {
+   "id": 292,
+   "speaker": "Emma",
+   "en": "Go home, rest, and take it easy.",
+   "zh": "回家，休息，放松别硬撑。",
+   "start": 791.2,
+   "end": 793.6
+  },
+  {
+   "id": 293,
+   "speaker": "Emma",
+   "en": "I hope you feel better soon.",
+   "zh": "我希望你很快好起来。",
+   "start": 794.2,
+   "end": 795.4
+  },
+  {
+   "id": 294,
+   "speaker": "Lily",
+   "en": "And that is the end of our role-play.",
+   "zh": "这就是我们角色扮演的结尾。",
+   "start": 795.6,
+   "end": 797.9
+  },
+  {
+   "id": 295,
+   "speaker": "Lily",
+   "en": "Emma, I have to say, playing a patient made me feel a little better in real life too.",
+   "zh": "Emma，我得说，扮演病人让我在现实生活中也感觉好一点了。",
+   "start": 798.4,
+   "end": 803.4
+  },
+  {
+   "id": 296,
+   "speaker": "Emma",
+   "en": "That is the magic of practice.",
+   "zh": "这就是练习的魔力。",
+   "start": 803.7,
+   "end": 805.2
+  },
+  {
+   "id": 297,
+   "speaker": "Emma",
+   "en": "When the real day comes, the words will already be in your mouth.",
+   "zh": "当真正的那一天到来时，这些话已经在你嘴里了。",
+   "start": 805.9,
+   "end": 809.3
+  },
+  {
+   "id": 298,
+   "speaker": "Lily",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 809.5,
+   "end": 809.9
+  },
+  {
+   "id": 299,
+   "speaker": "Lily",
+   "en": "You will not need to point at your throat and hope.",
+   "zh": "你不需要指着喉咙祈祷。",
+   "start": 810.4,
+   "end": 813.3
+  },
+  {
+   "id": 300,
+   "speaker": "Lily",
+   "en": "You can say, I have a sore throat, and it started two days ago.",
+   "zh": "你可以说，我喉咙痛，两天前开始的。",
+   "start": 813.7,
+   "end": 817.7
+  },
+  {
+   "id": 301,
+   "speaker": "Emma",
+   "en": "Clear, calm, and confident.",
+   "zh": "清楚、冷静、自信。",
+   "start": 817.9,
+   "end": 819.8
+  },
+  {
+   "id": 302,
+   "speaker": "Emma",
+   "en": "Even with a cough.",
+   "zh": "哪怕带着咳嗽。",
+   "start": 820.1,
+   "end": 821.0
+  },
+  {
+   "id": 303,
+   "speaker": "Lily",
+   "en": "Okay, let us do a quick recap of all seven expressions, slowly, so listeners can repeat after us.",
+   "zh": "好，让我们快速回顾一下全部七个表达，慢慢来，这样听众可以跟着我们重复。",
+   "start": 821.4,
+   "end": 829.0
+  },
+  {
+   "id": 304,
+   "speaker": "Emma",
+   "en": "Number one, under the weather.",
+   "zh": "第一个，身体有点不舒服。",
+   "start": 829.5,
+   "end": 830.9
+  },
+  {
+   "id": 305,
+   "speaker": "Emma",
+   "en": "Feeling a little sick.",
+   "zh": "感觉有点生病。",
+   "start": 831.2,
+   "end": 832.4
+  },
+  {
+   "id": 306,
+   "speaker": "Emma",
+   "en": "I am feeling a bit under the weather today.",
+   "zh": "我今天身体有点不舒服。",
+   "start": 833.0,
+   "end": 835.5
+  },
+  {
+   "id": 307,
+   "speaker": "Lily",
+   "en": "Number two, come down with something.",
+   "zh": "第二个，像是感冒/流感要来了。",
+   "start": 835.9,
+   "end": 837.8
+  },
+  {
+   "id": 308,
+   "speaker": "Lily",
+   "en": "Starting to get sick.",
+   "zh": "开始生病。",
+   "start": 838.1,
+   "end": 839.6
+  },
+  {
+   "id": 309,
+   "speaker": "Lily",
+   "en": "I think I am coming down with a cold.",
+   "zh": "我觉得我好像要感冒了。",
+   "start": 840.0,
+   "end": 842.1
+  },
+  {
+   "id": 310,
+   "speaker": "Emma",
+   "en": "Number three, run a fever.",
+   "zh": "第三个，发烧。",
+   "start": 842.5,
+   "end": 843.9
+  },
+  {
+   "id": 311,
+   "speaker": "Emma",
+   "en": "Your temperature is high.",
+   "zh": "你的体温很高。",
+   "start": 844.5,
+   "end": 845.4
+  },
+  {
+   "id": 312,
+   "speaker": "Emma",
+   "en": "She ran a fever last night.",
+   "zh": "她昨晚发烧了。",
+   "start": 846.0,
+   "end": 847.7
+  },
+  {
+   "id": 313,
+   "speaker": "Lily",
+   "en": "Number four, over the counter.",
+   "zh": "第四个，非处方药。",
+   "start": 847.7,
+   "end": 849.7
+  },
+  {
+   "id": 314,
+   "speaker": "Lily",
+   "en": "Medicine you can buy without a prescription.",
+   "zh": "不用处方就能买的药。",
+   "start": 850.3,
+   "end": 852.7
+  },
+  {
+   "id": 315,
+   "speaker": "Lily",
+   "en": "You can buy this over the counter.",
+   "zh": "这个不用处方就能买。",
+   "start": 853.3,
+   "end": 855.0
+  },
+  {
+   "id": 316,
+   "speaker": "Emma",
+   "en": "Number five, get plenty of rest, and take it easy.",
+   "zh": "第五个，多休息，放松别硬撑。",
+   "start": 855.3,
+   "end": 858.8
+  },
+  {
+   "id": 317,
+   "speaker": "Emma",
+   "en": "Sleep a lot, slow down, do not push yourself.",
+   "zh": "多睡觉，慢下来，不要勉强自己。",
+   "start": 859.3,
+   "end": 862.9
+  },
+  {
+   "id": 318,
+   "speaker": "Lily",
+   "en": "Number six, follow up.",
+   "zh": "第六个，后续跟进、复查。",
+   "start": 863.2,
+   "end": 864.8
+  },
+  {
+   "id": 319,
+   "speaker": "Lily",
+   "en": "Check again later.",
+   "zh": "之后再检查。",
+   "start": 865.2,
+   "end": 865.8
+  },
+  {
+   "id": 320,
+   "speaker": "Lily",
+   "en": "Please follow up with me in three days.",
+   "zh": "请三天后跟我复查。",
+   "start": 866.4,
+   "end": 868.6
+  },
+  {
+   "id": 321,
+   "speaker": "Emma",
+   "en": "And number seven, if it gets worse, come back right away.",
+   "zh": "第七个，如果加重了，马上回来。",
+   "start": 868.9,
+   "end": 872.5
+  },
+  {
+   "id": 322,
+   "speaker": "Emma",
+   "en": "If the sickness becomes more serious, do not wait.",
+   "zh": "如果疾病变得更严重，不要等。",
+   "start": 872.9,
+   "end": 875.8
+  },
+  {
+   "id": 323,
+   "speaker": "Lily",
+   "en": "Seven expressions, one clinic visit, and a lot of confidence.",
+   "zh": "七个表达，一次诊所就诊，和很多信心。",
+   "start": 875.8,
+   "end": 880.5
+  },
+  {
+   "id": 324,
+   "speaker": "Emma",
+   "en": "And here is a small homework idea for today.",
+   "zh": "这是今天的一个小作业想法。",
+   "start": 881.1,
+   "end": 883.3
+  },
+  {
+   "id": 325,
+   "speaker": "Emma",
+   "en": "Say these sentences out loud three times, slowly.",
+   "zh": "把这些句子慢慢大声说三遍。",
+   "start": 884.0,
+   "end": 887.2
+  },
+  {
+   "id": 326,
+   "speaker": "Emma",
+   "en": "I am feeling under the weather.",
+   "zh": "我身体有点不舒服。",
+   "start": 888.3,
+   "end": 890.1
+  },
+  {
+   "id": 327,
+   "speaker": "Emma",
+   "en": "I have a sore throat.",
+   "zh": "我喉咙痛。",
+   "start": 890.8,
+   "end": 892.2
+  },
+  {
+   "id": 328,
+   "speaker": "Emma",
+   "en": "It started two days ago.",
+   "zh": "两天前开始的。",
+   "start": 892.6,
+   "end": 894.2
+  },
+  {
+   "id": 329,
+   "speaker": "Lily",
+   "en": "Say them in the shower.",
+   "zh": "在淋浴时说它们。",
+   "start": 894.4,
+   "end": 895.3
+  },
+  {
+   "id": 330,
+   "speaker": "Lily",
+   "en": "Say them while you make tea.",
+   "zh": "在泡茶时说它们。",
+   "start": 895.8,
+   "end": 897.1
+  },
+  {
+   "id": 331,
+   "speaker": "Lily",
+   "en": "Your mouth learns by moving, not only by reading.",
+   "zh": "你的嘴通过动来学习，不只是通过读。",
+   "start": 897.7,
+   "end": 900.8
+  },
+  {
+   "id": 332,
+   "speaker": "Emma",
+   "en": "That is so true.",
+   "zh": "太对了。",
+   "start": 901.1,
+   "end": 902.1
+  },
+  {
+   "id": 333,
+   "speaker": "Emma",
+   "en": "And please, take care of your health this winter.",
+   "zh": "请在这个冬天照顾好你的健康。",
+   "start": 902.4,
+   "end": 904.6
+  },
+  {
+   "id": 334,
+   "speaker": "Emma",
+   "en": "Drink water, sleep well, and wear a warm coat.",
+   "zh": "喝水，睡好，穿暖和的外套。",
+   "start": 904.6,
+   "end": 908.2
+  },
+  {
+   "id": 335,
+   "speaker": "Lily",
+   "en": "And if you do feel under the weather, remember, resting is not lazy.",
+   "zh": "如果你确实身体不舒服，记住，休息不是懒惰。",
+   "start": 908.5,
+   "end": 913.0
+  },
+  {
+   "id": 336,
+   "speaker": "Lily",
+   "en": "Resting is how your body repairs itself.",
+   "zh": "休息是你的身体修复自己的方式。",
+   "start": 913.5,
+   "end": 916.0
+  },
+  {
+   "id": 337,
+   "speaker": "Emma",
+   "en": "Beautifully said.",
+   "zh": "说得太好了。",
+   "start": 916.4,
+   "end": 917.1
+  },
+  {
+   "id": 338,
+   "speaker": "Emma",
+   "en": "Thank you for listening today, friends.",
+   "zh": "感谢你今天收听，朋友们。",
+   "start": 917.5,
+   "end": 918.9
+  },
+  {
+   "id": 339,
+   "speaker": "Emma",
+   "en": "We hope you are healthy, warm, and feeling strong.",
+   "zh": "我们希望你健康、温暖、感觉强壮。",
+   "start": 919.5,
+   "end": 922.8
+  },
+  {
+   "id": 340,
+   "speaker": "Lily",
+   "en": "And we will see you tomorrow, same time, with a brand new topic and brand new expressions.",
+   "zh": "我们明天同一时间见，带着一个全新的话题和全新的表达。",
+   "start": 923.1,
+   "end": 928.6
+  },
+  {
+   "id": 341,
+   "speaker": "Emma",
+   "en": "Until then, take it easy, and keep practicing your English, one day at a time.",
+   "zh": "在那之前，放松休息，继续练习你的英语，一天一天来。",
+   "start": 929.2,
+   "end": 933.7
+  },
+  {
+   "id": 342,
+   "speaker": "Lily",
+   "en": "Bye for now, everyone.",
+   "zh": "暂时再见，大家。",
+   "start": 933.7,
+   "end": 934.8
+  },
+  {
+   "id": 343,
+   "speaker": "Lily",
+   "en": "Stay healthy.",
+   "zh": "保持健康。",
+   "start": 935.4,
+   "end": 935.9
+  }
+ ],
+ "expressions": [
+  {
+   "phrase": "under the weather",
+   "meaning_zh": "身体有点不舒服",
+   "example_en": "I am feeling a bit under the weather today, so I will stay home and rest.",
+   "example_zh": "我今天身体有点不舒服，所以我会待在家里休息。"
+  },
+  {
+   "phrase": "come down with something",
+   "meaning_zh": "像是感冒/流感要来了",
+   "example_en": "I think I am coming down with a cold.",
+   "example_zh": "我觉得我好像要感冒了。"
+  },
+  {
+   "phrase": "run a fever",
+   "meaning_zh": "发烧",
+   "example_en": "She ran a fever last night, but she feels better this morning.",
+   "example_zh": "她昨晚发烧了，但今天早上感觉好多了。"
+  },
+  {
+   "phrase": "over the counter",
+   "meaning_zh": "非处方药",
+   "example_en": "You can buy this cough medicine over the counter.",
+   "example_zh": "这种止咳药不用处方就能买。"
+  },
+  {
+   "phrase": "get plenty of rest / take it easy",
+   "meaning_zh": "多休息 / 放松别硬撑",
+   "example_en": "Drink plenty of water, get plenty of rest, and take it easy for a few days.",
+   "example_zh": "多喝水，多休息，接下来几天放松别硬撑。"
+  },
+  {
+   "phrase": "follow up",
+   "meaning_zh": "后续跟进、复查",
+   "example_en": "Please follow up with me in three days.",
+   "example_zh": "请三天后跟我复查。"
+  },
+  {
+   "phrase": "if it gets worse, come back right away",
+   "meaning_zh": "如果加重了，马上回来",
+   "example_en": "If it gets worse, come back right away.",
+   "example_zh": "如果加重了，马上回来。"
+  }
+ ],
+ "shadowing": [
+  "I am feeling a bit under the weather today.",
+  "I think I am coming down with a cold.",
+  "I have a sore throat, and I have been coughing since last night.",
+  "You can buy this cough medicine over the counter.",
+  "Get plenty of rest, and if it gets worse, come back right away."
+ ]
+}

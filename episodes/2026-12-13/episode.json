@@ -1,0 +1,2631 @@
+{
+ "date": "2026-12-13",
+ "episode": 1,
+ "title": "Running Into an Old Friend",
+ "topic": "social",
+ "level": "intermediate",
+ "duration_sec": 832,
+ "audio": "audio.mp3",
+ "summary_zh": "在街上、咖啡店或集市偶遇多年没见的老朋友：怎么自然打招呼、寒暄近况、约下次见面，再温暖道别。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, hello, and welcome to your daily English podcast.",
+   "zh": "你好，你好，欢迎收听你的每日英语播客。",
+   "start": 0.0,
+   "end": 3.3
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 3.5,
+   "end": 4.2
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 4.6,
+   "end": 5.5
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "We are so happy you are here with us today.",
+   "zh": "我们很高兴今天你和我们在一起。",
+   "start": 6.0,
+   "end": 8.6
+  },
+  {
+   "id": 5,
+   "speaker": "Emma",
+   "en": "This is our very first episode together, so let me tell you how this works.",
+   "zh": "这是我们一起做的第一期节目，所以让我先讲讲这个节目是怎么运作的。",
+   "start": 8.9,
+   "end": 12.8
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "Every day, Lily and I will take one real life situation, the kind of situation you might actually find yourself in, and we will teach you the natural English that people really use in that moment.",
+   "zh": "每天，Lily 和我会选一个真实生活场景，就是你真的可能会遇到的那种，然后教你人们在那个时刻真正会用的自然英语。",
+   "start": 13.4,
+   "end": 25.4
+  },
+  {
+   "id": 7,
+   "speaker": "Lily",
+   "en": "That is right.",
+   "zh": "没错。",
+   "start": 25.7,
+   "end": 26.3
+  },
+  {
+   "id": 8,
+   "speaker": "Lily",
+   "en": "Not textbook English.",
+   "zh": "不是课本英语。",
+   "start": 26.3,
+   "end": 27.8
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "Not stiff, formal English.",
+   "zh": "不是生硬、正式的英语。",
+   "start": 28.2,
+   "end": 30.0
+  },
+  {
+   "id": 10,
+   "speaker": "Lily",
+   "en": "The warm, friendly, everyday English that helps you connect with people.",
+   "zh": "而是那种温暖、友好、日常的英语，能帮你和别人拉近距离。",
+   "start": 30.4,
+   "end": 34.7
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "And today, we are starting with a situation that almost everyone knows.",
+   "zh": "今天，我们从一个几乎人人都熟悉的场景开始。",
+   "start": 35.2,
+   "end": 39.2
+  },
+  {
+   "id": 12,
+   "speaker": "Emma",
+   "en": "You are walking down the street, or you are in a coffee shop, or you are waiting for a train, and suddenly, you see a familiar face.",
+   "zh": "你走在街上，或者在咖啡店里，或者在等火车，突然，你看到了一张熟悉的面孔。",
+   "start": 39.8,
+   "end": 48.2
+  },
+  {
+   "id": 13,
+   "speaker": "Lily",
+   "en": "Oh, I know that feeling.",
+   "zh": "哦，我懂那种感觉。",
+   "start": 48.5,
+   "end": 49.5
+  },
+  {
+   "id": 14,
+   "speaker": "Lily",
+   "en": "Your heart does a little jump.",
+   "zh": "你的心会小小地跳一下。",
+   "start": 49.9,
+   "end": 51.5
+  },
+  {
+   "id": 15,
+   "speaker": "Lily",
+   "en": "You think, wait, is that really her?",
+   "zh": "你会想，等等，真的是她吗？",
+   "start": 51.9,
+   "end": 53.7
+  },
+  {
+   "id": 16,
+   "speaker": "Lily",
+   "en": "Is that really him?",
+   "zh": "真的是他吗？",
+   "start": 54.0,
+   "end": 54.8
+  },
+  {
+   "id": 17,
+   "speaker": "Lily",
+   "en": "I have not seen that person in years.",
+   "zh": "我已经好多年没见过那个人了。",
+   "start": 55.3,
+   "end": 57.5
+  },
+  {
+   "id": 18,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 58.0,
+   "end": 58.3
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "Today we are talking about running into an old friend.",
+   "zh": "今天我们聊的是偶遇一位老朋友。",
+   "start": 58.9,
+   "end": 61.6
+  },
+  {
+   "id": 20,
+   "speaker": "Emma",
+   "en": "How do you say hello?",
+   "zh": "你该怎么打招呼？",
+   "start": 62.1,
+   "end": 62.9
+  },
+  {
+   "id": 21,
+   "speaker": "Emma",
+   "en": "How do you start the conversation?",
+   "zh": "你该怎么开启对话？",
+   "start": 63.4,
+   "end": 64.7
+  },
+  {
+   "id": 22,
+   "speaker": "Emma",
+   "en": "What do you ask?",
+   "zh": "你该问些什么？",
+   "start": 65.0,
+   "end": 65.8
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "And how do you end the conversation in a warm way, without it feeling awkward?",
+   "zh": "又该怎么温暖地结束对话，而不让气氛变得尴尬？",
+   "start": 66.3,
+   "end": 70.6
+  },
+  {
+   "id": 24,
+   "speaker": "Lily",
+   "en": "Because let us be honest, it can feel a little awkward, right?",
+   "zh": "因为说实话，这确实可能有点尴尬，对吧？",
+   "start": 70.9,
+   "end": 75.0
+  },
+  {
+   "id": 25,
+   "speaker": "Lily",
+   "en": "You are happy to see the person, but you also do not know what to say.",
+   "zh": "你见到这个人很开心，但你也不知道该说什么。",
+   "start": 75.6,
+   "end": 80.1
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "Your mind goes blank.",
+   "zh": "你的脑子一片空白。",
+   "start": 80.5,
+   "end": 81.5
+  },
+  {
+   "id": 27,
+   "speaker": "Emma",
+   "en": "That happens to native speakers too, by the way.",
+   "zh": "顺便说一句，这种情况在母语者身上也会发生。",
+   "start": 82.0,
+   "end": 84.2
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "So if it happens to you in English, please do not worry.",
+   "zh": "所以如果它发生在你用英语交流的时候，请不要担心。",
+   "start": 84.2,
+   "end": 87.7
+  },
+  {
+   "id": 29,
+   "speaker": "Emma",
+   "en": "Today we will give you seven natural expressions that will carry you through the whole conversation, from the first hello to the final goodbye.",
+   "zh": "今天我们会给你七个自然的表达，带你走完整个对话，从第一声你好到最后的再见。",
+   "start": 88.3,
+   "end": 96.4
+  },
+  {
+   "id": 30,
+   "speaker": "Lily",
+   "en": "Seven expressions.",
+   "zh": "七个表达。",
+   "start": 96.7,
+   "end": 97.5
+  },
+  {
+   "id": 31,
+   "speaker": "Lily",
+   "en": "And we will practice them together, step by step, so by the end of this episode, they will feel like your own words.",
+   "zh": "我们会一步一步一起练习，这样到这一期结束时，它们会感觉像是你自己的话一样。",
+   "start": 97.8,
+   "end": 104.9
+  },
+  {
+   "id": 32,
+   "speaker": "Emma",
+   "en": "Let us start with the moment itself.",
+   "zh": "我们先从那个时刻本身开始。",
+   "start": 105.1,
+   "end": 107.1
+  },
+  {
+   "id": 33,
+   "speaker": "Emma",
+   "en": "Imagine you are at a bookstore on a Saturday afternoon.",
+   "zh": "想象一下，你在一个周六下午的书店里。",
+   "start": 107.7,
+   "end": 110.5
+  },
+  {
+   "id": 34,
+   "speaker": "Emma",
+   "en": "You turn a corner, and there is your old classmate, standing right in front of you.",
+   "zh": "你转过一个拐角，你的老同学就站在你正前方。",
+   "start": 111.0,
+   "end": 116.1
+  },
+  {
+   "id": 35,
+   "speaker": "Lily",
+   "en": "What do you say?",
+   "zh": "你会说什么？",
+   "start": 116.2,
+   "end": 117.0
+  },
+  {
+   "id": 36,
+   "speaker": "Lily",
+   "en": "Most learners would say something like, oh, I meet you here.",
+   "zh": "大多数学习者会说类似这样的话：哦，我在这里遇见你。",
+   "start": 117.5,
+   "end": 121.0
+  },
+  {
+   "id": 37,
+   "speaker": "Lily",
+   "en": "Or, what a coincidence to meet you.",
+   "zh": "或者说，能遇见你真是太巧了。",
+   "start": 121.3,
+   "end": 123.7
+  },
+  {
+   "id": 38,
+   "speaker": "Emma",
+   "en": "And people will understand you, of course.",
+   "zh": "当然，人们能听懂你的意思。",
+   "start": 123.9,
+   "end": 125.8
+  },
+  {
+   "id": 39,
+   "speaker": "Emma",
+   "en": "But there is a much more natural way to say it.",
+   "zh": "但有一种自然得多的说法。",
+   "start": 126.3,
+   "end": 128.7
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "In everyday American English, we say, I ran into you.",
+   "zh": "在日常美式英语里，我们说，我碰见你了（I ran into you）。",
+   "start": 129.1,
+   "end": 132.4
+  },
+  {
+   "id": 41,
+   "speaker": "Emma",
+   "en": "Or, what a surprise, I just ran into an old friend.",
+   "zh": "或者，太意外了，我刚刚碰见了一位老朋友。",
+   "start": 132.5,
+   "end": 135.8
+  },
+  {
+   "id": 42,
+   "speaker": "Lily",
+   "en": "That is our first expression today.",
+   "zh": "这就是我们今天的第一个表达。",
+   "start": 136.1,
+   "end": 138.3
+  },
+  {
+   "id": 43,
+   "speaker": "Lily",
+   "en": "To run into someone.",
+   "zh": "偶遇某人（to run into someone）。",
+   "start": 138.7,
+   "end": 140.2
+  },
+  {
+   "id": 44,
+   "speaker": "Emma",
+   "en": "To run into someone means to meet someone by chance, when you did not plan it.",
+   "zh": "偶遇某人，意思是碰巧遇见某人，你们并没有事先约好。",
+   "start": 140.2,
+   "end": 145.2
+  },
+  {
+   "id": 45,
+   "speaker": "Emma",
+   "en": "Nobody arranged the meeting.",
+   "zh": "没有人安排这次见面。",
+   "start": 145.6,
+   "end": 146.8
+  },
+  {
+   "id": 46,
+   "speaker": "Emma",
+   "en": "It just happened.",
+   "zh": "它就是这么发生了。",
+   "start": 147.1,
+   "end": 148.1
+  },
+  {
+   "id": 47,
+   "speaker": "Lily",
+   "en": "And please notice, it does not mean you physically ran and hit the person.",
+   "zh": "请注意，这并不意味着你真的跑着撞到了那个人。",
+   "start": 148.4,
+   "end": 153.3
+  },
+  {
+   "id": 48,
+   "speaker": "Lily",
+   "en": "Nobody is hurt.",
+   "zh": "没有人受伤。",
+   "start": 153.8,
+   "end": 154.7
+  },
+  {
+   "id": 49,
+   "speaker": "Lily",
+   "en": "It is just a friendly phrasal verb.",
+   "zh": "它只是一个友好的短语动词。",
+   "start": 155.2,
+   "end": 157.7
+  },
+  {
+   "id": 50,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 158.0,
+   "end": 158.3
+  },
+  {
+   "id": 51,
+   "speaker": "Emma",
+   "en": "For example, I ran into my old neighbor at the grocery store yesterday.",
+   "zh": "比如，昨天我在杂货店碰见了我的老邻居。",
+   "start": 158.6,
+   "end": 162.4
+  },
+  {
+   "id": 52,
+   "speaker": "Emma",
+   "en": "Or, you will never guess who I ran into this morning.",
+   "zh": "或者，你绝对猜不到我今天早上碰见了谁。",
+   "start": 162.7,
+   "end": 166.2
+  },
+  {
+   "id": 53,
+   "speaker": "Lily",
+   "en": "I love that sentence.",
+   "zh": "我喜欢这句话。",
+   "start": 166.5,
+   "end": 167.7
+  },
+  {
+   "id": 54,
+   "speaker": "Lily",
+   "en": "You will never guess who I ran into.",
+   "zh": "你绝对猜不到我碰见了谁。",
+   "start": 167.7,
+   "end": 170.1
+  },
+  {
+   "id": 55,
+   "speaker": "Lily",
+   "en": "It is a great way to start a story.",
+   "zh": "这是开启一个故事的绝佳方式。",
+   "start": 170.6,
+   "end": 172.4
+  },
+  {
+   "id": 56,
+   "speaker": "Emma",
+   "en": "It really is.",
+   "zh": "确实如此。",
+   "start": 172.6,
+   "end": 173.4
+  },
+  {
+   "id": 57,
+   "speaker": "Emma",
+   "en": "So, back to the bookstore.",
+   "zh": "好，回到书店。",
+   "start": 173.7,
+   "end": 174.9
+  },
+  {
+   "id": 58,
+   "speaker": "Emma",
+   "en": "You see your old classmate.",
+   "zh": "你看到了你的老同学。",
+   "start": 175.3,
+   "end": 176.5
+  },
+  {
+   "id": 59,
+   "speaker": "Emma",
+   "en": "You smile, you walk over, and you say, oh my goodness, hi.",
+   "zh": "你微笑着走过去，说，天哪，你好。",
+   "start": 176.7,
+   "end": 180.2
+  },
+  {
+   "id": 60,
+   "speaker": "Emma",
+   "en": "I cannot believe I ran into you here.",
+   "zh": "真不敢相信能在这儿碰见你。",
+   "start": 180.4,
+   "end": 182.5
+  },
+  {
+   "id": 61,
+   "speaker": "Lily",
+   "en": "That sounds so natural.",
+   "zh": "这听起来太自然了。",
+   "start": 182.7,
+   "end": 184.1
+  },
+  {
+   "id": 62,
+   "speaker": "Lily",
+   "en": "And then, what comes next?",
+   "zh": "然后，接下来呢？",
+   "start": 184.5,
+   "end": 186.6
+  },
+  {
+   "id": 63,
+   "speaker": "Lily",
+   "en": "Because after the hello, there is often that small silence.",
+   "zh": "因为打完招呼之后，常常会有那么一小段沉默。",
+   "start": 186.8,
+   "end": 191.3
+  },
+  {
+   "id": 64,
+   "speaker": "Lily",
+   "en": "You are both smiling, and you are both thinking, okay, what now?",
+   "zh": "你们俩都在微笑，也都在想，好吧，现在该怎么办？",
+   "start": 191.9,
+   "end": 196.5
+  },
+  {
+   "id": 65,
+   "speaker": "Emma",
+   "en": "That is where our second expression comes in, and honestly, Lily, I think this might be one of the most useful expressions in all of English.",
+   "zh": "这就是我们的第二个表达派上用场的时候了，说实话，Lily，我觉得这可能是整个英语里最有用的表达之一。",
+   "start": 196.5,
+   "end": 205.1
+  },
+  {
+   "id": 66,
+   "speaker": "Lily",
+   "en": "Let me guess.",
+   "zh": "让我猜猜。",
+   "start": 205.3,
+   "end": 205.9
+  },
+  {
+   "id": 67,
+   "speaker": "Lily",
+   "en": "It has been ages.",
+   "zh": "好久不见了（It has been ages）。",
+   "start": 206.4,
+   "end": 207.9
+  },
+  {
+   "id": 68,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 208.5,
+   "end": 208.8
+  },
+  {
+   "id": 69,
+   "speaker": "Emma",
+   "en": "It has been ages.",
+   "zh": "好久不见了。",
+   "start": 209.1,
+   "end": 210.1
+  },
+  {
+   "id": 70,
+   "speaker": "Emma",
+   "en": "Or, it has been forever.",
+   "zh": "或者说，简直像过了一辈子（it has been forever）。",
+   "start": 210.5,
+   "end": 212.1
+  },
+  {
+   "id": 71,
+   "speaker": "Lily",
+   "en": "It has been ages means it has been a very, very long time since we last saw each other.",
+   "zh": "好久不见了，意思是自从我们上次见面以来，已经过了很长很长的时间。",
+   "start": 212.6,
+   "end": 219.1
+  },
+  {
+   "id": 72,
+   "speaker": "Lily",
+   "en": "Ages is a fun word here.",
+   "zh": "这里的 ages 是个有趣的词。",
+   "start": 219.7,
+   "end": 221.5
+  },
+  {
+   "id": 73,
+   "speaker": "Lily",
+   "en": "It does not mean your age.",
+   "zh": "它不是指你的年龄。",
+   "start": 221.8,
+   "end": 223.4
+  },
+  {
+   "id": 74,
+   "speaker": "Lily",
+   "en": "It just means a long, long time.",
+   "zh": "它只是表示很长很长的时间。",
+   "start": 223.4,
+   "end": 225.8
+  },
+  {
+   "id": 75,
+   "speaker": "Emma",
+   "en": "For example, it has been ages since we last talked.",
+   "zh": "比如，我们好久没聊了。",
+   "start": 225.8,
+   "end": 229.1
+  },
+  {
+   "id": 76,
+   "speaker": "Emma",
+   "en": "Or simply, oh wow, it has been ages.",
+   "zh": "或者简单地说，哇，好久不见了。",
+   "start": 229.4,
+   "end": 232.3
+  },
+  {
+   "id": 77,
+   "speaker": "Emma",
+   "en": "How have you been?",
+   "zh": "你这段时间过得怎么样？",
+   "start": 232.6,
+   "end": 233.2
+  },
+  {
+   "id": 78,
+   "speaker": "Lily",
+   "en": "How have you been.",
+   "zh": "你这段时间过得怎么样（How have you been）。",
+   "start": 233.5,
+   "end": 234.4
+  },
+  {
+   "id": 79,
+   "speaker": "Lily",
+   "en": "That is such an important question, and it is different from, how are you.",
+   "zh": "这是一个非常重要的问题，它和“你好吗（how are you）”不一样。",
+   "start": 234.9,
+   "end": 239.8
+  },
+  {
+   "id": 80,
+   "speaker": "Emma",
+   "en": "Yes, let us slow down for a second, because this is a really useful difference.",
+   "zh": "对，我们稍微放慢一点，因为这是一个非常有用的区别。",
+   "start": 240.0,
+   "end": 244.3
+  },
+  {
+   "id": 81,
+   "speaker": "Emma",
+   "en": "How are you asks about right now, today, this moment.",
+   "zh": "“你好吗”问的是现在、今天、这一刻。",
+   "start": 245.0,
+   "end": 249.1
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "But how have you been asks about the whole time since you last saw each other.",
+   "zh": "而“你这段时间过得怎么样”问的是自从你们上次见面以来的整段时间。",
+   "start": 249.6,
+   "end": 254.6
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "Weeks, months, maybe years.",
+   "zh": "几周、几个月，也许是几年。",
+   "start": 255.3,
+   "end": 256.9
+  },
+  {
+   "id": 84,
+   "speaker": "Lily",
+   "en": "So when you run into an old friend, how have you been is almost always the better question.",
+   "zh": "所以当你偶遇一位老朋友时，“你这段时间过得怎么样”几乎总是更好的问题。",
+   "start": 257.3,
+   "end": 263.0
+  },
+  {
+   "id": 85,
+   "speaker": "Lily",
+   "en": "It opens the door.",
+   "zh": "它打开了一扇门。",
+   "start": 263.5,
+   "end": 264.4
+  },
+  {
+   "id": 86,
+   "speaker": "Lily",
+   "en": "It says, tell me about your life.",
+   "zh": "它在说，跟我讲讲你的生活吧。",
+   "start": 264.6,
+   "end": 266.5
+  },
+  {
+   "id": 87,
+   "speaker": "Emma",
+   "en": "And your friend might answer, I have been good, thanks.",
+   "zh": "你的朋友可能会回答，我挺好的，谢谢。",
+   "start": 266.8,
+   "end": 269.6
+  },
+  {
+   "id": 88,
+   "speaker": "Emma",
+   "en": "Busy with work, but good.",
+   "zh": "工作很忙，但挺好的。",
+   "start": 270.0,
+   "end": 271.3
+  },
+  {
+   "id": 89,
+   "speaker": "Emma",
+   "en": "And then they will probably ask you the same thing.",
+   "zh": "然后他们很可能会反过来问你同样的问题。",
+   "start": 271.8,
+   "end": 274.0
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "How about you?",
+   "zh": "你呢？",
+   "start": 274.5,
+   "end": 275.1
+  },
+  {
+   "id": 91,
+   "speaker": "Emma",
+   "en": "How have you been?",
+   "zh": "你这段时间过得怎么样？",
+   "start": 275.5,
+   "end": 276.0
+  },
+  {
+   "id": 92,
+   "speaker": "Lily",
+   "en": "Now, at this point, you are standing in the middle of the bookstore, and the conversation is starting to flow.",
+   "zh": "现在，这时候你正站在书店中间，对话开始顺畅起来。",
+   "start": 276.3,
+   "end": 283.0
+  },
+  {
+   "id": 93,
+   "speaker": "Lily",
+   "en": "But maybe you do not have much time.",
+   "zh": "但也许你没有太多时间。",
+   "start": 283.5,
+   "end": 286.3
+  },
+  {
+   "id": 94,
+   "speaker": "Lily",
+   "en": "Maybe you have to go somewhere soon.",
+   "zh": "也许你很快就得去别的地方。",
+   "start": 286.6,
+   "end": 288.4
+  },
+  {
+   "id": 95,
+   "speaker": "Emma",
+   "en": "That is a very real situation.",
+   "zh": "这是一个非常真实的场景。",
+   "start": 288.7,
+   "end": 290.5
+  },
+  {
+   "id": 96,
+   "speaker": "Emma",
+   "en": "And it brings us to our third expression, which is honestly the heart of this whole episode.",
+   "zh": "它把我们带到了第三个表达，说实话，这是整期节目的核心。",
+   "start": 290.8,
+   "end": 296.4
+  },
+  {
+   "id": 97,
+   "speaker": "Emma",
+   "en": "To catch up.",
+   "zh": "叙旧、互通近况（to catch up）。",
+   "start": 296.9,
+   "end": 297.8
+  },
+  {
+   "id": 98,
+   "speaker": "Lily",
+   "en": "To catch up.",
+   "zh": "叙旧。",
+   "start": 298.0,
+   "end": 299.0
+  },
+  {
+   "id": 99,
+   "speaker": "Lily",
+   "en": "I say this all the time.",
+   "zh": "我经常这么说。",
+   "start": 299.3,
+   "end": 301.0
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "To catch up means to talk with someone and share all the news from the time you were apart.",
+   "zh": "叙旧，意思是和某人聊天，分享你们分开这段时间里的所有消息。",
+   "start": 301.2,
+   "end": 305.8
+  },
+  {
+   "id": 101,
+   "speaker": "Emma",
+   "en": "What happened in your life?",
+   "zh": "你的生活里发生了什么？",
+   "start": 306.3,
+   "end": 307.6
+  },
+  {
+   "id": 102,
+   "speaker": "Emma",
+   "en": "What happened in my life?",
+   "zh": "我的生活里发生了什么？",
+   "start": 307.7,
+   "end": 308.8
+  },
+  {
+   "id": 103,
+   "speaker": "Emma",
+   "en": "Let us exchange all of that.",
+   "zh": "让我们把这些都交换一下。",
+   "start": 309.1,
+   "end": 310.6
+  },
+  {
+   "id": 104,
+   "speaker": "Lily",
+   "en": "For example, we should catch up soon.",
+   "zh": "比如，我们应该找个时间叙叙旧。",
+   "start": 310.6,
+   "end": 312.9
+  },
+  {
+   "id": 105,
+   "speaker": "Lily",
+   "en": "Or, I would love to catch up and hear what you have been up to.",
+   "zh": "或者，我很想叙叙旧，听听你最近都在忙什么。",
+   "start": 313.1,
+   "end": 317.0
+  },
+  {
+   "id": 106,
+   "speaker": "Emma",
+   "en": "What you have been up to.",
+   "zh": "你最近都在忙什么（what you have been up to）。",
+   "start": 317.4,
+   "end": 318.6
+  },
+  {
+   "id": 107,
+   "speaker": "Emma",
+   "en": "That is another lovely phrase hiding inside that sentence.",
+   "zh": "这是藏在那句话里的另一个可爱的短语。",
+   "start": 318.9,
+   "end": 322.2
+  },
+  {
+   "id": 108,
+   "speaker": "Emma",
+   "en": "It means, what have you been doing lately?",
+   "zh": "它的意思是，你最近在做什么？",
+   "start": 322.7,
+   "end": 324.6
+  },
+  {
+   "id": 109,
+   "speaker": "Emma",
+   "en": "What is new in your life?",
+   "zh": "你的生活里有什么新鲜事？",
+   "start": 325.1,
+   "end": 326.4
+  },
+  {
+   "id": 110,
+   "speaker": "Lily",
+   "en": "So you could say, tell me what you have been up to.",
+   "zh": "所以你可以说，跟我说说你最近都在忙什么。",
+   "start": 326.5,
+   "end": 329.5
+  },
+  {
+   "id": 111,
+   "speaker": "Lily",
+   "en": "And your friend might talk about a new job, or a new city, or a new baby, or a new dog.",
+   "zh": "你的朋友可能会聊起一份新工作，或者一座新城市，或者一个新宝宝，或者一条新狗狗。",
+   "start": 329.7,
+   "end": 336.0
+  },
+  {
+   "id": 112,
+   "speaker": "Emma",
+   "en": "And notice the grammar here.",
+   "zh": "请注意这里的语法。",
+   "start": 336.4,
+   "end": 337.6
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "To catch up, then with a person.",
+   "zh": "叙旧（to catch up），后面接某个人。",
+   "start": 337.6,
+   "end": 340.4
+  },
+  {
+   "id": 114,
+   "speaker": "Emma",
+   "en": "Let us catch up this weekend.",
+   "zh": "我们这个周末叙叙旧吧。",
+   "start": 340.9,
+   "end": 342.4
+  },
+  {
+   "id": 115,
+   "speaker": "Emma",
+   "en": "I caught up with my sister last night.",
+   "zh": "我昨晚和我姐姐叙了叙旧。",
+   "start": 343.1,
+   "end": 344.8
+  },
+  {
+   "id": 116,
+   "speaker": "Emma",
+   "en": "We talked for two hours.",
+   "zh": "我们聊了两个小时。",
+   "start": 345.0,
+   "end": 346.5
+  },
+  {
+   "id": 117,
+   "speaker": "Lily",
+   "en": "Two hours.",
+   "zh": "两个小时。",
+   "start": 346.9,
+   "end": 347.6
+  },
+  {
+   "id": 118,
+   "speaker": "Lily",
+   "en": "That is a proper catch up.",
+   "zh": "那是一次真正的叙旧。",
+   "start": 348.0,
+   "end": 349.9
+  },
+  {
+   "id": 119,
+   "speaker": "Emma",
+   "en": "Now, imagine the bookstore conversation is going really well, but you both have places to be.",
+   "zh": "现在，想象一下书店里的对话进行得非常顺利，但你们俩都有要去的地方。",
+   "start": 350.2,
+   "end": 355.5
+  },
+  {
+   "id": 120,
+   "speaker": "Emma",
+   "en": "You do not want to just say goodbye and disappear for another three years.",
+   "zh": "你不想就这样说声再见，然后又消失三年。",
+   "start": 355.8,
+   "end": 359.9
+  },
+  {
+   "id": 121,
+   "speaker": "Lily",
+   "en": "No, you want to make a plan.",
+   "zh": "不，你想定个计划。",
+   "start": 360.2,
+   "end": 362.1
+  },
+  {
+   "id": 122,
+   "speaker": "Lily",
+   "en": "A small, friendly plan.",
+   "zh": "一个小小的、友好的计划。",
+   "start": 362.5,
+   "end": 364.4
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "Exactly, and that is expression number four.",
+   "zh": "没错，这就是第四个表达。",
+   "start": 364.6,
+   "end": 367.0
+  },
+  {
+   "id": 124,
+   "speaker": "Emma",
+   "en": "To grab coffee.",
+   "zh": "约喝杯咖啡（to grab coffee）。",
+   "start": 367.0,
+   "end": 368.5
+  },
+  {
+   "id": 125,
+   "speaker": "Lily",
+   "en": "To grab coffee.",
+   "zh": "约喝杯咖啡。",
+   "start": 368.7,
+   "end": 369.9
+  },
+  {
+   "id": 126,
+   "speaker": "Lily",
+   "en": "This is such an American expression.",
+   "zh": "这是一个非常美式的表达。",
+   "start": 370.1,
+   "end": 372.5
+  },
+  {
+   "id": 127,
+   "speaker": "Emma",
+   "en": "It really is.",
+   "zh": "确实如此。",
+   "start": 373.0,
+   "end": 373.7
+  },
+  {
+   "id": 128,
+   "speaker": "Emma",
+   "en": "To grab means to take something quickly and casually.",
+   "zh": "grab 的意思是快速、随意地拿点什么。",
+   "start": 374.0,
+   "end": 377.2
+  },
+  {
+   "id": 129,
+   "speaker": "Emma",
+   "en": "So to grab coffee means to meet for coffee in a relaxed, informal way.",
+   "zh": "所以约喝杯咖啡，意思是以一种放松、非正式的方式见面喝咖啡。",
+   "start": 377.8,
+   "end": 382.3
+  },
+  {
+   "id": 130,
+   "speaker": "Emma",
+   "en": "It is not a big formal dinner.",
+   "zh": "这不是一顿隆重的正式晚餐。",
+   "start": 382.8,
+   "end": 384.6
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "It is just coffee and conversation.",
+   "zh": "它只是咖啡和聊天。",
+   "start": 384.9,
+   "end": 386.4
+  },
+  {
+   "id": 132,
+   "speaker": "Lily",
+   "en": "And here is the secret.",
+   "zh": "这里有个秘密。",
+   "start": 386.8,
+   "end": 388.2
+  },
+  {
+   "id": 133,
+   "speaker": "Lily",
+   "en": "When Americans say, let us grab coffee sometime, they often mean, let us spend a little time together and catch up.",
+   "zh": "当美国人说“我们找个时间约喝杯咖啡吧”时，他们通常的意思是，我们花点时间在一起叙叙旧吧。",
+   "start": 388.6,
+   "end": 396.4
+  },
+  {
+   "id": 134,
+   "speaker": "Lily",
+   "en": "The coffee is almost not the point.",
+   "zh": "咖啡几乎不是重点。",
+   "start": 396.8,
+   "end": 399.1
+  },
+  {
+   "id": 135,
+   "speaker": "Lily",
+   "en": "The conversation is the point.",
+   "zh": "聊天才是重点。",
+   "start": 399.4,
+   "end": 401.3
+  },
+  {
+   "id": 136,
+   "speaker": "Emma",
+   "en": "And you can grab other things too.",
+   "zh": "你也可以约别的东西。",
+   "start": 401.7,
+   "end": 403.5
+  },
+  {
+   "id": 137,
+   "speaker": "Emma",
+   "en": "Let us grab lunch.",
+   "zh": "我们约个午饭吧。",
+   "start": 404.0,
+   "end": 404.8
+  },
+  {
+   "id": 138,
+   "speaker": "Emma",
+   "en": "Let us grab dinner on Friday.",
+   "zh": "我们周五约个晚饭吧。",
+   "start": 405.1,
+   "end": 406.2
+  },
+  {
+   "id": 139,
+   "speaker": "Emma",
+   "en": "We grabbed a quick bite before the movie.",
+   "zh": "我们在电影前随便吃了一口。",
+   "start": 406.8,
+   "end": 408.4
+  },
+  {
+   "id": 140,
+   "speaker": "Lily",
+   "en": "A quick bite.",
+   "zh": "随便吃一口（a quick bite）。",
+   "start": 408.7,
+   "end": 409.5
+  },
+  {
+   "id": 141,
+   "speaker": "Lily",
+   "en": "That means a small, fast meal.",
+   "zh": "那意思是一顿简单、快速的饭。",
+   "start": 409.7,
+   "end": 412.1
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "So in the bookstore, you might say, hey, I have to run, but I would love to catch up properly.",
+   "zh": "所以在书店里，你可以说，嘿，我得走了，但我真想找个时间好好叙叙旧。",
+   "start": 412.4,
+   "end": 417.4
+  },
+  {
+   "id": 143,
+   "speaker": "Emma",
+   "en": "Do you want to grab coffee sometime this week?",
+   "zh": "你这周想找个时间约喝杯咖啡吗？",
+   "start": 417.9,
+   "end": 420.0
+  },
+  {
+   "id": 144,
+   "speaker": "Lily",
+   "en": "I have to run.",
+   "zh": "我得走了（I have to run）。",
+   "start": 420.2,
+   "end": 421.0
+  },
+  {
+   "id": 145,
+   "speaker": "Lily",
+   "en": "Wait, Emma, that is another great one.",
+   "zh": "等等，Emma，这又是另一个很棒的表达。",
+   "start": 421.7,
+   "end": 424.1
+  },
+  {
+   "id": 146,
+   "speaker": "Emma",
+   "en": "It is.",
+   "zh": "是的。",
+   "start": 424.4,
+   "end": 424.7
+  },
+  {
+   "id": 147,
+   "speaker": "Emma",
+   "en": "I have to run means I have to leave now.",
+   "zh": "我得走了，意思是我现在必须离开了。",
+   "start": 425.2,
+   "end": 427.8
+  },
+  {
+   "id": 148,
+   "speaker": "Emma",
+   "en": "I am in a hurry.",
+   "zh": "我赶时间。",
+   "start": 427.9,
+   "end": 428.7
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "It does not mean you are going jogging.",
+   "zh": "这并不意味着你要去跑步。",
+   "start": 428.9,
+   "end": 431.4
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "It just means, I need to go.",
+   "zh": "它只是说，我得走了。",
+   "start": 431.6,
+   "end": 433.5
+  },
+  {
+   "id": 151,
+   "speaker": "Lily",
+   "en": "English really loves the word run, does it not?",
+   "zh": "英语真的很喜欢 run 这个词，对吧？",
+   "start": 433.6,
+   "end": 436.5
+  },
+  {
+   "id": 152,
+   "speaker": "Lily",
+   "en": "Run into someone, I have to run.",
+   "zh": "偶遇某人，我得走了。",
+   "start": 437.1,
+   "end": 439.2
+  },
+  {
+   "id": 153,
+   "speaker": "Lily",
+   "en": "We are not running anywhere, but we say it all the time.",
+   "zh": "我们哪儿也没跑，但我们一直这么说。",
+   "start": 439.7,
+   "end": 443.0
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "That is so true.",
+   "zh": "太对了。",
+   "start": 443.3,
+   "end": 444.1
+  },
+  {
+   "id": 155,
+   "speaker": "Emma",
+   "en": "Okay, so now let us imagine that you and your old friend actually do grab coffee.",
+   "zh": "好，现在让我们想象一下，你和你的老朋友真的约了咖啡。",
+   "start": 444.6,
+   "end": 449.5
+  },
+  {
+   "id": 156,
+   "speaker": "Emma",
+   "en": "You are sitting across from each other, and the conversation is warm and easy.",
+   "zh": "你们面对面坐着，聊天温暖又轻松。",
+   "start": 449.9,
+   "end": 454.6
+  },
+  {
+   "id": 157,
+   "speaker": "Lily",
+   "en": "And at some point, you remember something you wanted to tell them.",
+   "zh": "在某个时刻，你想起了一件想告诉他们的事。",
+   "start": 455.0,
+   "end": 458.7
+  },
+  {
+   "id": 158,
+   "speaker": "Lily",
+   "en": "Something that just came into your mind.",
+   "zh": "一件刚刚冒进你脑海的事。",
+   "start": 458.9,
+   "end": 461.3
+  },
+  {
+   "id": 159,
+   "speaker": "Emma",
+   "en": "That is expression number five.",
+   "zh": "这就是第五个表达。",
+   "start": 461.6,
+   "end": 463.4
+  },
+  {
+   "id": 160,
+   "speaker": "Emma",
+   "en": "By the way.",
+   "zh": "对了（by the way）。",
+   "start": 463.7,
+   "end": 464.2
+  },
+  {
+   "id": 161,
+   "speaker": "Lily",
+   "en": "By the way.",
+   "zh": "对了。",
+   "start": 464.4,
+   "end": 465.0
+  },
+  {
+   "id": 162,
+   "speaker": "Lily",
+   "en": "Three little words, and native speakers use them constantly.",
+   "zh": "三个小词，母语者却不停地用它们。",
+   "start": 465.6,
+   "end": 469.0
+  },
+  {
+   "id": 163,
+   "speaker": "Emma",
+   "en": "By the way is how we introduce a new topic, or a small piece of information that we just remembered.",
+   "zh": "“对了”是我们引入一个新话题，或者一条刚刚想起的小信息的方式。",
+   "start": 469.5,
+   "end": 475.2
+  },
+  {
+   "id": 164,
+   "speaker": "Emma",
+   "en": "For example, by the way, I saw your brother last week.",
+   "zh": "比如，对了，我上周见到你哥哥了。",
+   "start": 475.7,
+   "end": 478.8
+  },
+  {
+   "id": 165,
+   "speaker": "Emma",
+   "en": "He looks great.",
+   "zh": "他看起来状态很好。",
+   "start": 479.1,
+   "end": 480.0
+  },
+  {
+   "id": 166,
+   "speaker": "Lily",
+   "en": "Or, by the way, I love your jacket.",
+   "zh": "或者，对了，我很喜欢你的外套。",
+   "start": 480.0,
+   "end": 483.2
+  },
+  {
+   "id": 167,
+   "speaker": "Lily",
+   "en": "Where did you get it?",
+   "zh": "你在哪儿买的？",
+   "start": 483.7,
+   "end": 484.5
+  },
+  {
+   "id": 168,
+   "speaker": "Emma",
+   "en": "Or, by the way, are you still living in the same neighborhood?",
+   "zh": "或者，对了，你还住在同一个社区吗？",
+   "start": 484.7,
+   "end": 487.6
+  },
+  {
+   "id": 169,
+   "speaker": "Lily",
+   "en": "It is such a gentle way to change the topic.",
+   "zh": "这是转换话题的一种非常温和的方式。",
+   "start": 487.9,
+   "end": 491.1
+  },
+  {
+   "id": 170,
+   "speaker": "Lily",
+   "en": "Without it, jumping to a new topic can feel sudden.",
+   "zh": "没有它，跳到一个新话题可能会显得突然。",
+   "start": 491.7,
+   "end": 494.6
+  },
+  {
+   "id": 171,
+   "speaker": "Lily",
+   "en": "With by the way, it feels smooth and natural.",
+   "zh": "有了“对了”，一切都显得顺畅自然。",
+   "start": 495.1,
+   "end": 498.4
+  },
+  {
+   "id": 172,
+   "speaker": "Emma",
+   "en": "Now, let us think about the end of the coffee.",
+   "zh": "现在，让我们想想咖啡喝完的时候。",
+   "start": 498.7,
+   "end": 500.9
+  },
+  {
+   "id": 173,
+   "speaker": "Emma",
+   "en": "The cups are empty.",
+   "zh": "杯子空了。",
+   "start": 501.5,
+   "end": 502.3
+  },
+  {
+   "id": 174,
+   "speaker": "Emma",
+   "en": "It is time to go.",
+   "zh": "该走了。",
+   "start": 502.8,
+   "end": 503.6
+  },
+  {
+   "id": 175,
+   "speaker": "Emma",
+   "en": "But you have had such a good time, and you do not want another three years to pass.",
+   "zh": "但你过得非常开心，你不想再让三年就这么过去。",
+   "start": 504.2,
+   "end": 509.0
+  },
+  {
+   "id": 176,
+   "speaker": "Lily",
+   "en": "So what do you say?",
+   "zh": "那你会说什么？",
+   "start": 509.0,
+   "end": 510.6
+  },
+  {
+   "id": 177,
+   "speaker": "Lily",
+   "en": "This is a moment where a lot of learners just say, goodbye, see you.",
+   "zh": "在这个时刻，很多学习者只会说，再见，回见。",
+   "start": 511.0,
+   "end": 515.2
+  },
+  {
+   "id": 178,
+   "speaker": "Lily",
+   "en": "And that is fine, but we can do so much better.",
+   "zh": "这没问题，但我们可以做得好得多。",
+   "start": 515.4,
+   "end": 519.2
+  },
+  {
+   "id": 179,
+   "speaker": "Emma",
+   "en": "We can.",
+   "zh": "我们可以的。",
+   "start": 519.5,
+   "end": 519.8
+  },
+  {
+   "id": 180,
+   "speaker": "Emma",
+   "en": "Expression number six is, let us keep in touch.",
+   "zh": "第六个表达是，我们保持联系吧。",
+   "start": 520.2,
+   "end": 523.2
+  },
+  {
+   "id": 181,
+   "speaker": "Lily",
+   "en": "Let us keep in touch.",
+   "zh": "我们保持联系吧。",
+   "start": 523.5,
+   "end": 524.7
+  },
+  {
+   "id": 182,
+   "speaker": "Lily",
+   "en": "That means, let us stay connected.",
+   "zh": "那意思是，让我们保持联络。",
+   "start": 525.1,
+   "end": 527.3
+  },
+  {
+   "id": 183,
+   "speaker": "Lily",
+   "en": "Let us not lose contact with each other.",
+   "zh": "让我们不要失去彼此的联系。",
+   "start": 527.7,
+   "end": 530.1
+  },
+  {
+   "id": 184,
+   "speaker": "Emma",
+   "en": "For example, it was so good to see you.",
+   "zh": "比如，见到你太开心了。",
+   "start": 530.3,
+   "end": 532.7
+  },
+  {
+   "id": 185,
+   "speaker": "Emma",
+   "en": "Let us keep in touch.",
+   "zh": "我们保持联系吧。",
+   "start": 533.0,
+   "end": 533.9
+  },
+  {
+   "id": 186,
+   "speaker": "Emma",
+   "en": "Or, please keep in touch and let me know how the new job goes.",
+   "zh": "或者，请保持联系，让我知道新工作怎么样。",
+   "start": 533.9,
+   "end": 537.5
+  },
+  {
+   "id": 187,
+   "speaker": "Lily",
+   "en": "Let me know.",
+   "zh": "让我知道（let me know）。",
+   "start": 537.5,
+   "end": 538.4
+  },
+  {
+   "id": 188,
+   "speaker": "Lily",
+   "en": "That is another phrase worth stealing.",
+   "zh": "这是另一个值得“偷学”的短语。",
+   "start": 538.8,
+   "end": 540.6
+  },
+  {
+   "id": 189,
+   "speaker": "Lily",
+   "en": "It means, tell me when you have news.",
+   "zh": "它的意思是，有消息时告诉我。",
+   "start": 541.1,
+   "end": 543.1
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "And expression number seven is my personal favorite, because it is warm and a little bit playful.",
+   "zh": "第七个表达是我个人的最爱，因为它温暖，又带一点俏皮。",
+   "start": 543.7,
+   "end": 549.3
+  },
+  {
+   "id": 191,
+   "speaker": "Emma",
+   "en": "Let us not be strangers.",
+   "zh": "我们别生分了（let us not be strangers）。",
+   "start": 550.2,
+   "end": 551.4
+  },
+  {
+   "id": 192,
+   "speaker": "Lily",
+   "en": "Oh, I love that one too.",
+   "zh": "哦，我也喜欢这个。",
+   "start": 551.9,
+   "end": 553.2
+  },
+  {
+   "id": 193,
+   "speaker": "Lily",
+   "en": "Let us not be strangers.",
+   "zh": "我们别生分了。",
+   "start": 553.7,
+   "end": 555.0
+  },
+  {
+   "id": 194,
+   "speaker": "Emma",
+   "en": "A stranger is a person you do not know.",
+   "zh": "陌生人是你不认识的人。",
+   "start": 555.4,
+   "end": 557.4
+  },
+  {
+   "id": 195,
+   "speaker": "Emma",
+   "en": "So when you say, let us not be strangers, you are saying, we are friends, so let us act like friends.",
+   "zh": "所以当你说“我们别生分了”时，你是在说，我们是朋友，所以让我们像朋友一样相处。",
+   "start": 557.7,
+   "end": 563.9
+  },
+  {
+   "id": 196,
+   "speaker": "Emma",
+   "en": "Let us see each other again.",
+   "zh": "让我们再见面吧。",
+   "start": 564.2,
+   "end": 565.4
+  },
+  {
+   "id": 197,
+   "speaker": "Emma",
+   "en": "Do not disappear.",
+   "zh": "别消失了。",
+   "start": 565.8,
+   "end": 566.7
+  },
+  {
+   "id": 198,
+   "speaker": "Lily",
+   "en": "People often say it when they are leaving.",
+   "zh": "人们常常在离开时这么说。",
+   "start": 566.7,
+   "end": 569.2
+  },
+  {
+   "id": 199,
+   "speaker": "Lily",
+   "en": "It was great catching up.",
+   "zh": "叙旧真开心。",
+   "start": 569.8,
+   "end": 571.2
+  },
+  {
+   "id": 200,
+   "speaker": "Lily",
+   "en": "Let us not be strangers, okay?",
+   "zh": "我们别生分了，好吗？",
+   "start": 571.6,
+   "end": 573.3
+  },
+  {
+   "id": 201,
+   "speaker": "Emma",
+   "en": "It is friendly, it is warm, and it leaves the door open for next time.",
+   "zh": "它友好、温暖，并为下一次见面留了一扇门。",
+   "start": 573.6,
+   "end": 577.9
+  },
+  {
+   "id": 202,
+   "speaker": "Emma",
+   "en": "Now, Lily, we have our seven expressions.",
+   "zh": "现在，Lily，我们有了七个表达。",
+   "start": 578.6,
+   "end": 580.8
+  },
+  {
+   "id": 203,
+   "speaker": "Emma",
+   "en": "Let us put them all together.",
+   "zh": "让我们把它们全部组合起来。",
+   "start": 581.4,
+   "end": 582.9
+  },
+  {
+   "id": 204,
+   "speaker": "Lily",
+   "en": "Yes.",
+   "zh": "好。",
+   "start": 583.3,
+   "end": 583.6
+  },
+  {
+   "id": 205,
+   "speaker": "Lily",
+   "en": "It is role play time.",
+   "zh": "角色扮演时间到了。",
+   "start": 583.8,
+   "end": 585.1
+  },
+  {
+   "id": 206,
+   "speaker": "Lily",
+   "en": "Emma and I are going to act out the whole situation, from beginning to end, using all seven expressions.",
+   "zh": "Emma 和我将把整个场景从头到尾演一遍，用上全部七个表达。",
+   "start": 585.7,
+   "end": 592.2
+  },
+  {
+   "id": 207,
+   "speaker": "Lily",
+   "en": "Just listen the first time, and enjoy the story.",
+   "zh": "第一次就听着，享受这个故事。",
+   "start": 592.8,
+   "end": 596.0
+  },
+  {
+   "id": 208,
+   "speaker": "Emma",
+   "en": "Here is the scene.",
+   "zh": "场景是这样的。",
+   "start": 596.0,
+   "end": 597.0
+  },
+  {
+   "id": 209,
+   "speaker": "Emma",
+   "en": "I am at a farmers market on a Sunday morning, buying tomatoes.",
+   "zh": "我在一个周日早上的农贸市场买西红柿。",
+   "start": 597.4,
+   "end": 601.1
+  },
+  {
+   "id": 210,
+   "speaker": "Emma",
+   "en": "And Lily is an old friend from university.",
+   "zh": "Lily 是我大学时的老朋友。",
+   "start": 601.7,
+   "end": 604.3
+  },
+  {
+   "id": 211,
+   "speaker": "Emma",
+   "en": "We have not seen each other in about four years.",
+   "zh": "我们大约四年没见了。",
+   "start": 604.6,
+   "end": 608.0
+  },
+  {
+   "id": 212,
+   "speaker": "Lily",
+   "en": "Ready?",
+   "zh": "准备好了吗？",
+   "start": 608.3,
+   "end": 608.6
+  },
+  {
+   "id": 213,
+   "speaker": "Lily",
+   "en": "Here we go.",
+   "zh": "开始了。",
+   "start": 609.0,
+   "end": 609.5
+  },
+  {
+   "id": 214,
+   "speaker": "Lily",
+   "en": "Oh my goodness.",
+   "zh": "天哪。",
+   "start": 610.1,
+   "end": 610.7
+  },
+  {
+   "id": 215,
+   "speaker": "Lily",
+   "en": "Emma?",
+   "zh": "Emma？",
+   "start": 611.2,
+   "end": 611.5
+  },
+  {
+   "id": 216,
+   "speaker": "Lily",
+   "en": "Emma, is that you?",
+   "zh": "Emma，是你吗？",
+   "start": 612.0,
+   "end": 612.8
+  },
+  {
+   "id": 217,
+   "speaker": "Emma",
+   "en": "Lily?",
+   "zh": "Lily？",
+   "start": 613.1,
+   "end": 613.4
+  },
+  {
+   "id": 218,
+   "speaker": "Emma",
+   "en": "No way.",
+   "zh": "不会吧。",
+   "start": 613.8,
+   "end": 614.4
+  },
+  {
+   "id": 219,
+   "speaker": "Emma",
+   "en": "I cannot believe I ran into you here.",
+   "zh": "真不敢相信能在这儿碰见你。",
+   "start": 614.7,
+   "end": 616.7
+  },
+  {
+   "id": 220,
+   "speaker": "Lily",
+   "en": "I know.",
+   "zh": "是啊。",
+   "start": 616.9,
+   "end": 617.3
+  },
+  {
+   "id": 221,
+   "speaker": "Lily",
+   "en": "It has been ages.",
+   "zh": "好久不见了。",
+   "start": 617.7,
+   "end": 618.6
+  },
+  {
+   "id": 222,
+   "speaker": "Lily",
+   "en": "How have you been?",
+   "zh": "你这段时间过得怎么样？",
+   "start": 619.4,
+   "end": 619.9
+  },
+  {
+   "id": 223,
+   "speaker": "Emma",
+   "en": "I have been really good, thanks.",
+   "zh": "我真的很好，谢谢。",
+   "start": 620.2,
+   "end": 621.7
+  },
+  {
+   "id": 224,
+   "speaker": "Emma",
+   "en": "Busy, but good.",
+   "zh": "很忙，但挺好的。",
+   "start": 622.1,
+   "end": 623.2
+  },
+  {
+   "id": 225,
+   "speaker": "Emma",
+   "en": "How about you?",
+   "zh": "你呢？",
+   "start": 623.7,
+   "end": 624.1
+  },
+  {
+   "id": 226,
+   "speaker": "Emma",
+   "en": "Tell me what you have been up to.",
+   "zh": "跟我说说你最近都在忙什么。",
+   "start": 624.1,
+   "end": 626.1
+  },
+  {
+   "id": 227,
+   "speaker": "Lily",
+   "en": "Oh, where do I start?",
+   "zh": "哦，我从哪儿说起呢？",
+   "start": 626.2,
+   "end": 627.5
+  },
+  {
+   "id": 228,
+   "speaker": "Lily",
+   "en": "I moved across town last year, and I started a new job in the spring.",
+   "zh": "我去年搬到了城市的另一边，春天开始了一份新工作。",
+   "start": 628.0,
+   "end": 632.5
+  },
+  {
+   "id": 229,
+   "speaker": "Lily",
+   "en": "It has been a lot of change, but good change.",
+   "zh": "变化很多，但都是好的变化。",
+   "start": 632.8,
+   "end": 635.9
+  },
+  {
+   "id": 230,
+   "speaker": "Emma",
+   "en": "That is wonderful.",
+   "zh": "太好了。",
+   "start": 636.2,
+   "end": 637.2
+  },
+  {
+   "id": 231,
+   "speaker": "Emma",
+   "en": "I am so happy for you.",
+   "zh": "我真为你高兴。",
+   "start": 637.5,
+   "end": 639.0
+  },
+  {
+   "id": 232,
+   "speaker": "Emma",
+   "en": "By the way, I ran into your sister a few weeks ago, and she told me you got a dog.",
+   "zh": "对了，我几周前碰见你姐姐了，她告诉我你养了一条狗。",
+   "start": 639.4,
+   "end": 643.9
+  },
+  {
+   "id": 233,
+   "speaker": "Lily",
+   "en": "I did.",
+   "zh": "是的。",
+   "start": 644.2,
+   "end": 644.7
+  },
+  {
+   "id": 234,
+   "speaker": "Lily",
+   "en": "His name is Biscuit, and he is the sweetest little dog.",
+   "zh": "他叫 Biscuit，是最可爱的小狗。",
+   "start": 645.1,
+   "end": 648.7
+  },
+  {
+   "id": 235,
+   "speaker": "Lily",
+   "en": "He has completely taken over my life, in the best way.",
+   "zh": "他已经完全占据了我的生活，是那种最好的占据方式。",
+   "start": 649.1,
+   "end": 652.7
+  },
+  {
+   "id": 236,
+   "speaker": "Emma",
+   "en": "I love that.",
+   "zh": "我太喜欢了。",
+   "start": 652.8,
+   "end": 653.4
+  },
+  {
+   "id": 237,
+   "speaker": "Emma",
+   "en": "Okay, listen, I have to run because I am meeting my mom in ten minutes, but I would really love to catch up properly.",
+   "zh": "好，听着，我得走了，因为我十分钟后要见我妈妈，但我真的很想找个时间好好叙叙旧。",
+   "start": 653.9,
+   "end": 660.5
+  },
+  {
+   "id": 238,
+   "speaker": "Lily",
+   "en": "Me too.",
+   "zh": "我也是。",
+   "start": 660.8,
+   "end": 661.2
+  },
+  {
+   "id": 239,
+   "speaker": "Lily",
+   "en": "Do you want to grab coffee sometime this week?",
+   "zh": "你这周想找个时间约喝杯咖啡吗？",
+   "start": 661.5,
+   "end": 663.8
+  },
+  {
+   "id": 240,
+   "speaker": "Emma",
+   "en": "Yes, please.",
+   "zh": "想，拜托了。",
+   "start": 664.1,
+   "end": 664.6
+  },
+  {
+   "id": 241,
+   "speaker": "Emma",
+   "en": "How about Thursday afternoon?",
+   "zh": "周四下午怎么样？",
+   "start": 665.2,
+   "end": 666.5
+  },
+  {
+   "id": 242,
+   "speaker": "Emma",
+   "en": "There is a little cafe near the park that I love.",
+   "zh": "公园附近有一家我很喜欢的小咖啡馆。",
+   "start": 667.1,
+   "end": 669.4
+  },
+  {
+   "id": 243,
+   "speaker": "Lily",
+   "en": "Thursday afternoon sounds perfect.",
+   "zh": "周四下午听起来完美极了。",
+   "start": 669.7,
+   "end": 671.5
+  },
+  {
+   "id": 244,
+   "speaker": "Lily",
+   "en": "Let us keep in touch this week and make a real plan.",
+   "zh": "我们这周保持联系，定个真正的计划。",
+   "start": 672.1,
+   "end": 674.9
+  },
+  {
+   "id": 245,
+   "speaker": "Emma",
+   "en": "Deal.",
+   "zh": "成交。",
+   "start": 675.3,
+   "end": 675.6
+  },
+  {
+   "id": 246,
+   "speaker": "Emma",
+   "en": "It was so good to see you, Lily.",
+   "zh": "见到你太开心了，Lily。",
+   "start": 675.9,
+   "end": 677.3
+  },
+  {
+   "id": 247,
+   "speaker": "Emma",
+   "en": "Really.",
+   "zh": "真的。",
+   "start": 677.7,
+   "end": 678.0
+  },
+  {
+   "id": 248,
+   "speaker": "Lily",
+   "en": "You too, Emma.",
+   "zh": "我也是，Emma。",
+   "start": 678.3,
+   "end": 678.9
+  },
+  {
+   "id": 249,
+   "speaker": "Lily",
+   "en": "And hey, let us not be strangers, okay?",
+   "zh": "嘿，我们别生分了，好吗？",
+   "start": 679.3,
+   "end": 682.1
+  },
+  {
+   "id": 250,
+   "speaker": "Emma",
+   "en": "Never.",
+   "zh": "永远不会。",
+   "start": 682.3,
+   "end": 682.7
+  },
+  {
+   "id": 251,
+   "speaker": "Emma",
+   "en": "See you Thursday.",
+   "zh": "周四见。",
+   "start": 682.7,
+   "end": 683.8
+  },
+  {
+   "id": 252,
+   "speaker": "Lily",
+   "en": "And scene.",
+   "zh": "场景结束。",
+   "start": 684.3,
+   "end": 685.1
+  },
+  {
+   "id": 253,
+   "speaker": "Lily",
+   "en": "How did that feel?",
+   "zh": "感觉怎么样？",
+   "start": 685.9,
+   "end": 686.6
+  },
+  {
+   "id": 254,
+   "speaker": "Emma",
+   "en": "I hope it felt natural, because that is exactly how these conversations sound in real life.",
+   "zh": "我希望它听起来很自然，因为这正是这些对话在现实生活中的样子。",
+   "start": 686.9,
+   "end": 691.7
+  },
+  {
+   "id": 255,
+   "speaker": "Emma",
+   "en": "Short, warm, and full of little expressions that do a lot of work.",
+   "zh": "简短、温暖，充满了能起大作用的小表达。",
+   "start": 692.1,
+   "end": 696.4
+  },
+  {
+   "id": 256,
+   "speaker": "Lily",
+   "en": "Let us listen to the shape of it one more time.",
+   "zh": "让我们再听一遍它的结构。",
+   "start": 696.6,
+   "end": 699.5
+  },
+  {
+   "id": 257,
+   "speaker": "Lily",
+   "en": "First, the surprise.",
+   "zh": "首先，惊喜。",
+   "start": 700.0,
+   "end": 701.3
+  },
+  {
+   "id": 258,
+   "speaker": "Lily",
+   "en": "I cannot believe I ran into you here.",
+   "zh": "真不敢相信能在这儿碰见你。",
+   "start": 701.8,
+   "end": 703.9
+  },
+  {
+   "id": 259,
+   "speaker": "Emma",
+   "en": "Then, the time.",
+   "zh": "然后，时间。",
+   "start": 704.2,
+   "end": 705.2
+  },
+  {
+   "id": 260,
+   "speaker": "Emma",
+   "en": "It has been ages.",
+   "zh": "好久不见了。",
+   "start": 705.7,
+   "end": 706.7
+  },
+  {
+   "id": 261,
+   "speaker": "Emma",
+   "en": "How have you been?",
+   "zh": "你这段时间过得怎么样？",
+   "start": 707.3,
+   "end": 707.7
+  },
+  {
+   "id": 262,
+   "speaker": "Lily",
+   "en": "Then, the news.",
+   "zh": "然后，近况。",
+   "start": 708.1,
+   "end": 709.1
+  },
+  {
+   "id": 263,
+   "speaker": "Lily",
+   "en": "Tell me what you have been up to.",
+   "zh": "跟我说说你最近都在忙什么。",
+   "start": 709.6,
+   "end": 711.2
+  },
+  {
+   "id": 264,
+   "speaker": "Emma",
+   "en": "Then, the small memory.",
+   "zh": "然后，小小的回忆。",
+   "start": 711.2,
+   "end": 713.2
+  },
+  {
+   "id": 265,
+   "speaker": "Emma",
+   "en": "By the way, I ran into your sister.",
+   "zh": "对了，我碰见你姐姐了。",
+   "start": 713.6,
+   "end": 715.4
+  },
+  {
+   "id": 266,
+   "speaker": "Lily",
+   "en": "Then, the honest ending.",
+   "zh": "然后，坦诚的收尾。",
+   "start": 715.7,
+   "end": 717.2
+  },
+  {
+   "id": 267,
+   "speaker": "Lily",
+   "en": "I have to run, but I would love to catch up properly.",
+   "zh": "我得走了，但我真想找个时间好好叙叙旧。",
+   "start": 717.8,
+   "end": 720.7
+  },
+  {
+   "id": 268,
+   "speaker": "Emma",
+   "en": "Then, the plan.",
+   "zh": "然后，计划。",
+   "start": 721.1,
+   "end": 722.1
+  },
+  {
+   "id": 269,
+   "speaker": "Emma",
+   "en": "Do you want to grab coffee sometime this week?",
+   "zh": "你这周想找个时间约喝杯咖啡吗？",
+   "start": 722.7,
+   "end": 724.8
+  },
+  {
+   "id": 270,
+   "speaker": "Lily",
+   "en": "And finally, the warm goodbye.",
+   "zh": "最后，温暖的告别。",
+   "start": 725.1,
+   "end": 727.3
+  },
+  {
+   "id": 271,
+   "speaker": "Lily",
+   "en": "Let us keep in touch.",
+   "zh": "我们保持联系吧。",
+   "start": 728.1,
+   "end": 729.4
+  },
+  {
+   "id": 272,
+   "speaker": "Lily",
+   "en": "Let us not be strangers.",
+   "zh": "我们别生分了。",
+   "start": 729.8,
+   "end": 730.9
+  },
+  {
+   "id": 273,
+   "speaker": "Emma",
+   "en": "Now, before we finish, let us do a quick recap of all seven expressions, slowly, so you can say them out loud with us.",
+   "zh": "现在，在结束之前，让我们快速回顾一下全部七个表达，慢慢来，这样你就能和我们一起大声说出来。",
+   "start": 731.5,
+   "end": 738.9
+  },
+  {
+   "id": 274,
+   "speaker": "Lily",
+   "en": "Number one.",
+   "zh": "第一个。",
+   "start": 738.9,
+   "end": 739.7
+  },
+  {
+   "id": 275,
+   "speaker": "Lily",
+   "en": "To run into someone.",
+   "zh": "偶遇某人（to run into someone）。",
+   "start": 740.0,
+   "end": 741.7
+  },
+  {
+   "id": 276,
+   "speaker": "Lily",
+   "en": "To meet someone by chance.",
+   "zh": "碰巧遇见某人。",
+   "start": 742.0,
+   "end": 743.4
+  },
+  {
+   "id": 277,
+   "speaker": "Lily",
+   "en": "I ran into an old friend at the market.",
+   "zh": "我在市场碰见了一位老朋友。",
+   "start": 743.9,
+   "end": 746.4
+  },
+  {
+   "id": 278,
+   "speaker": "Emma",
+   "en": "Number two.",
+   "zh": "第二个。",
+   "start": 746.8,
+   "end": 747.2
+  },
+  {
+   "id": 279,
+   "speaker": "Emma",
+   "en": "It has been ages.",
+   "zh": "好久不见了（it has been ages）。",
+   "start": 747.7,
+   "end": 748.8
+  },
+  {
+   "id": 280,
+   "speaker": "Emma",
+   "en": "It has been a very long time.",
+   "zh": "已经过了很长的时间。",
+   "start": 749.3,
+   "end": 750.9
+  },
+  {
+   "id": 281,
+   "speaker": "Emma",
+   "en": "It has been ages.",
+   "zh": "好久不见了。",
+   "start": 751.4,
+   "end": 752.3
+  },
+  {
+   "id": 282,
+   "speaker": "Emma",
+   "en": "How have you been?",
+   "zh": "你这段时间过得怎么样？",
+   "start": 752.9,
+   "end": 753.5
+  },
+  {
+   "id": 283,
+   "speaker": "Lily",
+   "en": "Number three.",
+   "zh": "第三个。",
+   "start": 753.8,
+   "end": 754.4
+  },
+  {
+   "id": 284,
+   "speaker": "Lily",
+   "en": "To catch up.",
+   "zh": "叙旧（to catch up）。",
+   "start": 754.7,
+   "end": 755.5
+  },
+  {
+   "id": 285,
+   "speaker": "Lily",
+   "en": "To share all your news after time apart.",
+   "zh": "在分开一段时间后分享你的所有近况。",
+   "start": 756.0,
+   "end": 758.4
+  },
+  {
+   "id": 286,
+   "speaker": "Lily",
+   "en": "We should catch up soon.",
+   "zh": "我们应该找个时间叙叙旧。",
+   "start": 758.9,
+   "end": 760.1
+  },
+  {
+   "id": 287,
+   "speaker": "Emma",
+   "en": "Number four.",
+   "zh": "第四个。",
+   "start": 760.4,
+   "end": 761.0
+  },
+  {
+   "id": 288,
+   "speaker": "Emma",
+   "en": "To grab coffee.",
+   "zh": "约喝杯咖啡（to grab coffee）。",
+   "start": 761.6,
+   "end": 762.7
+  },
+  {
+   "id": 289,
+   "speaker": "Emma",
+   "en": "To meet casually for coffee and conversation.",
+   "zh": "随意地见面喝咖啡聊天。",
+   "start": 762.9,
+   "end": 765.2
+  },
+  {
+   "id": 290,
+   "speaker": "Emma",
+   "en": "Do you want to grab coffee this week?",
+   "zh": "你这周想约喝杯咖啡吗？",
+   "start": 765.9,
+   "end": 767.3
+  },
+  {
+   "id": 291,
+   "speaker": "Lily",
+   "en": "Number five.",
+   "zh": "第五个。",
+   "start": 767.3,
+   "end": 768.2
+  },
+  {
+   "id": 292,
+   "speaker": "Lily",
+   "en": "By the way.",
+   "zh": "对了（by the way）。",
+   "start": 768.5,
+   "end": 769.4
+  },
+  {
+   "id": 293,
+   "speaker": "Lily",
+   "en": "A smooth way to add something you just remembered.",
+   "zh": "一种顺畅地补充你刚想起的事情的方式。",
+   "start": 769.9,
+   "end": 772.5
+  },
+  {
+   "id": 294,
+   "speaker": "Lily",
+   "en": "By the way, I love your jacket.",
+   "zh": "对了，我很喜欢你的外套。",
+   "start": 773.0,
+   "end": 775.1
+  },
+  {
+   "id": 295,
+   "speaker": "Emma",
+   "en": "Number six.",
+   "zh": "第六个。",
+   "start": 775.4,
+   "end": 775.9
+  },
+  {
+   "id": 296,
+   "speaker": "Emma",
+   "en": "To keep in touch.",
+   "zh": "保持联系（to keep in touch）。",
+   "start": 776.5,
+   "end": 777.3
+  },
+  {
+   "id": 297,
+   "speaker": "Emma",
+   "en": "To stay connected.",
+   "zh": "保持联络。",
+   "start": 777.6,
+   "end": 778.6
+  },
+  {
+   "id": 298,
+   "speaker": "Emma",
+   "en": "Let us keep in touch.",
+   "zh": "我们保持联系吧。",
+   "start": 779.2,
+   "end": 780.5
+  },
+  {
+   "id": 299,
+   "speaker": "Lily",
+   "en": "And number seven.",
+   "zh": "第七个。",
+   "start": 780.8,
+   "end": 781.6
+  },
+  {
+   "id": 300,
+   "speaker": "Lily",
+   "en": "Let us not be strangers.",
+   "zh": "我们别生分了（let us not be strangers）。",
+   "start": 782.2,
+   "end": 783.7
+  },
+  {
+   "id": 301,
+   "speaker": "Lily",
+   "en": "Let us see each other again.",
+   "zh": "让我们再见面吧。",
+   "start": 784.2,
+   "end": 785.6
+  },
+  {
+   "id": 302,
+   "speaker": "Lily",
+   "en": "Do not disappear.",
+   "zh": "别消失了。",
+   "start": 785.9,
+   "end": 786.9
+  },
+  {
+   "id": 303,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 787.3,
+   "end": 787.6
+  },
+  {
+   "id": 304,
+   "speaker": "Emma",
+   "en": "Now here is our little challenge for you today.",
+   "zh": "现在，这是我们今天给你的小挑战。",
+   "start": 788.1,
+   "end": 790.2
+  },
+  {
+   "id": 305,
+   "speaker": "Emma",
+   "en": "Think of one old friend, someone you have not talked to in a while.",
+   "zh": "想一想一位老朋友，一个你有一阵子没聊过的人。",
+   "start": 790.8,
+   "end": 794.6
+  },
+  {
+   "id": 306,
+   "speaker": "Emma",
+   "en": "And send them a short message in English.",
+   "zh": "给他们发一条简短的英文消息。",
+   "start": 794.9,
+   "end": 797.1
+  },
+  {
+   "id": 307,
+   "speaker": "Lily",
+   "en": "It can be very simple.",
+   "zh": "可以非常简单。",
+   "start": 797.4,
+   "end": 798.4
+  },
+  {
+   "id": 308,
+   "speaker": "Lily",
+   "en": "Hi, it has been ages.",
+   "zh": "你好，好久不见了。",
+   "start": 798.9,
+   "end": 800.6
+  },
+  {
+   "id": 309,
+   "speaker": "Lily",
+   "en": "How have you been?",
+   "zh": "你这段时间过得怎么样？",
+   "start": 801.1,
+   "end": 801.8
+  },
+  {
+   "id": 310,
+   "speaker": "Lily",
+   "en": "I would love to catch up.",
+   "zh": "我很想叙叙旧。",
+   "start": 802.2,
+   "end": 803.2
+  },
+  {
+   "id": 311,
+   "speaker": "Emma",
+   "en": "That is it.",
+   "zh": "就是这样。",
+   "start": 803.5,
+   "end": 804.1
+  },
+  {
+   "id": 312,
+   "speaker": "Emma",
+   "en": "Three short sentences.",
+   "zh": "三个短句。",
+   "start": 804.5,
+   "end": 805.5
+  },
+  {
+   "id": 313,
+   "speaker": "Emma",
+   "en": "And who knows, you might make someone's whole day.",
+   "zh": "谁知道呢，你可能会让某人的一整天都变得美好。",
+   "start": 806.0,
+   "end": 808.7
+  },
+  {
+   "id": 314,
+   "speaker": "Lily",
+   "en": "And if you run into someone this week, in real life, you will be ready.",
+   "zh": "如果你这周在现实生活中碰见了某个人，你就准备好了。",
+   "start": 808.9,
+   "end": 813.3
+  },
+  {
+   "id": 315,
+   "speaker": "Lily",
+   "en": "You will have the words.",
+   "zh": "你会有话可说。",
+   "start": 813.6,
+   "end": 814.6
+  },
+  {
+   "id": 316,
+   "speaker": "Emma",
+   "en": "Thank you so much for joining us for our very first episode.",
+   "zh": "非常感谢你收听我们的第一期节目。",
+   "start": 814.9,
+   "end": 817.9
+  },
+  {
+   "id": 317,
+   "speaker": "Emma",
+   "en": "We will be back tomorrow with a brand new situation and brand new expressions.",
+   "zh": "我们明天会带着一个全新的场景和全新的表达回来。",
+   "start": 818.4,
+   "end": 822.6
+  },
+  {
+   "id": 318,
+   "speaker": "Lily",
+   "en": "Until then, keep listening, keep speaking, and remember, every small conversation is a victory.",
+   "zh": "在那之前，继续听，继续说，并记住，每一次小小的对话都是一次胜利。",
+   "start": 822.9,
+   "end": 829.3
+  },
+  {
+   "id": 319,
+   "speaker": "Emma",
+   "en": "Take care, everyone.",
+   "zh": "大家保重。",
+   "start": 829.7,
+   "end": 830.4
+  },
+  {
+   "id": 320,
+   "speaker": "Emma",
+   "en": "Bye for now.",
+   "zh": "暂时再见。",
+   "start": 830.9,
+   "end": 831.3
+  },
+  {
+   "id": 321,
+   "speaker": "Lily",
+   "en": "Bye.",
+   "zh": "再见。",
+   "start": 831.6,
+   "end": 831.9
+  }
+ ],
+ "expressions": [
+  {
+   "phrase": "run into someone",
+   "meaning_zh": "偶遇某人",
+   "example_en": "I ran into an old friend at the market.",
+   "example_zh": "我在市场碰见了一位老朋友。"
+  },
+  {
+   "phrase": "It's been ages.",
+   "meaning_zh": "好久不见了",
+   "example_en": "It's been ages. How have you been?",
+   "example_zh": "好久不见了。你这段时间过得怎么样？"
+  },
+  {
+   "phrase": "catch up",
+   "meaning_zh": "叙旧，互相分享近况",
+   "example_en": "We should catch up soon.",
+   "example_zh": "我们应该找个时间叙叙旧。"
+  },
+  {
+   "phrase": "grab coffee",
+   "meaning_zh": "随便约喝杯咖啡聊聊",
+   "example_en": "Do you want to grab coffee sometime this week?",
+   "example_zh": "你这周想找个时间约喝杯咖啡吗？"
+  },
+  {
+   "phrase": "by the way",
+   "meaning_zh": "对了 / 顺便说一句",
+   "example_en": "By the way, I love your jacket.",
+   "example_zh": "对了，我很喜欢你的外套。"
+  },
+  {
+   "phrase": "keep in touch",
+   "meaning_zh": "保持联系",
+   "example_en": "It was so good to see you. Let's keep in touch.",
+   "example_zh": "见到你太开心了。我们保持联系吧。"
+  },
+  {
+   "phrase": "Let's not be strangers.",
+   "meaning_zh": "别生分了，以后常联系",
+   "example_en": "It was great catching up. Let's not be strangers, okay?",
+   "example_zh": "叙旧真开心。我们别生分了，好吗？"
+  }
+ ],
+ "shadowing": [
+  "I can't believe I ran into you here.",
+  "It's been ages. How have you been?",
+  "Tell me what you've been up to.",
+  "I have to run, but I'd love to catch up properly.",
+  "It was so good to see you. Let's not be strangers, okay?"
+ ]
+}

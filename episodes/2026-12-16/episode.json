@@ -1,0 +1,2479 @@
+{
+ "date": "2026-12-16",
+ "episode": 4,
+ "title": "Checking In at a Hotel When Something Goes Wrong",
+ "topic": "travel",
+ "level": "intermediate",
+ "duration_sec": 881,
+ "audio": "audio.mp3",
+ "summary_zh": "旅行住酒店：怎么办理入住、问能不能提前入住/延迟退房，房卡刷不开、热水有问题时怎么礼貌地请前台帮忙解决。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, hello, and welcome back to your daily English podcast.",
+   "zh": "你好，你好，欢迎回到你的每日英语播客。",
+   "start": 0.0,
+   "end": 3.2
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 3.6,
+   "end": 4.3
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 4.6,
+   "end": 5.5
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "It is great to be back with you.",
+   "zh": "很高兴回到你身边。",
+   "start": 5.9,
+   "end": 7.6
+  },
+  {
+   "id": 5,
+   "speaker": "Lily",
+   "en": "Emma, you look like someone who has just come back from a trip.",
+   "zh": "Emma，你看起来像一个刚旅行回来的人。",
+   "start": 8.1,
+   "end": 11.5
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "I have, actually.",
+   "zh": "其实我确实刚回来。",
+   "start": 11.7,
+   "end": 12.6
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "I stayed in a hotel last weekend, and the first evening did not go smoothly at all.",
+   "zh": "我上周末住在一家酒店，第一天晚上一点都不顺利。",
+   "start": 13.2,
+   "end": 18.7
+  },
+  {
+   "id": 8,
+   "speaker": "Lily",
+   "en": "Oh no.",
+   "zh": "哦，不。",
+   "start": 18.9,
+   "end": 19.3
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "What happened?",
+   "zh": "发生了什么？",
+   "start": 19.7,
+   "end": 20.2
+  },
+  {
+   "id": 10,
+   "speaker": "Lily",
+   "en": "Was the room noisy?",
+   "zh": "房间很吵吗？",
+   "start": 20.6,
+   "end": 21.8
+  },
+  {
+   "id": 11,
+   "speaker": "Lily",
+   "en": "Did you forget your charger again?",
+   "zh": "你又忘带充电器了吗？",
+   "start": 22.3,
+   "end": 23.9
+  },
+  {
+   "id": 12,
+   "speaker": "Emma",
+   "en": "Both, almost.",
+   "zh": "差不多，两样都有。",
+   "start": 24.2,
+   "end": 25.0
+  },
+  {
+   "id": 13,
+   "speaker": "Emma",
+   "en": "My key card stopped working, the shower water was cold, and I stood in the hallway in my socks, holding a towel.",
+   "zh": "我的房卡失灵了，淋浴的水是冷的，我穿着袜子站在走廊里，手里拿着一条毛巾。",
+   "start": 25.6,
+   "end": 32.3
+  },
+  {
+   "id": 14,
+   "speaker": "Lily",
+   "en": "That is a perfect picture, and also a perfect topic.",
+   "zh": "这是一个完美的画面，也是一个完美的话题。",
+   "start": 32.7,
+   "end": 36.5
+  },
+  {
+   "id": 15,
+   "speaker": "Lily",
+   "en": "Because today we are talking about travel English, specifically checking in at a hotel, and what to say when something goes wrong.",
+   "zh": "因为今天我们聊旅行英语，具体来说是酒店入住，以及出问题时该说什么。",
+   "start": 36.8,
+   "end": 45.4
+  },
+  {
+   "id": 16,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 45.7,
+   "end": 46.1
+  },
+  {
+   "id": 17,
+   "speaker": "Emma",
+   "en": "A hotel desk is one of those places where a few polite, clear phrases can change everything.",
+   "zh": "酒店前台是这样一个地方，几句礼貌、清楚的话就能改变一切。",
+   "start": 46.7,
+   "end": 52.5
+  },
+  {
+   "id": 18,
+   "speaker": "Emma",
+   "en": "You do not need perfect English.",
+   "zh": "你不需要完美的英语。",
+   "start": 53.0,
+   "end": 54.4
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "You need the right sentences, said calmly.",
+   "zh": "你需要正确的句子，平静地说出来。",
+   "start": 54.9,
+   "end": 57.5
+  },
+  {
+   "id": 20,
+   "speaker": "Lily",
+   "en": "And today we will teach seven expressions.",
+   "zh": "今天我们会教七个表达。",
+   "start": 57.5,
+   "end": 60.2
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "We will use them in a natural conversation first, then Emma and I will do a role-play.",
+   "zh": "我们会先在自然对话中使用它们，然后 Emma 和我会做一个角色扮演。",
+   "start": 60.8,
+   "end": 66.0
+  },
+  {
+   "id": 22,
+   "speaker": "Lily",
+   "en": "I will be the guest, and Emma will work at the front desk.",
+   "zh": "我来当客人，Emma 在前台工作。",
+   "start": 66.5,
+   "end": 69.6
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "I will be a very helpful front desk person, I promise.",
+   "zh": "我会是一个非常乐于助人的前台人员，我保证。",
+   "start": 69.9,
+   "end": 73.0
+  },
+  {
+   "id": 24,
+   "speaker": "Emma",
+   "en": "Even if your key card acts up.",
+   "zh": "哪怕你的房卡出毛病。",
+   "start": 73.6,
+   "end": 75.4
+  },
+  {
+   "id": 25,
+   "speaker": "Lily",
+   "en": "Acts up.",
+   "zh": "出毛病（acts up）。",
+   "start": 75.5,
+   "end": 76.1
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "Hold on, that is already one of our expressions, is it not?",
+   "zh": "等一下，那已经是我们表达中的一个了，对吧？",
+   "start": 76.6,
+   "end": 79.9
+  },
+  {
+   "id": 27,
+   "speaker": "Emma",
+   "en": "It is, but let us start at the beginning, at the moment you walk into the hotel.",
+   "zh": "是的，但让我们从头开始，从你走进酒店的那一刻开始。",
+   "start": 80.1,
+   "end": 84.1
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "You are tired, you have your bag, and the person at the desk smiles and asks, how can I help you?",
+   "zh": "你很累，你拿着包，前台的人微笑着问，我能帮你什么吗？",
+   "start": 84.6,
+   "end": 90.3
+  },
+  {
+   "id": 29,
+   "speaker": "Lily",
+   "en": "And you say our first expression.",
+   "zh": "你说出我们的第一个表达。",
+   "start": 90.5,
+   "end": 92.4
+  },
+  {
+   "id": 30,
+   "speaker": "Lily",
+   "en": "I have a reservation under the name Lily Chen.",
+   "zh": "我用 Lily Chen 的名字订了房。",
+   "start": 93.2,
+   "end": 95.9
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 96.2,
+   "end": 96.5
+  },
+  {
+   "id": 32,
+   "speaker": "Emma",
+   "en": "A reservation is the booking you made before you arrived.",
+   "zh": "预订是你到达之前做的订房。",
+   "start": 97.0,
+   "end": 99.9
+  },
+  {
+   "id": 33,
+   "speaker": "Emma",
+   "en": "And under the name means the booking is connected to that name.",
+   "zh": "用……的名字（under the name）意思是预订与那个名字关联。",
+   "start": 100.4,
+   "end": 104.1
+  },
+  {
+   "id": 34,
+   "speaker": "Emma",
+   "en": "So, I have a reservation under the name Emma Wilson.",
+   "zh": "所以，我用 Emma Wilson 的名字订了房。",
+   "start": 104.3,
+   "end": 107.8
+  },
+  {
+   "id": 35,
+   "speaker": "Lily",
+   "en": "Notice we do not say, my reservation name is Lily.",
+   "zh": "请注意，我们不说，我的预订名字是 Lily。",
+   "start": 108.2,
+   "end": 112.0
+  },
+  {
+   "id": 36,
+   "speaker": "Lily",
+   "en": "That sounds a little unnatural.",
+   "zh": "那听起来有点不自然。",
+   "start": 112.4,
+   "end": 113.8
+  },
+  {
+   "id": 37,
+   "speaker": "Lily",
+   "en": "Under the name is the natural hotel phrase.",
+   "zh": "用……的名字是自然的酒店短语。",
+   "start": 114.4,
+   "end": 117.9
+  },
+  {
+   "id": 38,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 118.2,
+   "end": 118.5
+  },
+  {
+   "id": 39,
+   "speaker": "Emma",
+   "en": "You can also add the number of nights.",
+   "zh": "你还可以加上晚数。",
+   "start": 118.7,
+   "end": 120.4
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "I have a reservation under the name Emma Wilson, for two nights.",
+   "zh": "我用 Emma Wilson 的名字订了房，住两晚。",
+   "start": 121.0,
+   "end": 124.9
+  },
+  {
+   "id": 41,
+   "speaker": "Lily",
+   "en": "Or, I booked a room online.",
+   "zh": "或者，我在网上订了一个房间。",
+   "start": 125.2,
+   "end": 127.2
+  },
+  {
+   "id": 42,
+   "speaker": "Lily",
+   "en": "It should be under the name Lily Chen.",
+   "zh": "应该是在 Lily Chen 的名字下。",
+   "start": 127.6,
+   "end": 129.7
+  },
+  {
+   "id": 43,
+   "speaker": "Emma",
+   "en": "That little word should is useful too.",
+   "zh": "should 这个小词也很有用。",
+   "start": 130.0,
+   "end": 131.9
+  },
+  {
+   "id": 44,
+   "speaker": "Emma",
+   "en": "It should be under my name.",
+   "zh": "应该是在我的名字下。",
+   "start": 132.4,
+   "end": 134.2
+  },
+  {
+   "id": 45,
+   "speaker": "Emma",
+   "en": "It means, I believe it is there, please check.",
+   "zh": "它的意思是，我相信它在那里，请查一下。",
+   "start": 134.5,
+   "end": 137.6
+  },
+  {
+   "id": 46,
+   "speaker": "Lily",
+   "en": "And if the desk person cannot find it, stay calm and say, let me check my confirmation email.",
+   "zh": "如果前台人员找不到它，保持冷静，说，让我查一下我的确认邮件。",
+   "start": 137.9,
+   "end": 144.4
+  },
+  {
+   "id": 47,
+   "speaker": "Lily",
+   "en": "Confirmation is the message that proves your booking.",
+   "zh": "确认是证明你预订的消息。",
+   "start": 145.1,
+   "end": 148.3
+  },
+  {
+   "id": 48,
+   "speaker": "Emma",
+   "en": "Good.",
+   "zh": "好。",
+   "start": 148.6,
+   "end": 148.9
+  },
+  {
+   "id": 49,
+   "speaker": "Emma",
+   "en": "That is expression number one.",
+   "zh": "这是第一个表达。",
+   "start": 149.1,
+   "end": 150.7
+  },
+  {
+   "id": 50,
+   "speaker": "Emma",
+   "en": "I have a reservation under the name, and then your name.",
+   "zh": "我用……的名字订了房，然后是你的名字。",
+   "start": 151.3,
+   "end": 154.7
+  },
+  {
+   "id": 51,
+   "speaker": "Lily",
+   "en": "Now, expression number two is actually a pair.",
+   "zh": "现在，第二个表达其实是一对。",
+   "start": 155.0,
+   "end": 157.8
+  },
+  {
+   "id": 52,
+   "speaker": "Lily",
+   "en": "To check in, and to check out.",
+   "zh": "入住登记（to check in），和退房（to check out）。",
+   "start": 158.4,
+   "end": 160.6
+  },
+  {
+   "id": 53,
+   "speaker": "Emma",
+   "en": "To check in means to arrive at the hotel, give your name, and receive your key.",
+   "zh": "入住登记的意思是到达酒店，给出你的名字，拿到你的钥匙。",
+   "start": 160.8,
+   "end": 165.3
+  },
+  {
+   "id": 54,
+   "speaker": "Emma",
+   "en": "To check out means to leave at the end of your stay and pay any final charges.",
+   "zh": "退房的意思是在住宿结束时离开，并支付任何最后的费用。",
+   "start": 165.9,
+   "end": 170.6
+  },
+  {
+   "id": 55,
+   "speaker": "Lily",
+   "en": "For example, we checked in at three o'clock, and we checked out on Sunday morning.",
+   "zh": "比如，我们三点办理了入住，周日早上退了房。",
+   "start": 170.9,
+   "end": 176.3
+  },
+  {
+   "id": 56,
+   "speaker": "Emma",
+   "en": "And two very useful questions come from this pair.",
+   "zh": "从这一对表达中产生了两个非常有用的问题。",
+   "start": 176.7,
+   "end": 179.3
+  },
+  {
+   "id": 57,
+   "speaker": "Emma",
+   "en": "Can I check in early?",
+   "zh": "我能提前入住吗？",
+   "start": 180.0,
+   "end": 180.9
+  },
+  {
+   "id": 58,
+   "speaker": "Emma",
+   "en": "And, is late check-out possible?",
+   "zh": "延迟退房可以吗？",
+   "start": 180.9,
+   "end": 183.4
+  },
+  {
+   "id": 59,
+   "speaker": "Lily",
+   "en": "Early check-in means entering your room before the normal time.",
+   "zh": "提前入住的意思是在正常时间之前进入你的房间。",
+   "start": 183.7,
+   "end": 187.4
+  },
+  {
+   "id": 60,
+   "speaker": "Lily",
+   "en": "Late check-out means leaving later than the normal time.",
+   "zh": "延迟退房的意思是比正常时间晚离开。",
+   "start": 187.9,
+   "end": 191.2
+  },
+  {
+   "id": 61,
+   "speaker": "Emma",
+   "en": "Imagine your train arrives in the morning, but check-in is at three.",
+   "zh": "想象一下，你的火车早上到达，但入住时间是三点。",
+   "start": 191.4,
+   "end": 194.7
+  },
+  {
+   "id": 62,
+   "speaker": "Emma",
+   "en": "You can ask, is there any chance of an early check-in?",
+   "zh": "你可以问，有没有可能提前入住？",
+   "start": 195.0,
+   "end": 198.4
+  },
+  {
+   "id": 63,
+   "speaker": "Lily",
+   "en": "Is there any chance of.",
+   "zh": "有没有可能（is there any chance of）。",
+   "start": 198.4,
+   "end": 200.3
+  },
+  {
+   "id": 64,
+   "speaker": "Lily",
+   "en": "That is a soft, polite way to ask.",
+   "zh": "这是提问的一种温和、礼貌的方式。",
+   "start": 200.9,
+   "end": 203.0
+  },
+  {
+   "id": 65,
+   "speaker": "Lily",
+   "en": "It does not demand.",
+   "zh": "它不是要求。",
+   "start": 203.2,
+   "end": 204.4
+  },
+  {
+   "id": 66,
+   "speaker": "Lily",
+   "en": "It asks, maybe, if possible.",
+   "zh": "它问的是，也许，如果可能的话。",
+   "start": 204.6,
+   "end": 206.9
+  },
+  {
+   "id": 67,
+   "speaker": "Emma",
+   "en": "And on your last day, if your flight is in the evening, you can ask, could I have a late check-out, please?",
+   "zh": "在你的最后一天，如果你的航班在晚上，你可以问，我能延迟退房吗？",
+   "start": 207.4,
+   "end": 212.8
+  },
+  {
+   "id": 68,
+   "speaker": "Lily",
+   "en": "The hotel might say yes for free, or yes for a small fee, or sorry, we are fully booked.",
+   "zh": "酒店可能会说可以，免费，或者可以，收一小笔费用，或者对不起，我们已经订满了。",
+   "start": 213.2,
+   "end": 219.8
+  },
+  {
+   "id": 69,
+   "speaker": "Lily",
+   "en": "Fully booked means every room is taken.",
+   "zh": "订满了的意思是每个房间都被占了。",
+   "start": 220.1,
+   "end": 222.6
+  },
+  {
+   "id": 70,
+   "speaker": "Emma",
+   "en": "So expression number two, check in and check out, with early check-in and late check-out.",
+   "zh": "所以第二个表达，入住和退房，以及提前入住和延迟退房。",
+   "start": 222.9,
+   "end": 228.9
+  },
+  {
+   "id": 71,
+   "speaker": "Lily",
+   "en": "Now the desk person finds your reservation, checks your passport or identity card, and gives you a key card.",
+   "zh": "现在前台人员找到了你的预订，检查了你的护照或身份证，给你一张房卡。",
+   "start": 229.3,
+   "end": 235.9
+  },
+  {
+   "id": 72,
+   "speaker": "Lily",
+   "en": "Then they may say our third expression.",
+   "zh": "然后他们可能会说我们的第三个表达。",
+   "start": 236.4,
+   "end": 238.9
+  },
+  {
+   "id": 73,
+   "speaker": "Lily",
+   "en": "You are all set.",
+   "zh": "你都办好了（you are all set）。",
+   "start": 239.5,
+   "end": 240.7
+  },
+  {
+   "id": 74,
+   "speaker": "Emma",
+   "en": "You are all set.",
+   "zh": "你都办好了。",
+   "start": 241.1,
+   "end": 242.1
+  },
+  {
+   "id": 75,
+   "speaker": "Emma",
+   "en": "This is a friendly American phrase.",
+   "zh": "这是一个友好的美式短语。",
+   "start": 242.4,
+   "end": 244.3
+  },
+  {
+   "id": 76,
+   "speaker": "Emma",
+   "en": "It means everything is done, you have what you need, and you can go.",
+   "zh": "它的意思是，一切都完成了，你有了你需要的东西，你可以走了。",
+   "start": 244.8,
+   "end": 248.5
+  },
+  {
+   "id": 77,
+   "speaker": "Lily",
+   "en": "You will hear it everywhere, not only in hotels.",
+   "zh": "你会在到处听到它，不只是在酒店。",
+   "start": 248.7,
+   "end": 251.5
+  },
+  {
+   "id": 78,
+   "speaker": "Lily",
+   "en": "At a coffee shop, after you pay, they might say, you are all set.",
+   "zh": "在咖啡店，你付款后，他们可能会说，你都办好了。",
+   "start": 252.0,
+   "end": 256.2
+  },
+  {
+   "id": 79,
+   "speaker": "Lily",
+   "en": "At an airport, after they check your ticket, you are all set.",
+   "zh": "在机场，他们检查你的票之后，你都办好了。",
+   "start": 256.6,
+   "end": 260.2
+  },
+  {
+   "id": 80,
+   "speaker": "Emma",
+   "en": "And you can say it too.",
+   "zh": "你也可以这么说。",
+   "start": 260.5,
+   "end": 261.7
+  },
+  {
+   "id": 81,
+   "speaker": "Emma",
+   "en": "If someone asks, do you need anything else, you can answer, no, thanks, I am all set.",
+   "zh": "如果有人问，你还需要别的吗，你可以回答，不，谢谢，我都齐了。",
+   "start": 262.0,
+   "end": 267.2
+  },
+  {
+   "id": 82,
+   "speaker": "Lily",
+   "en": "I am all set.",
+   "zh": "我都齐了。",
+   "start": 267.4,
+   "end": 268.6
+  },
+  {
+   "id": 83,
+   "speaker": "Lily",
+   "en": "That means, I have everything, I am fine.",
+   "zh": "那意思是，我什么都有了，我没事。",
+   "start": 268.9,
+   "end": 271.7
+  },
+  {
+   "id": 84,
+   "speaker": "Emma",
+   "en": "At the hotel, the full sentence might be, you are all set.",
+   "zh": "在酒店，完整的句子可能是，你都办好了。",
+   "start": 272.0,
+   "end": 275.9
+  },
+  {
+   "id": 85,
+   "speaker": "Emma",
+   "en": "Your room is on the eighth floor, and breakfast is from seven to ten.",
+   "zh": "你的房间在八楼，早餐从七点到十点。",
+   "start": 276.2,
+   "end": 280.3
+  },
+  {
+   "id": 86,
+   "speaker": "Lily",
+   "en": "And a natural answer is, great, thank you.",
+   "zh": "自然的回答是，太好了，谢谢你。",
+   "start": 280.4,
+   "end": 283.3
+  },
+  {
+   "id": 87,
+   "speaker": "Lily",
+   "en": "Or, perfect, thanks so much.",
+   "zh": "或者，完美，太感谢了。",
+   "start": 283.3,
+   "end": 285.6
+  },
+  {
+   "id": 88,
+   "speaker": "Emma",
+   "en": "So that is number three.",
+   "zh": "这就是第三个。",
+   "start": 285.8,
+   "end": 287.2
+  },
+  {
+   "id": 89,
+   "speaker": "Emma",
+   "en": "To be all set.",
+   "zh": "都办好了、齐了（to be all set）。",
+   "start": 287.4,
+   "end": 288.6
+  },
+  {
+   "id": 90,
+   "speaker": "Lily",
+   "en": "Now, Emma, let us go back to your hallway story.",
+   "zh": "现在，Emma，让我们回到你的走廊故事。",
+   "start": 288.8,
+   "end": 292.3
+  },
+  {
+   "id": 91,
+   "speaker": "Lily",
+   "en": "You were in your socks, with a towel.",
+   "zh": "你穿着袜子，拿着一条毛巾。",
+   "start": 292.9,
+   "end": 295.1
+  },
+  {
+   "id": 92,
+   "speaker": "Lily",
+   "en": "What went wrong first?",
+   "zh": "什么先出了问题？",
+   "start": 295.7,
+   "end": 296.9
+  },
+  {
+   "id": 93,
+   "speaker": "Emma",
+   "en": "The key card.",
+   "zh": "房卡。",
+   "start": 297.4,
+   "end": 298.0
+  },
+  {
+   "id": 94,
+   "speaker": "Emma",
+   "en": "I put it in the door, the light turned red, and nothing happened.",
+   "zh": "我把它放进门里，灯变红了，什么都没发生。",
+   "start": 298.3,
+   "end": 302.4
+  },
+  {
+   "id": 95,
+   "speaker": "Emma",
+   "en": "The key card was acting up.",
+   "zh": "房卡出毛病了。",
+   "start": 302.8,
+   "end": 304.1
+  },
+  {
+   "id": 96,
+   "speaker": "Lily",
+   "en": "Acting up.",
+   "zh": "出毛病了。",
+   "start": 304.3,
+   "end": 304.8
+  },
+  {
+   "id": 97,
+   "speaker": "Lily",
+   "en": "That is expression number four.",
+   "zh": "这是第四个表达。",
+   "start": 305.1,
+   "end": 307.1
+  },
+  {
+   "id": 98,
+   "speaker": "Lily",
+   "en": "When a machine or a device acts up, it is not working properly.",
+   "zh": "当机器或设备出毛病时，它没有正常工作。",
+   "start": 307.6,
+   "end": 311.9
+  },
+  {
+   "id": 99,
+   "speaker": "Lily",
+   "en": "It is behaving badly, like a child.",
+   "zh": "它表现得很糟，像个孩子一样。",
+   "start": 311.9,
+   "end": 314.7
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 315.1,
+   "end": 315.4
+  },
+  {
+   "id": 101,
+   "speaker": "Emma",
+   "en": "My phone is acting up.",
+   "zh": "我的手机出毛病了。",
+   "start": 315.8,
+   "end": 317.1
+  },
+  {
+   "id": 102,
+   "speaker": "Emma",
+   "en": "The air conditioner is acting up.",
+   "zh": "空调出毛病了。",
+   "start": 317.3,
+   "end": 319.0
+  },
+  {
+   "id": 103,
+   "speaker": "Emma",
+   "en": "The key card is acting up.",
+   "zh": "房卡出毛病了。",
+   "start": 319.3,
+   "end": 320.8
+  },
+  {
+   "id": 104,
+   "speaker": "Lily",
+   "en": "And notice, we use it for things, not usually for people in this kind of sentence.",
+   "zh": "请注意，我们对东西用它，在这种句子里通常不对人用。",
+   "start": 320.9,
+   "end": 326.2
+  },
+  {
+   "id": 105,
+   "speaker": "Lily",
+   "en": "A child can act up too, meaning behave badly, but at a hotel, we are talking about machines.",
+   "zh": "孩子也可以闹脾气，意思是表现不好，但在酒店，我们谈的是机器。",
+   "start": 327.0,
+   "end": 333.7
+  },
+  {
+   "id": 106,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 334.3,
+   "end": 334.6
+  },
+  {
+   "id": 107,
+   "speaker": "Emma",
+   "en": "So at the desk, you can say, excuse me, my key card is not working.",
+   "zh": "所以在前台，你可以说，不好意思，我的房卡不能用了。",
+   "start": 334.8,
+   "end": 339.1
+  },
+  {
+   "id": 108,
+   "speaker": "Emma",
+   "en": "Or, I think my key card is acting up.",
+   "zh": "或者，我觉得我的房卡出毛病了。",
+   "start": 339.1,
+   "end": 341.9
+  },
+  {
+   "id": 109,
+   "speaker": "Emma",
+   "en": "The light keeps turning red.",
+   "zh": "灯一直变红。",
+   "start": 342.2,
+   "end": 343.4
+  },
+  {
+   "id": 110,
+   "speaker": "Lily",
+   "en": "Keeps turning red.",
+   "zh": "一直变红（keeps turning red）。",
+   "start": 343.8,
+   "end": 344.6
+  },
+  {
+   "id": 111,
+   "speaker": "Lily",
+   "en": "That means it happens again and again.",
+   "zh": "那意思是它一遍又一遍地发生。",
+   "start": 344.9,
+   "end": 347.4
+  },
+  {
+   "id": 112,
+   "speaker": "Lily",
+   "en": "The shower keeps going cold.",
+   "zh": "淋浴一直变冷。",
+   "start": 348.0,
+   "end": 349.4
+  },
+  {
+   "id": 113,
+   "speaker": "Lily",
+   "en": "The internet keeps cutting out.",
+   "zh": "网络一直断线。",
+   "start": 349.9,
+   "end": 351.4
+  },
+  {
+   "id": 114,
+   "speaker": "Emma",
+   "en": "Cutting out is another nice phrase.",
+   "zh": "断线（cutting out）是另一个不错的短语。",
+   "start": 351.8,
+   "end": 353.8
+  },
+  {
+   "id": 115,
+   "speaker": "Emma",
+   "en": "When the internet or a phone call cuts out, it stops suddenly.",
+   "zh": "当网络或电话断线时，它突然停止。",
+   "start": 354.3,
+   "end": 358.5
+  },
+  {
+   "id": 116,
+   "speaker": "Lily",
+   "en": "So number four, to act up, for a machine that is not working properly.",
+   "zh": "所以第四个，出毛病，用于没有正常工作的机器。",
+   "start": 358.8,
+   "end": 364.2
+  },
+  {
+   "id": 117,
+   "speaker": "Emma",
+   "en": "Now, when you report a problem, the hotel staff will often answer with expression number five.",
+   "zh": "现在，当你报告一个问题时，酒店员工常常会用第五个表达回答。",
+   "start": 364.5,
+   "end": 369.7
+  },
+  {
+   "id": 118,
+   "speaker": "Emma",
+   "en": "We will sort it out.",
+   "zh": "我们会把它解决好（we will sort it out）。",
+   "start": 370.2,
+   "end": 371.4
+  },
+  {
+   "id": 119,
+   "speaker": "Lily",
+   "en": "To sort something out means to fix a problem, to organize a confusing situation, and make it right.",
+   "zh": "把某事解决好，意思是修复一个问题，整理一个混乱的局面，让它恢复正常。",
+   "start": 371.7,
+   "end": 378.6
+  },
+  {
+   "id": 120,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "是的。",
+   "start": 379.0,
+   "end": 379.3
+  },
+  {
+   "id": 121,
+   "speaker": "Emma",
+   "en": "Do not worry, we will sort it out.",
+   "zh": "别担心，我们会把它解决好。",
+   "start": 379.6,
+   "end": 381.7
+  },
+  {
+   "id": 122,
+   "speaker": "Emma",
+   "en": "Or, let me sort that out for you right away.",
+   "zh": "或者，让我马上为你解决好。",
+   "start": 381.9,
+   "end": 384.2
+  },
+  {
+   "id": 123,
+   "speaker": "Lily",
+   "en": "Right away means immediately, now.",
+   "zh": "马上（right away）的意思是立刻、现在。",
+   "start": 384.4,
+   "end": 386.7
+  },
+  {
+   "id": 124,
+   "speaker": "Lily",
+   "en": "And sort it out is very common in both American and British English, though British speakers may use it even more.",
+   "zh": "sort it out 在美式和英式英语中都很常见，不过英国人可能用得更多。",
+   "start": 387.3,
+   "end": 395.2
+  },
+  {
+   "id": 125,
+   "speaker": "Emma",
+   "en": "You can use it at work too.",
+   "zh": "你也可以在工作中用它。",
+   "start": 395.2,
+   "end": 396.6
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "There is a problem with the schedule, but we will sort it out this afternoon.",
+   "zh": "进度计划有个问题，但我们今天下午会把它解决好。",
+   "start": 397.2,
+   "end": 400.9
+  },
+  {
+   "id": 127,
+   "speaker": "Lily",
+   "en": "Or in daily life.",
+   "zh": "或者在日常生活中。",
+   "start": 401.2,
+   "end": 402.6
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "My train ticket has the wrong date, so I need to sort it out before Friday.",
+   "zh": "我的火车票日期错了，所以我需要在周五之前把它解决好。",
+   "start": 403.0,
+   "end": 407.1
+  },
+  {
+   "id": 129,
+   "speaker": "Emma",
+   "en": "And as a guest, you can gently ask, could you help me sort this out?",
+   "zh": "作为客人，你可以温和地问，你能帮我解决这个问题吗？",
+   "start": 407.5,
+   "end": 411.4
+  },
+  {
+   "id": 130,
+   "speaker": "Emma",
+   "en": "That is polite, and it invites the other person to solve the problem with you.",
+   "zh": "这很礼貌，它邀请对方和你一起解决问题。",
+   "start": 411.8,
+   "end": 415.8
+  },
+  {
+   "id": 131,
+   "speaker": "Lily",
+   "en": "Could you help me sort this out.",
+   "zh": "你能帮我解决这个问题吗。",
+   "start": 416.0,
+   "end": 417.7
+  },
+  {
+   "id": 132,
+   "speaker": "Lily",
+   "en": "I like that.",
+   "zh": "我喜欢这个。",
+   "start": 418.3,
+   "end": 419.0
+  },
+  {
+   "id": 133,
+   "speaker": "Lily",
+   "en": "It is much better than, fix it now, which sounds like an order.",
+   "zh": "它比“现在就修好它”好得多，后者听起来像命令。",
+   "start": 419.2,
+   "end": 423.3
+  },
+  {
+   "id": 134,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 423.3,
+   "end": 424.0
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "Tone matters.",
+   "zh": "语气很重要。",
+   "start": 424.4,
+   "end": 425.2
+  },
+  {
+   "id": 136,
+   "speaker": "Emma",
+   "en": "In English, a polite question often gets faster help than a direct command.",
+   "zh": "在英语里，礼貌的问题常常比直接的命令更快得到帮助。",
+   "start": 425.8,
+   "end": 430.4
+  },
+  {
+   "id": 137,
+   "speaker": "Lily",
+   "en": "That brings us to expression number six, which is really a polite request pattern.",
+   "zh": "这把我们带到了第六个表达，它其实是一个礼貌请求的句式。",
+   "start": 430.6,
+   "end": 436.0
+  },
+  {
+   "id": 138,
+   "speaker": "Lily",
+   "en": "Could you send someone up, or could you look into it?",
+   "zh": "你能派人上来吗，或者你能查一下吗？",
+   "start": 436.6,
+   "end": 440.0
+  },
+  {
+   "id": 139,
+   "speaker": "Emma",
+   "en": "To look into something means to investigate it, to check what is wrong.",
+   "zh": "查一下某事，意思是调查它，检查哪里出了问题。",
+   "start": 440.2,
+   "end": 444.1
+  },
+  {
+   "id": 140,
+   "speaker": "Emma",
+   "en": "Could you look into the cold water in my room, please?",
+   "zh": "你能查一下我房间里的冷水吗？",
+   "start": 444.7,
+   "end": 447.3
+  },
+  {
+   "id": 141,
+   "speaker": "Lily",
+   "en": "And send someone up means send a worker to your room.",
+   "zh": "派人上来，意思是派一名工作人员到你的房间。",
+   "start": 447.6,
+   "end": 451.4
+  },
+  {
+   "id": 142,
+   "speaker": "Lily",
+   "en": "Could you send someone up to check the air conditioner?",
+   "zh": "你能派人上来检查空调吗？",
+   "start": 451.9,
+   "end": 454.4
+  },
+  {
+   "id": 143,
+   "speaker": "Emma",
+   "en": "Up, because hotel rooms are usually above the front desk.",
+   "zh": "up，是因为酒店房间通常在前台上方。",
+   "start": 454.7,
+   "end": 457.9
+  },
+  {
+   "id": 144,
+   "speaker": "Emma",
+   "en": "Send someone up, bring towels up, come up to the room.",
+   "zh": "派人上来，把毛巾拿上来，上到房间来。",
+   "start": 458.2,
+   "end": 461.5
+  },
+  {
+   "id": 145,
+   "speaker": "Lily",
+   "en": "You can use this pattern for many requests.",
+   "zh": "你可以用这个句式提很多请求。",
+   "start": 461.7,
+   "end": 464.4
+  },
+  {
+   "id": 146,
+   "speaker": "Lily",
+   "en": "Could you send up some extra towels?",
+   "zh": "你能多送几条毛巾上来吗？",
+   "start": 465.0,
+   "end": 467.1
+  },
+  {
+   "id": 147,
+   "speaker": "Lily",
+   "en": "Could you bring up another pillow?",
+   "zh": "你能再拿一个枕头上来吗？",
+   "start": 467.8,
+   "end": 469.1
+  },
+  {
+   "id": 148,
+   "speaker": "Emma",
+   "en": "Extra means more, additional.",
+   "zh": "extra 的意思是更多的、额外的。",
+   "start": 469.6,
+   "end": 471.4
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "An extra towel, an extra blanket, an extra key card.",
+   "zh": "一条额外的毛巾，一条额外的毯子，一张额外的房卡。",
+   "start": 471.9,
+   "end": 475.0
+  },
+  {
+   "id": 150,
+   "speaker": "Lily",
+   "en": "And if the problem is noise, you might say, the room next door is very loud.",
+   "zh": "如果问题是噪音，你可以说，隔壁房间非常吵。",
+   "start": 475.2,
+   "end": 480.9
+  },
+  {
+   "id": 151,
+   "speaker": "Lily",
+   "en": "Could you look into it, please?",
+   "zh": "你能查一下吗？",
+   "start": 480.9,
+   "end": 482.5
+  },
+  {
+   "id": 152,
+   "speaker": "Emma",
+   "en": "That is calm and clear.",
+   "zh": "这冷静而清楚。",
+   "start": 483.1,
+   "end": 484.3
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "You describe the problem in one short sentence, then you make one polite request.",
+   "zh": "你用一句短句描述问题，然后提出一个礼貌的请求。",
+   "start": 484.9,
+   "end": 489.3
+  },
+  {
+   "id": 154,
+   "speaker": "Lily",
+   "en": "That is a great formula for travel English.",
+   "zh": "这是旅行英语的一个很好的公式。",
+   "start": 489.7,
+   "end": 492.5
+  },
+  {
+   "id": 155,
+   "speaker": "Lily",
+   "en": "One sentence for the problem, one sentence for the request.",
+   "zh": "一句话说问题，一句话说请求。",
+   "start": 493.1,
+   "end": 496.2
+  },
+  {
+   "id": 156,
+   "speaker": "Emma",
+   "en": "I love that.",
+   "zh": "我喜欢这个。",
+   "start": 496.6,
+   "end": 497.2
+  },
+  {
+   "id": 157,
+   "speaker": "Emma",
+   "en": "Problem, then request.",
+   "zh": "问题，然后请求。",
+   "start": 497.5,
+   "end": 498.7
+  },
+  {
+   "id": 158,
+   "speaker": "Emma",
+   "en": "My key card is acting up.",
+   "zh": "我的房卡出毛病了。",
+   "start": 499.3,
+   "end": 500.7
+  },
+  {
+   "id": 159,
+   "speaker": "Emma",
+   "en": "Could you make me a new one, please?",
+   "zh": "你能给我做一张新的吗？",
+   "start": 501.0,
+   "end": 502.4
+  },
+  {
+   "id": 160,
+   "speaker": "Lily",
+   "en": "The shower water is cold.",
+   "zh": "淋浴的水是冷的。",
+   "start": 502.8,
+   "end": 504.4
+  },
+  {
+   "id": 161,
+   "speaker": "Lily",
+   "en": "Could you send someone up to look into it?",
+   "zh": "你能派人上来看看吗？",
+   "start": 504.8,
+   "end": 507.2
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 507.4,
+   "end": 507.7
+  },
+  {
+   "id": 163,
+   "speaker": "Emma",
+   "en": "So number six, could you look into it, and could you send someone up.",
+   "zh": "所以第六个，你能查一下吗，和你能派人上来吗。",
+   "start": 507.7,
+   "end": 512.4
+  },
+  {
+   "id": 164,
+   "speaker": "Lily",
+   "en": "Now our last expression, number seven, is about money, because hotels are also about money.",
+   "zh": "现在我们最后一个表达，第七个，是关于钱的，因为酒店也关乎钱。",
+   "start": 512.6,
+   "end": 519.0
+  },
+  {
+   "id": 165,
+   "speaker": "Lily",
+   "en": "To charge something to your room.",
+   "zh": "把某样东西记在你的房账上。",
+   "start": 519.4,
+   "end": 521.2
+  },
+  {
+   "id": 166,
+   "speaker": "Emma",
+   "en": "When you charge something to your room, you do not pay immediately.",
+   "zh": "当你把某样东西记在房账上时，你不用立即付款。",
+   "start": 521.5,
+   "end": 524.7
+  },
+  {
+   "id": 167,
+   "speaker": "Emma",
+   "en": "The hotel adds the cost to your final bill, and you pay when you check out.",
+   "zh": "酒店把费用加到你的最终账单上，你在退房时付款。",
+   "start": 525.2,
+   "end": 529.4
+  },
+  {
+   "id": 168,
+   "speaker": "Lily",
+   "en": "For example, at breakfast, the waiter may ask, would you like to charge it to your room?",
+   "zh": "比如，在早餐时，服务员可能会问，你想把它记在房账上吗？",
+   "start": 529.7,
+   "end": 534.6
+  },
+  {
+   "id": 169,
+   "speaker": "Emma",
+   "en": "And you answer, yes, please.",
+   "zh": "你回答，是的，请记上。",
+   "start": 534.6,
+   "end": 536.5
+  },
+  {
+   "id": 170,
+   "speaker": "Emma",
+   "en": "Room eight twelve.",
+   "zh": "八一二房间。",
+   "start": 536.8,
+   "end": 537.7
+  },
+  {
+   "id": 171,
+   "speaker": "Emma",
+   "en": "Or, no, thanks, I will pay by card now.",
+   "zh": "或者，不，谢谢，我现在用卡付。",
+   "start": 537.7,
+   "end": 540.4
+  },
+  {
+   "id": 172,
+   "speaker": "Lily",
+   "en": "Notice the room number.",
+   "zh": "请注意房间号。",
+   "start": 540.6,
+   "end": 541.9
+  },
+  {
+   "id": 173,
+   "speaker": "Lily",
+   "en": "In English, we often say room numbers one digit at a time, or in two parts.",
+   "zh": "在英语里，我们经常一位一位地读房间号，或者分两部分读。",
+   "start": 542.4,
+   "end": 548.1
+  },
+  {
+   "id": 174,
+   "speaker": "Lily",
+   "en": "Room eight twelve.",
+   "zh": "八一二房间。",
+   "start": 548.6,
+   "end": 550.2
+  },
+  {
+   "id": 175,
+   "speaker": "Lily",
+   "en": "Room twelve oh five.",
+   "zh": "一二零五房间。",
+   "start": 550.5,
+   "end": 552.3
+  },
+  {
+   "id": 176,
+   "speaker": "Emma",
+   "en": "Oh five, because the zero is pronounced like the letter O.",
+   "zh": "零五，因为零读得像字母 O。",
+   "start": 552.5,
+   "end": 556.0
+  },
+  {
+   "id": 177,
+   "speaker": "Emma",
+   "en": "Room twelve oh five.",
+   "zh": "一二零五房间。",
+   "start": 556.4,
+   "end": 558.1
+  },
+  {
+   "id": 178,
+   "speaker": "Lily",
+   "en": "And a related phrase you might hear if the hotel wants to say sorry for a problem is, it is on the house.",
+   "zh": "一个相关的短语，如果酒店想为一个问题道歉，你可能会听到，这份免费，店里请客（it is on the house）。",
+   "start": 558.3,
+   "end": 565.1
+  },
+  {
+   "id": 179,
+   "speaker": "Emma",
+   "en": "On the house means free, paid for by the hotel or restaurant.",
+   "zh": "店里请客的意思是免费，由酒店或餐厅付钱。",
+   "start": 565.4,
+   "end": 568.7
+  },
+  {
+   "id": 180,
+   "speaker": "Emma",
+   "en": "If your shower was cold, they might say, breakfast tomorrow is on the house.",
+   "zh": "如果你的淋浴是冷的，他们可能会说，明天的早餐免费。",
+   "start": 569.2,
+   "end": 573.4
+  },
+  {
+   "id": 181,
+   "speaker": "Lily",
+   "en": "That is a kind apology.",
+   "zh": "这是一个善意的道歉。",
+   "start": 573.6,
+   "end": 575.4
+  },
+  {
+   "id": 182,
+   "speaker": "Lily",
+   "en": "On the house, free for you.",
+   "zh": "店里请客，对你免费。",
+   "start": 576.0,
+   "end": 577.6
+  },
+  {
+   "id": 183,
+   "speaker": "Emma",
+   "en": "But our main expression number seven is, charge it to my room, please.",
+   "zh": "但我们的主要表达第七个是，请记在我的房账上。",
+   "start": 577.8,
+   "end": 581.8
+  },
+  {
+   "id": 184,
+   "speaker": "Lily",
+   "en": "Let us quickly say all seven together before the role-play.",
+   "zh": "让我们在角色扮演之前快速把全部七个一起说一遍。",
+   "start": 582.2,
+   "end": 585.7
+  },
+  {
+   "id": 185,
+   "speaker": "Lily",
+   "en": "Number one, I have a reservation under the name.",
+   "zh": "第一个，我用……的名字订了房。",
+   "start": 586.0,
+   "end": 589.2
+  },
+  {
+   "id": 186,
+   "speaker": "Emma",
+   "en": "Number two, check in and check out, early check-in, late check-out.",
+   "zh": "第二个，入住和退房，提前入住，延迟退房。",
+   "start": 589.5,
+   "end": 594.0
+  },
+  {
+   "id": 187,
+   "speaker": "Lily",
+   "en": "Number three, you are all set, or I am all set.",
+   "zh": "第三个，你都办好了，或者我都齐了。",
+   "start": 594.2,
+   "end": 598.6
+  },
+  {
+   "id": 188,
+   "speaker": "Emma",
+   "en": "Number four, my key card is acting up.",
+   "zh": "第四个，我的房卡出毛病了。",
+   "start": 598.9,
+   "end": 601.8
+  },
+  {
+   "id": 189,
+   "speaker": "Lily",
+   "en": "Number five, we will sort it out.",
+   "zh": "第五个，我们会把它解决好。",
+   "start": 602.0,
+   "end": 604.4
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "Number six, could you look into it, and could you send someone up.",
+   "zh": "第六个，你能查一下吗，和你能派人上来吗。",
+   "start": 604.7,
+   "end": 608.6
+  },
+  {
+   "id": 191,
+   "speaker": "Lily",
+   "en": "And number seven, please charge it to my room.",
+   "zh": "第七个，请记在我的房账上。",
+   "start": 608.7,
+   "end": 611.6
+  },
+  {
+   "id": 192,
+   "speaker": "Emma",
+   "en": "Great.",
+   "zh": "太好了。",
+   "start": 611.8,
+   "end": 612.1
+  },
+  {
+   "id": 193,
+   "speaker": "Emma",
+   "en": "Now it is role-play time.",
+   "zh": "现在是角色扮演时间。",
+   "start": 612.3,
+   "end": 613.9
+  },
+  {
+   "id": 194,
+   "speaker": "Emma",
+   "en": "Lily is a guest arriving at a hotel in Chicago after a long train ride.",
+   "zh": "Lily 是一位在长途火车旅行后到达芝加哥一家酒店的客人。",
+   "start": 614.4,
+   "end": 618.7
+  },
+  {
+   "id": 195,
+   "speaker": "Emma",
+   "en": "I am at the front desk.",
+   "zh": "我在前台。",
+   "start": 619.1,
+   "end": 620.1
+  },
+  {
+   "id": 196,
+   "speaker": "Emma",
+   "en": "Ready, Lily?",
+   "zh": "准备好了吗，Lily？",
+   "start": 620.4,
+   "end": 620.8
+  },
+  {
+   "id": 197,
+   "speaker": "Lily",
+   "en": "Ready.",
+   "zh": "准备好了。",
+   "start": 620.8,
+   "end": 621.4
+  },
+  {
+   "id": 198,
+   "speaker": "Lily",
+   "en": "I have my bag, I am tired, and I really want a shower.",
+   "zh": "我拿着包，我很累，我真的想洗个澡。",
+   "start": 621.8,
+   "end": 626.3
+  },
+  {
+   "id": 199,
+   "speaker": "Emma",
+   "en": "Good evening, and welcome.",
+   "zh": "晚上好，欢迎。",
+   "start": 626.6,
+   "end": 628.1
+  },
+  {
+   "id": 200,
+   "speaker": "Emma",
+   "en": "How can I help you?",
+   "zh": "我能帮你什么吗？",
+   "start": 628.7,
+   "end": 629.4
+  },
+  {
+   "id": 201,
+   "speaker": "Lily",
+   "en": "Good evening.",
+   "zh": "晚上好。",
+   "start": 629.6,
+   "end": 629.9
+  },
+  {
+   "id": 202,
+   "speaker": "Lily",
+   "en": "I have a reservation under the name Lily Chen, for three nights.",
+   "zh": "我用 Lily Chen 的名字订了房，住三晚。",
+   "start": 630.4,
+   "end": 635.0
+  },
+  {
+   "id": 203,
+   "speaker": "Emma",
+   "en": "Let me check.",
+   "zh": "让我查一下。",
+   "start": 635.4,
+   "end": 635.9
+  },
+  {
+   "id": 204,
+   "speaker": "Emma",
+   "en": "Yes, here it is.",
+   "zh": "是的，在这里。",
+   "start": 636.6,
+   "end": 637.5
+  },
+  {
+   "id": 205,
+   "speaker": "Emma",
+   "en": "A quiet room on the eighth floor, with breakfast included.",
+   "zh": "八楼一间安静的房间，包含早餐。",
+   "start": 637.9,
+   "end": 641.1
+  },
+  {
+   "id": 206,
+   "speaker": "Emma",
+   "en": "May I see your passport, please?",
+   "zh": "我能看一下你的护照吗？",
+   "start": 641.7,
+   "end": 643.1
+  },
+  {
+   "id": 207,
+   "speaker": "Lily",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 643.5,
+   "end": 643.8
+  },
+  {
+   "id": 208,
+   "speaker": "Lily",
+   "en": "Here you are.",
+   "zh": "给你。",
+   "start": 644.1,
+   "end": 644.6
+  },
+  {
+   "id": 209,
+   "speaker": "Lily",
+   "en": "Oh, and is there any chance of a late check-out on Sunday?",
+   "zh": "哦，周日有没有可能延迟退房？",
+   "start": 645.1,
+   "end": 648.7
+  },
+  {
+   "id": 210,
+   "speaker": "Lily",
+   "en": "My train leaves in the evening.",
+   "zh": "我的火车晚上出发。",
+   "start": 649.0,
+   "end": 650.5
+  },
+  {
+   "id": 211,
+   "speaker": "Emma",
+   "en": "Let me see.",
+   "zh": "让我看看。",
+   "start": 651.0,
+   "end": 651.4
+  },
+  {
+   "id": 212,
+   "speaker": "Emma",
+   "en": "Sunday is not too busy, so yes, we can offer a late check-out at one o'clock, at no extra charge.",
+   "zh": "周日不太忙，所以可以，我们可以提供一点钟延迟退房，不收额外费用。",
+   "start": 651.8,
+   "end": 657.9
+  },
+  {
+   "id": 213,
+   "speaker": "Lily",
+   "en": "That is wonderful, thank you so much.",
+   "zh": "太好了，太感谢你了。",
+   "start": 658.2,
+   "end": 660.5
+  },
+  {
+   "id": 214,
+   "speaker": "Emma",
+   "en": "You are welcome.",
+   "zh": "不客气。",
+   "start": 661.1,
+   "end": 661.9
+  },
+  {
+   "id": 215,
+   "speaker": "Emma",
+   "en": "Here is your key card.",
+   "zh": "这是你的房卡。",
+   "start": 662.3,
+   "end": 663.4
+  },
+  {
+   "id": 216,
+   "speaker": "Emma",
+   "en": "The elevator is just behind you.",
+   "zh": "电梯就在你身后。",
+   "start": 663.8,
+   "end": 665.8
+  },
+  {
+   "id": 217,
+   "speaker": "Emma",
+   "en": "You are all set.",
+   "zh": "你都办好了。",
+   "start": 666.0,
+   "end": 667.1
+  },
+  {
+   "id": 218,
+   "speaker": "Lily",
+   "en": "Perfect, thanks.",
+   "zh": "完美，谢谢。",
+   "start": 667.4,
+   "end": 668.0
+  },
+  {
+   "id": 219,
+   "speaker": "Lily",
+   "en": "Oh, one more question.",
+   "zh": "哦，还有一个问题。",
+   "start": 668.5,
+   "end": 669.5
+  },
+  {
+   "id": 220,
+   "speaker": "Lily",
+   "en": "What time does breakfast start?",
+   "zh": "早餐几点开始？",
+   "start": 670.0,
+   "end": 671.7
+  },
+  {
+   "id": 221,
+   "speaker": "Emma",
+   "en": "Breakfast is from seven to ten in the morning, on the second floor.",
+   "zh": "早餐在早上七点到十点，在二楼。",
+   "start": 672.0,
+   "end": 676.2
+  },
+  {
+   "id": 222,
+   "speaker": "Lily",
+   "en": "Great.",
+   "zh": "太好了。",
+   "start": 676.4,
+   "end": 676.7
+  },
+  {
+   "id": 223,
+   "speaker": "Lily",
+   "en": "Thank you again.",
+   "zh": "再次感谢你。",
+   "start": 677.1,
+   "end": 677.7
+  },
+  {
+   "id": 224,
+   "speaker": "Emma",
+   "en": "Now, listeners, imagine that twenty minutes have passed.",
+   "zh": "现在，听众们，想象二十分钟过去了。",
+   "start": 677.7,
+   "end": 681.1
+  },
+  {
+   "id": 225,
+   "speaker": "Emma",
+   "en": "Lily is back at the desk, and she does not look quite so relaxed.",
+   "zh": "Lily 回到了前台，她看起来不那么放松了。",
+   "start": 681.6,
+   "end": 686.4
+  },
+  {
+   "id": 226,
+   "speaker": "Lily",
+   "en": "Excuse me, sorry to bother you again.",
+   "zh": "不好意思，又来打扰你了。",
+   "start": 686.6,
+   "end": 688.8
+  },
+  {
+   "id": 227,
+   "speaker": "Lily",
+   "en": "I think my key card is acting up.",
+   "zh": "我觉得我的房卡出毛病了。",
+   "start": 689.1,
+   "end": 691.7
+  },
+  {
+   "id": 228,
+   "speaker": "Lily",
+   "en": "I tried it three times, and the light keeps turning red.",
+   "zh": "我试了三次，灯一直变红。",
+   "start": 692.1,
+   "end": 695.5
+  },
+  {
+   "id": 229,
+   "speaker": "Emma",
+   "en": "Oh, I am so sorry about that.",
+   "zh": "哦，我对此非常抱歉。",
+   "start": 695.7,
+   "end": 697.7
+  },
+  {
+   "id": 230,
+   "speaker": "Emma",
+   "en": "Let me sort that out for you right away.",
+   "zh": "让我马上为你解决好。",
+   "start": 698.2,
+   "end": 699.8
+  },
+  {
+   "id": 231,
+   "speaker": "Emma",
+   "en": "I will make you a new card.",
+   "zh": "我会给你做一张新卡。",
+   "start": 700.1,
+   "end": 701.4
+  },
+  {
+   "id": 232,
+   "speaker": "Lily",
+   "en": "Thank you.",
+   "zh": "谢谢你。",
+   "start": 701.7,
+   "end": 702.1
+  },
+  {
+   "id": 233,
+   "speaker": "Lily",
+   "en": "And there is one more thing.",
+   "zh": "还有一件事。",
+   "start": 702.2,
+   "end": 704.1
+  },
+  {
+   "id": 234,
+   "speaker": "Lily",
+   "en": "When I finally got into the room earlier, no wait, I could not get in at all.",
+   "zh": "当我 终于进房间时，不等等，我根本进不去。",
+   "start": 704.5,
+   "end": 709.5
+  },
+  {
+   "id": 235,
+   "speaker": "Lily",
+   "en": "Sorry, I am mixing up my story.",
+   "zh": "对不起，我把故事搞混了。",
+   "start": 709.9,
+   "end": 711.9
+  },
+  {
+   "id": 236,
+   "speaker": "Emma",
+   "en": "No problem at all.",
+   "zh": "完全没问题。",
+   "start": 712.2,
+   "end": 713.1
+  },
+  {
+   "id": 237,
+   "speaker": "Emma",
+   "en": "Let us take it step by step.",
+   "zh": "让我们一步一步来。",
+   "start": 713.3,
+   "end": 715.1
+  },
+  {
+   "id": 238,
+   "speaker": "Emma",
+   "en": "Here is your new key card.",
+   "zh": "这是你的新房卡。",
+   "start": 715.7,
+   "end": 717.3
+  },
+  {
+   "id": 239,
+   "speaker": "Emma",
+   "en": "Please try this one, and if it still does not work, call us from the hallway phone and we will send someone up.",
+   "zh": "请试试这一张，如果它还是不能用，从走廊电话打给我们，我们会派人上来。",
+   "start": 717.7,
+   "end": 723.9
+  },
+  {
+   "id": 240,
+   "speaker": "Lily",
+   "en": "Thank you.",
+   "zh": "谢谢你。",
+   "start": 724.1,
+   "end": 724.5
+  },
+  {
+   "id": 241,
+   "speaker": "Lily",
+   "en": "Actually, while I am here, could I ask for an extra towel and an extra pillow?",
+   "zh": "其实，趁我在这里，我能要一条额外的毛巾和一个额外的枕头吗？",
+   "start": 724.8,
+   "end": 730.3
+  },
+  {
+   "id": 242,
+   "speaker": "Lily",
+   "en": "Could you send them up to my room?",
+   "zh": "你能把它们送到我的房间吗？",
+   "start": 730.9,
+   "end": 732.4
+  },
+  {
+   "id": 243,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 732.6,
+   "end": 732.9
+  },
+  {
+   "id": 244,
+   "speaker": "Emma",
+   "en": "An extra towel and an extra pillow, coming right up.",
+   "zh": "一条额外的毛巾和一个额外的枕头，马上送上来。",
+   "start": 733.3,
+   "end": 736.4
+  },
+  {
+   "id": 245,
+   "speaker": "Lily",
+   "en": "You are very kind.",
+   "zh": "你太友善了。",
+   "start": 736.4,
+   "end": 737.8
+  },
+  {
+   "id": 246,
+   "speaker": "Lily",
+   "en": "And if I order dinner in the room tonight, can I charge it to my room?",
+   "zh": "如果我今晚在房间里点晚餐，我能把它记在房账上吗？",
+   "start": 737.8,
+   "end": 742.7
+  },
+  {
+   "id": 247,
+   "speaker": "Emma",
+   "en": "Yes, you can.",
+   "zh": "是的，你可以。",
+   "start": 742.9,
+   "end": 743.6
+  },
+  {
+   "id": 248,
+   "speaker": "Emma",
+   "en": "Just give the waiter your room number and sign the bill.",
+   "zh": "只要把你的房间号给服务员，并在账单上签字。",
+   "start": 744.0,
+   "end": 746.7
+  },
+  {
+   "id": 249,
+   "speaker": "Lily",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 746.8,
+   "end": 747.1
+  },
+  {
+   "id": 250,
+   "speaker": "Lily",
+   "en": "I think I am all set now.",
+   "zh": "我想我现在都齐了。",
+   "start": 747.5,
+   "end": 749.5
+  },
+  {
+   "id": 251,
+   "speaker": "Emma",
+   "en": "I hope so.",
+   "zh": "我希望如此。",
+   "start": 749.7,
+   "end": 750.3
+  },
+  {
+   "id": 252,
+   "speaker": "Emma",
+   "en": "And again, I apologize for the key card.",
+   "zh": "再次为房卡道歉。",
+   "start": 750.3,
+   "end": 753.3
+  },
+  {
+   "id": 253,
+   "speaker": "Emma",
+   "en": "Breakfast tomorrow will be on the house.",
+   "zh": "明天的早餐将免费。",
+   "start": 753.9,
+   "end": 755.8
+  },
+  {
+   "id": 254,
+   "speaker": "Lily",
+   "en": "Oh, that is very generous.",
+   "zh": "哦，那太慷慨了。",
+   "start": 756.1,
+   "end": 757.9
+  },
+  {
+   "id": 255,
+   "speaker": "Lily",
+   "en": "Thank you.",
+   "zh": "谢谢你。",
+   "start": 758.3,
+   "end": 758.8
+  },
+  {
+   "id": 256,
+   "speaker": "Lily",
+   "en": "That really makes a difference after a long day.",
+   "zh": "在漫长的一天之后，这真的很有帮助。",
+   "start": 759.3,
+   "end": 761.7
+  },
+  {
+   "id": 257,
+   "speaker": "Emma",
+   "en": "We are glad to help.",
+   "zh": "我们很高兴能帮忙。",
+   "start": 761.9,
+   "end": 762.9
+  },
+  {
+   "id": 258,
+   "speaker": "Emma",
+   "en": "Enjoy your stay, and please let us know if anything else comes up.",
+   "zh": "祝你住得愉快，如果还有其他事情发生，请告诉我们。",
+   "start": 762.9,
+   "end": 766.7
+  },
+  {
+   "id": 259,
+   "speaker": "Lily",
+   "en": "Comes up.",
+   "zh": "发生（comes up）。",
+   "start": 766.8,
+   "end": 767.3
+  },
+  {
+   "id": 260,
+   "speaker": "Lily",
+   "en": "That is a bonus phrase.",
+   "zh": "这是一个额外短语。",
+   "start": 767.6,
+   "end": 769.3
+  },
+  {
+   "id": 261,
+   "speaker": "Lily",
+   "en": "If anything comes up, if a new problem appears.",
+   "zh": "如果有任何事情发生，如果一个新问题出现。",
+   "start": 769.7,
+   "end": 772.8
+  },
+  {
+   "id": 262,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 773.2,
+   "end": 773.7
+  },
+  {
+   "id": 263,
+   "speaker": "Emma",
+   "en": "If anything comes up, call the front desk.",
+   "zh": "如果有任何新问题，就打给前台。",
+   "start": 774.1,
+   "end": 776.2
+  },
+  {
+   "id": 264,
+   "speaker": "Emma",
+   "en": "We are here all night.",
+   "zh": "我们整晚都在这里。",
+   "start": 776.5,
+   "end": 777.7
+  },
+  {
+   "id": 265,
+   "speaker": "Lily",
+   "en": "And that is the end of our role-play.",
+   "zh": "这就是我们角色扮演的结尾。",
+   "start": 778.0,
+   "end": 780.2
+  },
+  {
+   "id": 266,
+   "speaker": "Lily",
+   "en": "Emma, you were an excellent front desk person.",
+   "zh": "Emma，你是一个出色的前台人员。",
+   "start": 780.6,
+   "end": 783.6
+  },
+  {
+   "id": 267,
+   "speaker": "Emma",
+   "en": "And you were a polite guest, even when you were tired.",
+   "zh": "你是一个礼貌的客人，哪怕你很累。",
+   "start": 783.9,
+   "end": 786.8
+  },
+  {
+   "id": 268,
+   "speaker": "Emma",
+   "en": "That is the secret.",
+   "zh": "这就是秘诀。",
+   "start": 787.3,
+   "end": 788.3
+  },
+  {
+   "id": 269,
+   "speaker": "Emma",
+   "en": "Problem, then request, with a calm voice.",
+   "zh": "问题，然后请求，用平静的声音。",
+   "start": 788.7,
+   "end": 791.7
+  },
+  {
+   "id": 270,
+   "speaker": "Lily",
+   "en": "Let us do a quick recap, slowly, so listeners can repeat after us.",
+   "zh": "让我们快速回顾一下，慢慢来，这样听众可以跟着我们重复。",
+   "start": 791.7,
+   "end": 797.7
+  },
+  {
+   "id": 271,
+   "speaker": "Lily",
+   "en": "Number one.",
+   "zh": "第一个。",
+   "start": 798.3,
+   "end": 798.7
+  },
+  {
+   "id": 272,
+   "speaker": "Lily",
+   "en": "I have a reservation under the name Lily Chen.",
+   "zh": "我用 Lily Chen 的名字订了房。",
+   "start": 799.1,
+   "end": 803.0
+  },
+  {
+   "id": 273,
+   "speaker": "Emma",
+   "en": "Number two.",
+   "zh": "第二个。",
+   "start": 803.3,
+   "end": 803.7
+  },
+  {
+   "id": 274,
+   "speaker": "Emma",
+   "en": "Can I check in early?",
+   "zh": "我能提前入住吗？",
+   "start": 804.2,
+   "end": 805.2
+  },
+  {
+   "id": 275,
+   "speaker": "Emma",
+   "en": "Is late check-out possible?",
+   "zh": "延迟退房可以吗？",
+   "start": 805.7,
+   "end": 807.5
+  },
+  {
+   "id": 276,
+   "speaker": "Lily",
+   "en": "Number three.",
+   "zh": "第三个。",
+   "start": 808.0,
+   "end": 808.3
+  },
+  {
+   "id": 277,
+   "speaker": "Lily",
+   "en": "I am all set, thank you.",
+   "zh": "我都齐了，谢谢你。",
+   "start": 808.6,
+   "end": 810.2
+  },
+  {
+   "id": 278,
+   "speaker": "Emma",
+   "en": "Number four.",
+   "zh": "第四个。",
+   "start": 810.5,
+   "end": 811.0
+  },
+  {
+   "id": 279,
+   "speaker": "Emma",
+   "en": "My key card is acting up.",
+   "zh": "我的房卡出毛病了。",
+   "start": 811.3,
+   "end": 813.3
+  },
+  {
+   "id": 280,
+   "speaker": "Lily",
+   "en": "Number five.",
+   "zh": "第五个。",
+   "start": 813.5,
+   "end": 814.2
+  },
+  {
+   "id": 281,
+   "speaker": "Lily",
+   "en": "Could you help me sort this out?",
+   "zh": "你能帮我解决这个问题吗？",
+   "start": 814.5,
+   "end": 816.3
+  },
+  {
+   "id": 282,
+   "speaker": "Emma",
+   "en": "Number six.",
+   "zh": "第六个。",
+   "start": 816.5,
+   "end": 817.1
+  },
+  {
+   "id": 283,
+   "speaker": "Emma",
+   "en": "Could you send someone up to look into it?",
+   "zh": "你能派人上来看看吗？",
+   "start": 817.5,
+   "end": 819.6
+  },
+  {
+   "id": 284,
+   "speaker": "Lily",
+   "en": "And number seven.",
+   "zh": "第七个。",
+   "start": 819.6,
+   "end": 820.8
+  },
+  {
+   "id": 285,
+   "speaker": "Lily",
+   "en": "Please charge it to my room.",
+   "zh": "请记在我的房账上。",
+   "start": 821.1,
+   "end": 822.7
+  },
+  {
+   "id": 286,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 822.9,
+   "end": 823.2
+  },
+  {
+   "id": 287,
+   "speaker": "Emma",
+   "en": "Now, before we finish, let us give you a small challenge for today.",
+   "zh": "现在，在结束之前，让我们给你一个今天的小挑战。",
+   "start": 823.7,
+   "end": 827.6
+  },
+  {
+   "id": 288,
+   "speaker": "Emma",
+   "en": "Say these sentences out loud three times, slowly at first, then at a natural speed.",
+   "zh": "把这些句子大声说三遍，先慢慢说，然后以自然的速度说。",
+   "start": 828.3,
+   "end": 834.4
+  },
+  {
+   "id": 289,
+   "speaker": "Lily",
+   "en": "Especially the polite request.",
+   "zh": "尤其是那个礼貌请求。",
+   "start": 834.6,
+   "end": 836.5
+  },
+  {
+   "id": 290,
+   "speaker": "Lily",
+   "en": "Could you send someone up to look into it?",
+   "zh": "你能派人上来看看吗？",
+   "start": 837.1,
+   "end": 839.4
+  },
+  {
+   "id": 291,
+   "speaker": "Lily",
+   "en": "That sentence will help you in a hotel, in an office, and even at home with a repair worker.",
+   "zh": "这句话会在酒店、办公室，甚至在家里面对维修工时帮助你。",
+   "start": 839.8,
+   "end": 846.0
+  },
+  {
+   "id": 292,
+   "speaker": "Emma",
+   "en": "And remember, you do not need to be perfect.",
+   "zh": "记住，你不需要完美。",
+   "start": 846.3,
+   "end": 848.7
+  },
+  {
+   "id": 293,
+   "speaker": "Emma",
+   "en": "Hotel staff hear many accents every day.",
+   "zh": "酒店员工每天听到很多口音。",
+   "start": 849.2,
+   "end": 852.1
+  },
+  {
+   "id": 294,
+   "speaker": "Emma",
+   "en": "Clear and polite is more important than perfect.",
+   "zh": "清楚和礼貌比完美更重要。",
+   "start": 852.5,
+   "end": 855.6
+  },
+  {
+   "id": 295,
+   "speaker": "Lily",
+   "en": "Clear and polite.",
+   "zh": "清楚和礼貌。",
+   "start": 855.9,
+   "end": 856.9
+  },
+  {
+   "id": 296,
+   "speaker": "Lily",
+   "en": "I love that as a rule for travel English.",
+   "zh": "我喜欢把它作为旅行英语的一条规则。",
+   "start": 857.3,
+   "end": 860.4
+  },
+  {
+   "id": 297,
+   "speaker": "Emma",
+   "en": "Next time, we will stay in the world of daily life, but we will move to a new scene, with new expressions.",
+   "zh": "下一次，我们将留在日常生活世界，但我们会移动到一个新的场景，带着新的表达。",
+   "start": 860.8,
+   "end": 866.5
+  },
+  {
+   "id": 298,
+   "speaker": "Lily",
+   "en": "Until then, take care, practice a little every day, and remember, you are doing better than you think.",
+   "zh": "在那之前，保重，每天练习一点，并记住，你做得比你想象的更好。",
+   "start": 867.0,
+   "end": 873.8
+  },
+  {
+   "id": 299,
+   "speaker": "Emma",
+   "en": "We will see you tomorrow.",
+   "zh": "我们明天见。",
+   "start": 874.2,
+   "end": 875.4
+  },
+  {
+   "id": 300,
+   "speaker": "Emma",
+   "en": "Bye for now.",
+   "zh": "暂时再见。",
+   "start": 876.0,
+   "end": 876.5
+  },
+  {
+   "id": 301,
+   "speaker": "Lily",
+   "en": "Bye, everyone.",
+   "zh": "再见，大家。",
+   "start": 876.5,
+   "end": 877.5
+  },
+  {
+   "id": 302,
+   "speaker": "Lily",
+   "en": "Sleep well, wherever you are staying tonight.",
+   "zh": "睡个好觉，无论你今晚住在哪里。",
+   "start": 878.1,
+   "end": 880.8
+  }
+ ],
+ "expressions": [
+  {
+   "phrase": "I have a reservation under the name ...",
+   "meaning_zh": "我用……的名字订了房",
+   "example_en": "I have a reservation under the name Lily Chen, for three nights.",
+   "example_zh": "我用 Lily Chen 的名字订了三晚。"
+  },
+  {
+   "phrase": "check in / check out",
+   "meaning_zh": "入住登记 / 退房",
+   "example_en": "Is there any chance of a late check-out on Sunday?",
+   "example_zh": "周日能延迟退房吗？"
+  },
+  {
+   "phrase": "be all set",
+   "meaning_zh": "都办好了、齐了、没问题了",
+   "example_en": "Here is your key card. You are all set.",
+   "example_zh": "这是你的房卡。你都办好了。"
+  },
+  {
+   "phrase": "act up",
+   "meaning_zh": "（机器/设备）出毛病、不听使唤",
+   "example_en": "I think my key card is acting up. The light keeps turning red.",
+   "example_zh": "我觉得我的房卡出毛病了。灯一直变红。"
+  },
+  {
+   "phrase": "sort it out",
+   "meaning_zh": "把问题解决好、处理妥当",
+   "example_en": "Do not worry, we will sort it out.",
+   "example_zh": "别担心，我们会把它解决好。"
+  },
+  {
+   "phrase": "look into it / send someone up",
+   "meaning_zh": "查一下怎么回事 / 派人上来",
+   "example_en": "Could you send someone up to look into the cold water?",
+   "example_zh": "你能派人上来看看冷水的问题吗？"
+  },
+  {
+   "phrase": "charge it to my room",
+   "meaning_zh": "记在房账上",
+   "example_en": "Please charge it to my room, room eight twelve.",
+   "example_zh": "请记在我的房账上，八一二房间。"
+  }
+ ],
+ "shadowing": [
+  "I have a reservation under the name Lily Chen, for three nights.",
+  "Is there any chance of a late check-out on Sunday?",
+  "I think my key card is acting up.",
+  "Could you send someone up to look into it?",
+  "Please charge it to my room."
+ ]
+}

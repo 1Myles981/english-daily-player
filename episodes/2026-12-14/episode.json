@@ -1,0 +1,2615 @@
+{
+ "date": "2026-12-14",
+ "episode": 2,
+ "title": "The Morning Safety Briefing at the Shipyard",
+ "topic": "shipyard",
+ "level": "intermediate",
+ "duration_sec": 921,
+ "audio": "audio.mp3",
+ "summary_zh": "船厂早上七点半的班前安全会：主管交代当天危险点、检查防护用品、确认进度，新人也要敢开口指出隐患。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, hello, and welcome back to your daily English podcast.",
+   "zh": "你好，你好，欢迎回到你的每日英语播客。",
+   "start": 0.0,
+   "end": 3.5
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 3.9,
+   "end": 4.5
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 4.8,
+   "end": 5.9
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "It is so good to have you with us again today.",
+   "zh": "今天能再次和你在一起，真是太好了。",
+   "start": 6.4,
+   "end": 9.0
+  },
+  {
+   "id": 5,
+   "speaker": "Emma",
+   "en": "Yesterday, we practiced running into an old friend.",
+   "zh": "昨天，我们练习了偶遇一位老朋友。",
+   "start": 9.4,
+   "end": 11.6
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "Today, we are going somewhere completely different.",
+   "zh": "今天，我们要去一个完全不同的地方。",
+   "start": 12.3,
+   "end": 15.2
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "Put on your hard hat, because we are going to a shipyard.",
+   "zh": "戴上你的安全帽，因为我们要去船厂了。",
+   "start": 15.7,
+   "end": 19.0
+  },
+  {
+   "id": 8,
+   "speaker": "Lily",
+   "en": "Oh, I love this.",
+   "zh": "哦，我太喜欢了。",
+   "start": 19.3,
+   "end": 20.4
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "A shipyard.",
+   "zh": "船厂。",
+   "start": 20.7,
+   "end": 21.5
+  },
+  {
+   "id": 10,
+   "speaker": "Lily",
+   "en": "Big ships, tall cranes, people in helmets, and a lot of very practical English.",
+   "zh": "大船、高高的起重机、戴着头盔的人，还有很多非常实用的英语。",
+   "start": 22.0,
+   "end": 28.4
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 28.8,
+   "end": 29.2
+  },
+  {
+   "id": 12,
+   "speaker": "Emma",
+   "en": "And here is the scene.",
+   "zh": "场景是这样的。",
+   "start": 29.2,
+   "end": 30.6
+  },
+  {
+   "id": 13,
+   "speaker": "Emma",
+   "en": "It is seven thirty in the morning.",
+   "zh": "现在是早上七点半。",
+   "start": 31.2,
+   "end": 32.5
+  },
+  {
+   "id": 14,
+   "speaker": "Emma",
+   "en": "The sun is just coming up.",
+   "zh": "太阳刚刚升起。",
+   "start": 33.0,
+   "end": 34.6
+  },
+  {
+   "id": 15,
+   "speaker": "Emma",
+   "en": "A team of workers is standing in a circle near a huge ship, and the supervisor is about to start the day.",
+   "zh": "一队工人站在一艘巨大的船旁围成一个圈，主管正准备开始这一天的工作。",
+   "start": 35.0,
+   "end": 41.7
+  },
+  {
+   "id": 16,
+   "speaker": "Lily",
+   "en": "This happens in shipyards, factories, and construction sites all over the world.",
+   "zh": "这发生在世界各地的船厂、工厂和建筑工地。",
+   "start": 41.8,
+   "end": 46.7
+  },
+  {
+   "id": 17,
+   "speaker": "Lily",
+   "en": "Before the real work begins, the team talks about safety and about the plan for the day.",
+   "zh": "在真正的工作开始之前，团队会谈安全，也会谈当天的计划。",
+   "start": 47.2,
+   "end": 52.5
+  },
+  {
+   "id": 18,
+   "speaker": "Emma",
+   "en": "In English, this short morning meeting has a special name, and that is our first expression today.",
+   "zh": "在英语里，这个简短的晨会有个专门的名字，这就是我们今天的第一个表达。",
+   "start": 52.7,
+   "end": 58.3
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "It is called a toolbox talk.",
+   "zh": "它叫班前安全会（toolbox talk）。",
+   "start": 58.3,
+   "end": 60.8
+  },
+  {
+   "id": 20,
+   "speaker": "Lily",
+   "en": "A toolbox talk.",
+   "zh": "班前安全会。",
+   "start": 61.1,
+   "end": 62.2
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "I like that name.",
+   "zh": "我喜欢这个名字。",
+   "start": 62.6,
+   "end": 63.4
+  },
+  {
+   "id": 22,
+   "speaker": "Lily",
+   "en": "But wait, Emma, does everyone bring an actual toolbox to the meeting?",
+   "zh": "但等等，Emma，每个人都会真的带一个工具箱来开会吗？",
+   "start": 64.0,
+   "end": 68.4
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "No, nobody brings a real toolbox.",
+   "zh": "不，没有人带真的工具箱。",
+   "start": 68.8,
+   "end": 70.8
+  },
+  {
+   "id": 24,
+   "speaker": "Emma",
+   "en": "A long time ago, workers would stand around a toolbox and listen to the supervisor, so the name stayed.",
+   "zh": "很久以前，工人们会围站在一个工具箱旁听主管讲话，所以这个名字留了下来。",
+   "start": 71.4,
+   "end": 76.9
+  },
+  {
+   "id": 25,
+   "speaker": "Emma",
+   "en": "Today, a toolbox talk is just a short meeting before work, usually five or ten minutes, where the team talks about safety.",
+   "zh": "今天，班前安全会只是开工前的一个短会，通常五到十分钟，团队在会上谈安全。",
+   "start": 77.5,
+   "end": 84.3
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "So for example, we have a toolbox talk every morning at seven thirty.",
+   "zh": "比如，我们每天早上七点半开班前安全会。",
+   "start": 84.3,
+   "end": 89.3
+  },
+  {
+   "id": 27,
+   "speaker": "Lily",
+   "en": "Or, today's toolbox talk is about working at height.",
+   "zh": "或者，今天的班前安全会是关于高处作业的。",
+   "start": 89.5,
+   "end": 92.9
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 93.2,
+   "end": 93.5
+  },
+  {
+   "id": 29,
+   "speaker": "Emma",
+   "en": "And notice how natural that sounds.",
+   "zh": "请注意这听起来多么自然。",
+   "start": 93.7,
+   "end": 95.4
+  },
+  {
+   "id": 30,
+   "speaker": "Emma",
+   "en": "A supervisor might say, okay everyone, gather around for the toolbox talk.",
+   "zh": "主管可能会说，好，大家围过来，开班前安全会了。",
+   "start": 96.0,
+   "end": 100.3
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "Or, before we start, let us have a quick toolbox talk.",
+   "zh": "或者，开始之前，我们先开个简短的班前安全会。",
+   "start": 100.6,
+   "end": 104.1
+  },
+  {
+   "id": 32,
+   "speaker": "Lily",
+   "en": "Quick is a useful word there.",
+   "zh": "quick 在这里是个很有用的词。",
+   "start": 104.3,
+   "end": 106.2
+  },
+  {
+   "id": 33,
+   "speaker": "Lily",
+   "en": "A quick toolbox talk.",
+   "zh": "一个简短的班前安全会。",
+   "start": 106.5,
+   "end": 107.9
+  },
+  {
+   "id": 34,
+   "speaker": "Lily",
+   "en": "It tells everyone, this will not take long, but it is important.",
+   "zh": "它告诉大家，这不会花很长时间，但它很重要。",
+   "start": 108.4,
+   "end": 112.5
+  },
+  {
+   "id": 35,
+   "speaker": "Emma",
+   "en": "Now, at a toolbox talk, one of the first things the supervisor checks is protective equipment.",
+   "zh": "现在，在班前安全会上，主管检查的第一批事情之一就是防护用品。",
+   "start": 112.5,
+   "end": 117.9
+  },
+  {
+   "id": 36,
+   "speaker": "Emma",
+   "en": "Helmets, safety shoes, gloves, safety glasses.",
+   "zh": "头盔、安全鞋、手套、护目镜。",
+   "start": 118.4,
+   "end": 121.6
+  },
+  {
+   "id": 37,
+   "speaker": "Emma",
+   "en": "In English, all of that together has a short name.",
+   "zh": "在英语里，所有这些合在一起有个简称。",
+   "start": 122.3,
+   "end": 124.8
+  },
+  {
+   "id": 38,
+   "speaker": "Emma",
+   "en": "We call it P P E.",
+   "zh": "我们叫它 PPE。",
+   "start": 125.2,
+   "end": 127.2
+  },
+  {
+   "id": 39,
+   "speaker": "Lily",
+   "en": "P P E.",
+   "zh": "PPE。",
+   "start": 127.4,
+   "end": 128.5
+  },
+  {
+   "id": 40,
+   "speaker": "Lily",
+   "en": "That stands for personal protective equipment.",
+   "zh": "它代表个人防护用品（personal protective equipment）。",
+   "start": 128.7,
+   "end": 131.5
+  },
+  {
+   "id": 41,
+   "speaker": "Lily",
+   "en": "Personal, protective, equipment.",
+   "zh": "个人、防护、用品。",
+   "start": 132.1,
+   "end": 134.2
+  },
+  {
+   "id": 42,
+   "speaker": "Lily",
+   "en": "The equipment that protects your body.",
+   "zh": "保护你身体的用品。",
+   "start": 134.8,
+   "end": 136.8
+  },
+  {
+   "id": 43,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 137.1,
+   "end": 137.4
+  },
+  {
+   "id": 44,
+   "speaker": "Emma",
+   "en": "And in spoken English, people almost always say the letters.",
+   "zh": "在口语英语里，人们几乎总是念字母。",
+   "start": 137.5,
+   "end": 141.0
+  },
+  {
+   "id": 45,
+   "speaker": "Emma",
+   "en": "P P E.",
+   "zh": "PPE。",
+   "start": 141.4,
+   "end": 142.6
+  },
+  {
+   "id": 46,
+   "speaker": "Emma",
+   "en": "They rarely say the full three words.",
+   "zh": "他们很少说完整的三个词。",
+   "start": 142.8,
+   "end": 145.0
+  },
+  {
+   "id": 47,
+   "speaker": "Lily",
+   "en": "So a supervisor might say, make sure you are wearing your P P E.",
+   "zh": "所以主管可能会说，确保你穿戴着你的 PPE。",
+   "start": 145.6,
+   "end": 150.0
+  },
+  {
+   "id": 48,
+   "speaker": "Lily",
+   "en": "Or, no P P E, no work.",
+   "zh": "或者，没有 PPE，就不能工作。",
+   "start": 150.1,
+   "end": 153.0
+  },
+  {
+   "id": 49,
+   "speaker": "Lily",
+   "en": "That one is short and very clear.",
+   "zh": "这一句短，而且非常清楚。",
+   "start": 153.5,
+   "end": 155.7
+  },
+  {
+   "id": 50,
+   "speaker": "Emma",
+   "en": "No P P E, no work.",
+   "zh": "没有 PPE，就不能工作。",
+   "start": 156.0,
+   "end": 157.9
+  },
+  {
+   "id": 51,
+   "speaker": "Emma",
+   "en": "I have heard that in real shipyards.",
+   "zh": "我在真实的船厂里听过这句话。",
+   "start": 158.5,
+   "end": 160.4
+  },
+  {
+   "id": 52,
+   "speaker": "Emma",
+   "en": "It means, if you are not wearing your helmet and your safety shoes, you cannot enter the work area.",
+   "zh": "它的意思是，如果你没有戴头盔、穿安全鞋，你就不能进入工作区域。",
+   "start": 160.6,
+   "end": 166.5
+  },
+  {
+   "id": 53,
+   "speaker": "Emma",
+   "en": "Simple as that.",
+   "zh": "就这么简单。",
+   "start": 166.8,
+   "end": 167.6
+  },
+  {
+   "id": 54,
+   "speaker": "Lily",
+   "en": "And here is a small grammar point.",
+   "zh": "这里有个小语法点。",
+   "start": 167.8,
+   "end": 169.4
+  },
+  {
+   "id": 55,
+   "speaker": "Lily",
+   "en": "We say, wear your P P E, not, put your P P E.",
+   "zh": "我们说穿戴你的 PPE（wear your PPE），不说 put your PPE。",
+   "start": 169.4,
+   "end": 174.8
+  },
+  {
+   "id": 56,
+   "speaker": "Lily",
+   "en": "Wear is the verb for clothes and equipment on your body.",
+   "zh": "wear 是用于穿在身上的衣服和用品的动词。",
+   "start": 174.9,
+   "end": 178.3
+  },
+  {
+   "id": 57,
+   "speaker": "Lily",
+   "en": "Wear a helmet.",
+   "zh": "戴头盔。",
+   "start": 178.8,
+   "end": 179.7
+  },
+  {
+   "id": 58,
+   "speaker": "Lily",
+   "en": "Wear gloves.",
+   "zh": "戴手套。",
+   "start": 180.1,
+   "end": 180.8
+  },
+  {
+   "id": 59,
+   "speaker": "Lily",
+   "en": "Wear safety glasses.",
+   "zh": "戴护目镜。",
+   "start": 181.2,
+   "end": 182.3
+  },
+  {
+   "id": 60,
+   "speaker": "Emma",
+   "en": "Good point.",
+   "zh": "说得好。",
+   "start": 182.8,
+   "end": 183.1
+  },
+  {
+   "id": 61,
+   "speaker": "Emma",
+   "en": "So our second expression is P P E, personal protective equipment.",
+   "zh": "所以我们的第二个表达是 PPE，个人防护用品。",
+   "start": 183.5,
+   "end": 187.6
+  },
+  {
+   "id": 62,
+   "speaker": "Emma",
+   "en": "Now let us move to the heart of the toolbox talk, which is warning people about danger.",
+   "zh": "现在让我们进入班前安全会的核心，那就是提醒人们注意危险。",
+   "start": 188.3,
+   "end": 193.2
+  },
+  {
+   "id": 63,
+   "speaker": "Lily",
+   "en": "Yes.",
+   "zh": "是的。",
+   "start": 193.6,
+   "end": 193.9
+  },
+  {
+   "id": 64,
+   "speaker": "Lily",
+   "en": "Every day, the work is a little different.",
+   "zh": "每天的工作都略有不同。",
+   "start": 194.1,
+   "end": 196.5
+  },
+  {
+   "id": 65,
+   "speaker": "Lily",
+   "en": "One day there is welding overhead.",
+   "zh": "有一天，头顶上方有焊接作业。",
+   "start": 197.0,
+   "end": 199.3
+  },
+  {
+   "id": 66,
+   "speaker": "Lily",
+   "en": "Another day, a crane is lifting heavy steel.",
+   "zh": "另一天，起重机在吊重型钢材。",
+   "start": 199.9,
+   "end": 202.6
+  },
+  {
+   "id": 67,
+   "speaker": "Lily",
+   "en": "The supervisor needs to tell the team, be careful about this specific thing today.",
+   "zh": "主管需要告诉团队，今天要特别小心这件事。",
+   "start": 203.3,
+   "end": 209.0
+  },
+  {
+   "id": 68,
+   "speaker": "Emma",
+   "en": "And the most natural way to say that is, watch out for.",
+   "zh": "说这件事最自然的方式是，小心（watch out for）。",
+   "start": 209.2,
+   "end": 212.4
+  },
+  {
+   "id": 69,
+   "speaker": "Emma",
+   "en": "Watch out for the crane.",
+   "zh": "小心起重机。",
+   "start": 212.9,
+   "end": 213.9
+  },
+  {
+   "id": 70,
+   "speaker": "Emma",
+   "en": "Watch out for wet floors.",
+   "zh": "小心湿滑的地面。",
+   "start": 214.3,
+   "end": 215.5
+  },
+  {
+   "id": 71,
+   "speaker": "Emma",
+   "en": "Watch out for moving vehicles.",
+   "zh": "小心移动的车辆。",
+   "start": 215.9,
+   "end": 217.3
+  },
+  {
+   "id": 72,
+   "speaker": "Lily",
+   "en": "Watch out for.",
+   "zh": "小心（watch out for）。",
+   "start": 217.7,
+   "end": 218.5
+  },
+  {
+   "id": 73,
+   "speaker": "Lily",
+   "en": "That is our third expression.",
+   "zh": "这是我们的第三个表达。",
+   "start": 218.9,
+   "end": 220.4
+  },
+  {
+   "id": 74,
+   "speaker": "Lily",
+   "en": "It means, be careful, pay attention, there is a danger here.",
+   "zh": "它的意思是，小心、注意，这里有危险。",
+   "start": 220.9,
+   "end": 225.3
+  },
+  {
+   "id": 75,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 225.3,
+   "end": 225.8
+  },
+  {
+   "id": 76,
+   "speaker": "Emma",
+   "en": "And listen to the difference.",
+   "zh": "听听其中的区别。",
+   "start": 226.5,
+   "end": 227.4
+  },
+  {
+   "id": 77,
+   "speaker": "Emma",
+   "en": "Watch out, by itself, is a sudden warning.",
+   "zh": "单独的“小心（watch out）”是一个突然的警告。",
+   "start": 227.9,
+   "end": 230.6
+  },
+  {
+   "id": 78,
+   "speaker": "Emma",
+   "en": "Like, watch out, that box is falling.",
+   "zh": "比如，小心，那个箱子要掉下来了。",
+   "start": 231.1,
+   "end": 233.0
+  },
+  {
+   "id": 79,
+   "speaker": "Emma",
+   "en": "But watch out for something is a calmer warning you give in advance.",
+   "zh": "但“小心某样东西（watch out for something）”是你提前给出的、更平静的警告。",
+   "start": 233.4,
+   "end": 237.7
+  },
+  {
+   "id": 80,
+   "speaker": "Lily",
+   "en": "So in the morning meeting, the supervisor says, today, please watch out for forklifts near gate three.",
+   "zh": "所以在晨会上，主管说，今天请小心三号门附近的叉车。",
+   "start": 238.1,
+   "end": 244.8
+  },
+  {
+   "id": 81,
+   "speaker": "Lily",
+   "en": "Or, watch out for cables on the ground.",
+   "zh": "或者，小心地上的电缆。",
+   "start": 244.8,
+   "end": 247.8
+  },
+  {
+   "id": 82,
+   "speaker": "Lily",
+   "en": "People can trip over them.",
+   "zh": "人们可能会被它们绊倒。",
+   "start": 248.0,
+   "end": 249.4
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "Trip over.",
+   "zh": "被绊倒（trip over）。",
+   "start": 249.7,
+   "end": 250.3
+  },
+  {
+   "id": 84,
+   "speaker": "Emma",
+   "en": "That is a bonus phrase for you.",
+   "zh": "这是给你的一个额外短语。",
+   "start": 250.6,
+   "end": 252.2
+  },
+  {
+   "id": 85,
+   "speaker": "Emma",
+   "en": "To trip over something means your foot hits it and you almost fall.",
+   "zh": "被某样东西绊倒，意思是你的脚碰到了它，你差点摔倒。",
+   "start": 252.5,
+   "end": 256.4
+  },
+  {
+   "id": 86,
+   "speaker": "Emma",
+   "en": "Watch out for cables, you might trip over them.",
+   "zh": "小心电缆，你可能会被它们绊倒。",
+   "start": 256.9,
+   "end": 259.1
+  },
+  {
+   "id": 87,
+   "speaker": "Lily",
+   "en": "I trip over cables at home all the time, so this one is easy for me to remember.",
+   "zh": "我在家总是被电缆绊倒，所以这个对我来说很容易记住。",
+   "start": 259.3,
+   "end": 265.2
+  },
+  {
+   "id": 88,
+   "speaker": "Emma",
+   "en": "Now, after the warnings, the supervisor talks about the work itself.",
+   "zh": "现在，警告之后，主管会谈工作本身。",
+   "start": 265.6,
+   "end": 269.2
+  },
+  {
+   "id": 89,
+   "speaker": "Emma",
+   "en": "And in a shipyard, before you start a job, you often need to check your equipment, your tools, and your work area very carefully.",
+   "zh": "在船厂里，在你开始一项工作之前，你常常需要非常仔细地检查你的设备、工具和工作区域。",
+   "start": 269.8,
+   "end": 277.4
+  },
+  {
+   "id": 90,
+   "speaker": "Lily",
+   "en": "And English has a perfect verb for checking something one more time, just to be safe.",
+   "zh": "英语里有一个完美的动词，表示为了安全再检查一遍。",
+   "start": 277.7,
+   "end": 283.2
+  },
+  {
+   "id": 91,
+   "speaker": "Lily",
+   "en": "To double-check.",
+   "zh": "再核对一遍（to double-check）。",
+   "start": 283.6,
+   "end": 284.8
+  },
+  {
+   "id": 92,
+   "speaker": "Emma",
+   "en": "Double-check.",
+   "zh": "再核对一遍。",
+   "start": 285.1,
+   "end": 285.7
+  },
+  {
+   "id": 93,
+   "speaker": "Emma",
+   "en": "That is our fourth expression.",
+   "zh": "这是我们的第四个表达。",
+   "start": 286.0,
+   "end": 287.3
+  },
+  {
+   "id": 94,
+   "speaker": "Emma",
+   "en": "To double-check means to check again, a second time, to make sure everything is correct and safe.",
+   "zh": "再核对一遍，意思是再检查一次、第二次，确保一切都正确、安全。",
+   "start": 287.8,
+   "end": 293.5
+  },
+  {
+   "id": 95,
+   "speaker": "Lily",
+   "en": "For example, double-check your harness before you climb.",
+   "zh": "比如，攀爬前再核对一遍你的安全带。",
+   "start": 293.8,
+   "end": 296.7
+  },
+  {
+   "id": 96,
+   "speaker": "Lily",
+   "en": "Or, I double-checked the numbers, and they are correct.",
+   "zh": "或者，我把数字又核对了一遍，它们是对的。",
+   "start": 297.4,
+   "end": 300.7
+  },
+  {
+   "id": 97,
+   "speaker": "Emma",
+   "en": "I use this word every single day, even outside work.",
+   "zh": "我每天都用这个词，甚至在工作之外。",
+   "start": 301.0,
+   "end": 304.0
+  },
+  {
+   "id": 98,
+   "speaker": "Emma",
+   "en": "I double-check that I locked the door.",
+   "zh": "我会再确认一遍我锁了门。",
+   "start": 304.4,
+   "end": 306.0
+  },
+  {
+   "id": 99,
+   "speaker": "Emma",
+   "en": "I double-check the time of my flight.",
+   "zh": "我会再确认一遍我的航班时间。",
+   "start": 306.4,
+   "end": 308.1
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "It is a very common, very useful word.",
+   "zh": "这是一个非常常见、非常有用的词。",
+   "start": 308.1,
+   "end": 311.4
+  },
+  {
+   "id": 101,
+   "speaker": "Lily",
+   "en": "And in a shipyard, double-checking can save lives.",
+   "zh": "在船厂里，再核对一遍可以救命。",
+   "start": 311.8,
+   "end": 314.9
+  },
+  {
+   "id": 102,
+   "speaker": "Lily",
+   "en": "Double-check the valve is closed.",
+   "zh": "再确认一遍阀门关好了。",
+   "start": 315.3,
+   "end": 317.0
+  },
+  {
+   "id": 103,
+   "speaker": "Lily",
+   "en": "Double-check nobody is under the load before the crane lifts it.",
+   "zh": "在起重机起吊之前，再确认一遍吊物下方没有人。",
+   "start": 317.4,
+   "end": 321.0
+  },
+  {
+   "id": 104,
+   "speaker": "Emma",
+   "en": "Under the load.",
+   "zh": "吊物下方。",
+   "start": 321.2,
+   "end": 322.0
+  },
+  {
+   "id": 105,
+   "speaker": "Emma",
+   "en": "The load is the heavy thing the crane is lifting.",
+   "zh": "吊物是起重机正在吊的重东西。",
+   "start": 322.3,
+   "end": 324.7
+  },
+  {
+   "id": 106,
+   "speaker": "Emma",
+   "en": "Never stand under the load.",
+   "zh": "永远不要站在吊物下方。",
+   "start": 325.2,
+   "end": 327.1
+  },
+  {
+   "id": 107,
+   "speaker": "Emma",
+   "en": "That is a golden rule in every shipyard in the world.",
+   "zh": "这是世界上每个船厂的黄金法则。",
+   "start": 327.3,
+   "end": 330.4
+  },
+  {
+   "id": 108,
+   "speaker": "Lily",
+   "en": "Okay, so far we have toolbox talk, P P E, watch out for, and double-check.",
+   "zh": "好，到目前为止我们有了班前安全会、PPE、小心和再核对一遍。",
+   "start": 330.7,
+   "end": 337.2
+  },
+  {
+   "id": 109,
+   "speaker": "Lily",
+   "en": "What comes next in our morning meeting?",
+   "zh": "我们的晨会接下来是什么？",
+   "start": 337.8,
+   "end": 339.8
+  },
+  {
+   "id": 110,
+   "speaker": "Emma",
+   "en": "Next comes my favorite part, because it is about courage.",
+   "zh": "接下来是我最喜欢的部分，因为它关乎勇气。",
+   "start": 340.4,
+   "end": 343.3
+  },
+  {
+   "id": 111,
+   "speaker": "Emma",
+   "en": "In a good safety culture, if a worker sees something dangerous, they must say something.",
+   "zh": "在良好的安全文化中，如果工人看到了危险的东西，他们必须说出来。",
+   "start": 343.9,
+   "end": 348.9
+  },
+  {
+   "id": 112,
+   "speaker": "Emma",
+   "en": "Even if they are new.",
+   "zh": "哪怕他们是新人。",
+   "start": 349.4,
+   "end": 350.6
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "Even if the supervisor is busy.",
+   "zh": "哪怕主管很忙。",
+   "start": 351.2,
+   "end": 353.2
+  },
+  {
+   "id": 114,
+   "speaker": "Lily",
+   "en": "And the expression for that is, speak up.",
+   "zh": "表达这件事的说法是，主动开口说出来（speak up）。",
+   "start": 353.4,
+   "end": 356.2
+  },
+  {
+   "id": 115,
+   "speaker": "Emma",
+   "en": "Speak up.",
+   "zh": "主动开口说出来。",
+   "start": 356.5,
+   "end": 357.1
+  },
+  {
+   "id": 116,
+   "speaker": "Emma",
+   "en": "That is our fifth expression.",
+   "zh": "这是我们的第五个表达。",
+   "start": 357.4,
+   "end": 358.7
+  },
+  {
+   "id": 117,
+   "speaker": "Emma",
+   "en": "To speak up means to say what you think, out loud, even when it feels a little uncomfortable.",
+   "zh": "主动开口说出来，意思是把你的想法大声说出来，哪怕感觉有点不自在。",
+   "start": 359.2,
+   "end": 364.7
+  },
+  {
+   "id": 118,
+   "speaker": "Lily",
+   "en": "A good supervisor will say this at every toolbox talk.",
+   "zh": "一位好主管会在每次班前安全会上这么说。",
+   "start": 364.7,
+   "end": 368.8
+  },
+  {
+   "id": 119,
+   "speaker": "Lily",
+   "en": "If you see something unsafe, speak up.",
+   "zh": "如果你看到不安全的情况，就说出来。",
+   "start": 369.3,
+   "end": 371.6
+  },
+  {
+   "id": 120,
+   "speaker": "Lily",
+   "en": "Do not stay silent.",
+   "zh": "不要保持沉默。",
+   "start": 372.0,
+   "end": 373.4
+  },
+  {
+   "id": 121,
+   "speaker": "Emma",
+   "en": "There is a famous safety slogan in English.",
+   "zh": "英语里有一句著名的安全口号。",
+   "start": 373.7,
+   "end": 375.9
+  },
+  {
+   "id": 122,
+   "speaker": "Emma",
+   "en": "If you see something, say something.",
+   "zh": "如果你看到了什么，就说出来。",
+   "start": 376.5,
+   "end": 378.5
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "It means exactly this.",
+   "zh": "它的意思正是如此。",
+   "start": 379.1,
+   "end": 380.5
+  },
+  {
+   "id": 124,
+   "speaker": "Emma",
+   "en": "Do not walk past a danger.",
+   "zh": "不要从危险旁边走过去。",
+   "start": 380.7,
+   "end": 382.2
+  },
+  {
+   "id": 125,
+   "speaker": "Emma",
+   "en": "Speak up.",
+   "zh": "说出来。",
+   "start": 382.7,
+   "end": 383.3
+  },
+  {
+   "id": 126,
+   "speaker": "Lily",
+   "en": "And I want to say something encouraging here.",
+   "zh": "我想在这里说一句鼓励的话。",
+   "start": 383.5,
+   "end": 385.9
+  },
+  {
+   "id": 127,
+   "speaker": "Lily",
+   "en": "Speaking up in a second language is hard.",
+   "zh": "用第二语言开口说话很难。",
+   "start": 386.5,
+   "end": 388.9
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "Your heart beats fast.",
+   "zh": "你的心跳得很快。",
+   "start": 389.4,
+   "end": 390.5
+  },
+  {
+   "id": 129,
+   "speaker": "Lily",
+   "en": "You worry about your grammar.",
+   "zh": "你担心你的语法。",
+   "start": 390.8,
+   "end": 392.3
+  },
+  {
+   "id": 130,
+   "speaker": "Lily",
+   "en": "But in safety, a short, clear sentence is enough.",
+   "zh": "但在安全问题上，一句简短、清楚的话就够了。",
+   "start": 392.7,
+   "end": 396.4
+  },
+  {
+   "id": 131,
+   "speaker": "Lily",
+   "en": "Excuse me, that cable is damaged.",
+   "zh": "不好意思，那根电缆坏了。",
+   "start": 397.1,
+   "end": 399.2
+  },
+  {
+   "id": 132,
+   "speaker": "Lily",
+   "en": "Or, stop, someone is under the load.",
+   "zh": "或者，停，吊物下方有人。",
+   "start": 399.2,
+   "end": 402.8
+  },
+  {
+   "id": 133,
+   "speaker": "Emma",
+   "en": "Short and clear beats long and perfect.",
+   "zh": "简短清楚胜过冗长完美。",
+   "start": 403.0,
+   "end": 405.5
+  },
+  {
+   "id": 134,
+   "speaker": "Emma",
+   "en": "Every time.",
+   "zh": "每一次都是。",
+   "start": 405.5,
+   "end": 406.6
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "People will respect you for speaking up, even if your English is not perfect.",
+   "zh": "人们会因为你开口说话而尊重你，哪怕你的英语不完美。",
+   "start": 407.1,
+   "end": 411.1
+  },
+  {
+   "id": 136,
+   "speaker": "Lily",
+   "en": "Okay.",
+   "zh": "好。",
+   "start": 411.5,
+   "end": 411.8
+  },
+  {
+   "id": 137,
+   "speaker": "Lily",
+   "en": "Now, let us say the toolbox talk is finished.",
+   "zh": "现在，假设班前安全会结束了。",
+   "start": 412.0,
+   "end": 415.1
+  },
+  {
+   "id": 138,
+   "speaker": "Lily",
+   "en": "Everyone understands the plan.",
+   "zh": "每个人都理解了计划。",
+   "start": 415.6,
+   "end": 417.2
+  },
+  {
+   "id": 139,
+   "speaker": "Lily",
+   "en": "In many shipyards, there is one last step before work begins.",
+   "zh": "在很多船厂，工作开始前还有最后一步。",
+   "start": 417.9,
+   "end": 422.3
+  },
+  {
+   "id": 140,
+   "speaker": "Lily",
+   "en": "Everyone signs a paper, or signs a screen, to show they attended the meeting and understood the risks.",
+   "zh": "每个人在一张纸上签字，或者在屏幕上签字，表明他们参加了会议并理解了风险。",
+   "start": 423.0,
+   "end": 430.0
+  },
+  {
+   "id": 141,
+   "speaker": "Emma",
+   "en": "And the expression for that is, to sign off on something.",
+   "zh": "表达这件事的说法是，签字批准某事（to sign off on something）。",
+   "start": 430.5,
+   "end": 433.4
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "That is our sixth expression.",
+   "zh": "这是我们的第六个表达。",
+   "start": 434.0,
+   "end": 435.5
+  },
+  {
+   "id": 143,
+   "speaker": "Lily",
+   "en": "Sign off on.",
+   "zh": "签字批准。",
+   "start": 435.8,
+   "end": 436.5
+  },
+  {
+   "id": 144,
+   "speaker": "Lily",
+   "en": "For example, everyone signed off on the safety briefing.",
+   "zh": "比如，每个人都在安全简报上签了字。",
+   "start": 437.0,
+   "end": 440.3
+  },
+  {
+   "id": 145,
+   "speaker": "Lily",
+   "en": "Or, the supervisor signed off on the work permit.",
+   "zh": "或者，主管在作业许可上签了字。",
+   "start": 440.3,
+   "end": 444.1
+  },
+  {
+   "id": 146,
+   "speaker": "Emma",
+   "en": "A work permit.",
+   "zh": "作业许可。",
+   "start": 444.5,
+   "end": 445.2
+  },
+  {
+   "id": 147,
+   "speaker": "Emma",
+   "en": "That is another useful shipyard phrase.",
+   "zh": "这是另一个有用的船厂短语。",
+   "start": 445.4,
+   "end": 447.6
+  },
+  {
+   "id": 148,
+   "speaker": "Emma",
+   "en": "A work permit is an official document that gives you permission to do a dangerous job, like welding or working in a small closed space.",
+   "zh": "作业许可是一份官方文件，允许你做一项危险的工作，比如焊接，或者在狭小的封闭空间里工作。",
+   "start": 448.2,
+   "end": 456.7
+  },
+  {
+   "id": 149,
+   "speaker": "Lily",
+   "en": "So the flow is, the supervisor checks the plan, and then she signs off on the permit.",
+   "zh": "所以流程是，主管检查计划，然后她在许可上签字。",
+   "start": 457.2,
+   "end": 462.5
+  },
+  {
+   "id": 150,
+   "speaker": "Lily",
+   "en": "Her signature means, I checked this, and it is safe to start.",
+   "zh": "她的签名意味着，我检查过了，可以安全开始了。",
+   "start": 463.0,
+   "end": 466.8
+  },
+  {
+   "id": 151,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 467.0,
+   "end": 467.4
+  },
+  {
+   "id": 152,
+   "speaker": "Emma",
+   "en": "To sign off on something means to officially approve it with your signature.",
+   "zh": "签字批准某事，意思是用你的签名正式批准它。",
+   "start": 468.0,
+   "end": 471.7
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "Managers sign off on budgets.",
+   "zh": "经理签字批准预算。",
+   "start": 472.4,
+   "end": 473.9
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "Engineers sign off on drawings.",
+   "zh": "工程师签字批准图纸。",
+   "start": 474.5,
+   "end": 476.1
+  },
+  {
+   "id": 155,
+   "speaker": "Emma",
+   "en": "Supervisors sign off on work permits.",
+   "zh": "主管签字批准作业许可。",
+   "start": 476.7,
+   "end": 478.8
+  },
+  {
+   "id": 156,
+   "speaker": "Lily",
+   "en": "I like this expression because it is useful in offices too, not only shipyards.",
+   "zh": "我喜欢这个表达，因为它在办公室里也有用，不只是在船厂。",
+   "start": 478.8,
+   "end": 483.8
+  },
+  {
+   "id": 157,
+   "speaker": "Lily",
+   "en": "My manager signed off on my vacation request.",
+   "zh": "我的经理批准了我的休假申请。",
+   "start": 484.4,
+   "end": 486.8
+  },
+  {
+   "id": 158,
+   "speaker": "Lily",
+   "en": "Finally.",
+   "zh": "终于。",
+   "start": 487.1,
+   "end": 487.7
+  },
+  {
+   "id": 159,
+   "speaker": "Emma",
+   "en": "Finally.",
+   "zh": "终于。",
+   "start": 488.2,
+   "end": 488.5
+  },
+  {
+   "id": 160,
+   "speaker": "Emma",
+   "en": "Now, our last expression today is about time and progress, because a toolbox talk is not only about safety.",
+   "zh": "现在，我们今天的最后一个表达是关于时间和进度的，因为班前安全会不只是关于安全。",
+   "start": 489.0,
+   "end": 495.3
+  },
+  {
+   "id": 161,
+   "speaker": "Emma",
+   "en": "The supervisor also talks about the schedule.",
+   "zh": "主管也会谈进度计划。",
+   "start": 495.8,
+   "end": 497.9
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "Are we going to finish the ship on time?",
+   "zh": "我们能按时完工这艘船吗？",
+   "start": 498.4,
+   "end": 500.2
+  },
+  {
+   "id": 163,
+   "speaker": "Lily",
+   "en": "And English has two opposite expressions for this.",
+   "zh": "英语里有两个相反的表达来说明这件事。",
+   "start": 500.5,
+   "end": 503.4
+  },
+  {
+   "id": 164,
+   "speaker": "Lily",
+   "en": "If the work is going according to plan, we say, we are on track.",
+   "zh": "如果工作按计划进行，我们说，我们按计划推进（we are on track）。",
+   "start": 503.9,
+   "end": 508.4
+  },
+  {
+   "id": 165,
+   "speaker": "Emma",
+   "en": "On track.",
+   "zh": "按计划推进。",
+   "start": 508.4,
+   "end": 509.1
+  },
+  {
+   "id": 166,
+   "speaker": "Emma",
+   "en": "Imagine a train on its track, moving in the right direction, at the right speed.",
+   "zh": "想象一列火车在它的轨道上，以正确的速度朝正确的方向行驶。",
+   "start": 509.4,
+   "end": 514.1
+  },
+  {
+   "id": 167,
+   "speaker": "Emma",
+   "en": "That is on track.",
+   "zh": "那就是按计划推进。",
+   "start": 514.5,
+   "end": 515.7
+  },
+  {
+   "id": 168,
+   "speaker": "Emma",
+   "en": "We are on track to finish on Friday.",
+   "zh": "我们有望在周五按时完成。",
+   "start": 516.1,
+   "end": 518.1
+  },
+  {
+   "id": 169,
+   "speaker": "Lily",
+   "en": "And the opposite is, to fall behind schedule.",
+   "zh": "相反的说法是，落后于进度（to fall behind schedule）。",
+   "start": 518.5,
+   "end": 521.1
+  },
+  {
+   "id": 170,
+   "speaker": "Lily",
+   "en": "If the work is slower than planned, you fall behind schedule.",
+   "zh": "如果工作比计划慢，你就落后于进度了。",
+   "start": 521.7,
+   "end": 525.3
+  },
+  {
+   "id": 171,
+   "speaker": "Lily",
+   "en": "We fell behind schedule because the steel arrived late.",
+   "zh": "我们进度落后了，因为钢材到晚了。",
+   "start": 525.9,
+   "end": 529.1
+  },
+  {
+   "id": 172,
+   "speaker": "Emma",
+   "en": "So together, that is our seventh expression.",
+   "zh": "所以合在一起，这就是我们的第七个表达。",
+   "start": 529.5,
+   "end": 531.9
+  },
+  {
+   "id": 173,
+   "speaker": "Emma",
+   "en": "On track, and fall behind schedule.",
+   "zh": "按计划推进，和落后于进度。",
+   "start": 532.5,
+   "end": 535.0
+  },
+  {
+   "id": 174,
+   "speaker": "Emma",
+   "en": "A supervisor might say, good news, we are on track.",
+   "zh": "主管可能会说，好消息，我们按计划推进。",
+   "start": 535.7,
+   "end": 538.8
+  },
+  {
+   "id": 175,
+   "speaker": "Emma",
+   "en": "Or, we fell behind schedule yesterday, so today we need to catch up.",
+   "zh": "或者，我们昨天进度落后了，所以今天我们需要赶上来。",
+   "start": 539.1,
+   "end": 543.7
+  },
+  {
+   "id": 176,
+   "speaker": "Lily",
+   "en": "Catch up.",
+   "zh": "赶上来（catch up）。",
+   "start": 543.8,
+   "end": 544.4
+  },
+  {
+   "id": 177,
+   "speaker": "Lily",
+   "en": "Wait, Emma, we learned catch up yesterday, with old friends.",
+   "zh": "等等，Emma，我们昨天和老朋友一起学了 catch up。",
+   "start": 544.7,
+   "end": 548.8
+  },
+  {
+   "id": 178,
+   "speaker": "Lily",
+   "en": "Can we use it at work too?",
+   "zh": "我们也能在工作中用它吗？",
+   "start": 549.5,
+   "end": 550.7
+  },
+  {
+   "id": 179,
+   "speaker": "Emma",
+   "en": "We absolutely can.",
+   "zh": "当然可以。",
+   "start": 550.9,
+   "end": 551.7
+  },
+  {
+   "id": 180,
+   "speaker": "Emma",
+   "en": "Yesterday, catch up meant sharing news with a friend.",
+   "zh": "昨天，catch up 的意思是和朋友分享近况。",
+   "start": 552.3,
+   "end": 555.1
+  },
+  {
+   "id": 181,
+   "speaker": "Emma",
+   "en": "At work, catch up means working faster to return to the schedule.",
+   "zh": "在工作中，catch up 的意思是加快工作，回到进度计划上。",
+   "start": 555.7,
+   "end": 559.4
+  },
+  {
+   "id": 182,
+   "speaker": "Emma",
+   "en": "Same phrasal verb, two friendly meanings.",
+   "zh": "同一个短语动词，两个友好的意思。",
+   "start": 560.0,
+   "end": 562.2
+  },
+  {
+   "id": 183,
+   "speaker": "Emma",
+   "en": "English loves to recycle.",
+   "zh": "英语喜欢循环利用。",
+   "start": 562.7,
+   "end": 564.1
+  },
+  {
+   "id": 184,
+   "speaker": "Lily",
+   "en": "That is a great reminder.",
+   "zh": "这是一个很好的提醒。",
+   "start": 564.3,
+   "end": 565.8
+  },
+  {
+   "id": 185,
+   "speaker": "Lily",
+   "en": "Words you learn in daily life will help you at work, and words from work will help you in daily life.",
+   "zh": "你在日常生活中学的词会帮助你工作，工作中的词也会帮助你的日常生活。",
+   "start": 565.8,
+   "end": 572.4
+  },
+  {
+   "id": 186,
+   "speaker": "Emma",
+   "en": "Now, let us put all seven expressions together in a role-play.",
+   "zh": "现在，让我们在角色扮演中把全部七个表达组合起来。",
+   "start": 572.7,
+   "end": 576.4
+  },
+  {
+   "id": 187,
+   "speaker": "Emma",
+   "en": "I will play Ms.",
+   "zh": "我来扮演 Carter 女士。",
+   "start": 576.9,
+   "end": 577.7
+  },
+  {
+   "id": 188,
+   "speaker": "Emma",
+   "en": "Carter, the production supervisor.",
+   "zh": "生产主管。",
+   "start": 577.9,
+   "end": 579.5
+  },
+  {
+   "id": 189,
+   "speaker": "Emma",
+   "en": "Lily, you will play a new trainee on her first week at the shipyard.",
+   "zh": "Lily，你来扮演一个在船厂第一周的新实习生。",
+   "start": 580.2,
+   "end": 584.3
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "It is seven thirty in the morning, and the team is gathering near the ship.",
+   "zh": "现在是早上七点半，团队正在船旁集合。",
+   "start": 584.8,
+   "end": 588.9
+  },
+  {
+   "id": 191,
+   "speaker": "Lily",
+   "en": "Okay, I am ready.",
+   "zh": "好，我准备好了。",
+   "start": 588.9,
+   "end": 590.5
+  },
+  {
+   "id": 192,
+   "speaker": "Lily",
+   "en": "Hard hat on, notebook in hand, a little bit nervous.",
+   "zh": "安全帽戴好了，笔记本拿在手里，有点紧张。",
+   "start": 591.0,
+   "end": 594.6
+  },
+  {
+   "id": 193,
+   "speaker": "Emma",
+   "en": "Good morning, everyone.",
+   "zh": "大家早上好。",
+   "start": 594.6,
+   "end": 595.7
+  },
+  {
+   "id": 194,
+   "speaker": "Emma",
+   "en": "Gather around, please.",
+   "zh": "请围过来。",
+   "start": 596.4,
+   "end": 597.3
+  },
+  {
+   "id": 195,
+   "speaker": "Emma",
+   "en": "Let us start with a quick toolbox talk before we begin.",
+   "zh": "开始之前，我们先开个简短的班前安全会。",
+   "start": 597.9,
+   "end": 600.9
+  },
+  {
+   "id": 196,
+   "speaker": "Lily",
+   "en": "Good morning, Ms.",
+   "zh": "早上好，Carter",
+   "start": 601.1,
+   "end": 602.2
+  },
+  {
+   "id": 197,
+   "speaker": "Lily",
+   "en": "Carter.",
+   "zh": "女士。",
+   "start": 602.4,
+   "end": 602.7
+  },
+  {
+   "id": 198,
+   "speaker": "Lily",
+   "en": "I am here.",
+   "zh": "我到了。",
+   "start": 603.0,
+   "end": 603.9
+  },
+  {
+   "id": 199,
+   "speaker": "Emma",
+   "en": "Morning, Lily.",
+   "zh": "早上好，Lily。",
+   "start": 604.2,
+   "end": 604.7
+  },
+  {
+   "id": 200,
+   "speaker": "Emma",
+   "en": "First, P P E check.",
+   "zh": "首先，检查 PPE。",
+   "start": 605.2,
+   "end": 606.4
+  },
+  {
+   "id": 201,
+   "speaker": "Emma",
+   "en": "Helmet, safety shoes, gloves, glasses.",
+   "zh": "头盔、安全鞋、手套、护目镜。",
+   "start": 606.8,
+   "end": 609.0
+  },
+  {
+   "id": 202,
+   "speaker": "Emma",
+   "en": "Everyone looks good.",
+   "zh": "每个人看起来都不错。",
+   "start": 609.7,
+   "end": 610.5
+  },
+  {
+   "id": 203,
+   "speaker": "Emma",
+   "en": "Remember, no P P E, no work.",
+   "zh": "记住，没有 PPE，就不能工作。",
+   "start": 610.8,
+   "end": 613.1
+  },
+  {
+   "id": 204,
+   "speaker": "Lily",
+   "en": "I have everything on.",
+   "zh": "我都穿戴好了。",
+   "start": 613.3,
+   "end": 614.3
+  },
+  {
+   "id": 205,
+   "speaker": "Lily",
+   "en": "I double-checked my helmet strap this morning.",
+   "zh": "我今天早上把头盔带又检查了一遍。",
+   "start": 614.6,
+   "end": 617.2
+  },
+  {
+   "id": 206,
+   "speaker": "Emma",
+   "en": "Good habit.",
+   "zh": "好习惯。",
+   "start": 617.5,
+   "end": 618.0
+  },
+  {
+   "id": 207,
+   "speaker": "Emma",
+   "en": "Now, today's plan.",
+   "zh": "现在，今天的计划。",
+   "start": 618.4,
+   "end": 619.2
+  },
+  {
+   "id": 208,
+   "speaker": "Emma",
+   "en": "The crane will lift a steel block at nine o'clock, so please watch out for the lifting area.",
+   "zh": "起重机将在九点吊起一个钢结构分段，所以请小心吊装区域。",
+   "start": 619.7,
+   "end": 624.9
+  },
+  {
+   "id": 209,
+   "speaker": "Emma",
+   "en": "Nobody stands under the load.",
+   "zh": "任何人都不能站在吊物下方。",
+   "start": 625.4,
+   "end": 626.8
+  },
+  {
+   "id": 210,
+   "speaker": "Emma",
+   "en": "Ever.",
+   "zh": "永远不能。",
+   "start": 626.8,
+   "end": 627.5
+  },
+  {
+   "id": 211,
+   "speaker": "Lily",
+   "en": "Understood.",
+   "zh": "明白了。",
+   "start": 627.8,
+   "end": 628.2
+  },
+  {
+   "id": 212,
+   "speaker": "Lily",
+   "en": "Watch out for the lifting area, and never stand under the load.",
+   "zh": "小心吊装区域，永远不要站在吊物下方。",
+   "start": 628.7,
+   "end": 632.9
+  },
+  {
+   "id": 213,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 633.1,
+   "end": 633.5
+  },
+  {
+   "id": 214,
+   "speaker": "Emma",
+   "en": "Also, watch out for forklifts near gate three.",
+   "zh": "另外，小心三号门附近的叉车。",
+   "start": 634.0,
+   "end": 636.3
+  },
+  {
+   "id": 215,
+   "speaker": "Emma",
+   "en": "They are moving pipes all morning, and they cannot always see you.",
+   "zh": "他们整个上午都在搬运管子，而且不总是能看见你。",
+   "start": 636.8,
+   "end": 640.1
+  },
+  {
+   "id": 216,
+   "speaker": "Lily",
+   "en": "I will be careful near gate three.",
+   "zh": "我会小心三号门附近的。",
+   "start": 640.3,
+   "end": 642.9
+  },
+  {
+   "id": 217,
+   "speaker": "Emma",
+   "en": "Now, Lily, your job today is to follow the welding team and record their progress.",
+   "zh": "现在，Lily，你今天的工作是跟随焊接团队，记录他们的进度。",
+   "start": 643.2,
+   "end": 648.5
+  },
+  {
+   "id": 218,
+   "speaker": "Emma",
+   "en": "Before they start, double-check that the work permit is signed.",
+   "zh": "在他们开始之前，再确认一遍作业许可已经签字。",
+   "start": 649.1,
+   "end": 652.8
+  },
+  {
+   "id": 219,
+   "speaker": "Lily",
+   "en": "And if the permit is not signed?",
+   "zh": "如果许可没有签字呢？",
+   "start": 653.0,
+   "end": 655.5
+  },
+  {
+   "id": 220,
+   "speaker": "Emma",
+   "en": "Then the work does not start, and you come and tell me.",
+   "zh": "那工作就不能开始，你来告诉我。",
+   "start": 655.8,
+   "end": 658.5
+  },
+  {
+   "id": 221,
+   "speaker": "Emma",
+   "en": "And listen, this is important for everyone.",
+   "zh": "听着，这对每个人都很重要。",
+   "start": 659.0,
+   "end": 661.0
+  },
+  {
+   "id": 222,
+   "speaker": "Emma",
+   "en": "If you see anything unsafe, speak up.",
+   "zh": "如果你看到任何不安全的情况，就说出来。",
+   "start": 661.4,
+   "end": 663.9
+  },
+  {
+   "id": 223,
+   "speaker": "Emma",
+   "en": "It does not matter if you are new.",
+   "zh": "你是不是新人并不重要。",
+   "start": 664.3,
+   "end": 665.9
+  },
+  {
+   "id": 224,
+   "speaker": "Emma",
+   "en": "Speak up, and we will thank you for it.",
+   "zh": "说出来，我们会感谢你的。",
+   "start": 666.2,
+   "end": 668.5
+  },
+  {
+   "id": 225,
+   "speaker": "Lily",
+   "en": "Thank you.",
+   "zh": "谢谢。",
+   "start": 668.6,
+   "end": 669.1
+  },
+  {
+   "id": 226,
+   "speaker": "Lily",
+   "en": "That makes me feel braver.",
+   "zh": "这让我感觉更有勇气了。",
+   "start": 669.4,
+   "end": 670.9
+  },
+  {
+   "id": 227,
+   "speaker": "Lily",
+   "en": "Actually, Ms.",
+   "zh": "其实，Carter 女士。",
+   "start": 671.4,
+   "end": 672.4
+  },
+  {
+   "id": 228,
+   "speaker": "Lily",
+   "en": "Carter, may I speak up about something now?",
+   "zh": "我现在可以就一件事开口说说吗？",
+   "start": 672.5,
+   "end": 674.9
+  },
+  {
+   "id": 229,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 675.1,
+   "end": 675.8
+  },
+  {
+   "id": 230,
+   "speaker": "Emma",
+   "en": "Go ahead.",
+   "zh": "请说。",
+   "start": 676.2,
+   "end": 676.6
+  },
+  {
+   "id": 231,
+   "speaker": "Lily",
+   "en": "Near the stairs, there is a cable on the ground, and the cover looks damaged.",
+   "zh": "楼梯附近，地上有一根电缆，护套看起来坏了。",
+   "start": 676.6,
+   "end": 681.8
+  },
+  {
+   "id": 232,
+   "speaker": "Lily",
+   "en": "People might trip over it.",
+   "zh": "人们可能会被它绊倒。",
+   "start": 682.4,
+   "end": 684.0
+  },
+  {
+   "id": 233,
+   "speaker": "Emma",
+   "en": "Well spotted, Lily.",
+   "zh": "观察得很仔细，Lily。",
+   "start": 684.2,
+   "end": 685.1
+  },
+  {
+   "id": 234,
+   "speaker": "Emma",
+   "en": "That is exactly what speaking up means.",
+   "zh": "这正是开口说出来的意思。",
+   "start": 685.3,
+   "end": 687.4
+  },
+  {
+   "id": 235,
+   "speaker": "Emma",
+   "en": "I will ask the electricians to fix it before nine.",
+   "zh": "我会让电工在九点之前修好它。",
+   "start": 688.0,
+   "end": 690.3
+  },
+  {
+   "id": 236,
+   "speaker": "Emma",
+   "en": "Thank you.",
+   "zh": "谢谢你。",
+   "start": 690.7,
+   "end": 691.1
+  },
+  {
+   "id": 237,
+   "speaker": "Lily",
+   "en": "You are welcome.",
+   "zh": "不客气。",
+   "start": 691.3,
+   "end": 692.2
+  },
+  {
+   "id": 238,
+   "speaker": "Lily",
+   "en": "And how is our schedule looking this week?",
+   "zh": "我们这周的进度怎么样？",
+   "start": 692.5,
+   "end": 695.2
+  },
+  {
+   "id": 239,
+   "speaker": "Emma",
+   "en": "Good question.",
+   "zh": "好问题。",
+   "start": 695.5,
+   "end": 695.9
+  },
+  {
+   "id": 240,
+   "speaker": "Emma",
+   "en": "We fell behind schedule a little yesterday because of the rain, but today is clear, so we should catch up.",
+   "zh": "我们昨天因为下雨进度稍微落后了一点，但今天天气晴朗，所以我们应该能赶上来。",
+   "start": 696.4,
+   "end": 702.1
+  },
+  {
+   "id": 241,
+   "speaker": "Emma",
+   "en": "If the lift goes well at nine, we will be back on track.",
+   "zh": "如果九点的吊装顺利，我们就会回到正轨。",
+   "start": 702.5,
+   "end": 705.5
+  },
+  {
+   "id": 242,
+   "speaker": "Lily",
+   "en": "Back on track.",
+   "zh": "回到正轨。",
+   "start": 705.5,
+   "end": 706.4
+  },
+  {
+   "id": 243,
+   "speaker": "Lily",
+   "en": "That is good news.",
+   "zh": "这是个好消息。",
+   "start": 706.7,
+   "end": 708.3
+  },
+  {
+   "id": 244,
+   "speaker": "Emma",
+   "en": "It is.",
+   "zh": "是的。",
+   "start": 708.7,
+   "end": 709.0
+  },
+  {
+   "id": 245,
+   "speaker": "Emma",
+   "en": "Okay, everyone, last step.",
+   "zh": "好，大家，最后一步。",
+   "start": 709.3,
+   "end": 710.8
+  },
+  {
+   "id": 246,
+   "speaker": "Emma",
+   "en": "Please sign off on the briefing sheet before you go to your work areas.",
+   "zh": "去你们的工作区域之前，请在简报表上签字。",
+   "start": 711.2,
+   "end": 714.4
+  },
+  {
+   "id": 247,
+   "speaker": "Emma",
+   "en": "Have a safe day, and look out for each other.",
+   "zh": "祝你们度过安全的一天，互相照看。",
+   "start": 714.9,
+   "end": 717.0
+  },
+  {
+   "id": 248,
+   "speaker": "Lily",
+   "en": "Look out for each other.",
+   "zh": "互相照看（look out for each other）。",
+   "start": 717.2,
+   "end": 718.3
+  },
+  {
+   "id": 249,
+   "speaker": "Lily",
+   "en": "Emma, that is similar to watch out for, right?",
+   "zh": "Emma，这和 watch out for 相似，对吧？",
+   "start": 718.9,
+   "end": 722.1
+  },
+  {
+   "id": 250,
+   "speaker": "Emma",
+   "en": "Yes, and that was the end of our role-play.",
+   "zh": "是的，这就是我们角色扮演的结尾。",
+   "start": 722.4,
+   "end": 724.4
+  },
+  {
+   "id": 251,
+   "speaker": "Emma",
+   "en": "Look out for each other means take care of each other.",
+   "zh": "互相照看，意思是彼此照顾。",
+   "start": 725.0,
+   "end": 727.7
+  },
+  {
+   "id": 252,
+   "speaker": "Emma",
+   "en": "Watch out for danger, and look out for your teammates.",
+   "zh": "小心危险，照看你的队友。",
+   "start": 728.0,
+   "end": 730.5
+  },
+  {
+   "id": 253,
+   "speaker": "Emma",
+   "en": "Two small phrases, one big idea.",
+   "zh": "两个小短语，一个大理念。",
+   "start": 731.0,
+   "end": 733.6
+  },
+  {
+   "id": 254,
+   "speaker": "Lily",
+   "en": "I really enjoyed that role-play.",
+   "zh": "我真的很享受那个角色扮演。",
+   "start": 733.6,
+   "end": 735.5
+  },
+  {
+   "id": 255,
+   "speaker": "Lily",
+   "en": "I felt like a real trainee.",
+   "zh": "我感觉自己像一个真正的实习生。",
+   "start": 736.0,
+   "end": 737.5
+  },
+  {
+   "id": 256,
+   "speaker": "Lily",
+   "en": "Nervous, but useful.",
+   "zh": "紧张，但有用。",
+   "start": 737.9,
+   "end": 739.3
+  },
+  {
+   "id": 257,
+   "speaker": "Lily",
+   "en": "I even spotted the damaged cable.",
+   "zh": "我甚至发现了那根损坏的电缆。",
+   "start": 740.0,
+   "end": 741.8
+  },
+  {
+   "id": 258,
+   "speaker": "Emma",
+   "en": "You did, and that is the spirit of a good toolbox talk.",
+   "zh": "你做到了，这就是一次好的班前安全会的精神。",
+   "start": 742.2,
+   "end": 745.0
+  },
+  {
+   "id": 259,
+   "speaker": "Emma",
+   "en": "Everyone's eyes matter, including the newest person on the team.",
+   "zh": "每个人的眼睛都重要，包括团队里最新的人。",
+   "start": 745.7,
+   "end": 748.7
+  },
+  {
+   "id": 260,
+   "speaker": "Emma",
+   "en": "Before our recap, let me give you three short sentences you can use on your very first day, even if you feel shy.",
+   "zh": "在回顾之前，让我给你三个简短的句子，你在第一天就可以用，哪怕你感到害羞。",
+   "start": 749.0,
+   "end": 755.6
+  },
+  {
+   "id": 261,
+   "speaker": "Emma",
+   "en": "Sentence one.",
+   "zh": "第一句。",
+   "start": 756.3,
+   "end": 756.8
+  },
+  {
+   "id": 262,
+   "speaker": "Emma",
+   "en": "Excuse me, could you say that again, please?",
+   "zh": "不好意思，你能再说一遍吗？",
+   "start": 757.5,
+   "end": 759.7
+  },
+  {
+   "id": 263,
+   "speaker": "Lily",
+   "en": "That is such a helpful sentence.",
+   "zh": "这是一句多么有帮助的话。",
+   "start": 760.0,
+   "end": 761.8
+  },
+  {
+   "id": 264,
+   "speaker": "Lily",
+   "en": "Nobody will be angry if you ask them to repeat something.",
+   "zh": "如果你请别人重复某件事，没有人会生气。",
+   "start": 762.5,
+   "end": 765.5
+  },
+  {
+   "id": 265,
+   "speaker": "Lily",
+   "en": "In fact, people prefer it.",
+   "zh": "事实上，人们更喜欢这样。",
+   "start": 766.0,
+   "end": 768.0
+  },
+  {
+   "id": 266,
+   "speaker": "Lily",
+   "en": "It shows you are listening carefully.",
+   "zh": "这表明你在认真听。",
+   "start": 768.2,
+   "end": 770.4
+  },
+  {
+   "id": 267,
+   "speaker": "Emma",
+   "en": "Sentence two.",
+   "zh": "第二句。",
+   "start": 770.9,
+   "end": 771.5
+  },
+  {
+   "id": 268,
+   "speaker": "Emma",
+   "en": "Just to confirm, we start at nine, right?",
+   "zh": "确认一下，我们九点开始，对吗？",
+   "start": 772.1,
+   "end": 774.4
+  },
+  {
+   "id": 269,
+   "speaker": "Emma",
+   "en": "Just to confirm means, I want to check that I understood correctly.",
+   "zh": "“确认一下”的意思是，我想核对我是否理解正确。",
+   "start": 775.1,
+   "end": 778.9
+  },
+  {
+   "id": 270,
+   "speaker": "Emma",
+   "en": "Supervisors love hearing that.",
+   "zh": "主管们喜欢听到这句话。",
+   "start": 779.4,
+   "end": 781.1
+  },
+  {
+   "id": 271,
+   "speaker": "Lily",
+   "en": "Just to confirm, the lift is at nine, right?",
+   "zh": "确认一下，吊装是九点，对吗？",
+   "start": 781.4,
+   "end": 784.2
+  },
+  {
+   "id": 272,
+   "speaker": "Lily",
+   "en": "Yes, that sounds professional and calm.",
+   "zh": "对，这听起来专业又冷静。",
+   "start": 784.9,
+   "end": 787.3
+  },
+  {
+   "id": 273,
+   "speaker": "Emma",
+   "en": "And sentence three.",
+   "zh": "第三句。",
+   "start": 787.6,
+   "end": 788.8
+  },
+  {
+   "id": 274,
+   "speaker": "Emma",
+   "en": "I am not sure, let me double-check.",
+   "zh": "我不确定，让我再核对一下。",
+   "start": 789.3,
+   "end": 791.4
+  },
+  {
+   "id": 275,
+   "speaker": "Emma",
+   "en": "You see, our expression again.",
+   "zh": "你看，我们的表达又出现了。",
+   "start": 792.0,
+   "end": 793.7
+  },
+  {
+   "id": 276,
+   "speaker": "Emma",
+   "en": "Saying I am not sure is not weakness.",
+   "zh": "说“我不确定”不是软弱。",
+   "start": 794.3,
+   "end": 797.1
+  },
+  {
+   "id": 277,
+   "speaker": "Emma",
+   "en": "In a shipyard, guessing is dangerous.",
+   "zh": "在船厂里，猜测是危险的。",
+   "start": 797.8,
+   "end": 799.9
+  },
+  {
+   "id": 278,
+   "speaker": "Emma",
+   "en": "Double-checking is professional.",
+   "zh": "再核对一遍是专业的表现。",
+   "start": 800.5,
+   "end": 802.1
+  },
+  {
+   "id": 279,
+   "speaker": "Lily",
+   "en": "I love that.",
+   "zh": "我喜欢这个。",
+   "start": 802.4,
+   "end": 803.0
+  },
+  {
+   "id": 280,
+   "speaker": "Lily",
+   "en": "I am not sure, let me double-check.",
+   "zh": "我不确定，让我再核对一下。",
+   "start": 803.5,
+   "end": 805.5
+  },
+  {
+   "id": 281,
+   "speaker": "Lily",
+   "en": "Six small words, and you sound careful, honest, and trustworthy.",
+   "zh": "六个小词，你听起来就仔细、诚实、值得信赖。",
+   "start": 806.1,
+   "end": 810.6
+  },
+  {
+   "id": 282,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 811.0,
+   "end": 811.5
+  },
+  {
+   "id": 283,
+   "speaker": "Emma",
+   "en": "Good English at work is not about long, fancy sentences.",
+   "zh": "工作中好的英语不在于冗长、花哨的句子。",
+   "start": 812.1,
+   "end": 815.3
+  },
+  {
+   "id": 284,
+   "speaker": "Emma",
+   "en": "It is about clear sentences, said at the right moment, with a calm voice.",
+   "zh": "它在于清楚的句子，在正确的时刻，用平静的声音说出来。",
+   "start": 815.9,
+   "end": 820.7
+  },
+  {
+   "id": 285,
+   "speaker": "Lily",
+   "en": "Okay, Emma, let us do our quick recap.",
+   "zh": "好，Emma，让我们快速回顾一下。",
+   "start": 820.8,
+   "end": 823.2
+  },
+  {
+   "id": 286,
+   "speaker": "Lily",
+   "en": "Seven expressions from the shipyard this morning.",
+   "zh": "今天早上船厂的七个表达。",
+   "start": 823.7,
+   "end": 826.1
+  },
+  {
+   "id": 287,
+   "speaker": "Lily",
+   "en": "I will say the expression, and you give us a short example.",
+   "zh": "我说表达，你给我们一个简短的例子。",
+   "start": 826.7,
+   "end": 830.3
+  },
+  {
+   "id": 288,
+   "speaker": "Emma",
+   "en": "Deal.",
+   "zh": "成交。",
+   "start": 830.7,
+   "end": 831.0
+  },
+  {
+   "id": 289,
+   "speaker": "Emma",
+   "en": "Number one, toolbox talk.",
+   "zh": "第一个，班前安全会。",
+   "start": 831.4,
+   "end": 832.7
+  },
+  {
+   "id": 290,
+   "speaker": "Emma",
+   "en": "We have a toolbox talk every morning at seven thirty.",
+   "zh": "我们每天早上七点半开班前安全会。",
+   "start": 833.3,
+   "end": 836.4
+  },
+  {
+   "id": 291,
+   "speaker": "Lily",
+   "en": "Number two, P P E.",
+   "zh": "第二个，PPE。",
+   "start": 836.5,
+   "end": 838.5
+  },
+  {
+   "id": 292,
+   "speaker": "Lily",
+   "en": "Make sure you are wearing your P P E.",
+   "zh": "确保你穿戴着你的 PPE。",
+   "start": 838.8,
+   "end": 841.4
+  },
+  {
+   "id": 293,
+   "speaker": "Emma",
+   "en": "Number three, watch out for.",
+   "zh": "第三个，小心。",
+   "start": 841.5,
+   "end": 843.0
+  },
+  {
+   "id": 294,
+   "speaker": "Emma",
+   "en": "Watch out for forklifts near the gate.",
+   "zh": "小心大门附近的叉车。",
+   "start": 843.2,
+   "end": 845.3
+  },
+  {
+   "id": 295,
+   "speaker": "Lily",
+   "en": "Number four, double-check.",
+   "zh": "第四个，再核对一遍。",
+   "start": 845.3,
+   "end": 847.3
+  },
+  {
+   "id": 296,
+   "speaker": "Lily",
+   "en": "Double-check your harness before you climb.",
+   "zh": "攀爬前再核对一遍你的安全带。",
+   "start": 847.6,
+   "end": 850.2
+  },
+  {
+   "id": 297,
+   "speaker": "Emma",
+   "en": "Number five, speak up.",
+   "zh": "第五个，主动开口说出来。",
+   "start": 850.5,
+   "end": 852.2
+  },
+  {
+   "id": 298,
+   "speaker": "Emma",
+   "en": "If you see something unsafe, speak up.",
+   "zh": "如果你看到不安全的情况，就说出来。",
+   "start": 852.5,
+   "end": 854.9
+  },
+  {
+   "id": 299,
+   "speaker": "Lily",
+   "en": "Number six, sign off on.",
+   "zh": "第六个，签字批准。",
+   "start": 855.1,
+   "end": 856.8
+  },
+  {
+   "id": 300,
+   "speaker": "Lily",
+   "en": "The supervisor signed off on the work permit.",
+   "zh": "主管在作业许可上签了字。",
+   "start": 857.3,
+   "end": 860.1
+  },
+  {
+   "id": 301,
+   "speaker": "Emma",
+   "en": "And number seven, on track, and fall behind schedule.",
+   "zh": "第七个，按计划推进，和落后于进度。",
+   "start": 860.4,
+   "end": 864.1
+  },
+  {
+   "id": 302,
+   "speaker": "Emma",
+   "en": "We fell behind schedule yesterday, but today we are back on track.",
+   "zh": "我们昨天进度落后了一点，但今天已经赶回来了。",
+   "start": 864.7,
+   "end": 868.3
+  },
+  {
+   "id": 303,
+   "speaker": "Lily",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 868.6,
+   "end": 868.9
+  },
+  {
+   "id": 304,
+   "speaker": "Lily",
+   "en": "Now, here is a little challenge for you today.",
+   "zh": "现在，这是今天给你的一个小挑战。",
+   "start": 869.3,
+   "end": 871.9
+  },
+  {
+   "id": 305,
+   "speaker": "Lily",
+   "en": "Pick just one of these expressions and use it in your real life.",
+   "zh": "只选这些表达中的一个，在你的真实生活中用它。",
+   "start": 872.5,
+   "end": 876.7
+  },
+  {
+   "id": 306,
+   "speaker": "Lily",
+   "en": "Double-check something before you leave home.",
+   "zh": "离家前再核对一遍某样东西。",
+   "start": 877.1,
+   "end": 879.4
+  },
+  {
+   "id": 307,
+   "speaker": "Lily",
+   "en": "Speak up in a meeting.",
+   "zh": "在会议上主动开口。",
+   "start": 879.8,
+   "end": 880.8
+  },
+  {
+   "id": 308,
+   "speaker": "Lily",
+   "en": "Tell a friend, watch out for the wet floor.",
+   "zh": "告诉朋友，小心湿滑的地面。",
+   "start": 881.4,
+   "end": 884.0
+  },
+  {
+   "id": 309,
+   "speaker": "Emma",
+   "en": "Using a new expression once, in a real moment, is worth more than reading it ten times.",
+   "zh": "在真实的时刻用一次新表达，比读它十次更有价值。",
+   "start": 884.3,
+   "end": 889.9
+  },
+  {
+   "id": 310,
+   "speaker": "Emma",
+   "en": "Your brain remembers what your mouth has actually said.",
+   "zh": "你的大脑会记住你的嘴真正说过的话。",
+   "start": 890.4,
+   "end": 893.5
+  },
+  {
+   "id": 311,
+   "speaker": "Lily",
+   "en": "And if you work near ships, or factories, or construction, these words will meet you again very soon.",
+   "zh": "如果你在船、工厂或建筑附近工作，这些词很快会再次与你相遇。",
+   "start": 893.7,
+   "end": 900.3
+  },
+  {
+   "id": 312,
+   "speaker": "Lily",
+   "en": "You will be ready for them.",
+   "zh": "你会为它们做好准备。",
+   "start": 900.7,
+   "end": 902.1
+  },
+  {
+   "id": 313,
+   "speaker": "Emma",
+   "en": "That is all for today.",
+   "zh": "今天就到这里。",
+   "start": 902.3,
+   "end": 903.4
+  },
+  {
+   "id": 314,
+   "speaker": "Emma",
+   "en": "Thank you for spending your morning with us, and thank you for learning English with us, one real situation at a time.",
+   "zh": "感谢你和我们一起度过这个早晨，感谢你一次一个真实场景地和我们一起学英语。",
+   "start": 903.4,
+   "end": 910.0
+  },
+  {
+   "id": 315,
+   "speaker": "Lily",
+   "en": "We will see you tomorrow with a brand new scenario.",
+   "zh": "我们明天带着一个全新的场景见。",
+   "start": 910.2,
+   "end": 913.2
+  },
+  {
+   "id": 316,
+   "speaker": "Lily",
+   "en": "Until then, stay safe, speak up, and keep going.",
+   "zh": "在那之前，注意安全，勇于开口，继续前进。",
+   "start": 913.6,
+   "end": 917.0
+  },
+  {
+   "id": 317,
+   "speaker": "Lily",
+   "en": "You are doing great.",
+   "zh": "你做得很好。",
+   "start": 917.4,
+   "end": 918.4
+  },
+  {
+   "id": 318,
+   "speaker": "Emma",
+   "en": "Bye for now, everyone.",
+   "zh": "暂时再见，大家。",
+   "start": 918.9,
+   "end": 919.7
+  },
+  {
+   "id": 319,
+   "speaker": "Lily",
+   "en": "Bye bye.",
+   "zh": "拜拜。",
+   "start": 920.3,
+   "end": 920.9
+  }
+ ],
+ "expressions": [
+  {
+   "phrase": "toolbox talk",
+   "meaning_zh": "班前安全会",
+   "example_en": "We have a toolbox talk every morning at seven thirty.",
+   "example_zh": "我们每天早上七点半开班前安全会。"
+  },
+  {
+   "phrase": "PPE (personal protective equipment)",
+   "meaning_zh": "个人防护用品",
+   "example_en": "Make sure you are wearing your PPE.",
+   "example_zh": "确保你穿戴着你的 PPE。"
+  },
+  {
+   "phrase": "watch out for",
+   "meaning_zh": "小心、当心",
+   "example_en": "Watch out for forklifts near gate three.",
+   "example_zh": "小心三号门附近的叉车。"
+  },
+  {
+   "phrase": "double-check",
+   "meaning_zh": "再核对一遍、复查",
+   "example_en": "Double-check your harness before you climb.",
+   "example_zh": "攀爬前再核对一遍你的安全带。"
+  },
+  {
+   "phrase": "speak up",
+   "meaning_zh": "主动开口说出来",
+   "example_en": "If you see something unsafe, speak up.",
+   "example_zh": "如果你看到不安全的情况，就说出来。"
+  },
+  {
+   "phrase": "sign off on",
+   "meaning_zh": "签字批准/确认",
+   "example_en": "The supervisor signed off on the work permit.",
+   "example_zh": "主管在作业许可上签了字。"
+  },
+  {
+   "phrase": "on track / fall behind schedule",
+   "meaning_zh": "按计划推进 / 落后于进度",
+   "example_en": "We fell behind schedule yesterday, but today we are back on track.",
+   "example_zh": "我们昨天进度落后了一点，但今天已经赶回来了。"
+  }
+ ],
+ "shadowing": [
+  "We have a toolbox talk every morning at seven thirty.",
+  "Watch out for forklifts near gate three.",
+  "If you see something unsafe, speak up.",
+  "The supervisor signed off on the work permit.",
+  "We fell behind schedule yesterday, but today we are back on track."
+ ]
+}
