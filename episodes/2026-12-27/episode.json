@@ -1,0 +1,2583 @@
+{
+ "date": "2026-12-27",
+ "episode": 15,
+ "title": "Handing Over to the Next Shift at the Shipyard",
+ "topic": "shipyard",
+ "level": "intermediate",
+ "duration_sec": 837,
+ "audio": "audio.mp3",
+ "summary_zh": "船厂修船现场的交接班：白班结束、晚班接手时，怎么说清已完成、未完成、要盯住、下一步四件事。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, and welcome back.",
+   "zh": "你好，欢迎回来。",
+   "start": 0.0,
+   "end": 1.4
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 1.6,
+   "end": 2.5
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 2.7,
+   "end": 3.6
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "Emma, have you ever finished a long day of work, and then realized you forgot to tell the next person something important?",
+   "zh": "Emma，你有没有结束漫长的一天工作后，才意识到你忘了告诉下一个人某件重要的事？",
+   "start": 4.2,
+   "end": 10.9
+  },
+  {
+   "id": 5,
+   "speaker": "Emma",
+   "en": "Oh, yes.",
+   "zh": "哦，有的。",
+   "start": 11.2,
+   "end": 11.7
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "Once I left a note that just said, check the blue folder.",
+   "zh": "有一次我留了一张便条，只写着：查看蓝色文件夹。",
+   "start": 12.0,
+   "end": 15.2
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "The next morning, my coworker asked me, which blue folder, and check it for what?",
+   "zh": "第二天早上，我的同事问我，哪个蓝色文件夹，查看它做什么？",
+   "start": 15.8,
+   "end": 21.0
+  },
+  {
+   "id": 8,
+   "speaker": "Lily",
+   "en": "That is exactly the problem.",
+   "zh": "这正是问题所在。",
+   "start": 21.3,
+   "end": 23.2
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "A short note is not always a clear note.",
+   "zh": "简短的便条不总是清晰的便条。",
+   "start": 23.7,
+   "end": 26.8
+  },
+  {
+   "id": 10,
+   "speaker": "Emma",
+   "en": "And that is our topic today.",
+   "zh": "这就是我们今天的主题。",
+   "start": 27.0,
+   "end": 28.3
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "We are going to learn English for handing over work to the next shift at a shipyard.",
+   "zh": "我们将学习在船厂把工作交给下一班的英语。",
+   "start": 28.7,
+   "end": 33.9
+  },
+  {
+   "id": 12,
+   "speaker": "Lily",
+   "en": "So this is workplace English, and shipyard English at the same time.",
+   "zh": "所以这既是职场英语，也是船厂英语。",
+   "start": 34.1,
+   "end": 38.6
+  },
+  {
+   "id": 13,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 38.9,
+   "end": 39.2
+  },
+  {
+   "id": 14,
+   "speaker": "Emma",
+   "en": "A handover is the moment when one team finishes, and the next team takes over the work.",
+   "zh": "交接是一个团队结束、下一个团队接手工作的时刻。",
+   "start": 39.8,
+   "end": 44.9
+  },
+  {
+   "id": 15,
+   "speaker": "Emma",
+   "en": "On a ship, in a workshop, or in an office, a good handover can save hours.",
+   "zh": "在船上、在车间或在办公室，良好的交接可以节省数小时。",
+   "start": 45.5,
+   "end": 50.9
+  },
+  {
+   "id": 16,
+   "speaker": "Lily",
+   "en": "And a bad handover can create confusion, delays, and even safety problems.",
+   "zh": "糟糕的交接会造成混乱、延误，甚至安全问题。",
+   "start": 51.3,
+   "end": 56.9
+  },
+  {
+   "id": 17,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 56.9,
+   "end": 57.7
+  },
+  {
+   "id": 18,
+   "speaker": "Emma",
+   "en": "Today we will learn seven key expressions.",
+   "zh": "今天我们将学习七个关键表达。",
+   "start": 58.1,
+   "end": 60.5
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "They will help you explain what is finished, what is still waiting, and what the next team should watch carefully.",
+   "zh": "它们将帮助你说明什么已完成、什么还在等待，以及下一个团队应该仔细关注什么。",
+   "start": 61.1,
+   "end": 67.2
+  },
+  {
+   "id": 20,
+   "speaker": "Lily",
+   "en": "Then at the end, we will do a role-play.",
+   "zh": "然后在最后，我们会做一个角色扮演。",
+   "start": 67.5,
+   "end": 70.1
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "I will be finishing the day shift, and you will be coming in for the evening shift.",
+   "zh": "我将结束白班，你将来上晚班。",
+   "start": 70.8,
+   "end": 75.5
+  },
+  {
+   "id": 22,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 75.7,
+   "end": 76.0
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "Let us start with expression number one.",
+   "zh": "让我们从第一个表达开始。",
+   "start": 76.5,
+   "end": 78.7
+  },
+  {
+   "id": 24,
+   "speaker": "Emma",
+   "en": "Hand over.",
+   "zh": "hand over。",
+   "start": 79.2,
+   "end": 79.9
+  },
+  {
+   "id": 25,
+   "speaker": "Lily",
+   "en": "Hand over.",
+   "zh": "hand over。",
+   "start": 80.2,
+   "end": 80.9
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "I picture one person giving something to another person with their hands.",
+   "zh": "我想象一个人用手把东西给另一个人。",
+   "start": 81.2,
+   "end": 85.6
+  },
+  {
+   "id": 27,
+   "speaker": "Emma",
+   "en": "That picture is helpful.",
+   "zh": "那个画面很有帮助。",
+   "start": 85.6,
+   "end": 86.9
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "To hand over means to give responsibility for something to another person.",
+   "zh": "hand over 的意思是把某事的责任交给另一个人。",
+   "start": 87.3,
+   "end": 91.6
+  },
+  {
+   "id": 29,
+   "speaker": "Emma",
+   "en": "You are not only giving an object.",
+   "zh": "你不只是给出一个物品。",
+   "start": 92.1,
+   "end": 93.8
+  },
+  {
+   "id": 30,
+   "speaker": "Emma",
+   "en": "You are giving the job, the information, and the responsibility.",
+   "zh": "你给出的是工作、信息和责任。",
+   "start": 94.3,
+   "end": 97.9
+  },
+  {
+   "id": 31,
+   "speaker": "Lily",
+   "en": "So at the end of my shift, I hand over to the next team.",
+   "zh": "所以在我的班次结束时，我交接给下一个团队。",
+   "start": 98.3,
+   "end": 103.1
+  },
+  {
+   "id": 32,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 103.3,
+   "end": 103.6
+  },
+  {
+   "id": 33,
+   "speaker": "Emma",
+   "en": "For example, I will hand over to the night shift at six o'clock.",
+   "zh": "比如，我将在六点交接给夜班。",
+   "start": 103.9,
+   "end": 107.9
+  },
+  {
+   "id": 34,
+   "speaker": "Lily",
+   "en": "Can I also hand over a task, or hand over a ship?",
+   "zh": "我也可以交接一项任务，或交接一艘船吗？",
+   "start": 108.0,
+   "end": 112.0
+  },
+  {
+   "id": 35,
+   "speaker": "Emma",
+   "en": "You can.",
+   "zh": "可以。",
+   "start": 112.4,
+   "end": 112.7
+  },
+  {
+   "id": 36,
+   "speaker": "Emma",
+   "en": "We handed over the report to the project manager.",
+   "zh": "我们把报告交给了项目经理。",
+   "start": 113.2,
+   "end": 115.5
+  },
+  {
+   "id": 37,
+   "speaker": "Emma",
+   "en": "Or, the repair team will hand over the vessel after the final inspection.",
+   "zh": "或者，修理团队将在最终检查后交付这艘船。",
+   "start": 115.5,
+   "end": 119.4
+  },
+  {
+   "id": 38,
+   "speaker": "Lily",
+   "en": "Notice the little word to.",
+   "zh": "注意小词 to。",
+   "start": 119.6,
+   "end": 121.5
+  },
+  {
+   "id": 39,
+   "speaker": "Lily",
+   "en": "Hand over to a person.",
+   "zh": "hand over to a person（交给某人）。",
+   "start": 121.8,
+   "end": 123.9
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 124.2,
+   "end": 124.6
+  },
+  {
+   "id": 41,
+   "speaker": "Emma",
+   "en": "And there is a noun form, too.",
+   "zh": "还有一个名词形式。",
+   "start": 125.1,
+   "end": 126.6
+  },
+  {
+   "id": 42,
+   "speaker": "Emma",
+   "en": "A handover.",
+   "zh": "a handover（交接）。",
+   "start": 126.9,
+   "end": 127.5
+  },
+  {
+   "id": 43,
+   "speaker": "Emma",
+   "en": "We have a handover meeting at the end of every shift.",
+   "zh": "我们在每个班次结束时都有交接会议。",
+   "start": 128.0,
+   "end": 130.5
+  },
+  {
+   "id": 44,
+   "speaker": "Lily",
+   "en": "That sounds very professional.",
+   "zh": "听起来非常专业。",
+   "start": 130.7,
+   "end": 132.3
+  },
+  {
+   "id": 45,
+   "speaker": "Lily",
+   "en": "Now expression number two.",
+   "zh": "现在来看第二个表达。",
+   "start": 132.9,
+   "end": 134.7
+  },
+  {
+   "id": 46,
+   "speaker": "Emma",
+   "en": "Expression number two is, bring someone up to speed.",
+   "zh": "第二个表达是 bring someone up to speed。",
+   "start": 134.9,
+   "end": 138.1
+  },
+  {
+   "id": 47,
+   "speaker": "Lily",
+   "en": "Up to speed.",
+   "zh": "up to speed。",
+   "start": 138.4,
+   "end": 139.0
+  },
+  {
+   "id": 48,
+   "speaker": "Lily",
+   "en": "Like a car going faster and faster, until it reaches the right speed?",
+   "zh": "就像一辆车越来越快，直到达到合适的速度？",
+   "start": 139.6,
+   "end": 144.6
+  },
+  {
+   "id": 49,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 144.9,
+   "end": 145.2
+  },
+  {
+   "id": 50,
+   "speaker": "Emma",
+   "en": "If you bring someone up to speed, you give them all the important information they need, so they understand the current situation.",
+   "zh": "如果你 bring someone up to speed，你给他们所有需要的重要信息，让他们了解当前情况。",
+   "start": 145.5,
+   "end": 152.3
+  },
+  {
+   "id": 51,
+   "speaker": "Lily",
+   "en": "So the new team does not have to start from zero.",
+   "zh": "所以新团队不必从零开始。",
+   "start": 152.7,
+   "end": 156.2
+  },
+  {
+   "id": 52,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 156.5,
+   "end": 156.8
+  },
+  {
+   "id": 53,
+   "speaker": "Emma",
+   "en": "For example, let me bring you up to speed on the steel work.",
+   "zh": "比如，让我让你了解钢结构工作的最新情况。",
+   "start": 157.3,
+   "end": 160.4
+  },
+  {
+   "id": 54,
+   "speaker": "Lily",
+   "en": "Or, can you bring me up to speed before the meeting?",
+   "zh": "或者，你能在会议前让我了解最新情况吗？",
+   "start": 160.6,
+   "end": 163.5
+  },
+  {
+   "id": 55,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 163.8,
+   "end": 164.1
+  },
+  {
+   "id": 56,
+   "speaker": "Emma",
+   "en": "Notice the pattern.",
+   "zh": "注意这个句式。",
+   "start": 164.5,
+   "end": 165.2
+  },
+  {
+   "id": 57,
+   "speaker": "Emma",
+   "en": "Bring a person up to speed on a topic.",
+   "zh": "bring a person up to speed on a topic（让某人了解某话题的最新情况）。",
+   "start": 165.6,
+   "end": 168.0
+  },
+  {
+   "id": 58,
+   "speaker": "Lily",
+   "en": "Bring you up to speed on the schedule.",
+   "zh": "让你了解时间表的最新情况。",
+   "start": 168.0,
+   "end": 170.1
+  },
+  {
+   "id": 59,
+   "speaker": "Lily",
+   "en": "Bring the manager up to speed on the problem.",
+   "zh": "让经理了解这个问题的最新情况。",
+   "start": 170.6,
+   "end": 173.5
+  },
+  {
+   "id": 60,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 173.9,
+   "end": 174.2
+  },
+  {
+   "id": 61,
+   "speaker": "Emma",
+   "en": "It is friendly and efficient.",
+   "zh": "它友好又高效。",
+   "start": 174.5,
+   "end": 176.0
+  },
+  {
+   "id": 62,
+   "speaker": "Emma",
+   "en": "It does not mean tell me every tiny detail from last month.",
+   "zh": "它不是说告诉我上个月的每个小细节。",
+   "start": 176.5,
+   "end": 180.0
+  },
+  {
+   "id": 63,
+   "speaker": "Emma",
+   "en": "It means tell me what I need to know now.",
+   "zh": "它的意思是告诉我现在需要知道的。",
+   "start": 180.4,
+   "end": 183.0
+  },
+  {
+   "id": 64,
+   "speaker": "Lily",
+   "en": "I like that.",
+   "zh": "我喜欢这样。",
+   "start": 183.2,
+   "end": 183.8
+  },
+  {
+   "id": 65,
+   "speaker": "Lily",
+   "en": "In a handover, first we bring the next team up to speed.",
+   "zh": "在交接中，我们首先让下一个团队了解最新情况。",
+   "start": 184.3,
+   "end": 188.2
+  },
+  {
+   "id": 66,
+   "speaker": "Lily",
+   "en": "Then we talk about details.",
+   "zh": "然后我们谈细节。",
+   "start": 188.3,
+   "end": 190.0
+  },
+  {
+   "id": 67,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 190.5,
+   "end": 191.0
+  },
+  {
+   "id": 68,
+   "speaker": "Emma",
+   "en": "Now expression number three.",
+   "zh": "现在来看第三个表达。",
+   "start": 191.6,
+   "end": 192.9
+  },
+  {
+   "id": 69,
+   "speaker": "Emma",
+   "en": "Outstanding.",
+   "zh": "outstanding。",
+   "start": 193.3,
+   "end": 193.8
+  },
+  {
+   "id": 70,
+   "speaker": "Lily",
+   "en": "Outstanding?",
+   "zh": "outstanding？",
+   "start": 194.4,
+   "end": 194.9
+  },
+  {
+   "id": 71,
+   "speaker": "Lily",
+   "en": "I know this word as excellent.",
+   "zh": "我知道这个词是优秀的意思。",
+   "start": 195.6,
+   "end": 197.2
+  },
+  {
+   "id": 72,
+   "speaker": "Lily",
+   "en": "Like, she did an outstanding job.",
+   "zh": "比如，她做了一项出色的工作。",
+   "start": 197.2,
+   "end": 200.1
+  },
+  {
+   "id": 73,
+   "speaker": "Emma",
+   "en": "That is one meaning.",
+   "zh": "那是一个意思。",
+   "start": 200.3,
+   "end": 201.5
+  },
+  {
+   "id": 74,
+   "speaker": "Emma",
+   "en": "But in work reports, outstanding has a second meaning.",
+   "zh": "但在工作报告中，outstanding 有第二个意思。",
+   "start": 201.8,
+   "end": 205.4
+  },
+  {
+   "id": 75,
+   "speaker": "Emma",
+   "en": "It means still not finished, or still waiting to be done.",
+   "zh": "它的意思是尚未完成，或还在等待完成。",
+   "start": 205.8,
+   "end": 209.4
+  },
+  {
+   "id": 76,
+   "speaker": "Lily",
+   "en": "Oh, that is important.",
+   "zh": "哦，那很重要。",
+   "start": 209.6,
+   "end": 211.1
+  },
+  {
+   "id": 77,
+   "speaker": "Lily",
+   "en": "So an outstanding task is not a great task.",
+   "zh": "所以 outstanding task 不是一项伟大的任务。",
+   "start": 211.5,
+   "end": 215.2
+  },
+  {
+   "id": 78,
+   "speaker": "Lily",
+   "en": "It is an unfinished task.",
+   "zh": "它是一项未完成的任务。",
+   "start": 215.4,
+   "end": 217.4
+  },
+  {
+   "id": 79,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 217.9,
+   "end": 218.2
+  },
+  {
+   "id": 80,
+   "speaker": "Emma",
+   "en": "For example, we still have three outstanding items on the checklist.",
+   "zh": "比如，我们的清单上还有三项未完成的事项。",
+   "start": 218.4,
+   "end": 222.0
+  },
+  {
+   "id": 81,
+   "speaker": "Lily",
+   "en": "Or, the only outstanding issue is the missing valve.",
+   "zh": "或者，唯一未解决的问题是缺失的阀门。",
+   "start": 222.4,
+   "end": 226.6
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 226.6,
+   "end": 227.2
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "You will hear this word a lot in meetings.",
+   "zh": "你在会议中会经常听到这个词。",
+   "start": 227.6,
+   "end": 229.6
+  },
+  {
+   "id": 84,
+   "speaker": "Emma",
+   "en": "Outstanding items, outstanding work, outstanding questions.",
+   "zh": "未完成的事项、未完成的工作、未解决的问题。",
+   "start": 230.0,
+   "end": 233.4
+  },
+  {
+   "id": 85,
+   "speaker": "Lily",
+   "en": "So if my manager asks, what is still outstanding, she is asking, what is not done yet.",
+   "zh": "所以如果我的经理问，什么还未完成，她是在问，什么还没做完。",
+   "start": 233.8,
+   "end": 240.1
+  },
+  {
+   "id": 86,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 240.4,
+   "end": 240.7
+  },
+  {
+   "id": 87,
+   "speaker": "Emma",
+   "en": "And you can answer clearly.",
+   "zh": "你可以清楚地回答。",
+   "start": 241.1,
+   "end": 242.2
+  },
+  {
+   "id": 88,
+   "speaker": "Emma",
+   "en": "Two tests are outstanding, and we expect to finish them tomorrow morning.",
+   "zh": "两项测试尚未完成，我们预计明天早上完成它们。",
+   "start": 242.8,
+   "end": 246.5
+  },
+  {
+   "id": 89,
+   "speaker": "Lily",
+   "en": "That is much clearer than just saying, some things are not done.",
+   "zh": "那比只说“有些事情没做完”清楚得多。",
+   "start": 246.7,
+   "end": 251.1
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 251.3,
+   "end": 251.6
+  },
+  {
+   "id": 91,
+   "speaker": "Emma",
+   "en": "Clear words help the next team plan.",
+   "zh": "清晰的词语帮助下一个团队制定计划。",
+   "start": 252.0,
+   "end": 254.0
+  },
+  {
+   "id": 92,
+   "speaker": "Emma",
+   "en": "Now expression number four.",
+   "zh": "现在来看第四个表达。",
+   "start": 254.5,
+   "end": 256.2
+  },
+  {
+   "id": 93,
+   "speaker": "Emma",
+   "en": "Keep an eye on something.",
+   "zh": "keep an eye on something。",
+   "start": 256.7,
+   "end": 258.0
+  },
+  {
+   "id": 94,
+   "speaker": "Lily",
+   "en": "Keep an eye on.",
+   "zh": "keep an eye on。",
+   "start": 258.3,
+   "end": 259.2
+  },
+  {
+   "id": 95,
+   "speaker": "Lily",
+   "en": "That does not mean put your eye on it, of course.",
+   "zh": "当然，那不是把你的眼睛放在它上面。",
+   "start": 259.6,
+   "end": 262.7
+  },
+  {
+   "id": 96,
+   "speaker": "Emma",
+   "en": "No.",
+   "zh": "不。",
+   "start": 263.2,
+   "end": 263.5
+  },
+  {
+   "id": 97,
+   "speaker": "Emma",
+   "en": "It means watch something carefully, and check it from time to time.",
+   "zh": "它的意思是仔细观察某事，并不时检查它。",
+   "start": 263.7,
+   "end": 267.4
+  },
+  {
+   "id": 98,
+   "speaker": "Lily",
+   "en": "For example, please keep an eye on the pressure gauge while the test is running.",
+   "zh": "比如，测试运行时，请留意压力表。",
+   "start": 267.6,
+   "end": 272.1
+  },
+  {
+   "id": 99,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 272.4,
+   "end": 272.8
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "Or, keep an eye on the weather, because strong wind may stop the crane work.",
+   "zh": "或者，留意天气，因为强风可能会停止起重机工作。",
+   "start": 273.2,
+   "end": 277.5
+  },
+  {
+   "id": 101,
+   "speaker": "Lily",
+   "en": "So it is not staring at it every second.",
+   "zh": "所以它不是每秒都盯着它。",
+   "start": 277.8,
+   "end": 280.7
+  },
+  {
+   "id": 102,
+   "speaker": "Lily",
+   "en": "It is checking it regularly, because it could change.",
+   "zh": "它是定期检查它，因为它可能会变化。",
+   "start": 281.0,
+   "end": 284.6
+  },
+  {
+   "id": 103,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 284.9,
+   "end": 285.2
+  },
+  {
+   "id": 104,
+   "speaker": "Emma",
+   "en": "In a handover, this expression is very useful.",
+   "zh": "在交接中，这个表达非常有用。",
+   "start": 285.6,
+   "end": 288.5
+  },
+  {
+   "id": 105,
+   "speaker": "Emma",
+   "en": "The welding is finished, but please keep an eye on that area during the cooling time.",
+   "zh": "焊接已完成，但在冷却期间请留意那个区域。",
+   "start": 289.0,
+   "end": 293.7
+  },
+  {
+   "id": 106,
+   "speaker": "Lily",
+   "en": "Or, keep an eye on the new worker.",
+   "zh": "或者，留意新工人。",
+   "start": 294.0,
+   "end": 296.2
+  },
+  {
+   "id": 107,
+   "speaker": "Lily",
+   "en": "He is learning, and he may need help.",
+   "zh": "他正在学习，可能需要帮助。",
+   "start": 296.8,
+   "end": 299.2
+  },
+  {
+   "id": 108,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 299.5,
+   "end": 299.8
+  },
+  {
+   "id": 109,
+   "speaker": "Emma",
+   "en": "It can be for a machine, a place, a situation, or a person.",
+   "zh": "它可以用于机器、地点、情况或人。",
+   "start": 300.1,
+   "end": 304.9
+  },
+  {
+   "id": 110,
+   "speaker": "Lily",
+   "en": "Keep an eye on the schedule, too.",
+   "zh": "也要留意时间表。",
+   "start": 305.1,
+   "end": 306.5
+  },
+  {
+   "id": 111,
+   "speaker": "Lily",
+   "en": "If one job is late, the next job may also be late.",
+   "zh": "如果一项工作迟了，下一项工作也可能迟。",
+   "start": 306.9,
+   "end": 310.8
+  },
+  {
+   "id": 112,
+   "speaker": "Emma",
+   "en": "Very true.",
+   "zh": "非常真实。",
+   "start": 311.0,
+   "end": 311.6
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "Now expression number five.",
+   "zh": "现在来看第五个表达。",
+   "start": 311.6,
+   "end": 313.6
+  },
+  {
+   "id": 114,
+   "speaker": "Emma",
+   "en": "Flag something.",
+   "zh": "flag something。",
+   "start": 314.0,
+   "end": 314.8
+  },
+  {
+   "id": 115,
+   "speaker": "Lily",
+   "en": "Flag.",
+   "zh": "flag。",
+   "start": 315.2,
+   "end": 315.5
+  },
+  {
+   "id": 116,
+   "speaker": "Lily",
+   "en": "A flag is the cloth on a ship, or on a building.",
+   "zh": "flag 是船上或建筑物上的布。",
+   "start": 315.9,
+   "end": 319.3
+  },
+  {
+   "id": 117,
+   "speaker": "Lily",
+   "en": "But as a verb?",
+   "zh": "但作为动词呢？",
+   "start": 319.8,
+   "end": 321.0
+  },
+  {
+   "id": 118,
+   "speaker": "Emma",
+   "en": "To flag something means to point it out, because it needs attention.",
+   "zh": "flag something 的意思是指出它，因为它需要关注。",
+   "start": 321.3,
+   "end": 325.0
+  },
+  {
+   "id": 119,
+   "speaker": "Emma",
+   "en": "You are saying, please notice this.",
+   "zh": "你是在说，请注意这一点。",
+   "start": 325.7,
+   "end": 327.5
+  },
+  {
+   "id": 120,
+   "speaker": "Emma",
+   "en": "This is important.",
+   "zh": "这很重要。",
+   "start": 327.8,
+   "end": 328.5
+  },
+  {
+   "id": 121,
+   "speaker": "Lily",
+   "en": "So I can flag a problem, flag a risk, or flag a delay.",
+   "zh": "所以我可以 flag a problem、flag a risk 或 flag a delay。",
+   "start": 328.8,
+   "end": 333.1
+  },
+  {
+   "id": 122,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 333.4,
+   "end": 333.7
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "For example, I want to flag one issue before you start.",
+   "zh": "比如，我想在你开始之前指出一个问题。",
+   "start": 334.3,
+   "end": 337.8
+  },
+  {
+   "id": 124,
+   "speaker": "Lily",
+   "en": "Or, she flagged a safety concern during the morning meeting.",
+   "zh": "或者，她在晨会上提出了一个安全问题。",
+   "start": 338.1,
+   "end": 342.1
+  },
+  {
+   "id": 125,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 342.3,
+   "end": 342.6
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "It is a polite and professional way to raise a problem.",
+   "zh": "这是提出问题的礼貌而专业的方式。",
+   "start": 343.1,
+   "end": 346.1
+  },
+  {
+   "id": 127,
+   "speaker": "Emma",
+   "en": "You are not blaming anyone.",
+   "zh": "你不是在责怪任何人。",
+   "start": 346.6,
+   "end": 348.0
+  },
+  {
+   "id": 128,
+   "speaker": "Emma",
+   "en": "You are making sure everyone sees it.",
+   "zh": "你是在确保每个人都看到它。",
+   "start": 348.3,
+   "end": 350.4
+  },
+  {
+   "id": 129,
+   "speaker": "Lily",
+   "en": "That is useful.",
+   "zh": "那很有用。",
+   "start": 350.6,
+   "end": 351.4
+  },
+  {
+   "id": 130,
+   "speaker": "Lily",
+   "en": "Instead of saying, there is a big problem and it is your fault, I can say, let me flag this for the next shift.",
+   "zh": "与其说“有个大问题，是你的错”，我可以说，让我为下一班指出这一点。",
+   "start": 351.7,
+   "end": 359.6
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 359.9,
+   "end": 360.2
+  },
+  {
+   "id": 132,
+   "speaker": "Emma",
+   "en": "Calm, clear, and helpful.",
+   "zh": "冷静、清晰、有帮助。",
+   "start": 360.4,
+   "end": 361.9
+  },
+  {
+   "id": 133,
+   "speaker": "Emma",
+   "en": "You can also say, flag it up.",
+   "zh": "你也可以说 flag it up。",
+   "start": 362.5,
+   "end": 364.2
+  },
+  {
+   "id": 134,
+   "speaker": "Emma",
+   "en": "In British English, people often say flag up.",
+   "zh": "在英式英语中，人们经常说 flag up。",
+   "start": 364.7,
+   "end": 367.4
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "In American English, flag is enough.",
+   "zh": "在美式英语中，flag 就足够了。",
+   "start": 367.7,
+   "end": 370.1
+  },
+  {
+   "id": 136,
+   "speaker": "Lily",
+   "en": "Good to know.",
+   "zh": "知道了很好。",
+   "start": 370.1,
+   "end": 370.9
+  },
+  {
+   "id": 137,
+   "speaker": "Lily",
+   "en": "Now expression number six.",
+   "zh": "现在来看第六个表达。",
+   "start": 371.3,
+   "end": 373.1
+  },
+  {
+   "id": 138,
+   "speaker": "Emma",
+   "en": "Expression number six is, follow up on something.",
+   "zh": "第六个表达是 follow up on something。",
+   "start": 373.5,
+   "end": 376.5
+  },
+  {
+   "id": 139,
+   "speaker": "Lily",
+   "en": "Follow up.",
+   "zh": "follow up。",
+   "start": 376.7,
+   "end": 377.3
+  },
+  {
+   "id": 140,
+   "speaker": "Lily",
+   "en": "I hear this in emails all the time.",
+   "zh": "我在电子邮件中一直看到这个。",
+   "start": 377.6,
+   "end": 379.6
+  },
+  {
+   "id": 141,
+   "speaker": "Lily",
+   "en": "I am following up on my last message.",
+   "zh": "我在跟进我的上一条消息。",
+   "start": 380.1,
+   "end": 382.4
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 382.8,
+   "end": 383.1
+  },
+  {
+   "id": 143,
+   "speaker": "Emma",
+   "en": "To follow up on something means to check it again later, or to take the next action after the first step.",
+   "zh": "follow up on something 的意思是稍后再检查它，或在第一步之后采取下一步行动。",
+   "start": 383.5,
+   "end": 389.7
+  },
+  {
+   "id": 144,
+   "speaker": "Lily",
+   "en": "So if we ordered a part yesterday, today I follow up on the delivery.",
+   "zh": "所以如果我们昨天订购了一个零件，今天我跟进交付情况。",
+   "start": 390.0,
+   "end": 394.5
+  },
+  {
+   "id": 145,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 394.8,
+   "end": 395.2
+  },
+  {
+   "id": 146,
+   "speaker": "Emma",
+   "en": "For example, can you follow up on the paint inspection this evening?",
+   "zh": "比如，你今晚能跟进油漆检查吗？",
+   "start": 395.7,
+   "end": 399.1
+  },
+  {
+   "id": 147,
+   "speaker": "Lily",
+   "en": "Or, I will follow up with the supplier tomorrow morning.",
+   "zh": "或者，我明天早上会跟进供应商。",
+   "start": 399.1,
+   "end": 403.3
+  },
+  {
+   "id": 148,
+   "speaker": "Emma",
+   "en": "Notice two patterns.",
+   "zh": "注意两种句式。",
+   "start": 403.5,
+   "end": 404.6
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "Follow up on a thing.",
+   "zh": "follow up on a thing（跟进某事）。",
+   "start": 405.0,
+   "end": 406.2
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "Follow up with a person.",
+   "zh": "follow up with a person（跟进某人）。",
+   "start": 406.5,
+   "end": 408.1
+  },
+  {
+   "id": 151,
+   "speaker": "Lily",
+   "en": "Follow up on the report.",
+   "zh": "跟进报告。",
+   "start": 408.3,
+   "end": 409.4
+  },
+  {
+   "id": 152,
+   "speaker": "Lily",
+   "en": "Follow up with the engineer.",
+   "zh": "跟进工程师。",
+   "start": 409.7,
+   "end": 411.5
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 411.7,
+   "end": 412.0
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "In a handover, this is the promise for the next step.",
+   "zh": "在交接中，这是下一步的承诺。",
+   "start": 412.5,
+   "end": 415.3
+  },
+  {
+   "id": 155,
+   "speaker": "Emma",
+   "en": "Not just, there is a problem.",
+   "zh": "不只是说，有个问题。",
+   "start": 415.6,
+   "end": 417.3
+  },
+  {
+   "id": 156,
+   "speaker": "Emma",
+   "en": "But, please follow up on it at eight o'clock.",
+   "zh": "而是说，请在八点跟进它。",
+   "start": 417.7,
+   "end": 420.3
+  },
+  {
+   "id": 157,
+   "speaker": "Lily",
+   "en": "That gives the next team a clear action and a clear time.",
+   "zh": "那给了下一个团队一个清晰的行动和清晰的时间。",
+   "start": 420.4,
+   "end": 424.7
+  },
+  {
+   "id": 158,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 425.0,
+   "end": 425.5
+  },
+  {
+   "id": 159,
+   "speaker": "Emma",
+   "en": "Now our last expression, number seven.",
+   "zh": "现在是我们的最后一个表达，第七个。",
+   "start": 426.0,
+   "end": 428.1
+  },
+  {
+   "id": 160,
+   "speaker": "Emma",
+   "en": "Wrap up.",
+   "zh": "wrap up。",
+   "start": 428.6,
+   "end": 429.4
+  },
+  {
+   "id": 161,
+   "speaker": "Lily",
+   "en": "Wrap up.",
+   "zh": "wrap up。",
+   "start": 429.6,
+   "end": 430.4
+  },
+  {
+   "id": 162,
+   "speaker": "Lily",
+   "en": "Like wrapping a gift in paper?",
+   "zh": "就像用纸包装礼物？",
+   "start": 430.6,
+   "end": 432.7
+  },
+  {
+   "id": 163,
+   "speaker": "Emma",
+   "en": "That picture works again.",
+   "zh": "那个画面再次奏效。",
+   "start": 433.0,
+   "end": 434.2
+  },
+  {
+   "id": 164,
+   "speaker": "Emma",
+   "en": "To wrap up means to finish something, and bring it to a neat end.",
+   "zh": "wrap up 的意思是完成某事，并让它整洁地结束。",
+   "start": 434.6,
+   "end": 438.7
+  },
+  {
+   "id": 165,
+   "speaker": "Lily",
+   "en": "So we wrap up the meeting, wrap up the work, or wrap up for the day.",
+   "zh": "所以我们 wrap up the meeting、wrap up the work，或 wrap up for the day。",
+   "start": 439.0,
+   "end": 443.4
+  },
+  {
+   "id": 166,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 443.7,
+   "end": 444.0
+  },
+  {
+   "id": 167,
+   "speaker": "Emma",
+   "en": "For example, we are wrapping up the cleaning in tank number two.",
+   "zh": "比如，我们正在收尾二号舱的清洁工作。",
+   "start": 444.3,
+   "end": 448.0
+  },
+  {
+   "id": 168,
+   "speaker": "Lily",
+   "en": "Or, let us wrap up here, and continue tomorrow.",
+   "zh": "或者，让我们在这里收尾，明天继续。",
+   "start": 448.2,
+   "end": 452.0
+  },
+  {
+   "id": 169,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 452.4,
+   "end": 452.7
+  },
+  {
+   "id": 170,
+   "speaker": "Emma",
+   "en": "It does not always mean the whole project is finished.",
+   "zh": "它并不总是意味着整个项目已完成。",
+   "start": 453.1,
+   "end": 455.6
+  },
+  {
+   "id": 171,
+   "speaker": "Emma",
+   "en": "It can mean this part is finished, in a clean and organized way.",
+   "zh": "它可以意味着这一部分以干净有序的方式完成了。",
+   "start": 455.6,
+   "end": 459.9
+  },
+  {
+   "id": 172,
+   "speaker": "Lily",
+   "en": "So before I hand over, I wrap up my notes, I check my tools, and I make the area tidy.",
+   "zh": "所以在我交接之前，我整理好笔记，检查工具，并把区域整理整洁。",
+   "start": 460.3,
+   "end": 466.6
+  },
+  {
+   "id": 173,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 467.0,
+   "end": 467.3
+  },
+  {
+   "id": 174,
+   "speaker": "Emma",
+   "en": "A good wrap-up makes a good handover possible.",
+   "zh": "良好的收尾使良好的交接成为可能。",
+   "start": 468.0,
+   "end": 470.8
+  },
+  {
+   "id": 175,
+   "speaker": "Lily",
+   "en": "Emma, can we put all seven expressions together in one short example, before the role-play?",
+   "zh": "Emma，在角色扮演之前，我们能把所有七个表达放在一个简短的例子中吗？",
+   "start": 471.2,
+   "end": 476.9
+  },
+  {
+   "id": 176,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 477.1,
+   "end": 477.5
+  },
+  {
+   "id": 177,
+   "speaker": "Emma",
+   "en": "Listen to this.",
+   "zh": "听这个。",
+   "start": 477.7,
+   "end": 478.2
+  },
+  {
+   "id": 178,
+   "speaker": "Emma",
+   "en": "Before I hand over, let me bring you up to speed.",
+   "zh": "在我交接之前，让我让你了解最新情况。",
+   "start": 478.7,
+   "end": 481.1
+  },
+  {
+   "id": 179,
+   "speaker": "Emma",
+   "en": "Most of the steel work is wrapped up, but two inspections are still outstanding.",
+   "zh": "大部分钢结构工作已收尾，但两项检查仍未完成。",
+   "start": 481.7,
+   "end": 486.2
+  },
+  {
+   "id": 180,
+   "speaker": "Emma",
+   "en": "Please keep an eye on the scaffold near the bow, and follow up on the delivery of the new valves.",
+   "zh": "请留意船头附近的脚手架，并跟进新阀门的交付。",
+   "start": 486.7,
+   "end": 492.0
+  },
+  {
+   "id": 181,
+   "speaker": "Emma",
+   "en": "I also want to flag one thing.",
+   "zh": "我还想指出一件事。",
+   "start": 492.7,
+   "end": 494.4
+  },
+  {
+   "id": 182,
+   "speaker": "Emma",
+   "en": "The walkway is wet, so please be careful.",
+   "zh": "走道是湿的，所以请小心。",
+   "start": 494.9,
+   "end": 497.6
+  },
+  {
+   "id": 183,
+   "speaker": "Lily",
+   "en": "Wow.",
+   "zh": "哇。",
+   "start": 498.0,
+   "end": 498.3
+  },
+  {
+   "id": 184,
+   "speaker": "Lily",
+   "en": "That is clear.",
+   "zh": "那很清楚。",
+   "start": 498.5,
+   "end": 499.5
+  },
+  {
+   "id": 185,
+   "speaker": "Lily",
+   "en": "I know what is done, what is not done, what to watch, and what to do next.",
+   "zh": "我知道什么已完成、什么未完成、要留意什么，以及下一步做什么。",
+   "start": 500.1,
+   "end": 504.9
+  },
+  {
+   "id": 186,
+   "speaker": "Emma",
+   "en": "That is the goal of every handover.",
+   "zh": "那是每次交接的目标。",
+   "start": 505.3,
+   "end": 507.0
+  },
+  {
+   "id": 187,
+   "speaker": "Emma",
+   "en": "Done, not done, watch, and next step.",
+   "zh": "已完成、未完成、留意和下一步。",
+   "start": 507.4,
+   "end": 510.4
+  },
+  {
+   "id": 188,
+   "speaker": "Lily",
+   "en": "Done, not done, watch, and next step.",
+   "zh": "已完成、未完成、留意和下一步。",
+   "start": 510.4,
+   "end": 514.0
+  },
+  {
+   "id": 189,
+   "speaker": "Lily",
+   "en": "I can remember those four.",
+   "zh": "我能记住这四个。",
+   "start": 514.3,
+   "end": 515.4
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "And here is a small tip.",
+   "zh": "这里有一个小提示。",
+   "start": 515.7,
+   "end": 517.1
+  },
+  {
+   "id": 191,
+   "speaker": "Emma",
+   "en": "Start with the big picture, then give details.",
+   "zh": "从大局开始，然后给出细节。",
+   "start": 517.5,
+   "end": 520.1
+  },
+  {
+   "id": 192,
+   "speaker": "Emma",
+   "en": "Do not start with a long list of small problems.",
+   "zh": "不要从一长串小问题开始。",
+   "start": 520.5,
+   "end": 523.8
+  },
+  {
+   "id": 193,
+   "speaker": "Lily",
+   "en": "So first, overall, we are in good shape.",
+   "zh": "所以首先，总体上，我们进展顺利。",
+   "start": 524.1,
+   "end": 527.3
+  },
+  {
+   "id": 194,
+   "speaker": "Lily",
+   "en": "Then, here are the outstanding items.",
+   "zh": "然后，这是未完成的事项。",
+   "start": 527.7,
+   "end": 530.0
+  },
+  {
+   "id": 195,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 530.4,
+   "end": 530.7
+  },
+  {
+   "id": 196,
+   "speaker": "Emma",
+   "en": "In good shape is a bonus expression.",
+   "zh": "in good shape 是一个额外表达。",
+   "start": 531.1,
+   "end": 533.4
+  },
+  {
+   "id": 197,
+   "speaker": "Emma",
+   "en": "It means in a good condition, or going well.",
+   "zh": "它的意思是状态良好，或进展顺利。",
+   "start": 533.9,
+   "end": 537.1
+  },
+  {
+   "id": 198,
+   "speaker": "Lily",
+   "en": "The project is in good shape.",
+   "zh": "项目进展顺利。",
+   "start": 537.3,
+   "end": 539.1
+  },
+  {
+   "id": 199,
+   "speaker": "Lily",
+   "en": "The ship is in good shape after the repair.",
+   "zh": "修理后，船的状态良好。",
+   "start": 539.1,
+   "end": 542.3
+  },
+  {
+   "id": 200,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 542.6,
+   "end": 542.9
+  },
+  {
+   "id": 201,
+   "speaker": "Emma",
+   "en": "Now, are you ready for the role-play?",
+   "zh": "现在，你准备好角色扮演了吗？",
+   "start": 543.4,
+   "end": 545.4
+  },
+  {
+   "id": 202,
+   "speaker": "Lily",
+   "en": "I am ready.",
+   "zh": "我准备好了。",
+   "start": 545.6,
+   "end": 546.4
+  },
+  {
+   "id": 203,
+   "speaker": "Lily",
+   "en": "So I am finishing the day shift in the repair yard.",
+   "zh": "所以我在修理厂结束白班。",
+   "start": 546.7,
+   "end": 550.3
+  },
+  {
+   "id": 204,
+   "speaker": "Lily",
+   "en": "You are coming in for the evening shift.",
+   "zh": "你来上晚班。",
+   "start": 550.7,
+   "end": 553.0
+  },
+  {
+   "id": 205,
+   "speaker": "Lily",
+   "en": "We are standing near the ship, with a checklist.",
+   "zh": "我们站在船附近，拿着清单。",
+   "start": 553.5,
+   "end": 556.2
+  },
+  {
+   "id": 206,
+   "speaker": "Emma",
+   "en": "And remember, listeners, listen for our seven expressions.",
+   "zh": "听众们，请记住听我们的七个表达。",
+   "start": 556.7,
+   "end": 559.6
+  },
+  {
+   "id": 207,
+   "speaker": "Emma",
+   "en": "Hand over, bring up to speed, outstanding, keep an eye on, flag, follow up on, and wrap up.",
+   "zh": "hand over、bring up to speed、outstanding、keep an eye on、flag、follow up on 和 wrap up。",
+   "start": 560.2,
+   "end": 568.5
+  },
+  {
+   "id": 208,
+   "speaker": "Lily",
+   "en": "Let us begin.",
+   "zh": "让我们开始吧。",
+   "start": 568.5,
+   "end": 569.3
+  },
+  {
+   "id": 209,
+   "speaker": "Lily",
+   "en": "Hi, Emma.",
+   "zh": "你好，Emma。",
+   "start": 569.9,
+   "end": 570.5
+  },
+  {
+   "id": 210,
+   "speaker": "Lily",
+   "en": "Thanks for coming in a little early.",
+   "zh": "谢谢你提前一点来。",
+   "start": 570.8,
+   "end": 572.4
+  },
+  {
+   "id": 211,
+   "speaker": "Lily",
+   "en": "Let me bring you up to speed before I hand over.",
+   "zh": "在我交接之前，让我让你了解最新情况。",
+   "start": 573.0,
+   "end": 575.6
+  },
+  {
+   "id": 212,
+   "speaker": "Emma",
+   "en": "Thanks, Lily.",
+   "zh": "谢谢，Lily。",
+   "start": 575.9,
+   "end": 576.3
+  },
+  {
+   "id": 213,
+   "speaker": "Emma",
+   "en": "How did the day shift go, overall?",
+   "zh": "总体上，白班怎么样？",
+   "start": 576.7,
+   "end": 578.7
+  },
+  {
+   "id": 214,
+   "speaker": "Lily",
+   "en": "Overall, we are in good shape.",
+   "zh": "总体上，我们进展顺利。",
+   "start": 579.1,
+   "end": 581.2
+  },
+  {
+   "id": 215,
+   "speaker": "Lily",
+   "en": "The team finished the main welding on the starboard side this afternoon.",
+   "zh": "团队今天下午完成了右舷的主要焊接。",
+   "start": 581.7,
+   "end": 586.0
+  },
+  {
+   "id": 216,
+   "speaker": "Emma",
+   "en": "That is great news.",
+   "zh": "那是个好消息。",
+   "start": 586.3,
+   "end": 587.3
+  },
+  {
+   "id": 217,
+   "speaker": "Emma",
+   "en": "Is the area ready for inspection?",
+   "zh": "该区域准备好检查了吗？",
+   "start": 587.6,
+   "end": 589.2
+  },
+  {
+   "id": 218,
+   "speaker": "Lily",
+   "en": "Almost.",
+   "zh": "差不多。",
+   "start": 589.6,
+   "end": 589.9
+  },
+  {
+   "id": 219,
+   "speaker": "Lily",
+   "en": "The welding team is wrapping up the cleaning now.",
+   "zh": "焊接团队现在正在收尾清洁工作。",
+   "start": 590.4,
+   "end": 593.2
+  },
+  {
+   "id": 220,
+   "speaker": "Lily",
+   "en": "The inspector will come at seven thirty this evening.",
+   "zh": "检查员将在今晚七点半来。",
+   "start": 593.7,
+   "end": 596.6
+  },
+  {
+   "id": 221,
+   "speaker": "Emma",
+   "en": "Seven thirty.",
+   "zh": "七点半。",
+   "start": 596.9,
+   "end": 597.5
+  },
+  {
+   "id": 222,
+   "speaker": "Emma",
+   "en": "I will be ready.",
+   "zh": "我会准备好的。",
+   "start": 597.7,
+   "end": 598.6
+  },
+  {
+   "id": 223,
+   "speaker": "Emma",
+   "en": "What is still outstanding?",
+   "zh": "什么还未完成？",
+   "start": 599.1,
+   "end": 600.8
+  },
+  {
+   "id": 224,
+   "speaker": "Lily",
+   "en": "Two things are outstanding.",
+   "zh": "有两件事未完成。",
+   "start": 601.2,
+   "end": 602.5
+  },
+  {
+   "id": 225,
+   "speaker": "Lily",
+   "en": "First, the final paint check in the engine room.",
+   "zh": "第一，机舱的最终油漆检查。",
+   "start": 602.9,
+   "end": 606.0
+  },
+  {
+   "id": 226,
+   "speaker": "Lily",
+   "en": "Second, the delivery of six new valves.",
+   "zh": "第二，六个新阀门的交付。",
+   "start": 606.3,
+   "end": 609.1
+  },
+  {
+   "id": 227,
+   "speaker": "Emma",
+   "en": "Do we know when the valves will arrive?",
+   "zh": "我们知道阀门什么时候到达吗？",
+   "start": 609.4,
+   "end": 611.7
+  },
+  {
+   "id": 228,
+   "speaker": "Lily",
+   "en": "The supplier said this evening, but they have not confirmed the exact time.",
+   "zh": "供应商说今晚，但他们还没有确认确切时间。",
+   "start": 612.0,
+   "end": 617.0
+  },
+  {
+   "id": 229,
+   "speaker": "Lily",
+   "en": "Can you follow up with them at eight o'clock?",
+   "zh": "你能在八点跟进他们吗？",
+   "start": 617.5,
+   "end": 619.9
+  },
+  {
+   "id": 230,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 619.9,
+   "end": 620.2
+  },
+  {
+   "id": 231,
+   "speaker": "Emma",
+   "en": "I will follow up on the delivery, and I will write the time in the logbook.",
+   "zh": "我会跟进交付，并把时间记在日志里。",
+   "start": 620.6,
+   "end": 625.1
+  },
+  {
+   "id": 232,
+   "speaker": "Lily",
+   "en": "Thank you.",
+   "zh": "谢谢。",
+   "start": 625.1,
+   "end": 625.8
+  },
+  {
+   "id": 233,
+   "speaker": "Lily",
+   "en": "I also want to flag one safety issue.",
+   "zh": "我还想指出一个安全问题。",
+   "start": 626.0,
+   "end": 629.0
+  },
+  {
+   "id": 234,
+   "speaker": "Emma",
+   "en": "Please do.",
+   "zh": "请说。",
+   "start": 629.3,
+   "end": 629.9
+  },
+  {
+   "id": 235,
+   "speaker": "Emma",
+   "en": "What should we watch?",
+   "zh": "我们应该留意什么？",
+   "start": 630.3,
+   "end": 631.3
+  },
+  {
+   "id": 236,
+   "speaker": "Lily",
+   "en": "The walkway near the stern is wet and slippery after the washing work.",
+   "zh": "清洗工作后，船尾附近的走道湿滑。",
+   "start": 631.6,
+   "end": 636.0
+  },
+  {
+   "id": 237,
+   "speaker": "Lily",
+   "en": "We put up a warning sign, but please keep an eye on that area.",
+   "zh": "我们立了警告标志，但请留意那个区域。",
+   "start": 636.5,
+   "end": 639.9
+  },
+  {
+   "id": 238,
+   "speaker": "Emma",
+   "en": "I will.",
+   "zh": "我会的。",
+   "start": 640.3,
+   "end": 640.6
+  },
+  {
+   "id": 239,
+   "speaker": "Emma",
+   "en": "I will also remind my team at the start of the shift.",
+   "zh": "我还会在班次开始时提醒我的团队。",
+   "start": 641.0,
+   "end": 643.9
+  },
+  {
+   "id": 240,
+   "speaker": "Lily",
+   "en": "Good.",
+   "zh": "好的。",
+   "start": 644.2,
+   "end": 644.5
+  },
+  {
+   "id": 241,
+   "speaker": "Lily",
+   "en": "And one more thing.",
+   "zh": "还有一件事。",
+   "start": 644.6,
+   "end": 645.6
+  },
+  {
+   "id": 242,
+   "speaker": "Lily",
+   "en": "The crane will move a steel plate at nine o'clock, so that area will be closed for about thirty minutes.",
+   "zh": "起重机将在九点移动一块钢板，所以那个区域将关闭约三十分钟。",
+   "start": 646.2,
+   "end": 653.0
+  },
+  {
+   "id": 243,
+   "speaker": "Emma",
+   "en": "Understood.",
+   "zh": "明白了。",
+   "start": 653.0,
+   "end": 653.7
+  },
+  {
+   "id": 244,
+   "speaker": "Emma",
+   "en": "I will keep an eye on the schedule, so my team is not in that area at nine.",
+   "zh": "我会留意时间表，这样我的团队九点时不在那个区域。",
+   "start": 654.2,
+   "end": 658.5
+  },
+  {
+   "id": 245,
+   "speaker": "Lily",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 658.7,
+   "end": 659.0
+  },
+  {
+   "id": 246,
+   "speaker": "Lily",
+   "en": "The keys, the radio, and the updated checklist are here on the table.",
+   "zh": "钥匙、对讲机和更新的清单都在这张桌子上。",
+   "start": 659.4,
+   "end": 663.8
+  },
+  {
+   "id": 247,
+   "speaker": "Emma",
+   "en": "Let me check the checklist.",
+   "zh": "让我检查清单。",
+   "start": 664.1,
+   "end": 664.9
+  },
+  {
+   "id": 248,
+   "speaker": "Emma",
+   "en": "Welding done, cleaning almost done, inspection at seven thirty, paint check outstanding, valves outstanding.",
+   "zh": "焊接完成，清洁差不多完成，七点半检查，油漆检查未完成，阀门未完成。",
+   "start": 665.6,
+   "end": 672.3
+  },
+  {
+   "id": 249,
+   "speaker": "Lily",
+   "en": "That is exactly right.",
+   "zh": "完全正确。",
+   "start": 672.6,
+   "end": 674.3
+  },
+  {
+   "id": 250,
+   "speaker": "Lily",
+   "en": "Do you have any questions before I hand over?",
+   "zh": "在我交接之前，你有什么问题吗？",
+   "start": 674.6,
+   "end": 677.1
+  },
+  {
+   "id": 251,
+   "speaker": "Emma",
+   "en": "Just one.",
+   "zh": "只有一个。",
+   "start": 677.4,
+   "end": 677.8
+  },
+  {
+   "id": 252,
+   "speaker": "Emma",
+   "en": "Who is the contact person for the paint team tonight?",
+   "zh": "今晚油漆团队的联系人是谁？",
+   "start": 678.4,
+   "end": 681.1
+  },
+  {
+   "id": 253,
+   "speaker": "Lily",
+   "en": "Mr.",
+   "zh": "陈先生",
+   "start": 681.1,
+   "end": 681.7
+  },
+  {
+   "id": 254,
+   "speaker": "Lily",
+   "en": "Chen is on duty tonight.",
+   "zh": "今晚值班。",
+   "start": 681.8,
+   "end": 683.3
+  },
+  {
+   "id": 255,
+   "speaker": "Lily",
+   "en": "His number is on the first page of the checklist.",
+   "zh": "他的号码在清单的第一页。",
+   "start": 683.7,
+   "end": 686.3
+  },
+  {
+   "id": 256,
+   "speaker": "Emma",
+   "en": "Great.",
+   "zh": "太好了。",
+   "start": 686.9,
+   "end": 687.2
+  },
+  {
+   "id": 257,
+   "speaker": "Emma",
+   "en": "Then I am ready.",
+   "zh": "那我准备好了。",
+   "start": 687.4,
+   "end": 688.6
+  },
+  {
+   "id": 258,
+   "speaker": "Emma",
+   "en": "Thank you for the clear handover, Lily.",
+   "zh": "谢谢你清晰的交接，Lily。",
+   "start": 689.2,
+   "end": 691.0
+  },
+  {
+   "id": 259,
+   "speaker": "Lily",
+   "en": "You are welcome.",
+   "zh": "不客气。",
+   "start": 691.3,
+   "end": 692.3
+  },
+  {
+   "id": 260,
+   "speaker": "Lily",
+   "en": "Have a safe evening shift, Emma.",
+   "zh": "祝你晚班安全，Emma。",
+   "start": 692.7,
+   "end": 694.3
+  },
+  {
+   "id": 261,
+   "speaker": "Emma",
+   "en": "And you have a good rest.",
+   "zh": "祝你好好休息。",
+   "start": 694.7,
+   "end": 696.3
+  },
+  {
+   "id": 262,
+   "speaker": "Emma",
+   "en": "See you tomorrow morning.",
+   "zh": "明天早上见。",
+   "start": 696.6,
+   "end": 697.4
+  },
+  {
+   "id": 263,
+   "speaker": "Lily",
+   "en": "And that is the end of our role-play.",
+   "zh": "这就是我们角色扮演的结尾。",
+   "start": 697.7,
+   "end": 700.5
+  },
+  {
+   "id": 264,
+   "speaker": "Emma",
+   "en": "Nice work.",
+   "zh": "做得好。",
+   "start": 700.7,
+   "end": 701.2
+  },
+  {
+   "id": 265,
+   "speaker": "Emma",
+   "en": "Did you hear all seven expressions?",
+   "zh": "你听到所有七个表达了吗？",
+   "start": 701.6,
+   "end": 703.2
+  },
+  {
+   "id": 266,
+   "speaker": "Lily",
+   "en": "I heard hand over, bring up to speed, outstanding, keep an eye on, flag, follow up, and wrap up.",
+   "zh": "我听到了 hand over、bring up to speed、outstanding、keep an eye on、flag、follow up 和 wrap up。",
+   "start": 703.7,
+   "end": 710.6
+  },
+  {
+   "id": 267,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 710.6,
+   "end": 711.2
+  },
+  {
+   "id": 268,
+   "speaker": "Emma",
+   "en": "Now let us do a quick recap, one by one.",
+   "zh": "现在让我们逐个快速回顾。",
+   "start": 711.6,
+   "end": 714.5
+  },
+  {
+   "id": 269,
+   "speaker": "Lily",
+   "en": "Number one, hand over.",
+   "zh": "第一个，hand over。",
+   "start": 714.9,
+   "end": 716.5
+  },
+  {
+   "id": 270,
+   "speaker": "Lily",
+   "en": "To give responsibility to the next person or team.",
+   "zh": "把责任交给下一个人或团队。",
+   "start": 716.8,
+   "end": 720.0
+  },
+  {
+   "id": 271,
+   "speaker": "Lily",
+   "en": "I will hand over to the night shift at six.",
+   "zh": "我将在六点交接给夜班。",
+   "start": 720.6,
+   "end": 722.9
+  },
+  {
+   "id": 272,
+   "speaker": "Emma",
+   "en": "Number two, bring someone up to speed.",
+   "zh": "第二个，bring someone up to speed。",
+   "start": 723.3,
+   "end": 725.3
+  },
+  {
+   "id": 273,
+   "speaker": "Emma",
+   "en": "To give someone the important information they need.",
+   "zh": "给某人他们需要的重要信息。",
+   "start": 725.7,
+   "end": 728.4
+  },
+  {
+   "id": 274,
+   "speaker": "Emma",
+   "en": "Let me bring you up to speed on the repair work.",
+   "zh": "让我让你了解修理工作的最新情况。",
+   "start": 728.9,
+   "end": 731.2
+  },
+  {
+   "id": 275,
+   "speaker": "Lily",
+   "en": "Number three, outstanding.",
+   "zh": "第三个，outstanding。",
+   "start": 731.4,
+   "end": 732.7
+  },
+  {
+   "id": 276,
+   "speaker": "Lily",
+   "en": "Still not finished.",
+   "zh": "尚未完成。",
+   "start": 733.3,
+   "end": 734.1
+  },
+  {
+   "id": 277,
+   "speaker": "Lily",
+   "en": "We have two outstanding items on the checklist.",
+   "zh": "我们的清单上有两项未完成的事项。",
+   "start": 734.7,
+   "end": 737.0
+  },
+  {
+   "id": 278,
+   "speaker": "Emma",
+   "en": "Number four, keep an eye on something.",
+   "zh": "第四个，keep an eye on something。",
+   "start": 737.5,
+   "end": 739.5
+  },
+  {
+   "id": 279,
+   "speaker": "Emma",
+   "en": "To watch it carefully and check it from time to time.",
+   "zh": "仔细观察它，并不时检查。",
+   "start": 739.5,
+   "end": 742.6
+  },
+  {
+   "id": 280,
+   "speaker": "Emma",
+   "en": "Please keep an eye on the wet walkway.",
+   "zh": "请留意湿滑的走道。",
+   "start": 743.0,
+   "end": 745.3
+  },
+  {
+   "id": 281,
+   "speaker": "Lily",
+   "en": "Number five, flag something.",
+   "zh": "第五个，flag something。",
+   "start": 745.4,
+   "end": 747.4
+  },
+  {
+   "id": 282,
+   "speaker": "Lily",
+   "en": "To point out something that needs attention.",
+   "zh": "指出需要关注的事。",
+   "start": 747.9,
+   "end": 750.0
+  },
+  {
+   "id": 283,
+   "speaker": "Lily",
+   "en": "I want to flag one safety issue.",
+   "zh": "我想指出一个安全问题。",
+   "start": 750.5,
+   "end": 753.1
+  },
+  {
+   "id": 284,
+   "speaker": "Emma",
+   "en": "Number six, follow up on something, or follow up with a person.",
+   "zh": "第六个，follow up on something，或 follow up with a person。",
+   "start": 753.3,
+   "end": 757.4
+  },
+  {
+   "id": 285,
+   "speaker": "Emma",
+   "en": "To check again later, or take the next action.",
+   "zh": "稍后再检查，或采取下一步行动。",
+   "start": 757.8,
+   "end": 760.4
+  },
+  {
+   "id": 286,
+   "speaker": "Emma",
+   "en": "I will follow up on the delivery at eight o'clock.",
+   "zh": "我将在八点跟进交付。",
+   "start": 760.9,
+   "end": 763.6
+  },
+  {
+   "id": 287,
+   "speaker": "Lily",
+   "en": "And number seven, wrap up.",
+   "zh": "第七个，wrap up。",
+   "start": 763.7,
+   "end": 765.8
+  },
+  {
+   "id": 288,
+   "speaker": "Lily",
+   "en": "To finish something in a neat, organized way.",
+   "zh": "以整洁有序的方式完成某事。",
+   "start": 765.8,
+   "end": 769.1
+  },
+  {
+   "id": 289,
+   "speaker": "Lily",
+   "en": "We are wrapping up the cleaning now.",
+   "zh": "我们现在正在收尾清洁工作。",
+   "start": 769.7,
+   "end": 771.7
+  },
+  {
+   "id": 290,
+   "speaker": "Emma",
+   "en": "Excellent.",
+   "zh": "太棒了。",
+   "start": 772.0,
+   "end": 772.3
+  },
+  {
+   "id": 291,
+   "speaker": "Emma",
+   "en": "And remember our four-part handover.",
+   "zh": "记住我们的四部分交接。",
+   "start": 772.9,
+   "end": 774.8
+  },
+  {
+   "id": 292,
+   "speaker": "Emma",
+   "en": "Done, not done, watch, and next step.",
+   "zh": "已完成、未完成、留意和下一步。",
+   "start": 775.3,
+   "end": 778.3
+  },
+  {
+   "id": 293,
+   "speaker": "Lily",
+   "en": "That structure works everywhere.",
+   "zh": "那个结构在任何地方都适用。",
+   "start": 778.5,
+   "end": 780.1
+  },
+  {
+   "id": 294,
+   "speaker": "Lily",
+   "en": "At a shipyard, in a hospital, in a restaurant, even at home when you ask a friend to feed your dog.",
+   "zh": "在船厂、在医院、在餐厅，甚至在家当你请朋友喂你的狗时。",
+   "start": 780.6,
+   "end": 787.4
+  },
+  {
+   "id": 295,
+   "speaker": "Emma",
+   "en": "That is true.",
+   "zh": "没错。",
+   "start": 787.7,
+   "end": 788.4
+  },
+  {
+   "id": 296,
+   "speaker": "Emma",
+   "en": "The dog is fed, the walk is outstanding, keep an eye on the water bowl, and follow up with me tomorrow.",
+   "zh": "狗喂过了，散步未完成，留意水碗，明天跟进我。",
+   "start": 788.7,
+   "end": 794.6
+  },
+  {
+   "id": 297,
+   "speaker": "Lily",
+   "en": "See?",
+   "zh": "看？",
+   "start": 794.6,
+   "end": 795.1
+  },
+  {
+   "id": 298,
+   "speaker": "Lily",
+   "en": "English for work is also English for life.",
+   "zh": "工作英语也是生活英语。",
+   "start": 795.5,
+   "end": 798.0
+  },
+  {
+   "id": 299,
+   "speaker": "Emma",
+   "en": "For practice today, try this.",
+   "zh": "今天的练习，试试这个。",
+   "start": 798.4,
+   "end": 799.7
+  },
+  {
+   "id": 300,
+   "speaker": "Emma",
+   "en": "Think about your own work or study.",
+   "zh": "想想你自己的工作或学习。",
+   "start": 800.2,
+   "end": 802.0
+  },
+  {
+   "id": 301,
+   "speaker": "Emma",
+   "en": "Say three sentences out loud.",
+   "zh": "大声说三句话。",
+   "start": 802.5,
+   "end": 804.3
+  },
+  {
+   "id": 302,
+   "speaker": "Emma",
+   "en": "One thing is done.",
+   "zh": "一件事已完成。",
+   "start": 804.9,
+   "end": 805.9
+  },
+  {
+   "id": 303,
+   "speaker": "Emma",
+   "en": "One thing is still outstanding.",
+   "zh": "一件事仍未完成。",
+   "start": 806.5,
+   "end": 808.0
+  },
+  {
+   "id": 304,
+   "speaker": "Emma",
+   "en": "And one thing you will follow up on tomorrow.",
+   "zh": "还有一件事你明天会跟进。",
+   "start": 808.5,
+   "end": 811.1
+  },
+  {
+   "id": 305,
+   "speaker": "Lily",
+   "en": "For example, my report is wrapped up.",
+   "zh": "比如，我的报告已收尾。",
+   "start": 811.4,
+   "end": 813.6
+  },
+  {
+   "id": 306,
+   "speaker": "Lily",
+   "en": "My presentation is still outstanding.",
+   "zh": "我的演示仍未完成。",
+   "start": 814.0,
+   "end": 816.0
+  },
+  {
+   "id": 307,
+   "speaker": "Lily",
+   "en": "I will follow up on it tomorrow morning.",
+   "zh": "我明天早上会跟进它。",
+   "start": 816.4,
+   "end": 818.4
+  },
+  {
+   "id": 308,
+   "speaker": "Emma",
+   "en": "Perfect practice.",
+   "zh": "完美的练习。",
+   "start": 818.8,
+   "end": 819.6
+  },
+  {
+   "id": 309,
+   "speaker": "Emma",
+   "en": "Short, clear, and useful.",
+   "zh": "简短、清晰、有用。",
+   "start": 820.0,
+   "end": 821.7
+  },
+  {
+   "id": 310,
+   "speaker": "Lily",
+   "en": "Thank you for listening, everyone.",
+   "zh": "谢谢大家的收听。",
+   "start": 821.9,
+   "end": 823.3
+  },
+  {
+   "id": 311,
+   "speaker": "Lily",
+   "en": "We are proud of you for showing up and practicing today.",
+   "zh": "我们为你今天出现并练习感到自豪。",
+   "start": 823.3,
+   "end": 827.7
+  },
+  {
+   "id": 312,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 827.9,
+   "end": 828.2
+  },
+  {
+   "id": 313,
+   "speaker": "Emma",
+   "en": "Keep going, one clear sentence at a time.",
+   "zh": "继续前进，一次一句清晰的话。",
+   "start": 828.6,
+   "end": 831.0
+  },
+  {
+   "id": 314,
+   "speaker": "Emma",
+   "en": "We will see you tomorrow for a new topic.",
+   "zh": "我们明天见，聊新话题。",
+   "start": 831.5,
+   "end": 833.3
+  },
+  {
+   "id": 315,
+   "speaker": "Lily",
+   "en": "Bye for now, and have a safe and happy day.",
+   "zh": "暂时再见，祝你度过安全快乐的一天。",
+   "start": 833.6,
+   "end": 836.7
+  }
+ ],
+ "expressions": [
+  {
+   "example_en": "I will hand over to the night shift at six o'clock.",
+   "example_zh": "我将在六点交接给夜班。",
+   "meaning_zh": "把工作/责任交给某人，名词是 handover（交接）",
+   "phrase": "hand over (to someone)"
+  },
+  {
+   "example_en": "Let me bring you up to speed on the steel work.",
+   "example_zh": "让我让你了解钢结构工作的最新情况。",
+   "meaning_zh": "让某人了解最新情况，跟上进度",
+   "phrase": "bring someone up to speed (on something)"
+  },
+  {
+   "example_en": "We still have three outstanding items on the checklist.",
+   "example_zh": "我们的清单上还有三项未完成的事项。",
+   "meaning_zh": "尚未完成的、待办的",
+   "phrase": "outstanding"
+  },
+  {
+   "example_en": "Please keep an eye on the wet walkway.",
+   "example_zh": "请留意湿滑的走道。",
+   "meaning_zh": "盯住、留意，定期检查",
+   "phrase": "keep an eye on something"
+  },
+  {
+   "example_en": "I want to flag one safety issue before you start.",
+   "example_zh": "我想在你开始之前指出一个安全问题。",
+   "meaning_zh": "指出/提醒注意问题、风险",
+   "phrase": "flag something"
+  },
+  {
+   "example_en": "I will follow up on the delivery at eight o'clock.",
+   "example_zh": "我将在八点跟进交付。",
+   "meaning_zh": "跟进某事 / 跟进某人",
+   "phrase": "follow up on something / follow up with someone"
+  },
+  {
+   "example_en": "We are wrapping up the cleaning in tank number two.",
+   "example_zh": "我们正在收尾二号舱的清洁工作。",
+   "meaning_zh": "收尾、把一件事整洁地做完",
+   "phrase": "wrap up"
+  }
+ ],
+ "shadowing": [
+  "Let me bring you up to speed before I hand over.",
+  "Overall, we are in good shape.",
+  "Two things are outstanding.",
+  "Please keep an eye on that area.",
+  "I will follow up on the delivery, and I will write the time in the logbook."
+ ]
+}

@@ -1,0 +1,2919 @@
+{
+ "date": "2026-12-28",
+ "episode": 16,
+ "title": "Rescheduling Plans Without Feeling Awkward",
+ "topic": "social",
+ "level": "intermediate",
+ "duration_sec": 841,
+ "audio": "audio.mp3",
+ "summary_zh": "和朋友约好的计划临时要改：怎么简短说明原因、道歉、并马上给出新时间，既不冷淡也不尴尬。核心三步是说明、道歉、给新方案。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, and welcome back.",
+   "zh": "你好，欢迎回来。",
+   "start": 0.0,
+   "end": 1.4
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 1.6,
+   "end": 2.3
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 2.7,
+   "end": 3.5
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "Emma, can I tell you about a small problem from last week?",
+   "zh": "Emma，我能跟你说说上周的一个小问题吗？",
+   "start": 4.2,
+   "end": 7.4
+  },
+  {
+   "id": 5,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 7.7,
+   "end": 8.1
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "What happened?",
+   "zh": "发生了什么？",
+   "start": 8.7,
+   "end": 9.3
+  },
+  {
+   "id": 7,
+   "speaker": "Lily",
+   "en": "I had dinner plans with a friend on Friday night.",
+   "zh": "我周五晚上和朋友有晚餐计划。",
+   "start": 9.6,
+   "end": 12.4
+  },
+  {
+   "id": 8,
+   "speaker": "Lily",
+   "en": "Then my cousin arrived in town, and I had to change everything.",
+   "zh": "然后我表妹来到镇上，我不得不改变一切。",
+   "start": 12.8,
+   "end": 16.9
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "I felt so awkward sending that message.",
+   "zh": "发那条消息时我感觉非常尴尬。",
+   "start": 17.6,
+   "end": 20.0
+  },
+  {
+   "id": 10,
+   "speaker": "Emma",
+   "en": "Oh, I know that feeling.",
+   "zh": "哦，我懂那种感觉。",
+   "start": 20.4,
+   "end": 21.8
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "You do not want your friend to think you do not care.",
+   "zh": "你不想让朋友觉得你不在乎。",
+   "start": 22.3,
+   "end": 25.0
+  },
+  {
+   "id": 12,
+   "speaker": "Lily",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 25.3,
+   "end": 25.7
+  },
+  {
+   "id": 13,
+   "speaker": "Lily",
+   "en": "I wrote, I am sorry, I cannot come.",
+   "zh": "我写道，对不起，我不能来了。",
+   "start": 26.4,
+   "end": 28.8
+  },
+  {
+   "id": 14,
+   "speaker": "Lily",
+   "en": "Then I stared at the message for ten minutes.",
+   "zh": "然后我盯着那条消息看了十分钟。",
+   "start": 29.3,
+   "end": 31.9
+  },
+  {
+   "id": 15,
+   "speaker": "Lily",
+   "en": "It sounded cold, and a little rude.",
+   "zh": "它听起来冷淡，还有点粗鲁。",
+   "start": 32.5,
+   "end": 34.8
+  },
+  {
+   "id": 16,
+   "speaker": "Emma",
+   "en": "Well, that is our topic today.",
+   "zh": "这就是我们今天的主题。",
+   "start": 35.1,
+   "end": 36.7
+  },
+  {
+   "id": 17,
+   "speaker": "Emma",
+   "en": "We are going to learn warm, natural English for changing plans with a friend.",
+   "zh": "我们将学习温暖自然的英语，用于和朋友改变计划。",
+   "start": 37.2,
+   "end": 42.0
+  },
+  {
+   "id": 18,
+   "speaker": "Lily",
+   "en": "So this is social English.",
+   "zh": "所以这是社交英语。",
+   "start": 42.2,
+   "end": 44.2
+  },
+  {
+   "id": 19,
+   "speaker": "Lily",
+   "en": "Making plans, changing plans, and keeping the friendship happy.",
+   "zh": "制定计划、改变计划，并保持友谊愉快。",
+   "start": 44.7,
+   "end": 48.4
+  },
+  {
+   "id": 20,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 48.7,
+   "end": 49.0
+  },
+  {
+   "id": 21,
+   "speaker": "Emma",
+   "en": "Life happens.",
+   "zh": "生活总有意外。",
+   "start": 49.6,
+   "end": 50.1
+  },
+  {
+   "id": 22,
+   "speaker": "Emma",
+   "en": "Trains are late, family visits, work runs long.",
+   "zh": "火车晚点、家人来访、工作拖长。",
+   "start": 50.6,
+   "end": 53.5
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "A good friend understands, especially when you explain clearly and offer a new time.",
+   "zh": "好朋友会理解，尤其是当你清楚解释并提出新时间时。",
+   "start": 54.1,
+   "end": 59.2
+  },
+  {
+   "id": 24,
+   "speaker": "Lily",
+   "en": "Today we will learn seven key expressions.",
+   "zh": "今天我们将学习七个关键表达。",
+   "start": 59.5,
+   "end": 62.1
+  },
+  {
+   "id": 25,
+   "speaker": "Lily",
+   "en": "Then we will do a role-play, where I have to move a Saturday dinner to Sunday lunch.",
+   "zh": "然后我们会做一个角色扮演，我必须把周六的晚餐移到周日的午餐。",
+   "start": 62.8,
+   "end": 68.7
+  },
+  {
+   "id": 26,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 69.0,
+   "end": 69.3
+  },
+  {
+   "id": 27,
+   "speaker": "Emma",
+   "en": "Let us start with expression number one.",
+   "zh": "让我们从第一个表达开始。",
+   "start": 69.9,
+   "end": 71.9
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "Something came up.",
+   "zh": "something came up。",
+   "start": 72.4,
+   "end": 73.4
+  },
+  {
+   "id": 29,
+   "speaker": "Lily",
+   "en": "Something came up.",
+   "zh": "something came up。",
+   "start": 73.5,
+   "end": 74.8
+  },
+  {
+   "id": 30,
+   "speaker": "Lily",
+   "en": "Came up sounds like something rose up from the ground.",
+   "zh": "came up 听起来像有什么东西从地下升起来。",
+   "start": 75.0,
+   "end": 78.1
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "It is a picture like that.",
+   "zh": "是类似那样的画面。",
+   "start": 78.4,
+   "end": 79.5
+  },
+  {
+   "id": 32,
+   "speaker": "Emma",
+   "en": "When something comes up, a new problem or duty appears suddenly.",
+   "zh": "当 something comes up，一个新问题或职责突然出现。",
+   "start": 79.7,
+   "end": 83.7
+  },
+  {
+   "id": 33,
+   "speaker": "Emma",
+   "en": "It was not in your plan, but now you must deal with it.",
+   "zh": "它不在你的计划中，但现在你必须处理它。",
+   "start": 84.2,
+   "end": 87.3
+  },
+  {
+   "id": 34,
+   "speaker": "Lily",
+   "en": "So I can say, I am so sorry, something came up at work.",
+   "zh": "所以我可以说，真的很抱歉，工作上临时有事。",
+   "start": 87.3,
+   "end": 91.5
+  },
+  {
+   "id": 35,
+   "speaker": "Emma",
+   "en": "Yes, that is very natural.",
+   "zh": "对，那非常自然。",
+   "start": 91.8,
+   "end": 93.9
+  },
+  {
+   "id": 36,
+   "speaker": "Emma",
+   "en": "For example, I wanted to meet you tonight, but something came up with my family.",
+   "zh": "比如，我想今晚见你，但家里临时有事。",
+   "start": 94.2,
+   "end": 98.4
+  },
+  {
+   "id": 37,
+   "speaker": "Lily",
+   "en": "Is it polite, or does it sound like I am hiding the real reason?",
+   "zh": "它礼貌吗，还是听起来像我在隐瞒真正的原因？",
+   "start": 98.6,
+   "end": 103.0
+  },
+  {
+   "id": 38,
+   "speaker": "Emma",
+   "en": "It is polite, and it gives you a little privacy.",
+   "zh": "它礼貌，并给你一点隐私。",
+   "start": 103.3,
+   "end": 105.7
+  },
+  {
+   "id": 39,
+   "speaker": "Emma",
+   "en": "You do not have to explain every detail.",
+   "zh": "你不必解释每个细节。",
+   "start": 106.1,
+   "end": 108.2
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "But with a close friend, a short reason is kind.",
+   "zh": "但和亲密的朋友，一句简短的理由是体贴的。",
+   "start": 108.6,
+   "end": 111.3
+  },
+  {
+   "id": 41,
+   "speaker": "Emma",
+   "en": "Something came up, my cousin is visiting for one night only.",
+   "zh": "临时有事，我表妹只来住一晚。",
+   "start": 111.7,
+   "end": 115.1
+  },
+  {
+   "id": 42,
+   "speaker": "Lily",
+   "en": "That sounds much better than just, I cannot come.",
+   "zh": "那听起来比只说“我不能来”好得多。",
+   "start": 115.1,
+   "end": 118.6
+  },
+  {
+   "id": 43,
+   "speaker": "Emma",
+   "en": "Much better.",
+   "zh": "好得多。",
+   "start": 118.9,
+   "end": 119.4
+  },
+  {
+   "id": 44,
+   "speaker": "Emma",
+   "en": "Now expression number two.",
+   "zh": "现在来看第二个表达。",
+   "start": 119.8,
+   "end": 121.1
+  },
+  {
+   "id": 45,
+   "speaker": "Emma",
+   "en": "Take a rain check.",
+   "zh": "take a rain check。",
+   "start": 121.7,
+   "end": 122.8
+  },
+  {
+   "id": 46,
+   "speaker": "Lily",
+   "en": "A rain check.",
+   "zh": "a rain check。",
+   "start": 123.1,
+   "end": 123.7
+  },
+  {
+   "id": 47,
+   "speaker": "Lily",
+   "en": "Rain, and a check, like a bank check?",
+   "zh": "rain 和 check，像银行支票？",
+   "start": 124.2,
+   "end": 127.3
+  },
+  {
+   "id": 48,
+   "speaker": "Emma",
+   "en": "Good question.",
+   "zh": "好问题。",
+   "start": 127.6,
+   "end": 128.0
+  },
+  {
+   "id": 49,
+   "speaker": "Emma",
+   "en": "Long ago, if a baseball game was stopped by rain, people got a ticket to come back another day.",
+   "zh": "很久以前，如果棒球比赛因雨停止，人们会得到一张票，可以改天再来。",
+   "start": 128.6,
+   "end": 134.0
+  },
+  {
+   "id": 50,
+   "speaker": "Emma",
+   "en": "That ticket was called a rain check.",
+   "zh": "那张票被称为 rain check。",
+   "start": 134.5,
+   "end": 136.6
+  },
+  {
+   "id": 51,
+   "speaker": "Lily",
+   "en": "Ah, so today it means, not today, but please invite me again another time.",
+   "zh": "啊，所以今天它的意思是，不是今天，但请改天再邀请我。",
+   "start": 136.9,
+   "end": 142.4
+  },
+  {
+   "id": 52,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 142.6,
+   "end": 143.1
+  },
+  {
+   "id": 53,
+   "speaker": "Emma",
+   "en": "You say, I cannot make it tonight, but can I take a rain check?",
+   "zh": "你说，我今晚来不了，但我能改天再约吗？",
+   "start": 143.1,
+   "end": 147.1
+  },
+  {
+   "id": 54,
+   "speaker": "Lily",
+   "en": "Make it.",
+   "zh": "make it。",
+   "start": 147.4,
+   "end": 147.9
+  },
+  {
+   "id": 55,
+   "speaker": "Lily",
+   "en": "That means come, or attend, right?",
+   "zh": "意思是来，或参加，对吧？",
+   "start": 148.2,
+   "end": 150.9
+  },
+  {
+   "id": 56,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 151.3,
+   "end": 151.6
+  },
+  {
+   "id": 57,
+   "speaker": "Emma",
+   "en": "I cannot make it means I cannot come.",
+   "zh": "I cannot make it 的意思是我不能来。",
+   "start": 151.8,
+   "end": 154.6
+  },
+  {
+   "id": 58,
+   "speaker": "Emma",
+   "en": "And take a rain check means let us do it another day instead.",
+   "zh": "take a rain check 的意思是让我们改天再做。",
+   "start": 154.6,
+   "end": 158.5
+  },
+  {
+   "id": 59,
+   "speaker": "Lily",
+   "en": "For example, I have to work late tonight.",
+   "zh": "比如，我今晚必须工作到很晚。",
+   "start": 158.8,
+   "end": 161.5
+  },
+  {
+   "id": 60,
+   "speaker": "Lily",
+   "en": "Can I take a rain check on dinner?",
+   "zh": "晚餐能改天再约吗？",
+   "start": 161.7,
+   "end": 163.8
+  },
+  {
+   "id": 61,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 164.1,
+   "end": 164.4
+  },
+  {
+   "id": 62,
+   "speaker": "Emma",
+   "en": "Notice we say a rain check on something.",
+   "zh": "注意我们说 a rain check on something。",
+   "start": 164.7,
+   "end": 167.2
+  },
+  {
+   "id": 63,
+   "speaker": "Emma",
+   "en": "A rain check on dinner, a rain check on coffee.",
+   "zh": "a rain check on dinner、a rain check on coffee。",
+   "start": 167.6,
+   "end": 169.7
+  },
+  {
+   "id": 64,
+   "speaker": "Lily",
+   "en": "And if my friend invites me, I can answer, I would love to, but I need to take a rain check this time.",
+   "zh": "如果朋友邀请我，我可以回答，我很乐意，但这次我需要改天再约。",
+   "start": 170.0,
+   "end": 176.8
+  },
+  {
+   "id": 65,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 177.0,
+   "end": 177.3
+  },
+  {
+   "id": 66,
+   "speaker": "Emma",
+   "en": "It says no to today, but yes to the friendship.",
+   "zh": "它对今天说不，但对友谊说是。",
+   "start": 177.8,
+   "end": 180.9
+  },
+  {
+   "id": 67,
+   "speaker": "Lily",
+   "en": "I like that.",
+   "zh": "我喜欢这样。",
+   "start": 181.3,
+   "end": 181.7
+  },
+  {
+   "id": 68,
+   "speaker": "Lily",
+   "en": "Expression number three, please.",
+   "zh": "请讲第三个表达。",
+   "start": 182.0,
+   "end": 183.6
+  },
+  {
+   "id": 69,
+   "speaker": "Emma",
+   "en": "Push something back.",
+   "zh": "push something back。",
+   "start": 183.9,
+   "end": 185.0
+  },
+  {
+   "id": 70,
+   "speaker": "Lily",
+   "en": "Push back.",
+   "zh": "push back。",
+   "start": 185.3,
+   "end": 185.8
+  },
+  {
+   "id": 71,
+   "speaker": "Lily",
+   "en": "Like pushing a chair back from the table?",
+   "zh": "就像把椅子从桌边推开？",
+   "start": 186.2,
+   "end": 188.9
+  },
+  {
+   "id": 72,
+   "speaker": "Emma",
+   "en": "Yes, you move it later.",
+   "zh": "对，你把它移得更晚。",
+   "start": 189.2,
+   "end": 190.8
+  },
+  {
+   "id": 73,
+   "speaker": "Emma",
+   "en": "To push something back means to move it to a later time or a later day.",
+   "zh": "push something back 的意思是把它移到更晚的时间或更晚的一天。",
+   "start": 191.3,
+   "end": 195.8
+  },
+  {
+   "id": 74,
+   "speaker": "Lily",
+   "en": "So, can we push dinner back to Sunday?",
+   "zh": "所以，我们能把晚餐推迟到周日吗？",
+   "start": 196.0,
+   "end": 198.8
+  },
+  {
+   "id": 75,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 199.2,
+   "end": 199.7
+  },
+  {
+   "id": 76,
+   "speaker": "Emma",
+   "en": "Or, let us push our meeting back by one hour.",
+   "zh": "或者，让我们把会议推迟一小时。",
+   "start": 199.7,
+   "end": 203.3
+  },
+  {
+   "id": 77,
+   "speaker": "Lily",
+   "en": "By one hour.",
+   "zh": "by one hour。",
+   "start": 203.6,
+   "end": 204.6
+  },
+  {
+   "id": 78,
+   "speaker": "Lily",
+   "en": "So push back to Sunday, and push back by one hour.",
+   "zh": "所以 push back to Sunday，和 push back by one hour。",
+   "start": 205.0,
+   "end": 208.8
+  },
+  {
+   "id": 79,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 209.1,
+   "end": 209.4
+  },
+  {
+   "id": 80,
+   "speaker": "Emma",
+   "en": "To tells us the new time.",
+   "zh": "to 告诉我们新时间。",
+   "start": 209.7,
+   "end": 211.2
+  },
+  {
+   "id": 81,
+   "speaker": "Emma",
+   "en": "By tells us how much later.",
+   "zh": "by 告诉我们晚多少。",
+   "start": 211.6,
+   "end": 213.3
+  },
+  {
+   "id": 82,
+   "speaker": "Lily",
+   "en": "Can I use it at work, too?",
+   "zh": "我也可以在工作中用它吗？",
+   "start": 213.5,
+   "end": 215.3
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "All the time.",
+   "zh": "一直可以。",
+   "start": 215.6,
+   "end": 216.2
+  },
+  {
+   "id": 84,
+   "speaker": "Emma",
+   "en": "The team pushed the presentation back to next week.",
+   "zh": "团队把演示推迟到了下周。",
+   "start": 216.6,
+   "end": 219.1
+  },
+  {
+   "id": 85,
+   "speaker": "Emma",
+   "en": "Or, sorry, I need to push our call back thirty minutes.",
+   "zh": "或者，对不起，我需要把我们的通话推迟三十分钟。",
+   "start": 219.1,
+   "end": 222.5
+  },
+  {
+   "id": 86,
+   "speaker": "Lily",
+   "en": "That is useful.",
+   "zh": "那很有用。",
+   "start": 222.9,
+   "end": 223.9
+  },
+  {
+   "id": 87,
+   "speaker": "Lily",
+   "en": "It is softer than cancel.",
+   "zh": "它比 cancel 更柔和。",
+   "start": 224.3,
+   "end": 225.9
+  },
+  {
+   "id": 88,
+   "speaker": "Lily",
+   "en": "We are not ending the plan, we are only moving it.",
+   "zh": "我们不是结束计划，我们只是移动它。",
+   "start": 226.4,
+   "end": 229.5
+  },
+  {
+   "id": 89,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 229.6,
+   "end": 230.1
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "Cancel can sound final.",
+   "zh": "cancel 可能听起来是最终的。",
+   "start": 230.4,
+   "end": 231.9
+  },
+  {
+   "id": 91,
+   "speaker": "Emma",
+   "en": "Push back keeps the plan alive.",
+   "zh": "push back 让计划保持活力。",
+   "start": 232.4,
+   "end": 234.3
+  },
+  {
+   "id": 92,
+   "speaker": "Lily",
+   "en": "Expression number four.",
+   "zh": "第四个表达。",
+   "start": 234.5,
+   "end": 236.3
+  },
+  {
+   "id": 93,
+   "speaker": "Emma",
+   "en": "Works for me.",
+   "zh": "works for me。",
+   "start": 236.7,
+   "end": 237.3
+  },
+  {
+   "id": 94,
+   "speaker": "Lily",
+   "en": "Works for me.",
+   "zh": "works for me。",
+   "start": 237.5,
+   "end": 238.2
+  },
+  {
+   "id": 95,
+   "speaker": "Lily",
+   "en": "The plan is working, like a machine?",
+   "zh": "计划在运转，像机器一样？",
+   "start": 238.5,
+   "end": 241.5
+  },
+  {
+   "id": 96,
+   "speaker": "Emma",
+   "en": "In a way.",
+   "zh": "在某种程度上。",
+   "start": 241.8,
+   "end": 242.2
+  },
+  {
+   "id": 97,
+   "speaker": "Emma",
+   "en": "If a time works for you, that time is good and possible for you.",
+   "zh": "如果一个时间 works for you，那个时间对你来说是好的、可行的。",
+   "start": 243.0,
+   "end": 247.0
+  },
+  {
+   "id": 98,
+   "speaker": "Emma",
+   "en": "You are free, and you are happy with it.",
+   "zh": "你有空，而且你对它满意。",
+   "start": 247.4,
+   "end": 250.0
+  },
+  {
+   "id": 99,
+   "speaker": "Lily",
+   "en": "So my friend asks, does Sunday at noon work for you?",
+   "zh": "所以我朋友问，周日中午对你合适吗？",
+   "start": 250.2,
+   "end": 254.0
+  },
+  {
+   "id": 100,
+   "speaker": "Lily",
+   "en": "And I say, yes, that works for me.",
+   "zh": "我说，是的，那对我合适。",
+   "start": 254.5,
+   "end": 256.8
+  },
+  {
+   "id": 101,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 256.8,
+   "end": 257.3
+  },
+  {
+   "id": 102,
+   "speaker": "Emma",
+   "en": "That little question is so useful.",
+   "zh": "那个小问题非常有用。",
+   "start": 257.8,
+   "end": 259.6
+  },
+  {
+   "id": 103,
+   "speaker": "Emma",
+   "en": "Does Saturday work for you?",
+   "zh": "周六对你合适吗？",
+   "start": 260.1,
+   "end": 261.4
+  },
+  {
+   "id": 104,
+   "speaker": "Emma",
+   "en": "Does seven o'clock work for you?",
+   "zh": "七点对你合适吗？",
+   "start": 261.7,
+   "end": 263.3
+  },
+  {
+   "id": 105,
+   "speaker": "Lily",
+   "en": "It is better than, is Saturday okay?",
+   "zh": "它比“周六可以吗？”更好。",
+   "start": 263.4,
+   "end": 265.9
+  },
+  {
+   "id": 106,
+   "speaker": "Lily",
+   "en": "Okay is fine, but work for you sounds friendly and natural.",
+   "zh": "okay 没问题，但 work for you 听起来友好自然。",
+   "start": 266.6,
+   "end": 271.2
+  },
+  {
+   "id": 107,
+   "speaker": "Emma",
+   "en": "And you can answer in a negative way, too.",
+   "zh": "你也可以用否定方式回答。",
+   "start": 271.6,
+   "end": 273.5
+  },
+  {
+   "id": 108,
+   "speaker": "Emma",
+   "en": "Sorry, Friday does not work for me, but Saturday does.",
+   "zh": "对不起，周五对我不合适，但周六可以。",
+   "start": 273.9,
+   "end": 277.2
+  },
+  {
+   "id": 109,
+   "speaker": "Lily",
+   "en": "Oh, that is a kind answer.",
+   "zh": "哦，那是个体贴的回答。",
+   "start": 277.4,
+   "end": 279.6
+  },
+  {
+   "id": 110,
+   "speaker": "Lily",
+   "en": "No, but here is a yes.",
+   "zh": "不，但这里有一个是。",
+   "start": 280.2,
+   "end": 282.0
+  },
+  {
+   "id": 111,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 282.4,
+   "end": 282.7
+  },
+  {
+   "id": 112,
+   "speaker": "Emma",
+   "en": "Good rescheduling always offers a new choice.",
+   "zh": "好的改期总是提出一个新的选择。",
+   "start": 283.1,
+   "end": 285.4
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "Now expression number five.",
+   "zh": "现在来看第五个表达。",
+   "start": 285.9,
+   "end": 287.5
+  },
+  {
+   "id": 114,
+   "speaker": "Emma",
+   "en": "Run late.",
+   "zh": "run late。",
+   "start": 287.8,
+   "end": 288.6
+  },
+  {
+   "id": 115,
+   "speaker": "Lily",
+   "en": "Run late.",
+   "zh": "run late。",
+   "start": 288.9,
+   "end": 289.5
+  },
+  {
+   "id": 116,
+   "speaker": "Lily",
+   "en": "Am I running, like exercise?",
+   "zh": "我在跑步，像锻炼那样？",
+   "start": 290.0,
+   "end": 292.1
+  },
+  {
+   "id": 117,
+   "speaker": "Emma",
+   "en": "Not really.",
+   "zh": "不完全是。",
+   "start": 292.6,
+   "end": 293.0
+  },
+  {
+   "id": 118,
+   "speaker": "Emma",
+   "en": "To run late means to be behind your planned time.",
+   "zh": "run late 的意思是落后于你计划的时间。",
+   "start": 293.4,
+   "end": 296.2
+  },
+  {
+   "id": 119,
+   "speaker": "Emma",
+   "en": "You are not on time, and you know it.",
+   "zh": "你不准时，而且你知道。",
+   "start": 296.7,
+   "end": 299.1
+  },
+  {
+   "id": 120,
+   "speaker": "Lily",
+   "en": "So I can message my friend, sorry, I am running late.",
+   "zh": "所以我可以给朋友发消息，对不起，我要迟到了。",
+   "start": 299.3,
+   "end": 303.1
+  },
+  {
+   "id": 121,
+   "speaker": "Lily",
+   "en": "I will be there in fifteen minutes.",
+   "zh": "我十五分钟后到。",
+   "start": 303.4,
+   "end": 305.1
+  },
+  {
+   "id": 122,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 305.4,
+   "end": 305.8
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "Notice we usually say I am running late, with ing.",
+   "zh": "注意我们通常说 I am running late，带 ing。",
+   "start": 306.2,
+   "end": 309.8
+  },
+  {
+   "id": 124,
+   "speaker": "Lily",
+   "en": "Can a meeting run late, too?",
+   "zh": "会议也可以 run late 吗？",
+   "start": 310.0,
+   "end": 312.7
+  },
+  {
+   "id": 125,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "可以。",
+   "start": 313.0,
+   "end": 313.3
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "The meeting ran late, so I missed my train.",
+   "zh": "会议拖晚了，所以我错过了火车。",
+   "start": 313.6,
+   "end": 316.2
+  },
+  {
+   "id": 127,
+   "speaker": "Emma",
+   "en": "Or, my class is running late today.",
+   "zh": "或者，我的课今天拖晚了。",
+   "start": 316.2,
+   "end": 318.7
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "That explains a change of plans very clearly.",
+   "zh": "那非常清楚地解释了计划的改变。",
+   "start": 319.0,
+   "end": 322.2
+  },
+  {
+   "id": 129,
+   "speaker": "Lily",
+   "en": "Sorry, my meeting is running late.",
+   "zh": "对不起，我的会议拖晚了。",
+   "start": 322.7,
+   "end": 324.8
+  },
+  {
+   "id": 130,
+   "speaker": "Lily",
+   "en": "Can we push dinner back by half an hour?",
+   "zh": "我们能把晚餐推迟半小时吗？",
+   "start": 325.0,
+   "end": 327.3
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "Lovely.",
+   "zh": "真好。",
+   "start": 327.7,
+   "end": 328.0
+  },
+  {
+   "id": 132,
+   "speaker": "Emma",
+   "en": "You used two expressions in one message.",
+   "zh": "你在一句话里用了两个表达。",
+   "start": 328.4,
+   "end": 330.8
+  },
+  {
+   "id": 133,
+   "speaker": "Emma",
+   "en": "That is real English.",
+   "zh": "那是真正的英语。",
+   "start": 331.1,
+   "end": 332.5
+  },
+  {
+   "id": 134,
+   "speaker": "Lily",
+   "en": "Thank you.",
+   "zh": "谢谢。",
+   "start": 332.8,
+   "end": 333.4
+  },
+  {
+   "id": 135,
+   "speaker": "Lily",
+   "en": "Expression number six.",
+   "zh": "第六个表达。",
+   "start": 333.7,
+   "end": 335.2
+  },
+  {
+   "id": 136,
+   "speaker": "Emma",
+   "en": "Play it by ear.",
+   "zh": "play it by ear。",
+   "start": 335.6,
+   "end": 336.4
+  },
+  {
+   "id": 137,
+   "speaker": "Lily",
+   "en": "Play it by ear.",
+   "zh": "play it by ear。",
+   "start": 336.6,
+   "end": 337.6
+  },
+  {
+   "id": 138,
+   "speaker": "Lily",
+   "en": "Like music without reading notes?",
+   "zh": "像不看乐谱演奏音乐？",
+   "start": 337.9,
+   "end": 340.3
+  },
+  {
+   "id": 139,
+   "speaker": "Emma",
+   "en": "Exactly that picture.",
+   "zh": "正是那个画面。",
+   "start": 340.6,
+   "end": 341.6
+  },
+  {
+   "id": 140,
+   "speaker": "Emma",
+   "en": "A musician who plays by ear listens and decides in the moment.",
+   "zh": "凭耳演奏的音乐家倾听并在当下决定。",
+   "start": 341.6,
+   "end": 346.0
+  },
+  {
+   "id": 141,
+   "speaker": "Emma",
+   "en": "So in daily life, play it by ear means we will not make a fixed plan.",
+   "zh": "所以在日常生活中，play it by ear 的意思是我们不会制定固定计划。",
+   "start": 346.7,
+   "end": 350.9
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "We will decide later, depending on how things go.",
+   "zh": "我们稍后再决定，取决于事情如何发展。",
+   "start": 351.2,
+   "end": 353.7
+  },
+  {
+   "id": 143,
+   "speaker": "Lily",
+   "en": "For example, I do not know when my cousin will leave.",
+   "zh": "比如，我不知道我表妹什么时候离开。",
+   "start": 354.0,
+   "end": 357.4
+  },
+  {
+   "id": 144,
+   "speaker": "Lily",
+   "en": "Can we play it by ear on Sunday?",
+   "zh": "我们周日能到时候再看吗？",
+   "start": 357.9,
+   "end": 359.7
+  },
+  {
+   "id": 145,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "可以。",
+   "start": 360.1,
+   "end": 360.4
+  },
+  {
+   "id": 146,
+   "speaker": "Emma",
+   "en": "Or, the weather looks strange this weekend.",
+   "zh": "或者，这周末天气看起来很奇怪。",
+   "start": 360.6,
+   "end": 363.1
+  },
+  {
+   "id": 147,
+   "speaker": "Emma",
+   "en": "Let us play it by ear.",
+   "zh": "让我们到时候再看。",
+   "start": 363.5,
+   "end": 364.7
+  },
+  {
+   "id": 148,
+   "speaker": "Lily",
+   "en": "Is it too relaxed for work?",
+   "zh": "它对工作来说太随意了吗？",
+   "start": 364.9,
+   "end": 367.2
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "With friends, it is warm and easy.",
+   "zh": "和朋友一起，它温暖轻松。",
+   "start": 367.5,
+   "end": 369.6
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "At work, be careful.",
+   "zh": "在工作中，要小心。",
+   "start": 370.0,
+   "end": 371.6
+  },
+  {
+   "id": 151,
+   "speaker": "Emma",
+   "en": "Your manager usually wants a clear time, not play it by ear.",
+   "zh": "你的经理通常想要一个明确的时间，而不是到时候再看。",
+   "start": 372.0,
+   "end": 375.5
+  },
+  {
+   "id": 152,
+   "speaker": "Lily",
+   "en": "Good advice.",
+   "zh": "好建议。",
+   "start": 375.7,
+   "end": 376.3
+  },
+  {
+   "id": 153,
+   "speaker": "Lily",
+   "en": "Friends, yes.",
+   "zh": "朋友，可以。",
+   "start": 376.8,
+   "end": 377.9
+  },
+  {
+   "id": 154,
+   "speaker": "Lily",
+   "en": "Boss, probably not.",
+   "zh": "老板，可能不行。",
+   "start": 378.4,
+   "end": 379.9
+  },
+  {
+   "id": 155,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 380.3,
+   "end": 380.6
+  },
+  {
+   "id": 156,
+   "speaker": "Emma",
+   "en": "And our last expression, number seven.",
+   "zh": "我们的最后一个表达，第七个。",
+   "start": 381.0,
+   "end": 382.9
+  },
+  {
+   "id": 157,
+   "speaker": "Emma",
+   "en": "Look forward to.",
+   "zh": "look forward to。",
+   "start": 383.5,
+   "end": 384.6
+  },
+  {
+   "id": 158,
+   "speaker": "Lily",
+   "en": "Look forward to.",
+   "zh": "look forward to。",
+   "start": 384.8,
+   "end": 385.7
+  },
+  {
+   "id": 159,
+   "speaker": "Lily",
+   "en": "I know this one, but I always make a grammar mistake.",
+   "zh": "我知道这个，但我总是犯语法错误。",
+   "start": 386.2,
+   "end": 389.9
+  },
+  {
+   "id": 160,
+   "speaker": "Emma",
+   "en": "Many learners do.",
+   "zh": "许多学习者都会。",
+   "start": 390.3,
+   "end": 391.2
+  },
+  {
+   "id": 161,
+   "speaker": "Emma",
+   "en": "Look forward to means you feel happy about something in the future.",
+   "zh": "look forward to 的意思是你对未来的某事感到高兴。",
+   "start": 391.6,
+   "end": 395.2
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "You are waiting for it with pleasure.",
+   "zh": "你愉快地等待它。",
+   "start": 395.7,
+   "end": 397.5
+  },
+  {
+   "id": 163,
+   "speaker": "Lily",
+   "en": "And the mistake is the verb after it.",
+   "zh": "错误在于它后面的动词。",
+   "start": 397.5,
+   "end": 400.6
+  },
+  {
+   "id": 164,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 400.8,
+   "end": 401.1
+  },
+  {
+   "id": 165,
+   "speaker": "Emma",
+   "en": "After look forward to, we use a noun, or a verb with ing.",
+   "zh": "在 look forward to 之后，我们使用名词，或带 ing 的动词。",
+   "start": 401.4,
+   "end": 405.8
+  },
+  {
+   "id": 166,
+   "speaker": "Emma",
+   "en": "I am looking forward to Sunday.",
+   "zh": "我很期待周日。",
+   "start": 406.5,
+   "end": 407.7
+  },
+  {
+   "id": 167,
+   "speaker": "Emma",
+   "en": "I am looking forward to seeing you.",
+   "zh": "我很期待见到你。",
+   "start": 408.2,
+   "end": 409.9
+  },
+  {
+   "id": 168,
+   "speaker": "Lily",
+   "en": "Not, I am looking forward to see you.",
+   "zh": "不是 I am looking forward to see you。",
+   "start": 410.2,
+   "end": 412.9
+  },
+  {
+   "id": 169,
+   "speaker": "Emma",
+   "en": "Correct.",
+   "zh": "正确。",
+   "start": 413.1,
+   "end": 413.4
+  },
+  {
+   "id": 170,
+   "speaker": "Emma",
+   "en": "It is seeing, eating, meeting.",
+   "zh": "是 seeing、eating、meeting。",
+   "start": 413.6,
+   "end": 415.9
+  },
+  {
+   "id": 171,
+   "speaker": "Emma",
+   "en": "I am looking forward to meeting your cousin.",
+   "zh": "我很期待见到你表妹。",
+   "start": 416.6,
+   "end": 418.5
+  },
+  {
+   "id": 172,
+   "speaker": "Lily",
+   "en": "That is a sweet sentence for changing plans.",
+   "zh": "那是改变计划时一句甜美的话。",
+   "start": 418.9,
+   "end": 421.5
+  },
+  {
+   "id": 173,
+   "speaker": "Lily",
+   "en": "I am sorry about tonight, but I am really looking forward to Sunday.",
+   "zh": "今晚很抱歉，但我真的很期待周日。",
+   "start": 422.2,
+   "end": 426.8
+  },
+  {
+   "id": 174,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 426.8,
+   "end": 427.4
+  },
+  {
+   "id": 175,
+   "speaker": "Emma",
+   "en": "It ends the message with warmth.",
+   "zh": "它以温暖结束消息。",
+   "start": 427.9,
+   "end": 429.4
+  },
+  {
+   "id": 176,
+   "speaker": "Emma",
+   "en": "Your friend hears, I still want to see you.",
+   "zh": "你的朋友听到的是，我仍然想见你。",
+   "start": 430.0,
+   "end": 432.2
+  },
+  {
+   "id": 177,
+   "speaker": "Lily",
+   "en": "Now, before the role-play, can we learn two small extra phrases?",
+   "zh": "现在，在角色扮演之前，我们能学习两个小的额外短语吗？",
+   "start": 432.4,
+   "end": 436.9
+  },
+  {
+   "id": 178,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 437.3,
+   "end": 437.6
+  },
+  {
+   "id": 179,
+   "speaker": "Emma",
+   "en": "First, sorry for the short notice.",
+   "zh": "第一个，sorry for the short notice。",
+   "start": 438.0,
+   "end": 439.9
+  },
+  {
+   "id": 180,
+   "speaker": "Lily",
+   "en": "Short notice means I am telling you very late, with little time to change your own plans.",
+   "zh": "short notice 的意思是我通知你得很晚，你几乎没有时间改变自己的计划。",
+   "start": 440.3,
+   "end": 445.9
+  },
+  {
+   "id": 181,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 446.3,
+   "end": 446.7
+  },
+  {
+   "id": 182,
+   "speaker": "Emma",
+   "en": "Sorry for the short notice, something came up.",
+   "zh": "抱歉通知得这么晚，临时有事。",
+   "start": 447.3,
+   "end": 449.3
+  },
+  {
+   "id": 183,
+   "speaker": "Emma",
+   "en": "It shows you respect your friend's time.",
+   "zh": "它表明你尊重朋友的时间。",
+   "start": 449.9,
+   "end": 451.7
+  },
+  {
+   "id": 184,
+   "speaker": "Lily",
+   "en": "And the second one?",
+   "zh": "第二个呢？",
+   "start": 452.0,
+   "end": 453.7
+  },
+  {
+   "id": 185,
+   "speaker": "Emma",
+   "en": "No worries.",
+   "zh": "no worries。",
+   "start": 453.9,
+   "end": 455.0
+  },
+  {
+   "id": 186,
+   "speaker": "Lily",
+   "en": "That is what the friend answers.",
+   "zh": "那是朋友回答的话。",
+   "start": 455.0,
+   "end": 457.1
+  },
+  {
+   "id": 187,
+   "speaker": "Lily",
+   "en": "No worries, these things happen.",
+   "zh": "没关系，这种事常有。",
+   "start": 457.6,
+   "end": 459.5
+  },
+  {
+   "id": 188,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 459.8,
+   "end": 460.1
+  },
+  {
+   "id": 189,
+   "speaker": "Emma",
+   "en": "No worries means do not feel bad, I am not angry.",
+   "zh": "no worries 的意思是不要难过，我不生气。",
+   "start": 460.4,
+   "end": 464.0
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "It is friendly and relaxed.",
+   "zh": "它友好放松。",
+   "start": 464.2,
+   "end": 466.1
+  },
+  {
+   "id": 191,
+   "speaker": "Lily",
+   "en": "These things happen.",
+   "zh": "这种事常有。",
+   "start": 466.5,
+   "end": 467.4
+  },
+  {
+   "id": 192,
+   "speaker": "Lily",
+   "en": "I love that.",
+   "zh": "我喜欢那句话。",
+   "start": 467.8,
+   "end": 468.5
+  },
+  {
+   "id": 193,
+   "speaker": "Lily",
+   "en": "It is kind.",
+   "zh": "它很体贴。",
+   "start": 468.8,
+   "end": 470.1
+  },
+  {
+   "id": 194,
+   "speaker": "Emma",
+   "en": "It is.",
+   "zh": "确实如此。",
+   "start": 470.6,
+   "end": 470.9
+  },
+  {
+   "id": 195,
+   "speaker": "Emma",
+   "en": "Before the role-play, let us practice three short messages, the kind you might really send on your phone.",
+   "zh": "在角色扮演之前，让我们练习三条简短的消息，就是你真的可能在手机上发送的那种。",
+   "start": 471.4,
+   "end": 476.7
+  },
+  {
+   "id": 196,
+   "speaker": "Lily",
+   "en": "Good idea.",
+   "zh": "好主意。",
+   "start": 477.0,
+   "end": 477.5
+  },
+  {
+   "id": 197,
+   "speaker": "Lily",
+   "en": "Message one, please.",
+   "zh": "请讲第一条消息。",
+   "start": 478.0,
+   "end": 479.1
+  },
+  {
+   "id": 198,
+   "speaker": "Emma",
+   "en": "Imagine you are sick on the day of a coffee plan.",
+   "zh": "想象你在喝咖啡计划的那天生病了。",
+   "start": 479.5,
+   "end": 482.6
+  },
+  {
+   "id": 199,
+   "speaker": "Emma",
+   "en": "What could you write?",
+   "zh": "你会写什么？",
+   "start": 482.9,
+   "end": 483.8
+  },
+  {
+   "id": 200,
+   "speaker": "Lily",
+   "en": "Hi, Anna.",
+   "zh": "你好，Anna。",
+   "start": 483.8,
+   "end": 484.5
+  },
+  {
+   "id": 201,
+   "speaker": "Lily",
+   "en": "I am so sorry, something came up.",
+   "zh": "真的很抱歉，临时有事。",
+   "start": 485.0,
+   "end": 486.8
+  },
+  {
+   "id": 202,
+   "speaker": "Lily",
+   "en": "I woke up with a bad cold.",
+   "zh": "我醒来时重感冒了。",
+   "start": 487.2,
+   "end": 488.9
+  },
+  {
+   "id": 203,
+   "speaker": "Lily",
+   "en": "Can I take a rain check on coffee?",
+   "zh": "咖啡能改天再约吗？",
+   "start": 489.2,
+   "end": 491.2
+  },
+  {
+   "id": 204,
+   "speaker": "Emma",
+   "en": "That is clear and kind.",
+   "zh": "那清楚又体贴。",
+   "start": 491.5,
+   "end": 492.9
+  },
+  {
+   "id": 205,
+   "speaker": "Emma",
+   "en": "Can you add a new time?",
+   "zh": "你能加一个新时间吗？",
+   "start": 493.5,
+   "end": 494.7
+  },
+  {
+   "id": 206,
+   "speaker": "Lily",
+   "en": "Does Thursday afternoon work for you?",
+   "zh": "周四下午对你合适吗？",
+   "start": 495.0,
+   "end": 497.1
+  },
+  {
+   "id": 207,
+   "speaker": "Lily",
+   "en": "I should feel better by then.",
+   "zh": "到那时我应该感觉好些了。",
+   "start": 497.5,
+   "end": 498.9
+  },
+  {
+   "id": 208,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 499.1,
+   "end": 499.4
+  },
+  {
+   "id": 209,
+   "speaker": "Emma",
+   "en": "You explained, you apologized, and you offered Thursday.",
+   "zh": "你解释了，你道歉了，你提出了周四。",
+   "start": 499.9,
+   "end": 503.1
+  },
+  {
+   "id": 210,
+   "speaker": "Emma",
+   "en": "Anna will not feel forgotten.",
+   "zh": "Anna 不会感到被遗忘。",
+   "start": 503.6,
+   "end": 505.6
+  },
+  {
+   "id": 211,
+   "speaker": "Lily",
+   "en": "Message two?",
+   "zh": "第二条消息？",
+   "start": 506.1,
+   "end": 507.3
+  },
+  {
+   "id": 212,
+   "speaker": "Emma",
+   "en": "Your train is slow, and you will arrive twenty minutes after the movie starts.",
+   "zh": "你的火车很慢，你将在电影开始二十分钟后到达。",
+   "start": 507.6,
+   "end": 511.8
+  },
+  {
+   "id": 213,
+   "speaker": "Emma",
+   "en": "The tickets are already bought.",
+   "zh": "票已经买了。",
+   "start": 512.2,
+   "end": 513.6
+  },
+  {
+   "id": 214,
+   "speaker": "Lily",
+   "en": "Oh no.",
+   "zh": "哦不。",
+   "start": 514.0,
+   "end": 514.3
+  },
+  {
+   "id": 215,
+   "speaker": "Lily",
+   "en": "I would write, I am running late.",
+   "zh": "我会写，我要迟到了。",
+   "start": 514.8,
+   "end": 516.8
+  },
+  {
+   "id": 216,
+   "speaker": "Lily",
+   "en": "My train is very slow today.",
+   "zh": "我的火车今天非常慢。",
+   "start": 517.2,
+   "end": 518.9
+  },
+  {
+   "id": 217,
+   "speaker": "Lily",
+   "en": "Please go in without me, and I will find my seat quietly.",
+   "zh": "请不用等我先进去，我会悄悄找到我的座位。",
+   "start": 519.5,
+   "end": 522.9
+  },
+  {
+   "id": 218,
+   "speaker": "Emma",
+   "en": "Excellent.",
+   "zh": "太棒了。",
+   "start": 523.4,
+   "end": 523.8
+  },
+  {
+   "id": 219,
+   "speaker": "Emma",
+   "en": "And notice, you did not ask everyone to wait.",
+   "zh": "注意，你没有要求大家等待。",
+   "start": 524.4,
+   "end": 527.1
+  },
+  {
+   "id": 220,
+   "speaker": "Emma",
+   "en": "You gave them a simple plan.",
+   "zh": "你给了他们一个简单的计划。",
+   "start": 527.6,
+   "end": 529.1
+  },
+  {
+   "id": 221,
+   "speaker": "Lily",
+   "en": "That feels polite.",
+   "zh": "那感觉很礼貌。",
+   "start": 529.4,
+   "end": 530.4
+  },
+  {
+   "id": 222,
+   "speaker": "Lily",
+   "en": "Message three?",
+   "zh": "第三条消息？",
+   "start": 531.1,
+   "end": 531.8
+  },
+  {
+   "id": 223,
+   "speaker": "Emma",
+   "en": "You and a friend want to get together this weekend, but neither of you knows your work schedule yet.",
+   "zh": "你和朋友想这周末聚一聚，但你们都还不知道工作安排。",
+   "start": 532.1,
+   "end": 536.9
+  },
+  {
+   "id": 224,
+   "speaker": "Lily",
+   "en": "Get together means meet and spend time together, right?",
+   "zh": "get together 的意思是见面并一起度过时间，对吧？",
+   "start": 537.1,
+   "end": 540.8
+  },
+  {
+   "id": 225,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 540.8,
+   "end": 541.3
+  },
+  {
+   "id": 226,
+   "speaker": "Emma",
+   "en": "It is warmer than meet.",
+   "zh": "它比 meet 更温暖。",
+   "start": 541.6,
+   "end": 543.1
+  },
+  {
+   "id": 227,
+   "speaker": "Emma",
+   "en": "Let us get together this weekend.",
+   "zh": "让我们这周末聚一聚。",
+   "start": 543.5,
+   "end": 545.1
+  },
+  {
+   "id": 228,
+   "speaker": "Lily",
+   "en": "So I could write, I would love to get together, but I do not know my Saturday schedule yet.",
+   "zh": "所以我可以写，我很乐意聚一聚，但我还不知道周六的安排。",
+   "start": 545.6,
+   "end": 551.3
+  },
+  {
+   "id": 229,
+   "speaker": "Lily",
+   "en": "Can we play it by ear?",
+   "zh": "我们能到时候再看吗？",
+   "start": 551.5,
+   "end": 552.8
+  },
+  {
+   "id": 230,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 553.1,
+   "end": 553.4
+  },
+  {
+   "id": 231,
+   "speaker": "Emma",
+   "en": "And your friend might answer, sure, no worries.",
+   "zh": "你的朋友可能会回答，当然，没关系。",
+   "start": 553.7,
+   "end": 556.7
+  },
+  {
+   "id": 232,
+   "speaker": "Emma",
+   "en": "Text me on Friday.",
+   "zh": "周五给我发短信。",
+   "start": 556.9,
+   "end": 557.7
+  },
+  {
+   "id": 233,
+   "speaker": "Lily",
+   "en": "Then on Friday I can say, Saturday evening works for me.",
+   "zh": "然后周五我可以说，周六晚上对我合适。",
+   "start": 558.0,
+   "end": 561.5
+  },
+  {
+   "id": 234,
+   "speaker": "Lily",
+   "en": "How about dinner at seven?",
+   "zh": "七点吃晚餐怎么样？",
+   "start": 561.8,
+   "end": 563.0
+  },
+  {
+   "id": 235,
+   "speaker": "Emma",
+   "en": "And finish with warmth.",
+   "zh": "以温暖结束。",
+   "start": 563.4,
+   "end": 564.6
+  },
+  {
+   "id": 236,
+   "speaker": "Emma",
+   "en": "I am looking forward to catching up.",
+   "zh": "我很期待聊聊近况。",
+   "start": 565.2,
+   "end": 567.0
+  },
+  {
+   "id": 237,
+   "speaker": "Lily",
+   "en": "Catching up.",
+   "zh": "catching up。",
+   "start": 567.2,
+   "end": 567.6
+  },
+  {
+   "id": 238,
+   "speaker": "Lily",
+   "en": "That means sharing news after a long time apart.",
+   "zh": "那意味着在长时间分开后分享消息。",
+   "start": 568.0,
+   "end": 571.1
+  },
+  {
+   "id": 239,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 571.4,
+   "end": 571.8
+  },
+  {
+   "id": 240,
+   "speaker": "Emma",
+   "en": "I am looking forward to catching up with you.",
+   "zh": "我很期待和你聊聊近况。",
+   "start": 572.5,
+   "end": 574.5
+  },
+  {
+   "id": 241,
+   "speaker": "Emma",
+   "en": "It is a lovely sentence for old friends.",
+   "zh": "那对老朋友来说是一句很暖心的话。",
+   "start": 574.8,
+   "end": 576.9
+  },
+  {
+   "id": 242,
+   "speaker": "Lily",
+   "en": "Emma, what is the biggest mistake learners make when they change plans?",
+   "zh": "Emma，学习者在改变计划时犯的最大错误是什么？",
+   "start": 577.2,
+   "end": 581.9
+  },
+  {
+   "id": 243,
+   "speaker": "Emma",
+   "en": "They write only the problem, and no new plan.",
+   "zh": "他们只写问题，没有新计划。",
+   "start": 582.4,
+   "end": 585.2
+  },
+  {
+   "id": 244,
+   "speaker": "Emma",
+   "en": "I cannot come.",
+   "zh": "我不能来。",
+   "start": 585.8,
+   "end": 586.8
+  },
+  {
+   "id": 245,
+   "speaker": "Emma",
+   "en": "Sorry.",
+   "zh": "对不起。",
+   "start": 587.0,
+   "end": 587.3
+  },
+  {
+   "id": 246,
+   "speaker": "Emma",
+   "en": "The friend is left wondering, does she still want to see me?",
+   "zh": "朋友会疑惑，她还想见我吗？",
+   "start": 588.1,
+   "end": 591.0
+  },
+  {
+   "id": 247,
+   "speaker": "Lily",
+   "en": "So always add the next step.",
+   "zh": "所以总是加上下一步。",
+   "start": 591.2,
+   "end": 594.0
+  },
+  {
+   "id": 248,
+   "speaker": "Emma",
+   "en": "Always.",
+   "zh": "总是。",
+   "start": 594.2,
+   "end": 594.5
+  },
+  {
+   "id": 249,
+   "speaker": "Emma",
+   "en": "A new day, a new time, or at least, let me check my schedule and text you tonight.",
+   "zh": "新的一天、新的时间，或者至少，让我查看我的日程，今晚给你发短信。",
+   "start": 594.9,
+   "end": 599.7
+  },
+  {
+   "id": 250,
+   "speaker": "Lily",
+   "en": "Let me check my schedule.",
+   "zh": "让我查看我的日程。",
+   "start": 600.0,
+   "end": 601.0
+  },
+  {
+   "id": 251,
+   "speaker": "Lily",
+   "en": "That is useful, too.",
+   "zh": "那也很有用。",
+   "start": 601.5,
+   "end": 602.7
+  },
+  {
+   "id": 252,
+   "speaker": "Emma",
+   "en": "Very useful.",
+   "zh": "非常有用。",
+   "start": 603.0,
+   "end": 603.5
+  },
+  {
+   "id": 253,
+   "speaker": "Emma",
+   "en": "And one more tip.",
+   "zh": "还有一个提示。",
+   "start": 603.9,
+   "end": 604.8
+  },
+  {
+   "id": 254,
+   "speaker": "Emma",
+   "en": "Tell your friend as early as you can.",
+   "zh": "尽可能早地告诉你的朋友。",
+   "start": 605.4,
+   "end": 607.3
+  },
+  {
+   "id": 255,
+   "speaker": "Emma",
+   "en": "A message in the morning is kind.",
+   "zh": "早上的消息是体贴的。",
+   "start": 607.7,
+   "end": 609.2
+  },
+  {
+   "id": 256,
+   "speaker": "Emma",
+   "en": "A message five minutes before dinner is hard.",
+   "zh": "晚餐前五分钟的消息是困难的。",
+   "start": 609.8,
+   "end": 612.3
+  },
+  {
+   "id": 257,
+   "speaker": "Lily",
+   "en": "Sorry for the short notice is helpful, but early notice is even better.",
+   "zh": "抱歉通知得这么晚有帮助，但提前通知更好。",
+   "start": 612.6,
+   "end": 617.8
+  },
+  {
+   "id": 258,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 618.1,
+   "end": 618.4
+  },
+  {
+   "id": 259,
+   "speaker": "Emma",
+   "en": "Now let us put everything together in a role-play.",
+   "zh": "现在让我们在角色扮演中把一切结合起来。",
+   "start": 618.8,
+   "end": 621.3
+  },
+  {
+   "id": 260,
+   "speaker": "Lily",
+   "en": "Great.",
+   "zh": "太好了。",
+   "start": 621.5,
+   "end": 621.8
+  },
+  {
+   "id": 261,
+   "speaker": "Lily",
+   "en": "What is the story?",
+   "zh": "故事是什么？",
+   "start": 622.2,
+   "end": 623.6
+  },
+  {
+   "id": 262,
+   "speaker": "Emma",
+   "en": "We planned dinner this Saturday at seven.",
+   "zh": "我们计划这周六七点吃晚餐。",
+   "start": 623.8,
+   "end": 625.5
+  },
+  {
+   "id": 263,
+   "speaker": "Emma",
+   "en": "I will be your friend, and you will call me because your cousin is visiting.",
+   "zh": "我将是你的朋友，你将打电话给我，因为你表妹来访。",
+   "start": 626.1,
+   "end": 630.3
+  },
+  {
+   "id": 264,
+   "speaker": "Lily",
+   "en": "Okay.",
+   "zh": "好的。",
+   "start": 630.5,
+   "end": 630.8
+  },
+  {
+   "id": 265,
+   "speaker": "Lily",
+   "en": "I will try to be clear, kind, and offer a new time.",
+   "zh": "我会努力清楚、体贴，并提出新时间。",
+   "start": 630.9,
+   "end": 635.1
+  },
+  {
+   "id": 266,
+   "speaker": "Lily",
+   "en": "Ring, ring.",
+   "zh": "叮铃铃。",
+   "start": 635.7,
+   "end": 636.1
+  },
+  {
+   "id": 267,
+   "speaker": "Emma",
+   "en": "Hi, Lily.",
+   "zh": "你好，Lily。",
+   "start": 636.4,
+   "end": 636.8
+  },
+  {
+   "id": 268,
+   "speaker": "Emma",
+   "en": "Are we still on for Saturday?",
+   "zh": "我们周六还照计划吗？",
+   "start": 637.3,
+   "end": 639.0
+  },
+  {
+   "id": 269,
+   "speaker": "Lily",
+   "en": "Hi, Emma.",
+   "zh": "你好，Emma。",
+   "start": 639.3,
+   "end": 639.8
+  },
+  {
+   "id": 270,
+   "speaker": "Lily",
+   "en": "I am calling about Saturday, and I am really sorry.",
+   "zh": "我打电话是关于周六的，我真的很抱歉。",
+   "start": 640.2,
+   "end": 644.2
+  },
+  {
+   "id": 271,
+   "speaker": "Lily",
+   "en": "Something came up.",
+   "zh": "临时有事。",
+   "start": 644.6,
+   "end": 645.7
+  },
+  {
+   "id": 272,
+   "speaker": "Lily",
+   "en": "My cousin is in town for one night only, and my family is having dinner together.",
+   "zh": "我表妹只在镇上住一晚，我家人要一起吃晚餐。",
+   "start": 646.2,
+   "end": 651.3
+  },
+  {
+   "id": 273,
+   "speaker": "Emma",
+   "en": "Oh, I see.",
+   "zh": "哦，我明白了。",
+   "start": 651.7,
+   "end": 652.7
+  },
+  {
+   "id": 274,
+   "speaker": "Emma",
+   "en": "No worries, these things happen.",
+   "zh": "没关系，这种事常有。",
+   "start": 653.1,
+   "end": 654.5
+  },
+  {
+   "id": 275,
+   "speaker": "Emma",
+   "en": "Family comes first.",
+   "zh": "家人优先。",
+   "start": 654.5,
+   "end": 655.7
+  },
+  {
+   "id": 276,
+   "speaker": "Lily",
+   "en": "Thank you for understanding.",
+   "zh": "谢谢你的理解。",
+   "start": 656.0,
+   "end": 657.1
+  },
+  {
+   "id": 277,
+   "speaker": "Lily",
+   "en": "Sorry for the short notice.",
+   "zh": "抱歉通知得这么晚。",
+   "start": 657.5,
+   "end": 658.8
+  },
+  {
+   "id": 278,
+   "speaker": "Lily",
+   "en": "I only found out this morning.",
+   "zh": "我今天早上才知道。",
+   "start": 659.2,
+   "end": 660.9
+  },
+  {
+   "id": 279,
+   "speaker": "Emma",
+   "en": "It is okay.",
+   "zh": "没关系。",
+   "start": 661.3,
+   "end": 661.8
+  },
+  {
+   "id": 280,
+   "speaker": "Emma",
+   "en": "So dinner on Saturday is off?",
+   "zh": "所以周六的晚餐取消了？",
+   "start": 662.2,
+   "end": 664.5
+  },
+  {
+   "id": 281,
+   "speaker": "Lily",
+   "en": "I am afraid so.",
+   "zh": "恐怕是的。",
+   "start": 664.8,
+   "end": 666.3
+  },
+  {
+   "id": 282,
+   "speaker": "Lily",
+   "en": "But I do not want to cancel completely.",
+   "zh": "但我不想完全取消。",
+   "start": 666.6,
+   "end": 669.0
+  },
+  {
+   "id": 283,
+   "speaker": "Lily",
+   "en": "Can we push dinner back to Sunday?",
+   "zh": "我们能把晚餐推迟到周日吗？",
+   "start": 669.7,
+   "end": 671.7
+  },
+  {
+   "id": 284,
+   "speaker": "Lily",
+   "en": "Or can I take a rain check?",
+   "zh": "或者我能改天再约吗？",
+   "start": 672.2,
+   "end": 673.9
+  },
+  {
+   "id": 285,
+   "speaker": "Emma",
+   "en": "Sunday could work.",
+   "zh": "周日可以。",
+   "start": 674.2,
+   "end": 675.4
+  },
+  {
+   "id": 286,
+   "speaker": "Emma",
+   "en": "What time were you thinking?",
+   "zh": "你想几点？",
+   "start": 675.7,
+   "end": 676.7
+  },
+  {
+   "id": 287,
+   "speaker": "Lily",
+   "en": "How about lunch at noon?",
+   "zh": "中午吃午餐怎么样？",
+   "start": 677.1,
+   "end": 678.4
+  },
+  {
+   "id": 288,
+   "speaker": "Lily",
+   "en": "Does Sunday at noon work for you?",
+   "zh": "周日中午对你合适吗？",
+   "start": 678.9,
+   "end": 681.0
+  },
+  {
+   "id": 289,
+   "speaker": "Emma",
+   "en": "Sunday at noon works for me.",
+   "zh": "周日中午对我合适。",
+   "start": 681.2,
+   "end": 682.8
+  },
+  {
+   "id": 290,
+   "speaker": "Emma",
+   "en": "Where shall we meet?",
+   "zh": "我们在哪里见面？",
+   "start": 683.2,
+   "end": 684.1
+  },
+  {
+   "id": 291,
+   "speaker": "Lily",
+   "en": "There is that small noodle place near the station.",
+   "zh": "车站附近有那家小面馆。",
+   "start": 684.1,
+   "end": 687.1
+  },
+  {
+   "id": 292,
+   "speaker": "Lily",
+   "en": "If my cousin leaves early, I might arrive a little early.",
+   "zh": "如果我表妹早离开，我可能会提前一点到达。",
+   "start": 687.7,
+   "end": 691.1
+  },
+  {
+   "id": 293,
+   "speaker": "Lily",
+   "en": "If she leaves late, I could be running late by ten minutes.",
+   "zh": "如果她晚离开，我可能会迟到十分钟。",
+   "start": 691.6,
+   "end": 695.3
+  },
+  {
+   "id": 294,
+   "speaker": "Emma",
+   "en": "No problem.",
+   "zh": "没问题。",
+   "start": 695.7,
+   "end": 696.2
+  },
+  {
+   "id": 295,
+   "speaker": "Emma",
+   "en": "Text me when you leave home.",
+   "zh": "你离开家时给我发短信。",
+   "start": 696.7,
+   "end": 698.1
+  },
+  {
+   "id": 296,
+   "speaker": "Lily",
+   "en": "I will.",
+   "zh": "我会的。",
+   "start": 698.2,
+   "end": 698.5
+  },
+  {
+   "id": 297,
+   "speaker": "Lily",
+   "en": "And if the weather is nice, we could walk by the river after lunch.",
+   "zh": "如果天气好，午餐后我们可以在河边散步。",
+   "start": 698.8,
+   "end": 702.5
+  },
+  {
+   "id": 298,
+   "speaker": "Lily",
+   "en": "If it rains, we can just stay for tea.",
+   "zh": "如果下雨，我们可以就留下来喝茶。",
+   "start": 703.1,
+   "end": 705.2
+  },
+  {
+   "id": 299,
+   "speaker": "Lily",
+   "en": "Let us play it by ear.",
+   "zh": "让我们到时候再看。",
+   "start": 705.7,
+   "end": 706.9
+  },
+  {
+   "id": 300,
+   "speaker": "Emma",
+   "en": "I like that plan.",
+   "zh": "我喜欢那个计划。",
+   "start": 707.2,
+   "end": 707.9
+  },
+  {
+   "id": 301,
+   "speaker": "Emma",
+   "en": "Noodles, then we play it by ear.",
+   "zh": "面条，然后我们到时候再看。",
+   "start": 708.3,
+   "end": 710.0
+  },
+  {
+   "id": 302,
+   "speaker": "Lily",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 710.0,
+   "end": 710.5
+  },
+  {
+   "id": 303,
+   "speaker": "Lily",
+   "en": "Again, I am sorry about Saturday.",
+   "zh": "再次为周六感到抱歉。",
+   "start": 711.2,
+   "end": 714.1
+  },
+  {
+   "id": 304,
+   "speaker": "Emma",
+   "en": "Really, no worries.",
+   "zh": "真的，没关系。",
+   "start": 714.4,
+   "end": 715.1
+  },
+  {
+   "id": 305,
+   "speaker": "Emma",
+   "en": "I am looking forward to Sunday, and to hearing about your cousin.",
+   "zh": "我很期待周日，也期待听到关于你表妹的事。",
+   "start": 715.7,
+   "end": 718.8
+  },
+  {
+   "id": 306,
+   "speaker": "Lily",
+   "en": "I am looking forward to seeing you, too.",
+   "zh": "我也很期待见到你。",
+   "start": 719.1,
+   "end": 721.0
+  },
+  {
+   "id": 307,
+   "speaker": "Lily",
+   "en": "Thanks for being so understanding.",
+   "zh": "谢谢你这么理解。",
+   "start": 721.5,
+   "end": 723.2
+  },
+  {
+   "id": 308,
+   "speaker": "Emma",
+   "en": "Anytime.",
+   "zh": "随时。",
+   "start": 723.6,
+   "end": 723.9
+  },
+  {
+   "id": 309,
+   "speaker": "Emma",
+   "en": "See you Sunday at noon.",
+   "zh": "周日中午见。",
+   "start": 724.4,
+   "end": 725.5
+  },
+  {
+   "id": 310,
+   "speaker": "Lily",
+   "en": "See you then.",
+   "zh": "到时见。",
+   "start": 725.8,
+   "end": 726.3
+  },
+  {
+   "id": 311,
+   "speaker": "Lily",
+   "en": "Bye for now.",
+   "zh": "暂时再见。",
+   "start": 726.8,
+   "end": 727.3
+  },
+  {
+   "id": 312,
+   "speaker": "Emma",
+   "en": "Bye.",
+   "zh": "再见。",
+   "start": 727.5,
+   "end": 727.8
+  },
+  {
+   "id": 313,
+   "speaker": "Emma",
+   "en": "And that is the end of our role-play.",
+   "zh": "这就是我们角色扮演的结尾。",
+   "start": 728.2,
+   "end": 730.2
+  },
+  {
+   "id": 314,
+   "speaker": "Lily",
+   "en": "Emma, that felt so much better than my cold message last week.",
+   "zh": "Emma，那感觉比我上周冷淡的消息好多了。",
+   "start": 730.4,
+   "end": 734.8
+  },
+  {
+   "id": 315,
+   "speaker": "Emma",
+   "en": "Because you did three kind things.",
+   "zh": "因为你做了三件体贴的事。",
+   "start": 735.0,
+   "end": 736.6
+  },
+  {
+   "id": 316,
+   "speaker": "Emma",
+   "en": "You explained briefly, you said sorry, and you offered a new time right away.",
+   "zh": "你简短解释了，你说了对不起，你马上提出了新时间。",
+   "start": 737.1,
+   "end": 741.9
+  },
+  {
+   "id": 317,
+   "speaker": "Lily",
+   "en": "Explain, apologize, and offer a new plan.",
+   "zh": "说明、道歉、给新方案。",
+   "start": 742.1,
+   "end": 745.1
+  },
+  {
+   "id": 318,
+   "speaker": "Emma",
+   "en": "That is the secret.",
+   "zh": "那就是秘诀。",
+   "start": 745.5,
+   "end": 746.4
+  },
+  {
+   "id": 319,
+   "speaker": "Emma",
+   "en": "People do not mind a change.",
+   "zh": "人们不介意改变。",
+   "start": 746.9,
+   "end": 748.5
+  },
+  {
+   "id": 320,
+   "speaker": "Emma",
+   "en": "They mind feeling forgotten.",
+   "zh": "他们介意感到被遗忘。",
+   "start": 748.8,
+   "end": 750.0
+  },
+  {
+   "id": 321,
+   "speaker": "Lily",
+   "en": "Oh, that is a good line.",
+   "zh": "哦，那是一句好话。",
+   "start": 750.4,
+   "end": 752.2
+  },
+  {
+   "id": 322,
+   "speaker": "Lily",
+   "en": "They mind feeling forgotten.",
+   "zh": "他们介意感到被遗忘。",
+   "start": 752.6,
+   "end": 754.2
+  },
+  {
+   "id": 323,
+   "speaker": "Emma",
+   "en": "So let us recap our seven expressions.",
+   "zh": "让我们回顾我们的七个表达。",
+   "start": 754.6,
+   "end": 757.5
+  },
+  {
+   "id": 324,
+   "speaker": "Lily",
+   "en": "Number one, something came up.",
+   "zh": "第一个，something came up。",
+   "start": 758.0,
+   "end": 760.2
+  },
+  {
+   "id": 325,
+   "speaker": "Lily",
+   "en": "A sudden problem or duty appeared.",
+   "zh": "一个突然的问题或职责出现了。",
+   "start": 760.5,
+   "end": 763.2
+  },
+  {
+   "id": 326,
+   "speaker": "Emma",
+   "en": "Number two, take a rain check.",
+   "zh": "第二个，take a rain check。",
+   "start": 763.5,
+   "end": 765.2
+  },
+  {
+   "id": 327,
+   "speaker": "Emma",
+   "en": "Not today, but let us do it another day.",
+   "zh": "不是今天，但让我们改天再做。",
+   "start": 765.6,
+   "end": 767.9
+  },
+  {
+   "id": 328,
+   "speaker": "Lily",
+   "en": "Number three, push something back.",
+   "zh": "第三个，push something back。",
+   "start": 767.9,
+   "end": 769.9
+  },
+  {
+   "id": 329,
+   "speaker": "Lily",
+   "en": "Move it to a later time.",
+   "zh": "把它移到更晚的时间。",
+   "start": 770.3,
+   "end": 772.0
+  },
+  {
+   "id": 330,
+   "speaker": "Emma",
+   "en": "Number four, works for me.",
+   "zh": "第四个，works for me。",
+   "start": 772.3,
+   "end": 773.8
+  },
+  {
+   "id": 331,
+   "speaker": "Emma",
+   "en": "That time is good for me.",
+   "zh": "那个时间对我合适。",
+   "start": 774.1,
+   "end": 775.0
+  },
+  {
+   "id": 332,
+   "speaker": "Emma",
+   "en": "And we ask, does Sunday work for you?",
+   "zh": "我们问，周日对你合适吗？",
+   "start": 775.5,
+   "end": 777.7
+  },
+  {
+   "id": 333,
+   "speaker": "Lily",
+   "en": "Number five, running late.",
+   "zh": "第五个，running late。",
+   "start": 777.9,
+   "end": 779.6
+  },
+  {
+   "id": 334,
+   "speaker": "Lily",
+   "en": "I am behind my planned time.",
+   "zh": "我落后于计划的时间。",
+   "start": 780.1,
+   "end": 782.3
+  },
+  {
+   "id": 335,
+   "speaker": "Emma",
+   "en": "Number six, play it by ear.",
+   "zh": "第六个，play it by ear。",
+   "start": 782.7,
+   "end": 784.5
+  },
+  {
+   "id": 336,
+   "speaker": "Emma",
+   "en": "We will decide later, in the moment.",
+   "zh": "我们稍后再决定，在当下决定。",
+   "start": 784.9,
+   "end": 787.0
+  },
+  {
+   "id": 337,
+   "speaker": "Lily",
+   "en": "And number seven, look forward to, plus ing.",
+   "zh": "第七个，look forward to，加 ing。",
+   "start": 787.3,
+   "end": 791.0
+  },
+  {
+   "id": 338,
+   "speaker": "Lily",
+   "en": "I am looking forward to seeing you.",
+   "zh": "我很期待见到你。",
+   "start": 791.5,
+   "end": 793.7
+  },
+  {
+   "id": 339,
+   "speaker": "Emma",
+   "en": "Plus our extras, sorry for the short notice, and no worries.",
+   "zh": "再加上我们的额外短语，sorry for the short notice 和 no worries。",
+   "start": 793.7,
+   "end": 797.8
+  },
+  {
+   "id": 340,
+   "speaker": "Lily",
+   "en": "Here is a practice idea for our listeners.",
+   "zh": "这里有一个给听众的练习想法。",
+   "start": 798.1,
+   "end": 800.4
+  },
+  {
+   "id": 341,
+   "speaker": "Lily",
+   "en": "Think of one plan this week.",
+   "zh": "想想这周的一个计划。",
+   "start": 801.0,
+   "end": 802.9
+  },
+  {
+   "id": 342,
+   "speaker": "Lily",
+   "en": "In your head, change it politely in English.",
+   "zh": "在你的脑海中，用英语礼貌地改变它。",
+   "start": 803.4,
+   "end": 806.3
+  },
+  {
+   "id": 343,
+   "speaker": "Emma",
+   "en": "For example, sorry, something came up.",
+   "zh": "比如，对不起，临时有事。",
+   "start": 806.7,
+   "end": 809.0
+  },
+  {
+   "id": 344,
+   "speaker": "Emma",
+   "en": "Can we push coffee back to tomorrow?",
+   "zh": "我们能把咖啡推迟到明天吗？",
+   "start": 809.3,
+   "end": 811.1
+  },
+  {
+   "id": 345,
+   "speaker": "Emma",
+   "en": "Does tomorrow morning work for you?",
+   "zh": "明天早上对你合适吗？",
+   "start": 811.7,
+   "end": 813.2
+  },
+  {
+   "id": 346,
+   "speaker": "Lily",
+   "en": "Say it out loud, slowly.",
+   "zh": "大声说出来，慢慢地。",
+   "start": 813.5,
+   "end": 814.9
+  },
+  {
+   "id": 347,
+   "speaker": "Lily",
+   "en": "Your mouth needs practice, not only your ears.",
+   "zh": "你的嘴需要练习，不只是你的耳朵。",
+   "start": 815.5,
+   "end": 818.4
+  },
+  {
+   "id": 348,
+   "speaker": "Emma",
+   "en": "And remember, changing plans does not make you a bad friend.",
+   "zh": "记住，改变计划不会让你成为坏朋友。",
+   "start": 818.7,
+   "end": 822.3
+  },
+  {
+   "id": 349,
+   "speaker": "Emma",
+   "en": "A clear, warm message makes you a good one.",
+   "zh": "清楚温暖的消息让你成为好朋友。",
+   "start": 822.6,
+   "end": 825.6
+  },
+  {
+   "id": 350,
+   "speaker": "Lily",
+   "en": "I am looking forward to using take a rain check this week.",
+   "zh": "我很期待这周使用 take a rain check。",
+   "start": 825.7,
+   "end": 829.2
+  },
+  {
+   "id": 351,
+   "speaker": "Lily",
+   "en": "Hopefully not too often, though.",
+   "zh": "不过希望不要太频繁。",
+   "start": 829.7,
+   "end": 831.6
+  },
+  {
+   "id": 352,
+   "speaker": "Emma",
+   "en": "Hopefully not.",
+   "zh": "希望不会。",
+   "start": 831.9,
+   "end": 832.4
+  },
+  {
+   "id": 353,
+   "speaker": "Emma",
+   "en": "Thank you for listening, everyone.",
+   "zh": "谢谢大家的收听。",
+   "start": 833.1,
+   "end": 834.4
+  },
+  {
+   "id": 354,
+   "speaker": "Lily",
+   "en": "Keep practicing, one friendly sentence at a time.",
+   "zh": "继续练习，一次一句友好的话。",
+   "start": 834.7,
+   "end": 837.6
+  },
+  {
+   "id": 355,
+   "speaker": "Lily",
+   "en": "See you tomorrow.",
+   "zh": "明天见。",
+   "start": 838.1,
+   "end": 838.6
+  },
+  {
+   "id": 356,
+   "speaker": "Emma",
+   "en": "See you tomorrow.",
+   "zh": "明天见。",
+   "start": 839.0,
+   "end": 839.6
+  },
+  {
+   "id": 357,
+   "speaker": "Emma",
+   "en": "Bye for now.",
+   "zh": "暂时再见。",
+   "start": 840.1,
+   "end": 840.6
+  }
+ ],
+ "expressions": [
+  {
+   "example_en": "I am so sorry, something came up at work.",
+   "example_zh": "真的很抱歉，工作上临时有事。",
+   "meaning_zh": "临时有事 / 突然出了状况",
+   "phrase": "something came up"
+  },
+  {
+   "example_en": "I have to work late tonight. Can I take a rain check on dinner?",
+   "example_zh": "我今晚必须工作到很晚，晚餐能改天再约吗？",
+   "meaning_zh": "这次先算了，下次再约",
+   "phrase": "take a rain check (on something)"
+  },
+  {
+   "example_en": "Can we push dinner back to Sunday?",
+   "example_zh": "我们能把晚餐推迟到周日吗？",
+   "meaning_zh": "把某事推迟到更晚",
+   "phrase": "push something back (to / by)"
+  },
+  {
+   "example_en": "Does Sunday at noon work for you? Yes, that works for me.",
+   "example_zh": "周日中午对你合适吗？是的，那对我合适。",
+   "meaning_zh": "这个时间对我合适 / 对你合适吗？",
+   "phrase": "works for me / Does ... work for you?"
+  },
+  {
+   "example_en": "Sorry, I am running late. I will be there in fifteen minutes.",
+   "example_zh": "抱歉，我要迟到了，十五分钟后到。",
+   "meaning_zh": "要迟到了、比计划晚",
+   "phrase": "running late"
+  },
+  {
+   "example_en": "The weather looks strange this weekend. Let us play it by ear.",
+   "example_zh": "这周末天气看起来很奇怪，让我们到时候再看。",
+   "meaning_zh": "到时候再看、随机应变",
+   "phrase": "play it by ear"
+  },
+  {
+   "example_en": "I am looking forward to seeing you on Sunday.",
+   "example_zh": "我很期待周日见到你。",
+   "meaning_zh": "期待，后面用名词或动词-ing",
+   "phrase": "look forward to + noun / verb-ing"
+  }
+ ],
+ "shadowing": [
+  "I am so sorry, something came up.",
+  "Can we push dinner back to Sunday?",
+  "Does Sunday at noon work for you?",
+  "Sorry, I am running late. I will be there in fifteen minutes.",
+  "I am looking forward to seeing you."
+ ]
+}

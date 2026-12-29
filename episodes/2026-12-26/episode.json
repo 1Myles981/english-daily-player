@@ -1,0 +1,2655 @@
+{
+ "date": "2026-12-26",
+ "episode": 14,
+ "title": "Talking About Your New Year Goals",
+ "topic": "daily-life",
+ "level": "intermediate",
+ "duration_sec": 839,
+ "audio": "audio.mp3",
+ "summary_zh": "年底和朋友喝咖啡，聊聊新年小目标：怎么自然地问、怎么温和地说自己的计划，掉队了怎么重新开始。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, and welcome back.",
+   "zh": "你好，欢迎回来。",
+   "start": 0.0,
+   "end": 1.5
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 1.8,
+   "end": 2.5
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 2.7,
+   "end": 3.7
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "Emma, I have a question for you.",
+   "zh": "Emma，我有个问题想问你。",
+   "start": 4.6,
+   "end": 6.3
+  },
+  {
+   "id": 5,
+   "speaker": "Lily",
+   "en": "Do you make New Year goals?",
+   "zh": "你会定新年目标吗？",
+   "start": 6.8,
+   "end": 8.3
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "I do, but I have learned to keep them small and kind.",
+   "zh": "我会，但我学会了把它们定得小一点、温和一点。",
+   "start": 8.7,
+   "end": 11.7
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "What about you?",
+   "zh": "你呢？",
+   "start": 12.3,
+   "end": 12.7
+  },
+  {
+   "id": 8,
+   "speaker": "Lily",
+   "en": "I make a big list every year.",
+   "zh": "我每年都会列一个大清单。",
+   "start": 12.9,
+   "end": 14.5
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "Exercise more, read more, save money, learn something new.",
+   "zh": "多运动、多读书、存钱、学新东西。",
+   "start": 14.9,
+   "end": 18.9
+  },
+  {
+   "id": 10,
+   "speaker": "Lily",
+   "en": "And by February, I have usually forgotten half of the list.",
+   "zh": "到了二月，我通常已经忘了一半。",
+   "start": 19.3,
+   "end": 23.3
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "You are not alone.",
+   "zh": "你不是一个人。",
+   "start": 23.5,
+   "end": 24.5
+  },
+  {
+   "id": 12,
+   "speaker": "Emma",
+   "en": "That is exactly why today we are talking about New Year goals.",
+   "zh": "这正是我们今天聊新年目标的原因。",
+   "start": 24.8,
+   "end": 28.9
+  },
+  {
+   "id": 13,
+   "speaker": "Lily",
+   "en": "So the topic is how to talk about your plans for the new year in natural English.",
+   "zh": "所以主题是如何用自然的英语谈你新一年的计划。",
+   "start": 28.9,
+   "end": 35.0
+  },
+  {
+   "id": 14,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 35.4,
+   "end": 35.7
+  },
+  {
+   "id": 15,
+   "speaker": "Emma",
+   "en": "We will learn seven key expressions for goals and habits.",
+   "zh": "我们会学习七个关于目标和习惯的关键表达。",
+   "start": 36.1,
+   "end": 39.3
+  },
+  {
+   "id": 16,
+   "speaker": "Emma",
+   "en": "You can use them with friends, with coworkers, and even when you talk to yourself.",
+   "zh": "你可以用在朋友、同事身上，甚至和自己说话时也能用。",
+   "start": 39.8,
+   "end": 43.6
+  },
+  {
+   "id": 17,
+   "speaker": "Lily",
+   "en": "I need that last one.",
+   "zh": "我需要最后那个。",
+   "start": 43.9,
+   "end": 45.1
+  },
+  {
+   "id": 18,
+   "speaker": "Lily",
+   "en": "Talking to myself in English is how I practice.",
+   "zh": "用英语自言自语是我练习的方式。",
+   "start": 45.5,
+   "end": 48.3
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "It is a great habit.",
+   "zh": "那是个很好的习惯。",
+   "start": 48.8,
+   "end": 49.7
+  },
+  {
+   "id": 20,
+   "speaker": "Emma",
+   "en": "And at the end, we will do a role-play.",
+   "zh": "最后，我们会做一个角色扮演。",
+   "start": 50.2,
+   "end": 52.3
+  },
+  {
+   "id": 21,
+   "speaker": "Emma",
+   "en": "We will be two friends having coffee a few days before the new year, sharing our goals.",
+   "zh": "我们会是两个在新年前几天喝咖啡、分享目标的朋友。",
+   "start": 52.6,
+   "end": 56.8
+  },
+  {
+   "id": 22,
+   "speaker": "Lily",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 57.1,
+   "end": 57.5
+  },
+  {
+   "id": 23,
+   "speaker": "Lily",
+   "en": "Let us start with expression number one.",
+   "zh": "让我们从第一个表达开始。",
+   "start": 57.5,
+   "end": 60.2
+  },
+  {
+   "id": 24,
+   "speaker": "Emma",
+   "en": "Expression number one is, stick to something.",
+   "zh": "第一个表达是 stick to something。",
+   "start": 60.4,
+   "end": 63.1
+  },
+  {
+   "id": 25,
+   "speaker": "Lily",
+   "en": "Stick to something.",
+   "zh": "stick to something。",
+   "start": 63.3,
+   "end": 64.3
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "Like glue sticks to paper?",
+   "zh": "就像胶水粘在纸上那样？",
+   "start": 64.7,
+   "end": 67.0
+  },
+  {
+   "id": 27,
+   "speaker": "Emma",
+   "en": "Yes, that picture works.",
+   "zh": "对，这个画面很贴切。",
+   "start": 67.3,
+   "end": 68.6
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "To stick to a plan means to keep doing it and not give up or change it too easily.",
+   "zh": "stick to a plan 的意思是继续做下去，不要轻易放弃或改变。",
+   "start": 69.2,
+   "end": 74.1
+  },
+  {
+   "id": 29,
+   "speaker": "Lily",
+   "en": "So if I say, I want to stick to my study plan, I mean I will follow the plan week after week.",
+   "zh": "所以如果我说，我想坚持我的学习计划，我的意思是我会一周又一周地执行这个计划。",
+   "start": 74.4,
+   "end": 80.9
+  },
+  {
+   "id": 30,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 81.2,
+   "end": 81.6
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "Here is another example.",
+   "zh": "这里还有一个例子。",
+   "start": 82.3,
+   "end": 83.4
+  },
+  {
+   "id": 32,
+   "speaker": "Emma",
+   "en": "This year, I am going to stick to a regular sleep schedule.",
+   "zh": "今年，我要坚持规律的睡眠时间表。",
+   "start": 83.4,
+   "end": 87.2
+  },
+  {
+   "id": 33,
+   "speaker": "Lily",
+   "en": "That is a good goal for me.",
+   "zh": "那对我来说是个好目标。",
+   "start": 87.4,
+   "end": 89.0
+  },
+  {
+   "id": 34,
+   "speaker": "Lily",
+   "en": "I stay up too late, and then I am tired all morning.",
+   "zh": "我熬夜太晚，然后整个上午都很累。",
+   "start": 89.3,
+   "end": 92.8
+  },
+  {
+   "id": 35,
+   "speaker": "Emma",
+   "en": "Notice the pattern.",
+   "zh": "注意这个句式。",
+   "start": 93.2,
+   "end": 94.0
+  },
+  {
+   "id": 36,
+   "speaker": "Emma",
+   "en": "We say stick to, and then a noun.",
+   "zh": "我们说 stick to，然后加一个名词。",
+   "start": 94.3,
+   "end": 96.8
+  },
+  {
+   "id": 37,
+   "speaker": "Emma",
+   "en": "Stick to a plan, stick to a budget, stick to a routine.",
+   "zh": "stick to a plan、stick to a budget、stick to a routine。",
+   "start": 97.3,
+   "end": 100.3
+  },
+  {
+   "id": 38,
+   "speaker": "Lily",
+   "en": "Can I also say, stick to it?",
+   "zh": "我也可以说 stick to it 吗？",
+   "start": 100.7,
+   "end": 102.8
+  },
+  {
+   "id": 39,
+   "speaker": "Lily",
+   "en": "Like, the first week is hard, but stick to it.",
+   "zh": "比如，第一周很难，但坚持下去。",
+   "start": 103.2,
+   "end": 106.5
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "Yes, that is very natural.",
+   "zh": "可以，那非常自然。",
+   "start": 106.7,
+   "end": 108.6
+  },
+  {
+   "id": 41,
+   "speaker": "Emma",
+   "en": "Stick to it means do not stop, keep going.",
+   "zh": "stick to it 的意思是不要停，继续下去。",
+   "start": 109.0,
+   "end": 112.0
+  },
+  {
+   "id": 42,
+   "speaker": "Lily",
+   "en": "I like that.",
+   "zh": "我喜欢这个说法。",
+   "start": 112.3,
+   "end": 112.8
+  },
+  {
+   "id": 43,
+   "speaker": "Lily",
+   "en": "It sounds encouraging, not strict.",
+   "zh": "听起来是鼓励，而不是严格。",
+   "start": 112.8,
+   "end": 115.2
+  },
+  {
+   "id": 44,
+   "speaker": "Emma",
+   "en": "That is the feeling.",
+   "zh": "正是那种感觉。",
+   "start": 115.7,
+   "end": 116.5
+  },
+  {
+   "id": 45,
+   "speaker": "Emma",
+   "en": "Now, expression number two.",
+   "zh": "现在来看第二个表达。",
+   "start": 117.2,
+   "end": 118.4
+  },
+  {
+   "id": 46,
+   "speaker": "Emma",
+   "en": "Cut back on something.",
+   "zh": "cut back on something。",
+   "start": 118.9,
+   "end": 120.0
+  },
+  {
+   "id": 47,
+   "speaker": "Lily",
+   "en": "Cut back on.",
+   "zh": "cut back on。",
+   "start": 120.3,
+   "end": 121.0
+  },
+  {
+   "id": 48,
+   "speaker": "Lily",
+   "en": "I think I know this one.",
+   "zh": "我想我知道这个。",
+   "start": 121.4,
+   "end": 122.6
+  },
+  {
+   "id": 49,
+   "speaker": "Lily",
+   "en": "It means do something less, or use less of something.",
+   "zh": "它的意思是少做某事，或少用某样东西。",
+   "start": 122.9,
+   "end": 126.8
+  },
+  {
+   "id": 50,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 127.1,
+   "end": 127.4
+  },
+  {
+   "id": 51,
+   "speaker": "Emma",
+   "en": "If you cut back on sugar, you eat less sugar.",
+   "zh": "如果你 cut back on sugar，你就是少吃糖。",
+   "start": 127.9,
+   "end": 130.8
+  },
+  {
+   "id": 52,
+   "speaker": "Emma",
+   "en": "You do not have to stop completely.",
+   "zh": "你不必完全停止。",
+   "start": 131.0,
+   "end": 132.7
+  },
+  {
+   "id": 53,
+   "speaker": "Lily",
+   "en": "That is why I like this expression.",
+   "zh": "这就是我喜欢这个表达的原因。",
+   "start": 133.0,
+   "end": 134.8
+  },
+  {
+   "id": 54,
+   "speaker": "Lily",
+   "en": "It feels more realistic than, I will never eat cake again.",
+   "zh": "它感觉比“我再也不吃蛋糕了”更现实。",
+   "start": 135.3,
+   "end": 139.4
+  },
+  {
+   "id": 55,
+   "speaker": "Emma",
+   "en": "Much more realistic.",
+   "zh": "现实得多。",
+   "start": 139.7,
+   "end": 140.6
+  },
+  {
+   "id": 56,
+   "speaker": "Emma",
+   "en": "For example, I want to cut back on coffee in the afternoon, so I can sleep better.",
+   "zh": "比如，我想下午少喝咖啡，这样我能睡得更好。",
+   "start": 141.0,
+   "end": 145.9
+  },
+  {
+   "id": 57,
+   "speaker": "Lily",
+   "en": "Or, we are cutting back on eating out, because we want to save money.",
+   "zh": "或者，我们在减少外出就餐，因为我们想省钱。",
+   "start": 146.1,
+   "end": 150.5
+  },
+  {
+   "id": 58,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 150.7,
+   "end": 151.0
+  },
+  {
+   "id": 59,
+   "speaker": "Emma",
+   "en": "Notice the grammar.",
+   "zh": "注意语法。",
+   "start": 151.5,
+   "end": 152.2
+  },
+  {
+   "id": 60,
+   "speaker": "Emma",
+   "en": "Cut back on, and then a noun, or a verb with ing.",
+   "zh": "cut back on，然后加名词，或加动词的 ing 形式。",
+   "start": 152.6,
+   "end": 156.3
+  },
+  {
+   "id": 61,
+   "speaker": "Emma",
+   "en": "Cut back on snacks.",
+   "zh": "cut back on snacks。",
+   "start": 156.8,
+   "end": 157.7
+  },
+  {
+   "id": 62,
+   "speaker": "Emma",
+   "en": "Cut back on staying up late.",
+   "zh": "cut back on staying up late。",
+   "start": 158.3,
+   "end": 159.8
+  },
+  {
+   "id": 63,
+   "speaker": "Lily",
+   "en": "My goal is to cut back on checking my phone in bed.",
+   "zh": "我的目标是减少在床上看手机。",
+   "start": 160.1,
+   "end": 163.8
+  },
+  {
+   "id": 64,
+   "speaker": "Lily",
+   "en": "That is a hard one.",
+   "zh": "那是个难的。",
+   "start": 164.2,
+   "end": 165.5
+  },
+  {
+   "id": 65,
+   "speaker": "Emma",
+   "en": "A very common one, too.",
+   "zh": "也是个非常常见的。",
+   "start": 165.7,
+   "end": 166.7
+  },
+  {
+   "id": 66,
+   "speaker": "Emma",
+   "en": "Small change, big difference.",
+   "zh": "小改变，大不同。",
+   "start": 167.1,
+   "end": 168.6
+  },
+  {
+   "id": 67,
+   "speaker": "Emma",
+   "en": "Now expression number three.",
+   "zh": "现在来看第三个表达。",
+   "start": 169.2,
+   "end": 170.9
+  },
+  {
+   "id": 68,
+   "speaker": "Emma",
+   "en": "Pick up.",
+   "zh": "pick up。",
+   "start": 171.4,
+   "end": 171.9
+  },
+  {
+   "id": 69,
+   "speaker": "Lily",
+   "en": "Pick up has many meanings.",
+   "zh": "pick up 有很多意思。",
+   "start": 172.1,
+   "end": 173.8
+  },
+  {
+   "id": 70,
+   "speaker": "Lily",
+   "en": "Pick up a book, pick up a friend at the airport.",
+   "zh": "拿起一本书、在机场接朋友。",
+   "start": 174.3,
+   "end": 176.7
+  },
+  {
+   "id": 71,
+   "speaker": "Lily",
+   "en": "What does it mean with goals?",
+   "zh": "在目标的语境里，它是什么意思？",
+   "start": 177.4,
+   "end": 179.2
+  },
+  {
+   "id": 72,
+   "speaker": "Emma",
+   "en": "With goals, to pick up a habit or a skill means to start doing it, or to learn it in a natural way.",
+   "zh": "在目标语境里，pick up a habit or a skill 的意思是开始做它，或以自然的方式学会它。",
+   "start": 179.7,
+   "end": 185.9
+  },
+  {
+   "id": 73,
+   "speaker": "Lily",
+   "en": "So, I want to pick up running this year.",
+   "zh": "所以，我今年想开始跑步。",
+   "start": 186.1,
+   "end": 188.8
+  },
+  {
+   "id": 74,
+   "speaker": "Lily",
+   "en": "That means I want to start running.",
+   "zh": "意思是，我想开始跑步。",
+   "start": 189.3,
+   "end": 191.4
+  },
+  {
+   "id": 75,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 191.8,
+   "end": 192.1
+  },
+  {
+   "id": 76,
+   "speaker": "Emma",
+   "en": "Or, she picked up some Spanish while she was traveling.",
+   "zh": "或者，她在旅行时学会了一些西班牙语。",
+   "start": 192.3,
+   "end": 194.9
+  },
+  {
+   "id": 77,
+   "speaker": "Emma",
+   "en": "She learned it by using it every day.",
+   "zh": "她通过每天使用来学会它。",
+   "start": 195.4,
+   "end": 197.5
+  },
+  {
+   "id": 78,
+   "speaker": "Lily",
+   "en": "I see.",
+   "zh": "我明白了。",
+   "start": 197.5,
+   "end": 198.1
+  },
+  {
+   "id": 79,
+   "speaker": "Lily",
+   "en": "Pick up sounds light and friendly.",
+   "zh": "pick up 听起来轻松友好。",
+   "start": 198.4,
+   "end": 200.6
+  },
+  {
+   "id": 80,
+   "speaker": "Lily",
+   "en": "It is not like a serious school course.",
+   "zh": "它不像一门严肃的学校课程。",
+   "start": 201.1,
+   "end": 203.7
+  },
+  {
+   "id": 81,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 204.0,
+   "end": 204.3
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "You can pick up a hobby, pick up a new skill, or pick up a good habit.",
+   "zh": "你可以 pick up a hobby、pick up a new skill，或 pick up a good habit。",
+   "start": 204.3,
+   "end": 208.9
+  },
+  {
+   "id": 83,
+   "speaker": "Lily",
+   "en": "For example, I would like to pick up the habit of reading before bed.",
+   "zh": "比如，我想养成睡前阅读的习惯。",
+   "start": 209.1,
+   "end": 213.6
+  },
+  {
+   "id": 84,
+   "speaker": "Emma",
+   "en": "Lovely.",
+   "zh": "真好。",
+   "start": 213.9,
+   "end": 214.2
+  },
+  {
+   "id": 85,
+   "speaker": "Emma",
+   "en": "And here is a useful question for small talk.",
+   "zh": "这里还有一个闲聊时有用的问题。",
+   "start": 214.6,
+   "end": 216.7
+  },
+  {
+   "id": 86,
+   "speaker": "Emma",
+   "en": "Are you picking up anything new this year?",
+   "zh": "你今年打算开始什么新东西吗？",
+   "start": 217.4,
+   "end": 219.5
+  },
+  {
+   "id": 87,
+   "speaker": "Lily",
+   "en": "That is a friendly question.",
+   "zh": "那是个友好的问题。",
+   "start": 219.7,
+   "end": 221.4
+  },
+  {
+   "id": 88,
+   "speaker": "Lily",
+   "en": "It is much better than, what are your goals, tell me everything.",
+   "zh": "比“你的目标是什么，全告诉我”好得多。",
+   "start": 221.8,
+   "end": 226.1
+  },
+  {
+   "id": 89,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 226.1,
+   "end": 226.8
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "Now we come to expression number four, and it is really a pair.",
+   "zh": "现在来看第四个表达，它其实是一对。",
+   "start": 227.5,
+   "end": 231.5
+  },
+  {
+   "id": 91,
+   "speaker": "Emma",
+   "en": "Fall off track, and get back on track.",
+   "zh": "fall off track 和 get back on track。",
+   "start": 232.1,
+   "end": 234.5
+  },
+  {
+   "id": 92,
+   "speaker": "Lily",
+   "en": "A track is like a train track, or a path.",
+   "zh": "track 就像火车轨道，或一条小路。",
+   "start": 234.7,
+   "end": 237.7
+  },
+  {
+   "id": 93,
+   "speaker": "Lily",
+   "en": "So on track means things are going in the right direction.",
+   "zh": "所以 on track 的意思是事情朝着正确的方向发展。",
+   "start": 238.3,
+   "end": 241.6
+  },
+  {
+   "id": 94,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 242.0,
+   "end": 242.3
+  },
+  {
+   "id": 95,
+   "speaker": "Emma",
+   "en": "If you are on track, your plan is going well.",
+   "zh": "如果你 on track，你的计划进展顺利。",
+   "start": 242.5,
+   "end": 244.8
+  },
+  {
+   "id": 96,
+   "speaker": "Emma",
+   "en": "If you fall off track, you stop following the plan for a while.",
+   "zh": "如果你 fall off track，你就暂时停止执行计划。",
+   "start": 245.2,
+   "end": 248.6
+  },
+  {
+   "id": 97,
+   "speaker": "Lily",
+   "en": "For example, I was exercising three times a week, but I got busy at work and fell off track.",
+   "zh": "比如，我以前每周锻炼三次，但工作忙起来，我就中断了。",
+   "start": 248.8,
+   "end": 255.2
+  },
+  {
+   "id": 98,
+   "speaker": "Emma",
+   "en": "Perfect example.",
+   "zh": "完美的例子。",
+   "start": 255.2,
+   "end": 256.2
+  },
+  {
+   "id": 99,
+   "speaker": "Emma",
+   "en": "And notice, falling off track is normal.",
+   "zh": "注意，中断计划是正常的。",
+   "start": 256.6,
+   "end": 258.6
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "It happens to everyone.",
+   "zh": "每个人都会这样。",
+   "start": 259.0,
+   "end": 260.0
+  },
+  {
+   "id": 101,
+   "speaker": "Lily",
+   "en": "That makes me feel better.",
+   "zh": "那让我感觉好多了。",
+   "start": 260.2,
+   "end": 261.2
+  },
+  {
+   "id": 102,
+   "speaker": "Lily",
+   "en": "And get back on track means start again, and return to the plan.",
+   "zh": "get back on track 的意思是重新开始，回到计划中。",
+   "start": 261.2,
+   "end": 266.1
+  },
+  {
+   "id": 103,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 266.4,
+   "end": 266.7
+  },
+  {
+   "id": 104,
+   "speaker": "Emma",
+   "en": "I fell off track in March, but I got back on track in April.",
+   "zh": "我三月中断了，但四月又重新开始了。",
+   "start": 267.2,
+   "end": 270.7
+  },
+  {
+   "id": 105,
+   "speaker": "Lily",
+   "en": "I love that sentence.",
+   "zh": "我喜欢那句话。",
+   "start": 271.0,
+   "end": 272.2
+  },
+  {
+   "id": 106,
+   "speaker": "Lily",
+   "en": "It is honest, and it is hopeful at the same time.",
+   "zh": "它诚实，同时又充满希望。",
+   "start": 272.6,
+   "end": 276.2
+  },
+  {
+   "id": 107,
+   "speaker": "Emma",
+   "en": "That is why native speakers use it so often.",
+   "zh": "这就是为什么母语者这么常用它。",
+   "start": 276.4,
+   "end": 279.0
+  },
+  {
+   "id": 108,
+   "speaker": "Emma",
+   "en": "It lets you talk about a problem without sounding like you failed completely.",
+   "zh": "它让你能谈论问题，而不听起来像彻底失败了。",
+   "start": 279.5,
+   "end": 283.4
+  },
+  {
+   "id": 109,
+   "speaker": "Lily",
+   "en": "So instead of, I gave up, I can say, I fell off track for a few weeks, but I am getting back on track now.",
+   "zh": "所以与其说“我放弃了”，我可以说，我中断了几周，但现在正重新回到正轨。",
+   "start": 283.4,
+   "end": 291.2
+  },
+  {
+   "id": 110,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 291.5,
+   "end": 291.8
+  },
+  {
+   "id": 111,
+   "speaker": "Emma",
+   "en": "That is natural, and it is kind to yourself.",
+   "zh": "那很自然，而且对自己很温和。",
+   "start": 292.2,
+   "end": 295.1
+  },
+  {
+   "id": 112,
+   "speaker": "Emma",
+   "en": "Now, expression number five.",
+   "zh": "现在来看第五个表达。",
+   "start": 295.9,
+   "end": 297.3
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "Hold yourself accountable.",
+   "zh": "hold yourself accountable。",
+   "start": 297.8,
+   "end": 299.2
+  },
+  {
+   "id": 114,
+   "speaker": "Lily",
+   "en": "Accountable is a longer word.",
+   "zh": "accountable 是个比较长的词。",
+   "start": 299.6,
+   "end": 301.9
+  },
+  {
+   "id": 115,
+   "speaker": "Lily",
+   "en": "What does it mean?",
+   "zh": "它是什么意思？",
+   "start": 302.4,
+   "end": 303.3
+  },
+  {
+   "id": 116,
+   "speaker": "Emma",
+   "en": "If you are accountable, you are responsible for your actions, and you can explain what you did.",
+   "zh": "如果你 accountable，你就对自己的行为负责，并且能解释你做了什么。",
+   "start": 303.6,
+   "end": 309.0
+  },
+  {
+   "id": 117,
+   "speaker": "Lily",
+   "en": "So to hold yourself accountable means to check your own progress, and be honest with yourself.",
+   "zh": "所以 hold yourself accountable 的意思是检查自己的进展，并对自己诚实。",
+   "start": 309.3,
+   "end": 315.9
+  },
+  {
+   "id": 118,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 316.4,
+   "end": 316.7
+  },
+  {
+   "id": 119,
+   "speaker": "Emma",
+   "en": "For example, I write my goals in a notebook to hold myself accountable.",
+   "zh": "比如，我把目标写在笔记本里来督促自己。",
+   "start": 317.5,
+   "end": 320.9
+  },
+  {
+   "id": 120,
+   "speaker": "Lily",
+   "en": "Or, my friend and I send each other a message every Sunday.",
+   "zh": "或者，我和朋友每周日互相发消息。",
+   "start": 321.2,
+   "end": 324.8
+  },
+  {
+   "id": 121,
+   "speaker": "Lily",
+   "en": "We hold each other accountable.",
+   "zh": "我们互相督促。",
+   "start": 325.3,
+   "end": 326.6
+  },
+  {
+   "id": 122,
+   "speaker": "Emma",
+   "en": "Yes, that is a very common idea.",
+   "zh": "对，那是个非常常见的想法。",
+   "start": 326.9,
+   "end": 329.0
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "An accountability partner is a friend who helps you stay on track.",
+   "zh": "accountability partner 是一个帮助你保持正轨的朋友。",
+   "start": 329.6,
+   "end": 332.7
+  },
+  {
+   "id": 124,
+   "speaker": "Lily",
+   "en": "I need one of those.",
+   "zh": "我需要一个这样的伙伴。",
+   "start": 332.9,
+   "end": 333.8
+  },
+  {
+   "id": 125,
+   "speaker": "Lily",
+   "en": "Someone who asks, Lily, did you go for your walk today?",
+   "zh": "一个会问我“Lily，你今天散步了吗？”的人。",
+   "start": 334.2,
+   "end": 337.8
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "And you ask them about their goal.",
+   "zh": "而你问他们关于他们的目标。",
+   "start": 338.1,
+   "end": 339.7
+  },
+  {
+   "id": 127,
+   "speaker": "Emma",
+   "en": "It works both ways.",
+   "zh": "它是双向的。",
+   "start": 339.9,
+   "end": 340.8
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "Notice the pattern again.",
+   "zh": "再注意这个句式。",
+   "start": 340.8,
+   "end": 342.2
+  },
+  {
+   "id": 129,
+   "speaker": "Lily",
+   "en": "Hold myself accountable, hold yourself accountable, hold each other accountable.",
+   "zh": "hold myself accountable、hold yourself accountable、hold each other accountable。",
+   "start": 342.7,
+   "end": 347.6
+  },
+  {
+   "id": 130,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 347.8,
+   "end": 348.1
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "Now expression number six, and it might be my favorite.",
+   "zh": "现在来看第六个表达，它可能是我最喜欢的。",
+   "start": 348.5,
+   "end": 351.5
+  },
+  {
+   "id": 132,
+   "speaker": "Emma",
+   "en": "One step at a time.",
+   "zh": "one step at a time。",
+   "start": 352.2,
+   "end": 353.5
+  },
+  {
+   "id": 133,
+   "speaker": "Lily",
+   "en": "One step at a time.",
+   "zh": "one step at a time。",
+   "start": 353.7,
+   "end": 354.9
+  },
+  {
+   "id": 134,
+   "speaker": "Lily",
+   "en": "That means do things slowly, one small action after another.",
+   "zh": "意思是慢慢来，一个小行动接一个小行动。",
+   "start": 355.1,
+   "end": 359.5
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 359.8,
+   "end": 360.1
+  },
+  {
+   "id": 136,
+   "speaker": "Emma",
+   "en": "When a goal feels big and heavy, you break it into small steps.",
+   "zh": "当目标感觉又大又沉重时，你把它分解成小步骤。",
+   "start": 360.4,
+   "end": 364.8
+  },
+  {
+   "id": 137,
+   "speaker": "Lily",
+   "en": "For example, learning English feels huge.",
+   "zh": "比如，学英语感觉很庞大。",
+   "start": 365.1,
+   "end": 367.6
+  },
+  {
+   "id": 138,
+   "speaker": "Lily",
+   "en": "But one step at a time, I can learn a few expressions every day.",
+   "zh": "但一步一步来，我每天可以学几个表达。",
+   "start": 368.1,
+   "end": 372.0
+  },
+  {
+   "id": 139,
+   "speaker": "Emma",
+   "en": "Exactly like this podcast.",
+   "zh": "就像这个播客一样。",
+   "start": 372.2,
+   "end": 373.5
+  },
+  {
+   "id": 140,
+   "speaker": "Emma",
+   "en": "You do not need to be perfect today.",
+   "zh": "你今天不需要完美。",
+   "start": 373.9,
+   "end": 375.9
+  },
+  {
+   "id": 141,
+   "speaker": "Emma",
+   "en": "One step at a time is enough.",
+   "zh": "一步一步来就足够了。",
+   "start": 376.3,
+   "end": 378.2
+  },
+  {
+   "id": 142,
+   "speaker": "Lily",
+   "en": "I also hear people say, take it one day at a time.",
+   "zh": "我也听到人们说 take it one day at a time。",
+   "start": 378.5,
+   "end": 381.5
+  },
+  {
+   "id": 143,
+   "speaker": "Lily",
+   "en": "Is that similar?",
+   "zh": "那类似吗？",
+   "start": 381.8,
+   "end": 382.7
+  },
+  {
+   "id": 144,
+   "speaker": "Emma",
+   "en": "Very similar.",
+   "zh": "非常类似。",
+   "start": 383.2,
+   "end": 383.7
+  },
+  {
+   "id": 145,
+   "speaker": "Emma",
+   "en": "Take it one day at a time means focus on today, and do not worry about the whole year at once.",
+   "zh": "take it one day at a time 的意思是专注于今天，不要一次担心整年。",
+   "start": 384.2,
+   "end": 390.6
+  },
+  {
+   "id": 146,
+   "speaker": "Lily",
+   "en": "That is good advice for January.",
+   "zh": "那对一月来说是很好的建议。",
+   "start": 390.9,
+   "end": 392.6
+  },
+  {
+   "id": 147,
+   "speaker": "Lily",
+   "en": "The year feels very long on January first.",
+   "zh": "在一月一日，这一年感觉很长。",
+   "start": 393.1,
+   "end": 396.5
+  },
+  {
+   "id": 148,
+   "speaker": "Emma",
+   "en": "It does.",
+   "zh": "确实如此。",
+   "start": 396.7,
+   "end": 397.2
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "Now our last expression, number seven.",
+   "zh": "现在是我们的最后一个表达，第七个。",
+   "start": 397.6,
+   "end": 399.8
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "Follow through.",
+   "zh": "follow through。",
+   "start": 400.5,
+   "end": 401.0
+  },
+  {
+   "id": 151,
+   "speaker": "Lily",
+   "en": "Follow through.",
+   "zh": "follow through。",
+   "start": 401.3,
+   "end": 402.0
+  },
+  {
+   "id": 152,
+   "speaker": "Lily",
+   "en": "I have heard this in sports.",
+   "zh": "我在体育运动中听过这个。",
+   "start": 402.4,
+   "end": 404.3
+  },
+  {
+   "id": 153,
+   "speaker": "Lily",
+   "en": "In tennis, you follow through with your swing.",
+   "zh": "在网球中，你 follow through with your swing（完成挥拍动作）。",
+   "start": 404.7,
+   "end": 407.5
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "Same idea.",
+   "zh": "同样的想法。",
+   "start": 407.9,
+   "end": 408.4
+  },
+  {
+   "id": 155,
+   "speaker": "Emma",
+   "en": "To follow through means to finish what you started, and do what you said you would do.",
+   "zh": "follow through 的意思是完成你开始的事，并做到你说过要做的事。",
+   "start": 408.8,
+   "end": 413.5
+  },
+  {
+   "id": 156,
+   "speaker": "Lily",
+   "en": "So if I promise to help my friend move, and I actually show up and help, I follow through.",
+   "zh": "所以如果我答应帮朋友搬家，而且我真的出现并帮忙了，我就是 follow through。",
+   "start": 413.6,
+   "end": 419.8
+  },
+  {
+   "id": 157,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 420.1,
+   "end": 420.4
+  },
+  {
+   "id": 158,
+   "speaker": "Emma",
+   "en": "And with goals, we say, it is easy to make a plan, but harder to follow through.",
+   "zh": "对于目标，我们说，制定计划很容易，但坚持做完更难。",
+   "start": 420.9,
+   "end": 425.9
+  },
+  {
+   "id": 159,
+   "speaker": "Lily",
+   "en": "Ouch.",
+   "zh": "哎哟。",
+   "start": 425.9,
+   "end": 426.3
+  },
+  {
+   "id": 160,
+   "speaker": "Lily",
+   "en": "That is true, but it is true.",
+   "zh": "那是真的，但确实是真的。",
+   "start": 426.8,
+   "end": 428.9
+  },
+  {
+   "id": 161,
+   "speaker": "Emma",
+   "en": "We can also say follow through on something.",
+   "zh": "我们也可以说 follow through on something。",
+   "start": 429.2,
+   "end": 431.5
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "I want to follow through on my promise to exercise twice a week.",
+   "zh": "我想兑现我每周锻炼两次的承诺。",
+   "start": 432.2,
+   "end": 435.5
+  },
+  {
+   "id": 163,
+   "speaker": "Lily",
+   "en": "Follow through on a promise, follow through on a plan, follow through on a goal.",
+   "zh": "follow through on a promise、follow through on a plan、follow through on a goal。",
+   "start": 435.8,
+   "end": 440.0
+  },
+  {
+   "id": 164,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 440.3,
+   "end": 440.6
+  },
+  {
+   "id": 165,
+   "speaker": "Emma",
+   "en": "Now, before the role-play, let us talk about how to bring up goals in a friendly way.",
+   "zh": "现在，在角色扮演之前，让我们聊聊如何以友好的方式提起目标。",
+   "start": 441.1,
+   "end": 446.6
+  },
+  {
+   "id": 166,
+   "speaker": "Lily",
+   "en": "Good idea.",
+   "zh": "好主意。",
+   "start": 446.8,
+   "end": 447.2
+  },
+  {
+   "id": 167,
+   "speaker": "Lily",
+   "en": "Sometimes asking about goals can feel a little personal, especially at work.",
+   "zh": "有时询问目标会感觉有点私人，尤其是在工作中。",
+   "start": 447.7,
+   "end": 452.3
+  },
+  {
+   "id": 168,
+   "speaker": "Emma",
+   "en": "That is true.",
+   "zh": "没错。",
+   "start": 452.6,
+   "end": 453.2
+  },
+  {
+   "id": 169,
+   "speaker": "Emma",
+   "en": "A soft question is better than a direct one.",
+   "zh": "温和的问题比直接的问题更好。",
+   "start": 453.7,
+   "end": 456.4
+  },
+  {
+   "id": 170,
+   "speaker": "Emma",
+   "en": "For example, do you have anything fun planned for the new year?",
+   "zh": "比如，你新年有什么有趣的计划吗？",
+   "start": 456.6,
+   "end": 460.5
+  },
+  {
+   "id": 171,
+   "speaker": "Lily",
+   "en": "That question lets the other person choose.",
+   "zh": "那个问题让对方自己选择。",
+   "start": 460.9,
+   "end": 463.2
+  },
+  {
+   "id": 172,
+   "speaker": "Lily",
+   "en": "They can talk about travel, family, or a new hobby.",
+   "zh": "他们可以谈旅行、家人或新爱好。",
+   "start": 463.6,
+   "end": 467.0
+  },
+  {
+   "id": 173,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 467.3,
+   "end": 467.6
+  },
+  {
+   "id": 174,
+   "speaker": "Emma",
+   "en": "Or you can share your own goal first.",
+   "zh": "或者你可以先分享你自己的目标。",
+   "start": 468.2,
+   "end": 470.2
+  },
+  {
+   "id": 175,
+   "speaker": "Emma",
+   "en": "I am hoping to read more this year.",
+   "zh": "我希望今年多读点书。",
+   "start": 470.8,
+   "end": 472.5
+  },
+  {
+   "id": 176,
+   "speaker": "Emma",
+   "en": "How about you?",
+   "zh": "你呢？",
+   "start": 472.9,
+   "end": 473.3
+  },
+  {
+   "id": 177,
+   "speaker": "Lily",
+   "en": "I am hoping to.",
+   "zh": "I am hoping to。",
+   "start": 473.5,
+   "end": 474.5
+  },
+  {
+   "id": 178,
+   "speaker": "Lily",
+   "en": "That is a nice, soft way to talk about a goal.",
+   "zh": "那是一种很好的、温和的谈论目标的方式。",
+   "start": 474.9,
+   "end": 478.0
+  },
+  {
+   "id": 179,
+   "speaker": "Lily",
+   "en": "It does not sound like a promise carved in stone.",
+   "zh": "它听起来不像刻在石头上的承诺。",
+   "start": 478.4,
+   "end": 481.3
+  },
+  {
+   "id": 180,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 481.6,
+   "end": 481.9
+  },
+  {
+   "id": 181,
+   "speaker": "Emma",
+   "en": "We also say, my goal is to, and then a verb.",
+   "zh": "我们也说 my goal is to，然后加动词。",
+   "start": 481.9,
+   "end": 485.7
+  },
+  {
+   "id": 182,
+   "speaker": "Emma",
+   "en": "My goal is to walk every morning.",
+   "zh": "我的目标是每天早上散步。",
+   "start": 486.2,
+   "end": 488.4
+  },
+  {
+   "id": 183,
+   "speaker": "Lily",
+   "en": "And, I am trying to.",
+   "zh": "还有 I am trying to。",
+   "start": 488.6,
+   "end": 490.4
+  },
+  {
+   "id": 184,
+   "speaker": "Lily",
+   "en": "I am trying to cut back on sugar.",
+   "zh": "我在努力少吃糖。",
+   "start": 490.7,
+   "end": 492.8
+  },
+  {
+   "id": 185,
+   "speaker": "Lily",
+   "en": "That sounds honest and human.",
+   "zh": "那听起来诚实又有人情味。",
+   "start": 493.3,
+   "end": 495.4
+  },
+  {
+   "id": 186,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 495.8,
+   "end": 496.1
+  },
+  {
+   "id": 187,
+   "speaker": "Emma",
+   "en": "I am trying to is perfect when the goal is not easy.",
+   "zh": "当目标不容易时，I am trying to 非常合适。",
+   "start": 496.4,
+   "end": 500.1
+  },
+  {
+   "id": 188,
+   "speaker": "Emma",
+   "en": "It shows effort, not perfection.",
+   "zh": "它展现的是努力，而不是完美。",
+   "start": 500.5,
+   "end": 502.6
+  },
+  {
+   "id": 189,
+   "speaker": "Lily",
+   "en": "What about answering when someone asks about my goal, but I do not have one?",
+   "zh": "如果有人问我的目标，但我没有目标，我该怎么回答？",
+   "start": 503.0,
+   "end": 508.1
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "You can say, I have not set any big goals this year.",
+   "zh": "你可以说，我今年没有定什么大目标。",
+   "start": 508.1,
+   "end": 511.8
+  },
+  {
+   "id": 191,
+   "speaker": "Emma",
+   "en": "I am just taking it one step at a time.",
+   "zh": "我只是一步一步来。",
+   "start": 512.0,
+   "end": 514.2
+  },
+  {
+   "id": 192,
+   "speaker": "Lily",
+   "en": "Or, nothing big.",
+   "zh": "或者，没什么大的。",
+   "start": 514.4,
+   "end": 515.6
+  },
+  {
+   "id": 193,
+   "speaker": "Lily",
+   "en": "I just want to stay healthy and spend more time with my family.",
+   "zh": "我只想保持健康，多花时间陪家人。",
+   "start": 515.9,
+   "end": 519.5
+  },
+  {
+   "id": 194,
+   "speaker": "Emma",
+   "en": "Those are lovely answers.",
+   "zh": "那些都是很好的回答。",
+   "start": 519.7,
+   "end": 520.9
+  },
+  {
+   "id": 195,
+   "speaker": "Emma",
+   "en": "A goal does not have to be big to be meaningful.",
+   "zh": "目标不必大才有意义。",
+   "start": 521.6,
+   "end": 524.2
+  },
+  {
+   "id": 196,
+   "speaker": "Lily",
+   "en": "And if a coworker shares a goal, how do I respond in a warm way?",
+   "zh": "如果同事分享了一个目标，我该如何温暖地回应？",
+   "start": 524.6,
+   "end": 529.7
+  },
+  {
+   "id": 197,
+   "speaker": "Emma",
+   "en": "Simple encouragement works best.",
+   "zh": "简单的鼓励效果最好。",
+   "start": 530.0,
+   "end": 531.6
+  },
+  {
+   "id": 198,
+   "speaker": "Emma",
+   "en": "That sounds great.",
+   "zh": "听起来很棒。",
+   "start": 532.1,
+   "end": 532.9
+  },
+  {
+   "id": 199,
+   "speaker": "Emma",
+   "en": "Good luck with it.",
+   "zh": "祝你好运。",
+   "start": 533.3,
+   "end": 534.0
+  },
+  {
+   "id": 200,
+   "speaker": "Emma",
+   "en": "Or, I hope it goes well.",
+   "zh": "或者，我希望进展顺利。",
+   "start": 534.2,
+   "end": 535.5
+  },
+  {
+   "id": 201,
+   "speaker": "Lily",
+   "en": "I could also ask a follow-up question.",
+   "zh": "我也可以问一个后续问题。",
+   "start": 535.5,
+   "end": 537.7
+  },
+  {
+   "id": 202,
+   "speaker": "Lily",
+   "en": "Oh, running?",
+   "zh": "哦，跑步？",
+   "start": 538.2,
+   "end": 539.0
+  },
+  {
+   "id": 203,
+   "speaker": "Lily",
+   "en": "Where do you like to run?",
+   "zh": "你喜欢在哪里跑？",
+   "start": 539.5,
+   "end": 540.5
+  },
+  {
+   "id": 204,
+   "speaker": "Emma",
+   "en": "Yes, a small follow-up question shows real interest.",
+   "zh": "对，一个小小的后续问题表明真正的兴趣。",
+   "start": 540.8,
+   "end": 543.9
+  },
+  {
+   "id": 205,
+   "speaker": "Emma",
+   "en": "Just keep it light, and do not give advice unless they ask for it.",
+   "zh": "保持轻松，除非他们要求，否则不要给建议。",
+   "start": 544.4,
+   "end": 548.7
+  },
+  {
+   "id": 206,
+   "speaker": "Lily",
+   "en": "That is important.",
+   "zh": "那很重要。",
+   "start": 548.9,
+   "end": 549.7
+  },
+  {
+   "id": 207,
+   "speaker": "Lily",
+   "en": "Nobody wants a lecture about their goals over coffee.",
+   "zh": "没人想在喝咖啡时听关于他们目标的说教。",
+   "start": 550.2,
+   "end": 553.1
+  },
+  {
+   "id": 208,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 553.5,
+   "end": 554.0
+  },
+  {
+   "id": 209,
+   "speaker": "Emma",
+   "en": "Listen, smile, encourage.",
+   "zh": "倾听、微笑、鼓励。",
+   "start": 554.6,
+   "end": 556.3
+  },
+  {
+   "id": 210,
+   "speaker": "Emma",
+   "en": "That is the whole secret.",
+   "zh": "那就是全部的秘诀。",
+   "start": 556.7,
+   "end": 557.8
+  },
+  {
+   "id": 211,
+   "speaker": "Lily",
+   "en": "And one more useful phrase.",
+   "zh": "还有一个有用的短语。",
+   "start": 558.1,
+   "end": 560.0
+  },
+  {
+   "id": 212,
+   "speaker": "Lily",
+   "en": "Keep it up.",
+   "zh": "keep it up。",
+   "start": 560.6,
+   "end": 561.2
+  },
+  {
+   "id": 213,
+   "speaker": "Lily",
+   "en": "If a friend is doing well with a goal, I can say, keep it up.",
+   "zh": "如果朋友在目标上进展顺利，我可以说 keep it up。",
+   "start": 561.5,
+   "end": 565.4
+  },
+  {
+   "id": 214,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 565.6,
+   "end": 565.9
+  },
+  {
+   "id": 215,
+   "speaker": "Emma",
+   "en": "Keep it up means continue, you are doing well.",
+   "zh": "keep it up 的意思是继续下去，你做得很好。",
+   "start": 566.3,
+   "end": 569.4
+  },
+  {
+   "id": 216,
+   "speaker": "Emma",
+   "en": "It is short, warm, and easy to say.",
+   "zh": "它简短、温暖、容易说。",
+   "start": 569.9,
+   "end": 572.4
+  },
+  {
+   "id": 217,
+   "speaker": "Lily",
+   "en": "Keep it up.",
+   "zh": "keep it up。",
+   "start": 572.6,
+   "end": 573.1
+  },
+  {
+   "id": 218,
+   "speaker": "Lily",
+   "en": "I will use that one this week.",
+   "zh": "我这周要用这个。",
+   "start": 573.3,
+   "end": 575.2
+  },
+  {
+   "id": 219,
+   "speaker": "Emma",
+   "en": "Now let me ask you a real question, Lily.",
+   "zh": "现在让我问你一个真问题，Lily。",
+   "start": 575.6,
+   "end": 577.8
+  },
+  {
+   "id": 220,
+   "speaker": "Emma",
+   "en": "What is one goal you have for the new year?",
+   "zh": "你新年的一个目标是什么？",
+   "start": 578.4,
+   "end": 581.0
+  },
+  {
+   "id": 221,
+   "speaker": "Lily",
+   "en": "I want to pick up the habit of walking after dinner.",
+   "zh": "我想养成晚饭后散步的习惯。",
+   "start": 581.2,
+   "end": 583.8
+  },
+  {
+   "id": 222,
+   "speaker": "Lily",
+   "en": "And I want to cut back on my phone at night.",
+   "zh": "我想减少晚上看手机。",
+   "start": 584.4,
+   "end": 586.9
+  },
+  {
+   "id": 223,
+   "speaker": "Emma",
+   "en": "Those two go together nicely.",
+   "zh": "这两者很搭配。",
+   "start": 587.3,
+   "end": 588.4
+  },
+  {
+   "id": 224,
+   "speaker": "Emma",
+   "en": "A walk, and then no phone in bed.",
+   "zh": "散步，然后不在床上看手机。",
+   "start": 588.9,
+   "end": 591.3
+  },
+  {
+   "id": 225,
+   "speaker": "Lily",
+   "en": "And if I fall off track, I will get back on track the next day.",
+   "zh": "如果我中断了，我第二天会重新回到正轨。",
+   "start": 591.5,
+   "end": 595.6
+  },
+  {
+   "id": 226,
+   "speaker": "Lily",
+   "en": "One step at a time.",
+   "zh": "一步一步来。",
+   "start": 595.9,
+   "end": 597.0
+  },
+  {
+   "id": 227,
+   "speaker": "Emma",
+   "en": "You just used four expressions in three sentences.",
+   "zh": "你在三句话里用了四个表达。",
+   "start": 597.3,
+   "end": 600.1
+  },
+  {
+   "id": 228,
+   "speaker": "Emma",
+   "en": "You are ready for the role-play.",
+   "zh": "你已经准备好角色扮演了。",
+   "start": 600.6,
+   "end": 602.1
+  },
+  {
+   "id": 229,
+   "speaker": "Lily",
+   "en": "Let us do it.",
+   "zh": "让我们开始吧。",
+   "start": 602.2,
+   "end": 602.9
+  },
+  {
+   "id": 230,
+   "speaker": "Lily",
+   "en": "So in the role-play, we are friends having coffee, a few days before the new year.",
+   "zh": "所以在角色扮演里，我们是新年前几天喝咖啡的朋友。",
+   "start": 603.2,
+   "end": 609.0
+  },
+  {
+   "id": 231,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 609.2,
+   "end": 609.5
+  },
+  {
+   "id": 232,
+   "speaker": "Emma",
+   "en": "I will start.",
+   "zh": "我来开始。",
+   "start": 609.8,
+   "end": 610.3
+  },
+  {
+   "id": 233,
+   "speaker": "Emma",
+   "en": "Lily, this coffee shop is so cozy.",
+   "zh": "Lily，这家咖啡店真温馨。",
+   "start": 611.0,
+   "end": 613.7
+  },
+  {
+   "id": 234,
+   "speaker": "Emma",
+   "en": "I cannot believe the year is almost over.",
+   "zh": "我不敢相信这一年快结束了。",
+   "start": 614.2,
+   "end": 616.2
+  },
+  {
+   "id": 235,
+   "speaker": "Lily",
+   "en": "I know.",
+   "zh": "我知道。",
+   "start": 616.5,
+   "end": 616.9
+  },
+  {
+   "id": 236,
+   "speaker": "Lily",
+   "en": "It went by so fast.",
+   "zh": "时间过得真快。",
+   "start": 617.2,
+   "end": 618.6
+  },
+  {
+   "id": 237,
+   "speaker": "Lily",
+   "en": "Emma, are you picking up anything new next year?",
+   "zh": "Emma，你明年打算开始什么新东西吗？",
+   "start": 619.4,
+   "end": 622.1
+  },
+  {
+   "id": 238,
+   "speaker": "Emma",
+   "en": "I am thinking about it.",
+   "zh": "我在考虑。",
+   "start": 622.1,
+   "end": 623.4
+  },
+  {
+   "id": 239,
+   "speaker": "Emma",
+   "en": "I would like to pick up swimming again.",
+   "zh": "我想重新开始游泳。",
+   "start": 623.6,
+   "end": 625.4
+  },
+  {
+   "id": 240,
+   "speaker": "Emma",
+   "en": "I used to swim every week, years ago.",
+   "zh": "几年前，我以前每周都游泳。",
+   "start": 625.9,
+   "end": 628.5
+  },
+  {
+   "id": 241,
+   "speaker": "Lily",
+   "en": "That sounds wonderful.",
+   "zh": "听起来真好。",
+   "start": 628.8,
+   "end": 629.8
+  },
+  {
+   "id": 242,
+   "speaker": "Lily",
+   "en": "What stopped you?",
+   "zh": "是什么让你停下来的？",
+   "start": 630.5,
+   "end": 631.5
+  },
+  {
+   "id": 243,
+   "speaker": "Emma",
+   "en": "Work got busy, and I fell off track.",
+   "zh": "工作忙起来，我就中断了。",
+   "start": 631.9,
+   "end": 633.9
+  },
+  {
+   "id": 244,
+   "speaker": "Emma",
+   "en": "This year, I want to get back on track, but slowly.",
+   "zh": "今年，我想重新回到正轨，但慢慢来。",
+   "start": 634.5,
+   "end": 637.3
+  },
+  {
+   "id": 245,
+   "speaker": "Emma",
+   "en": "Once a week is enough to start.",
+   "zh": "每周一次就足够开始了。",
+   "start": 637.8,
+   "end": 639.6
+  },
+  {
+   "id": 246,
+   "speaker": "Lily",
+   "en": "One step at a time.",
+   "zh": "一步一步来。",
+   "start": 639.8,
+   "end": 641.0
+  },
+  {
+   "id": 247,
+   "speaker": "Lily",
+   "en": "I like that.",
+   "zh": "我喜欢这样。",
+   "start": 641.3,
+   "end": 641.8
+  },
+  {
+   "id": 248,
+   "speaker": "Lily",
+   "en": "My goal is similar.",
+   "zh": "我的目标类似。",
+   "start": 642.3,
+   "end": 643.6
+  },
+  {
+   "id": 249,
+   "speaker": "Lily",
+   "en": "I want to stick to a regular sleep schedule.",
+   "zh": "我想坚持规律的睡眠时间表。",
+   "start": 643.9,
+   "end": 646.6
+  },
+  {
+   "id": 250,
+   "speaker": "Emma",
+   "en": "Oh, that is a good one.",
+   "zh": "哦，那是个好目标。",
+   "start": 646.9,
+   "end": 648.3
+  },
+  {
+   "id": 251,
+   "speaker": "Emma",
+   "en": "What time do you want to go to bed?",
+   "zh": "你想几点睡觉？",
+   "start": 648.7,
+   "end": 650.3
+  },
+  {
+   "id": 252,
+   "speaker": "Lily",
+   "en": "Eleven o'clock.",
+   "zh": "十一点。",
+   "start": 650.7,
+   "end": 651.3
+  },
+  {
+   "id": 253,
+   "speaker": "Lily",
+   "en": "And to do that, I need to cut back on checking my phone in bed.",
+   "zh": "为了做到这一点，我需要减少在床上看手机。",
+   "start": 651.5,
+   "end": 656.1
+  },
+  {
+   "id": 254,
+   "speaker": "Emma",
+   "en": "That is the hard part.",
+   "zh": "那是难的部分。",
+   "start": 656.4,
+   "end": 657.5
+  },
+  {
+   "id": 255,
+   "speaker": "Emma",
+   "en": "The phone is so interesting at night.",
+   "zh": "手机在晚上太有意思了。",
+   "start": 657.9,
+   "end": 660.0
+  },
+  {
+   "id": 256,
+   "speaker": "Lily",
+   "en": "It really is.",
+   "zh": "确实如此。",
+   "start": 660.4,
+   "end": 661.3
+  },
+  {
+   "id": 257,
+   "speaker": "Lily",
+   "en": "So I am going to leave my phone in the living room, and read a book instead.",
+   "zh": "所以我要把手机留在客厅，改为读书。",
+   "start": 661.5,
+   "end": 666.3
+  },
+  {
+   "id": 258,
+   "speaker": "Emma",
+   "en": "Smart.",
+   "zh": "聪明。",
+   "start": 666.7,
+   "end": 667.0
+  },
+  {
+   "id": 259,
+   "speaker": "Emma",
+   "en": "How will you hold yourself accountable?",
+   "zh": "你将如何督促自己？",
+   "start": 667.7,
+   "end": 669.5
+  },
+  {
+   "id": 260,
+   "speaker": "Lily",
+   "en": "I was hoping you would help me.",
+   "zh": "我希望你能帮我。",
+   "start": 669.9,
+   "end": 671.5
+  },
+  {
+   "id": 261,
+   "speaker": "Lily",
+   "en": "Can we message each other every Sunday night?",
+   "zh": "我们能每周日晚互相发消息吗？",
+   "start": 672.1,
+   "end": 674.8
+  },
+  {
+   "id": 262,
+   "speaker": "Lily",
+   "en": "Just a short check-in.",
+   "zh": "只是一个简短的确认。",
+   "start": 674.9,
+   "end": 676.3
+  },
+  {
+   "id": 263,
+   "speaker": "Emma",
+   "en": "I would love that.",
+   "zh": "我很乐意。",
+   "start": 676.4,
+   "end": 677.4
+  },
+  {
+   "id": 264,
+   "speaker": "Emma",
+   "en": "We can hold each other accountable.",
+   "zh": "我们可以互相督促。",
+   "start": 677.7,
+   "end": 679.1
+  },
+  {
+   "id": 265,
+   "speaker": "Emma",
+   "en": "You ask me about swimming, and I ask you about sleep.",
+   "zh": "你问我游泳的情况，我问你睡眠的情况。",
+   "start": 679.1,
+   "end": 682.5
+  },
+  {
+   "id": 266,
+   "speaker": "Lily",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 682.7,
+   "end": 683.1
+  },
+  {
+   "id": 267,
+   "speaker": "Lily",
+   "en": "And let us be kind.",
+   "zh": "让我们温和一点。",
+   "start": 683.5,
+   "end": 684.7
+  },
+  {
+   "id": 268,
+   "speaker": "Lily",
+   "en": "If one of us falls off track for a week, no problem.",
+   "zh": "如果我们中有人中断一周，没问题。",
+   "start": 685.3,
+   "end": 688.3
+  },
+  {
+   "id": 269,
+   "speaker": "Lily",
+   "en": "We just get back on track.",
+   "zh": "我们重新回到正轨就好。",
+   "start": 688.6,
+   "end": 689.7
+  },
+  {
+   "id": 270,
+   "speaker": "Emma",
+   "en": "Agreed.",
+   "zh": "同意。",
+   "start": 690.0,
+   "end": 690.4
+  },
+  {
+   "id": 271,
+   "speaker": "Emma",
+   "en": "No guilt, just a fresh start.",
+   "zh": "没有愧疚，只有新的开始。",
+   "start": 690.7,
+   "end": 692.4
+  },
+  {
+   "id": 272,
+   "speaker": "Emma",
+   "en": "Do you have any other goals?",
+   "zh": "你还有其他目标吗？",
+   "start": 692.9,
+   "end": 694.1
+  },
+  {
+   "id": 273,
+   "speaker": "Lily",
+   "en": "One more.",
+   "zh": "还有一个。",
+   "start": 694.4,
+   "end": 694.9
+  },
+  {
+   "id": 274,
+   "speaker": "Lily",
+   "en": "I want to follow through on my plan to save a little money every month.",
+   "zh": "我想坚持我每月存一点钱的计划。",
+   "start": 695.4,
+   "end": 699.4
+  },
+  {
+   "id": 275,
+   "speaker": "Lily",
+   "en": "Even a small amount.",
+   "zh": "即使金额很小。",
+   "start": 699.6,
+   "end": 700.9
+  },
+  {
+   "id": 276,
+   "speaker": "Emma",
+   "en": "That is a great goal.",
+   "zh": "那是个很好的目标。",
+   "start": 701.3,
+   "end": 702.7
+  },
+  {
+   "id": 277,
+   "speaker": "Emma",
+   "en": "Small and steady.",
+   "zh": "小而稳定。",
+   "start": 703.1,
+   "end": 704.0
+  },
+  {
+   "id": 278,
+   "speaker": "Emma",
+   "en": "I am trying to cut back on eating out, for the same reason.",
+   "zh": "出于同样的原因，我在努力减少外出就餐。",
+   "start": 704.3,
+   "end": 707.6
+  },
+  {
+   "id": 279,
+   "speaker": "Lily",
+   "en": "Then let us cook together sometimes.",
+   "zh": "那我们有时一起做饭吧。",
+   "start": 707.6,
+   "end": 709.7
+  },
+  {
+   "id": 280,
+   "speaker": "Lily",
+   "en": "It is cheaper, and more fun.",
+   "zh": "更便宜，也更有趣。",
+   "start": 710.3,
+   "end": 712.3
+  },
+  {
+   "id": 281,
+   "speaker": "Emma",
+   "en": "Deal.",
+   "zh": "一言为定。",
+   "start": 712.5,
+   "end": 712.8
+  },
+  {
+   "id": 282,
+   "speaker": "Emma",
+   "en": "Here is to a calm, healthy new year.",
+   "zh": "为平静、健康的新年干杯。",
+   "start": 713.0,
+   "end": 716.1
+  },
+  {
+   "id": 283,
+   "speaker": "Lily",
+   "en": "Here is to that.",
+   "zh": "为此干杯。",
+   "start": 716.4,
+   "end": 717.5
+  },
+  {
+   "id": 284,
+   "speaker": "Lily",
+   "en": "And Emma, thank you for not making a huge list of goals with me.",
+   "zh": "Emma，谢谢你没有和我一起列一个巨大的目标清单。",
+   "start": 717.9,
+   "end": 722.1
+  },
+  {
+   "id": 285,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 722.4,
+   "end": 722.7
+  },
+  {
+   "id": 286,
+   "speaker": "Emma",
+   "en": "Small goals, kind words, and a good friend.",
+   "zh": "小目标、好听的话、一个好朋友。",
+   "start": 723.3,
+   "end": 725.9
+  },
+  {
+   "id": 287,
+   "speaker": "Emma",
+   "en": "That is my plan.",
+   "zh": "这就是我的计划。",
+   "start": 726.5,
+   "end": 727.4
+  },
+  {
+   "id": 288,
+   "speaker": "Lily",
+   "en": "And that is the end of our role-play.",
+   "zh": "这就是我们角色扮演的结尾。",
+   "start": 727.6,
+   "end": 729.6
+  },
+  {
+   "id": 289,
+   "speaker": "Lily",
+   "en": "Emma, I noticed we used all seven expressions.",
+   "zh": "Emma，我注意到我们用了全部七个表达。",
+   "start": 730.2,
+   "end": 733.0
+  },
+  {
+   "id": 290,
+   "speaker": "Emma",
+   "en": "We did.",
+   "zh": "确实如此。",
+   "start": 733.6,
+   "end": 734.1
+  },
+  {
+   "id": 291,
+   "speaker": "Emma",
+   "en": "Let us do a quick recap, so our listeners can say them with us.",
+   "zh": "让我们快速回顾一下，这样听众可以和我们一起说。",
+   "start": 734.6,
+   "end": 737.9
+  },
+  {
+   "id": 292,
+   "speaker": "Lily",
+   "en": "Expression one, stick to something.",
+   "zh": "表达一，stick to something。",
+   "start": 738.1,
+   "end": 739.9
+  },
+  {
+   "id": 293,
+   "speaker": "Lily",
+   "en": "Keep following your plan.",
+   "zh": "继续执行你的计划。",
+   "start": 740.3,
+   "end": 741.7
+  },
+  {
+   "id": 294,
+   "speaker": "Lily",
+   "en": "I want to stick to my study routine.",
+   "zh": "我想坚持我的学习作息。",
+   "start": 742.3,
+   "end": 744.4
+  },
+  {
+   "id": 295,
+   "speaker": "Emma",
+   "en": "Expression two, cut back on something.",
+   "zh": "表达二，cut back on something。",
+   "start": 744.8,
+   "end": 746.8
+  },
+  {
+   "id": 296,
+   "speaker": "Emma",
+   "en": "Do it less.",
+   "zh": "少做它。",
+   "start": 747.2,
+   "end": 747.7
+  },
+  {
+   "id": 297,
+   "speaker": "Emma",
+   "en": "I am cutting back on coffee in the afternoon.",
+   "zh": "我下午在少喝咖啡。",
+   "start": 748.5,
+   "end": 751.1
+  },
+  {
+   "id": 298,
+   "speaker": "Lily",
+   "en": "Expression three, pick up a habit or a skill.",
+   "zh": "表达三，pick up a habit or a skill。",
+   "start": 751.4,
+   "end": 754.3
+  },
+  {
+   "id": 299,
+   "speaker": "Lily",
+   "en": "Start something new.",
+   "zh": "开始新事物。",
+   "start": 754.8,
+   "end": 755.7
+  },
+  {
+   "id": 300,
+   "speaker": "Lily",
+   "en": "I would like to pick up running this year.",
+   "zh": "我今年想开始跑步。",
+   "start": 756.2,
+   "end": 758.6
+  },
+  {
+   "id": 301,
+   "speaker": "Emma",
+   "en": "Expression four, fall off track, and get back on track.",
+   "zh": "表达四，fall off track 和 get back on track。",
+   "start": 758.8,
+   "end": 762.7
+  },
+  {
+   "id": 302,
+   "speaker": "Emma",
+   "en": "Stop for a while, then start again.",
+   "zh": "停一段时间，然后重新开始。",
+   "start": 763.1,
+   "end": 765.2
+  },
+  {
+   "id": 303,
+   "speaker": "Lily",
+   "en": "I fell off track in March, but I got back on track in April.",
+   "zh": "我三月中断了，但四月又重新开始了。",
+   "start": 765.2,
+   "end": 769.8
+  },
+  {
+   "id": 304,
+   "speaker": "Emma",
+   "en": "Expression five, hold yourself accountable.",
+   "zh": "表达五，hold yourself accountable。",
+   "start": 770.3,
+   "end": 772.4
+  },
+  {
+   "id": 305,
+   "speaker": "Emma",
+   "en": "Be honest about your progress, or ask a friend to help.",
+   "zh": "对自己的进展诚实，或请朋友帮忙。",
+   "start": 772.8,
+   "end": 776.2
+  },
+  {
+   "id": 306,
+   "speaker": "Lily",
+   "en": "My friend and I hold each other accountable every Sunday.",
+   "zh": "我和朋友每周日互相督促。",
+   "start": 776.4,
+   "end": 780.0
+  },
+  {
+   "id": 307,
+   "speaker": "Emma",
+   "en": "Expression six, one step at a time.",
+   "zh": "表达六，one step at a time。",
+   "start": 780.5,
+   "end": 783.0
+  },
+  {
+   "id": 308,
+   "speaker": "Emma",
+   "en": "Small actions, one after another.",
+   "zh": "小行动，一个接一个。",
+   "start": 783.5,
+   "end": 785.6
+  },
+  {
+   "id": 309,
+   "speaker": "Lily",
+   "en": "Learning English is a big goal, but I am taking it one step at a time.",
+   "zh": "学英语是个大目标，但我一步一步来。",
+   "start": 785.9,
+   "end": 791.1
+  },
+  {
+   "id": 310,
+   "speaker": "Emma",
+   "en": "And expression seven, follow through.",
+   "zh": "表达七，follow through。",
+   "start": 791.4,
+   "end": 793.7
+  },
+  {
+   "id": 311,
+   "speaker": "Emma",
+   "en": "Finish what you started, and do what you said you would do.",
+   "zh": "完成你开始的事，并做到你说过要做的事。",
+   "start": 793.7,
+   "end": 797.3
+  },
+  {
+   "id": 312,
+   "speaker": "Lily",
+   "en": "This year, I want to follow through on my promises to myself.",
+   "zh": "今年，我想对自己说到做到。",
+   "start": 797.4,
+   "end": 801.7
+  },
+  {
+   "id": 313,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 802.1,
+   "end": 802.4
+  },
+  {
+   "id": 314,
+   "speaker": "Emma",
+   "en": "Now, a small challenge for our listeners.",
+   "zh": "现在，给听众一个小挑战。",
+   "start": 802.9,
+   "end": 805.0
+  },
+  {
+   "id": 315,
+   "speaker": "Emma",
+   "en": "Choose just one goal for the new year, and say it out loud in English.",
+   "zh": "为新年只选择一个目标，并大声用英语说出来。",
+   "start": 805.5,
+   "end": 810.1
+  },
+  {
+   "id": 316,
+   "speaker": "Lily",
+   "en": "Use one of today's expressions.",
+   "zh": "使用今天的一个表达。",
+   "start": 810.5,
+   "end": 812.0
+  },
+  {
+   "id": 317,
+   "speaker": "Lily",
+   "en": "For example, this year, I want to pick up a new habit, and stick to it, one step at a time.",
+   "zh": "比如，今年，我想养成一个新习惯，并坚持下去，一步一步来。",
+   "start": 812.5,
+   "end": 818.4
+  },
+  {
+   "id": 318,
+   "speaker": "Emma",
+   "en": "And remember, if you fall off track, that is normal.",
+   "zh": "记住，如果你中断了，那是正常的。",
+   "start": 818.6,
+   "end": 821.9
+  },
+  {
+   "id": 319,
+   "speaker": "Emma",
+   "en": "Getting back on track is the real skill.",
+   "zh": "重新回到正轨才是真正的技能。",
+   "start": 822.4,
+   "end": 824.9
+  },
+  {
+   "id": 320,
+   "speaker": "Lily",
+   "en": "I am going to write that sentence in my notebook.",
+   "zh": "我要把那句话写在我的笔记本里。",
+   "start": 825.2,
+   "end": 828.0
+  },
+  {
+   "id": 321,
+   "speaker": "Emma",
+   "en": "Me too.",
+   "zh": "我也是。",
+   "start": 828.4,
+   "end": 828.8
+  },
+  {
+   "id": 322,
+   "speaker": "Emma",
+   "en": "Thank you for listening today, everyone.",
+   "zh": "谢谢大家今天的收听。",
+   "start": 829.2,
+   "end": 830.7
+  },
+  {
+   "id": 323,
+   "speaker": "Lily",
+   "en": "Happy New Year, and we will see you in the next episode.",
+   "zh": "新年快乐，我们下一期见。",
+   "start": 831.0,
+   "end": 834.8
+  },
+  {
+   "id": 324,
+   "speaker": "Emma",
+   "en": "Take care, and keep going, one step at a time.",
+   "zh": "保重，继续前进，一步一步来。",
+   "start": 835.0,
+   "end": 838.0
+  }
+ ],
+ "expressions": [
+  {
+   "example_en": "I want to stick to my study routine.",
+   "example_zh": "我想坚持我的学习作息。",
+   "meaning_zh": "坚持计划/习惯，不轻易放弃",
+   "phrase": "stick to something"
+  },
+  {
+   "example_en": "I am cutting back on coffee in the afternoon.",
+   "example_zh": "我下午在少喝咖啡。",
+   "meaning_zh": "减少某事，不必完全戒掉",
+   "phrase": "cut back on something"
+  },
+  {
+   "example_en": "I would like to pick up running this year.",
+   "example_zh": "我今年想开始跑步。",
+   "meaning_zh": "开始养成一个习惯 / 学会一项技能",
+   "phrase": "pick up a habit / a skill"
+  },
+  {
+   "example_en": "I fell off track in March, but I got back on track in April.",
+   "example_zh": "我三月中断了，但四月又重新开始了。",
+   "meaning_zh": "中断了计划 / 重新回到正轨",
+   "phrase": "fall off track / get back on track"
+  },
+  {
+   "example_en": "My friend and I hold each other accountable every Sunday.",
+   "example_zh": "我和朋友每周日互相督促。",
+   "meaning_zh": "对自己负责、督促自己",
+   "phrase": "hold yourself accountable"
+  },
+  {
+   "example_en": "Learning English is a big goal, but I am taking it one step at a time.",
+   "example_zh": "学英语是大目标，但我一步一步来。",
+   "meaning_zh": "一步一步来，不急",
+   "phrase": "one step at a time"
+  },
+  {
+   "example_en": "This year, I want to follow through on my promises to myself.",
+   "example_zh": "今年我想对自己说到做到。",
+   "meaning_zh": "说到做到、把事情做完",
+   "phrase": "follow through (on something)"
+  }
+ ],
+ "shadowing": [
+  "This year, I want to pick up a new habit, and stick to it, one step at a time.",
+  "I fell off track for a few weeks, but I am getting back on track now.",
+  "Are you picking up anything new this year?",
+  "I am trying to cut back on checking my phone in bed.",
+  "Small goals, kind words, and a good friend. That is my plan."
+ ]
+}

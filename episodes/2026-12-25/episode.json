@@ -1,0 +1,2975 @@
+{
+ "date": "2026-12-25",
+ "episode": 13,
+ "title": "Making Small Talk at a Holiday Dinner",
+ "topic": "social",
+ "level": "intermediate",
+ "duration_sec": 901,
+ "audio": "audio.mp3",
+ "summary_zh": "圣诞/节日晚餐上和不太熟的人闲聊：怎么开口破冰、聊安全话题、礼貌接受或拒绝食物、敬酒，以及晚饭结束时自然告别。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, and welcome back.",
+   "zh": "你好，欢迎回来。",
+   "start": 0.0,
+   "end": 1.6
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 2.0,
+   "end": 2.6
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 2.9,
+   "end": 3.8
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "Emma, can I ask you something?",
+   "zh": "Emma，我能问你一件事吗？",
+   "start": 4.6,
+   "end": 5.8
+  },
+  {
+   "id": 5,
+   "speaker": "Lily",
+   "en": "Tonight I am going to a holiday dinner with people I do not know very well.",
+   "zh": "今晚我要去参加一个节日聚餐，在场的人我都不太熟。",
+   "start": 6.3,
+   "end": 10.8
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "Oh, that sounds lovely.",
+   "zh": "哦，听起来真不错。",
+   "start": 11.0,
+   "end": 12.1
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "Good food, warm lights, and maybe a little bit of nervous small talk at the beginning.",
+   "zh": "有好吃的、温暖的灯光，一开始可能还有一点紧张的闲聊。",
+   "start": 12.7,
+   "end": 17.1
+  },
+  {
+   "id": 8,
+   "speaker": "Lily",
+   "en": "That is exactly my problem.",
+   "zh": "这正是我的问题。",
+   "start": 17.4,
+   "end": 19.4
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "I know how to order food, but I do not always know how to start a friendly conversation at the table.",
+   "zh": "我知道怎么点菜，但我不总是知道怎么在餐桌上开始一段友好的对话。",
+   "start": 19.7,
+   "end": 25.6
+  },
+  {
+   "id": 10,
+   "speaker": "Emma",
+   "en": "Then today is perfect for you.",
+   "zh": "那今天对你来说太合适了。",
+   "start": 25.9,
+   "end": 27.5
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "Our topic is making small talk at a holiday dinner.",
+   "zh": "我们的主题是在节日聚餐上闲聊。",
+   "start": 27.5,
+   "end": 31.0
+  },
+  {
+   "id": 12,
+   "speaker": "Lily",
+   "en": "Small talk means light, friendly conversation, right?",
+   "zh": "small talk 就是轻松友好的聊天，对吧？",
+   "start": 31.4,
+   "end": 34.7
+  },
+  {
+   "id": 13,
+   "speaker": "Lily",
+   "en": "Not deep or serious topics.",
+   "zh": "不是深奥或严肃的话题。",
+   "start": 35.0,
+   "end": 37.0
+  },
+  {
+   "id": 14,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 37.5,
+   "end": 37.9
+  },
+  {
+   "id": 15,
+   "speaker": "Emma",
+   "en": "Small talk is how people relax together.",
+   "zh": "闲聊是人们一起放松的方式。",
+   "start": 38.4,
+   "end": 40.4
+  },
+  {
+   "id": 16,
+   "speaker": "Emma",
+   "en": "You talk about the food, the city, the holidays, and simple plans for the weekend.",
+   "zh": "你可以聊食物、这座城市、假期，还有周末的简单计划。",
+   "start": 40.9,
+   "end": 45.4
+  },
+  {
+   "id": 17,
+   "speaker": "Lily",
+   "en": "And at a dinner, there is also polite table English.",
+   "zh": "在聚餐上，还有礼貌的餐桌英语。",
+   "start": 45.8,
+   "end": 49.5
+  },
+  {
+   "id": 18,
+   "speaker": "Lily",
+   "en": "How do I accept food, refuse food, and thank the host?",
+   "zh": "我怎么接受食物、拒绝食物，并感谢主人？",
+   "start": 49.9,
+   "end": 53.9
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "We will cover all of that.",
+   "zh": "这些我们都会讲到。",
+   "start": 54.1,
+   "end": 55.5
+  },
+  {
+   "id": 20,
+   "speaker": "Emma",
+   "en": "Today we have seven key expressions for a warm and natural dinner conversation.",
+   "zh": "今天我们有七个关键表达，帮你进行温暖自然的餐桌对话。",
+   "start": 55.5,
+   "end": 60.7
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "Seven expressions, and then a role-play at the end, as always.",
+   "zh": "七个表达，然后和往常一样，最后有一个角色扮演。",
+   "start": 61.0,
+   "end": 64.8
+  },
+  {
+   "id": 22,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 65.2,
+   "end": 65.5
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "In the role-play, I will be the host, and you will be my guest.",
+   "zh": "在角色扮演里，我来当主人，你来当我的客人。",
+   "start": 65.8,
+   "end": 69.4
+  },
+  {
+   "id": 24,
+   "speaker": "Emma",
+   "en": "But first, expression number one.",
+   "zh": "但先来看第一个表达。",
+   "start": 69.9,
+   "end": 72.0
+  },
+  {
+   "id": 25,
+   "speaker": "Emma",
+   "en": "Break the ice.",
+   "zh": "break the ice。",
+   "start": 72.5,
+   "end": 73.3
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "Break the ice.",
+   "zh": "break the ice。",
+   "start": 73.6,
+   "end": 74.4
+  },
+  {
+   "id": 27,
+   "speaker": "Lily",
+   "en": "I picture a frozen lake in winter, and someone hitting the ice with a hammer.",
+   "zh": "我脑子里浮现出冬天结冰的湖，还有人用锤子敲冰。",
+   "start": 74.8,
+   "end": 80.1
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "That picture actually helps.",
+   "zh": "这个画面其实很有帮助。",
+   "start": 80.4,
+   "end": 81.7
+  },
+  {
+   "id": 29,
+   "speaker": "Emma",
+   "en": "At the start of a dinner, people can feel a little cold and shy, like ice.",
+   "zh": "聚餐开始时，人们可能有点冷淡和害羞，就像冰一样。",
+   "start": 82.2,
+   "end": 87.1
+  },
+  {
+   "id": 30,
+   "speaker": "Lily",
+   "en": "So to break the ice means to say or do something friendly, so people start talking and relax.",
+   "zh": "所以 break the ice 的意思是说或做一些友好的事，让人们开始交谈、放松下来。",
+   "start": 87.6,
+   "end": 94.4
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 94.9,
+   "end": 95.2
+  },
+  {
+   "id": 32,
+   "speaker": "Emma",
+   "en": "A simple question can break the ice.",
+   "zh": "一个简单的问题就能打破冷场。",
+   "start": 95.5,
+   "end": 97.5
+  },
+  {
+   "id": 33,
+   "speaker": "Emma",
+   "en": "For example, how do you know our host tonight?",
+   "zh": "比如，你今晚是怎么认识我们的主人的？",
+   "start": 98.0,
+   "end": 100.2
+  },
+  {
+   "id": 34,
+   "speaker": "Lily",
+   "en": "That is a great first question.",
+   "zh": "那是个很好的第一个问题。",
+   "start": 100.5,
+   "end": 102.4
+  },
+  {
+   "id": 35,
+   "speaker": "Lily",
+   "en": "It is easy to answer, and it usually leads to a little story.",
+   "zh": "它很容易回答，而且通常会引出一个小故事。",
+   "start": 102.8,
+   "end": 106.8
+  },
+  {
+   "id": 36,
+   "speaker": "Emma",
+   "en": "Or you can comment on something around you.",
+   "zh": "或者你可以评论一下周围的事物。",
+   "start": 107.1,
+   "end": 109.1
+  },
+  {
+   "id": 37,
+   "speaker": "Emma",
+   "en": "This restaurant is so cozy.",
+   "zh": "这家餐厅真温馨。",
+   "start": 109.6,
+   "end": 111.3
+  },
+  {
+   "id": 38,
+   "speaker": "Emma",
+   "en": "Have you been here before?",
+   "zh": "你以前来过这里吗？",
+   "start": 111.8,
+   "end": 112.7
+  },
+  {
+   "id": 39,
+   "speaker": "Lily",
+   "en": "Cozy means warm, comfortable, and pleasant.",
+   "zh": "cozy 的意思是温暖、舒适、令人愉快。",
+   "start": 112.7,
+   "end": 116.6
+  },
+  {
+   "id": 40,
+   "speaker": "Lily",
+   "en": "I like that word for a winter dinner.",
+   "zh": "我喜欢这个词，很适合冬天聚餐。",
+   "start": 117.3,
+   "end": 119.3
+  },
+  {
+   "id": 41,
+   "speaker": "Emma",
+   "en": "Me too.",
+   "zh": "我也是。",
+   "start": 119.6,
+   "end": 120.0
+  },
+  {
+   "id": 42,
+   "speaker": "Emma",
+   "en": "A compliment is also a good way to break the ice.",
+   "zh": "赞美也是打破冷场的好方法。",
+   "start": 120.6,
+   "end": 123.1
+  },
+  {
+   "id": 43,
+   "speaker": "Emma",
+   "en": "I love your sweater.",
+   "zh": "我喜欢你的毛衣。",
+   "start": 123.6,
+   "end": 124.6
+  },
+  {
+   "id": 44,
+   "speaker": "Emma",
+   "en": "The color is beautiful.",
+   "zh": "颜色真漂亮。",
+   "start": 124.9,
+   "end": 126.2
+  },
+  {
+   "id": 45,
+   "speaker": "Lily",
+   "en": "But I should be careful.",
+   "zh": "但我应该小心一点。",
+   "start": 126.7,
+   "end": 127.9
+  },
+  {
+   "id": 46,
+   "speaker": "Lily",
+   "en": "A compliment should be honest and simple, not too personal.",
+   "zh": "赞美应该真诚简单，不要太私人。",
+   "start": 128.5,
+   "end": 132.4
+  },
+  {
+   "id": 47,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 132.7,
+   "end": 133.2
+  },
+  {
+   "id": 48,
+   "speaker": "Emma",
+   "en": "Keep it light.",
+   "zh": "保持轻松。",
+   "start": 133.6,
+   "end": 134.1
+  },
+  {
+   "id": 49,
+   "speaker": "Emma",
+   "en": "The food, the place, the music, or the holiday lights are all safe topics.",
+   "zh": "食物、地点、音乐或节日灯光都是安全的话题。",
+   "start": 134.6,
+   "end": 139.6
+  },
+  {
+   "id": 50,
+   "speaker": "Lily",
+   "en": "So my first sentence tonight could be, the lights on this street are beautiful.",
+   "zh": "所以我今晚的第一句话可以是：这条街的灯真漂亮。",
+   "start": 139.6,
+   "end": 145.6
+  },
+  {
+   "id": 51,
+   "speaker": "Lily",
+   "en": "Did you walk here?",
+   "zh": "你是走过来的吗？",
+   "start": 146.2,
+   "end": 146.9
+  },
+  {
+   "id": 52,
+   "speaker": "Emma",
+   "en": "That would break the ice very nicely.",
+   "zh": "那会非常自然地打破冷场。",
+   "start": 147.1,
+   "end": 149.0
+  },
+  {
+   "id": 53,
+   "speaker": "Emma",
+   "en": "Now, expression number two.",
+   "zh": "现在来看第二个表达。",
+   "start": 149.5,
+   "end": 150.9
+  },
+  {
+   "id": 54,
+   "speaker": "Emma",
+   "en": "Bring something up.",
+   "zh": "bring something up。",
+   "start": 151.5,
+   "end": 152.4
+  },
+  {
+   "id": 55,
+   "speaker": "Lily",
+   "en": "Bring something up.",
+   "zh": "bring something up。",
+   "start": 152.7,
+   "end": 153.7
+  },
+  {
+   "id": 56,
+   "speaker": "Lily",
+   "en": "Does that mean carry something upstairs?",
+   "zh": "那是把东西搬上楼的意思吗？",
+   "start": 154.0,
+   "end": 156.4
+  },
+  {
+   "id": 57,
+   "speaker": "Emma",
+   "en": "Not here.",
+   "zh": "在这里不是。",
+   "start": 157.0,
+   "end": 157.4
+  },
+  {
+   "id": 58,
+   "speaker": "Emma",
+   "en": "To bring something up means to start talking about a topic.",
+   "zh": "bring something up 的意思是开始谈论某个话题。",
+   "start": 157.9,
+   "end": 161.0
+  },
+  {
+   "id": 59,
+   "speaker": "Lily",
+   "en": "So if I say, let me bring up the dessert menu, I am starting that topic.",
+   "zh": "所以如果我说，让我提一下甜点菜单，我就是在开启那个话题。",
+   "start": 161.4,
+   "end": 166.7
+  },
+  {
+   "id": 60,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 167.0,
+   "end": 167.3
+  },
+  {
+   "id": 61,
+   "speaker": "Emma",
+   "en": "Or, she brought up her trip to the mountains, and we talked about it for twenty minutes.",
+   "zh": "或者，她提起了她去山里的旅行，我们聊了二十分钟。",
+   "start": 167.8,
+   "end": 172.4
+  },
+  {
+   "id": 62,
+   "speaker": "Lily",
+   "en": "Notice the past tense.",
+   "zh": "注意过去式。",
+   "start": 172.7,
+   "end": 173.9
+  },
+  {
+   "id": 63,
+   "speaker": "Lily",
+   "en": "Bring becomes brought.",
+   "zh": "bring 变成了 brought。",
+   "start": 174.4,
+   "end": 175.7
+  },
+  {
+   "id": 64,
+   "speaker": "Lily",
+   "en": "She brought up her trip.",
+   "zh": "她提起了她的旅行。",
+   "start": 176.2,
+   "end": 177.6
+  },
+  {
+   "id": 65,
+   "speaker": "Emma",
+   "en": "Very good.",
+   "zh": "很好。",
+   "start": 177.9,
+   "end": 178.3
+  },
+  {
+   "id": 66,
+   "speaker": "Emma",
+   "en": "At a dinner, you might bring up a happy topic.",
+   "zh": "在聚餐上，你可以提起一个开心的话题。",
+   "start": 178.7,
+   "end": 181.2
+  },
+  {
+   "id": 67,
+   "speaker": "Emma",
+   "en": "Someone brought up old photos, and everyone started laughing.",
+   "zh": "有人提起了旧照片，大家都开始笑了起来。",
+   "start": 181.7,
+   "end": 184.7
+  },
+  {
+   "id": 68,
+   "speaker": "Lily",
+   "en": "And some topics are better not to bring up at dinner, like work problems or money.",
+   "zh": "有些话题最好不要在聚餐上提，比如工作问题或钱。",
+   "start": 185.1,
+   "end": 190.9
+  },
+  {
+   "id": 69,
+   "speaker": "Emma",
+   "en": "That is wise.",
+   "zh": "那很明智。",
+   "start": 191.3,
+   "end": 192.0
+  },
+  {
+   "id": 70,
+   "speaker": "Emma",
+   "en": "Small talk stays light.",
+   "zh": "闲聊要保持轻松。",
+   "start": 192.4,
+   "end": 193.6
+  },
+  {
+   "id": 71,
+   "speaker": "Emma",
+   "en": "If a heavy topic comes up, you can gently change it.",
+   "zh": "如果出现沉重的话题，你可以温和地换掉它。",
+   "start": 193.6,
+   "end": 197.1
+  },
+  {
+   "id": 72,
+   "speaker": "Lily",
+   "en": "How do I change the topic politely?",
+   "zh": "我怎么礼貌地换话题？",
+   "start": 197.3,
+   "end": 199.6
+  },
+  {
+   "id": 73,
+   "speaker": "Emma",
+   "en": "You can say, that sounds like a long story.",
+   "zh": "你可以说，那听起来是个很长的故事。",
+   "start": 199.9,
+   "end": 202.4
+  },
+  {
+   "id": 74,
+   "speaker": "Emma",
+   "en": "Tell me, how is your family doing these days?",
+   "zh": "跟我说说，你家人最近怎么样？",
+   "start": 202.9,
+   "end": 205.4
+  },
+  {
+   "id": 75,
+   "speaker": "Lily",
+   "en": "Nice.",
+   "zh": "不错。",
+   "start": 205.8,
+   "end": 206.2
+  },
+  {
+   "id": 76,
+   "speaker": "Lily",
+   "en": "I am moving the conversation to something warmer.",
+   "zh": "我把对话转移到了更温暖的话题上。",
+   "start": 206.6,
+   "end": 209.9
+  },
+  {
+   "id": 77,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 210.3,
+   "end": 210.6
+  },
+  {
+   "id": 78,
+   "speaker": "Emma",
+   "en": "And here is a useful pattern.",
+   "zh": "这里还有一个有用的句式。",
+   "start": 211.0,
+   "end": 212.5
+  },
+  {
+   "id": 79,
+   "speaker": "Emma",
+   "en": "I did not want to bring up work tonight, but how is your new job going?",
+   "zh": "我本来不想今晚提工作的，但你的新工作怎么样？",
+   "start": 213.1,
+   "end": 217.2
+  },
+  {
+   "id": 80,
+   "speaker": "Lily",
+   "en": "That sounds natural.",
+   "zh": "听起来很自然。",
+   "start": 217.4,
+   "end": 218.2
+  },
+  {
+   "id": 81,
+   "speaker": "Lily",
+   "en": "A little humor, and then a friendly question.",
+   "zh": "带一点幽默，然后是一个友好的问题。",
+   "start": 218.5,
+   "end": 221.2
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 221.4,
+   "end": 221.8
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "Now expression number three.",
+   "zh": "现在来看第三个表达。",
+   "start": 221.8,
+   "end": 223.7
+  },
+  {
+   "id": 84,
+   "speaker": "Emma",
+   "en": "Help yourself.",
+   "zh": "help yourself。",
+   "start": 224.0,
+   "end": 224.6
+  },
+  {
+   "id": 85,
+   "speaker": "Lily",
+   "en": "Help yourself.",
+   "zh": "help yourself。",
+   "start": 224.8,
+   "end": 225.4
+  },
+  {
+   "id": 86,
+   "speaker": "Lily",
+   "en": "At a dinner table, that is an invitation, right?",
+   "zh": "在餐桌上，那是一种邀请，对吧？",
+   "start": 225.9,
+   "end": 228.9
+  },
+  {
+   "id": 87,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 229.2,
+   "end": 229.5
+  },
+  {
+   "id": 88,
+   "speaker": "Emma",
+   "en": "When the host says, please help yourself, it means take the food you want.",
+   "zh": "当主人说 please help yourself，意思是拿你想吃的食物。",
+   "start": 229.8,
+   "end": 234.5
+  },
+  {
+   "id": 89,
+   "speaker": "Emma",
+   "en": "You do not need to wait for me to serve you.",
+   "zh": "你不需要等我来给你盛。",
+   "start": 234.7,
+   "end": 237.1
+  },
+  {
+   "id": 90,
+   "speaker": "Lily",
+   "en": "So if there are dishes in the middle of the table, I can take some salad and say thank you.",
+   "zh": "所以如果桌子中间有菜，我可以拿一些沙拉，然后说谢谢。",
+   "start": 237.4,
+   "end": 243.4
+  },
+  {
+   "id": 91,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 243.5,
+   "end": 244.0
+  },
+  {
+   "id": 92,
+   "speaker": "Emma",
+   "en": "You might hear, help yourself to more bread, or help yourself to anything on the table.",
+   "zh": "你可能会听到 help yourself to more bread，或者 help yourself to anything on the table。",
+   "start": 244.4,
+   "end": 249.2
+  },
+  {
+   "id": 93,
+   "speaker": "Lily",
+   "en": "Notice the pattern.",
+   "zh": "注意这个句式。",
+   "start": 249.4,
+   "end": 250.2
+  },
+  {
+   "id": 94,
+   "speaker": "Lily",
+   "en": "Help yourself to something.",
+   "zh": "help yourself to something。",
+   "start": 250.8,
+   "end": 252.2
+  },
+  {
+   "id": 95,
+   "speaker": "Lily",
+   "en": "Help yourself to the soup.",
+   "zh": "请随便喝汤。",
+   "start": 252.6,
+   "end": 253.7
+  },
+  {
+   "id": 96,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 254.0,
+   "end": 254.3
+  },
+  {
+   "id": 97,
+   "speaker": "Emma",
+   "en": "And as a guest, you can also offer to others.",
+   "zh": "作为客人，你也可以招呼别人。",
+   "start": 254.5,
+   "end": 256.9
+  },
+  {
+   "id": 98,
+   "speaker": "Emma",
+   "en": "Please, help yourself.",
+   "zh": "请随便吃。",
+   "start": 257.4,
+   "end": 258.3
+  },
+  {
+   "id": 99,
+   "speaker": "Emma",
+   "en": "The chicken is still warm.",
+   "zh": "鸡肉还热着呢。",
+   "start": 258.7,
+   "end": 259.7
+  },
+  {
+   "id": 100,
+   "speaker": "Lily",
+   "en": "That makes me sound like a good dinner partner, not only a guest.",
+   "zh": "那让我听起来像个好的聚餐伙伴，而不只是客人。",
+   "start": 260.0,
+   "end": 264.1
+  },
+  {
+   "id": 101,
+   "speaker": "Emma",
+   "en": "It does.",
+   "zh": "确实如此。",
+   "start": 264.6,
+   "end": 264.9
+  },
+  {
+   "id": 102,
+   "speaker": "Emma",
+   "en": "Sharing food is part of the warmth of a holiday dinner.",
+   "zh": "分享食物是节日聚餐温暖的一部分。",
+   "start": 265.5,
+   "end": 268.2
+  },
+  {
+   "id": 103,
+   "speaker": "Lily",
+   "en": "What if I am not sure which dish is which?",
+   "zh": "如果我不确定哪道菜是什么怎么办？",
+   "start": 268.4,
+   "end": 271.1
+  },
+  {
+   "id": 104,
+   "speaker": "Emma",
+   "en": "Then ask.",
+   "zh": "那就问。",
+   "start": 271.6,
+   "end": 272.1
+  },
+  {
+   "id": 105,
+   "speaker": "Emma",
+   "en": "Sorry, what is this dish?",
+   "zh": "不好意思，这是什么菜？",
+   "start": 272.4,
+   "end": 273.6
+  },
+  {
+   "id": 106,
+   "speaker": "Emma",
+   "en": "It smells wonderful.",
+   "zh": "闻起来真香。",
+   "start": 273.8,
+   "end": 274.8
+  },
+  {
+   "id": 107,
+   "speaker": "Emma",
+   "en": "People love explaining food they chose or cooked.",
+   "zh": "人们喜欢介绍他们挑选或烹饪的食物。",
+   "start": 275.3,
+   "end": 278.1
+  },
+  {
+   "id": 108,
+   "speaker": "Lily",
+   "en": "Food questions are safe small talk, and they make the host feel appreciated.",
+   "zh": "关于食物的问题是安全的闲聊，还能让主人感到被欣赏。",
+   "start": 278.1,
+   "end": 283.0
+  },
+  {
+   "id": 109,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 283.3,
+   "end": 283.7
+  },
+  {
+   "id": 110,
+   "speaker": "Emma",
+   "en": "Now expression number four.",
+   "zh": "现在来看第四个表达。",
+   "start": 284.1,
+   "end": 285.5
+  },
+  {
+   "id": 111,
+   "speaker": "Emma",
+   "en": "Pass on something.",
+   "zh": "pass on something。",
+   "start": 285.9,
+   "end": 287.0
+  },
+  {
+   "id": 112,
+   "speaker": "Lily",
+   "en": "Pass on something.",
+   "zh": "pass on something。",
+   "start": 287.3,
+   "end": 288.1
+  },
+  {
+   "id": 113,
+   "speaker": "Lily",
+   "en": "At the table, pass usually means give a dish to the next person.",
+   "zh": "在餐桌上，pass 通常是把菜递给下一个人。",
+   "start": 288.5,
+   "end": 293.0
+  },
+  {
+   "id": 114,
+   "speaker": "Emma",
+   "en": "That is true.",
+   "zh": "没错。",
+   "start": 293.3,
+   "end": 293.9
+  },
+  {
+   "id": 115,
+   "speaker": "Emma",
+   "en": "Could you pass the salt, please?",
+   "zh": "你能把盐递给我吗？",
+   "start": 294.5,
+   "end": 295.9
+  },
+  {
+   "id": 116,
+   "speaker": "Emma",
+   "en": "That is a very useful dinner sentence.",
+   "zh": "那是一句非常有用的聚餐用语。",
+   "start": 296.4,
+   "end": 298.5
+  },
+  {
+   "id": 117,
+   "speaker": "Lily",
+   "en": "But pass on something is different.",
+   "zh": "但 pass on something 不一样。",
+   "start": 298.8,
+   "end": 300.8
+  },
+  {
+   "id": 118,
+   "speaker": "Lily",
+   "en": "It means say no, thank you, in a polite way.",
+   "zh": "它的意思是礼貌地说不用了，谢谢。",
+   "start": 301.3,
+   "end": 304.4
+  },
+  {
+   "id": 119,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 304.6,
+   "end": 304.9
+  },
+  {
+   "id": 120,
+   "speaker": "Emma",
+   "en": "If someone offers you more wine and you do not want it, you can say, thank you, I will pass on the wine tonight.",
+   "zh": "如果有人再给你倒酒而你不想要，你可以说：谢谢，我今晚就不喝酒了。",
+   "start": 305.2,
+   "end": 311.6
+  },
+  {
+   "id": 121,
+   "speaker": "Lily",
+   "en": "That sounds softer than just no.",
+   "zh": "听起来比直接说不更柔和。",
+   "start": 312.0,
+   "end": 314.3
+  },
+  {
+   "id": 122,
+   "speaker": "Lily",
+   "en": "It does not criticize the food or the drink.",
+   "zh": "它不会批评食物或饮料。",
+   "start": 314.7,
+   "end": 317.4
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 317.7,
+   "end": 318.1
+  },
+  {
+   "id": 124,
+   "speaker": "Emma",
+   "en": "You can add a small reason, or not.",
+   "zh": "你可以加一个小小的理由，也可以不加。",
+   "start": 318.6,
+   "end": 320.5
+  },
+  {
+   "id": 125,
+   "speaker": "Emma",
+   "en": "I will pass on dessert.",
+   "zh": "我就不吃甜点了。",
+   "start": 321.2,
+   "end": 322.2
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "I am quite full, but it looks delicious.",
+   "zh": "我已经很饱了，不过看起来很好吃。",
+   "start": 322.6,
+   "end": 324.9
+  },
+  {
+   "id": 127,
+   "speaker": "Lily",
+   "en": "Full means my stomach has no more space.",
+   "zh": "full 的意思是我的肚子没有空间了。",
+   "start": 325.3,
+   "end": 328.2
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "I have eaten enough.",
+   "zh": "我已经吃够了。",
+   "start": 328.5,
+   "end": 329.9
+  },
+  {
+   "id": 129,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 330.2,
+   "end": 330.5
+  },
+  {
+   "id": 130,
+   "speaker": "Emma",
+   "en": "And notice, pass on is also used outside the table.",
+   "zh": "注意，pass on 也可以用在餐桌之外。",
+   "start": 330.8,
+   "end": 333.9
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "I will pass on the late movie.",
+   "zh": "我就不去看那场晚场电影了。",
+   "start": 334.3,
+   "end": 335.8
+  },
+  {
+   "id": 132,
+   "speaker": "Emma",
+   "en": "I need to get up early tomorrow.",
+   "zh": "我明天需要早起。",
+   "start": 335.8,
+   "end": 337.3
+  },
+  {
+   "id": 133,
+   "speaker": "Lily",
+   "en": "So pass on means politely choose not to do or take something.",
+   "zh": "所以 pass on 的意思是礼貌地选择不做或不接受某事。",
+   "start": 337.7,
+   "end": 342.1
+  },
+  {
+   "id": 134,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 342.4,
+   "end": 342.7
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "Now, what if the food is so good that you want more?",
+   "zh": "现在，如果食物好吃到你还想要更多呢？",
+   "start": 343.2,
+   "end": 346.2
+  },
+  {
+   "id": 136,
+   "speaker": "Emma",
+   "en": "That is expression number five.",
+   "zh": "那就是第五个表达。",
+   "start": 346.8,
+   "end": 348.3
+  },
+  {
+   "id": 137,
+   "speaker": "Emma",
+   "en": "Go for seconds.",
+   "zh": "go for seconds。",
+   "start": 348.8,
+   "end": 349.6
+  },
+  {
+   "id": 138,
+   "speaker": "Lily",
+   "en": "Go for seconds.",
+   "zh": "go for seconds。",
+   "start": 350.0,
+   "end": 350.9
+  },
+  {
+   "id": 139,
+   "speaker": "Lily",
+   "en": "Seconds means a second serving of food.",
+   "zh": "seconds 的意思是第二份食物。",
+   "start": 351.4,
+   "end": 354.2
+  },
+  {
+   "id": 140,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 354.6,
+   "end": 354.9
+  },
+  {
+   "id": 141,
+   "speaker": "Emma",
+   "en": "A serving is the amount of food on your plate.",
+   "zh": "serving 是你盘子里食物的份量。",
+   "start": 355.1,
+   "end": 357.5
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "If you finish and take more, you go for seconds.",
+   "zh": "如果你吃完又再拿一些，你就是 go for seconds。",
+   "start": 358.0,
+   "end": 360.9
+  },
+  {
+   "id": 143,
+   "speaker": "Lily",
+   "en": "So the host might say, the soup was popular.",
+   "zh": "所以主人可能会说，汤很受欢迎。",
+   "start": 361.2,
+   "end": 364.2
+  },
+  {
+   "id": 144,
+   "speaker": "Lily",
+   "en": "Would anyone like to go for seconds?",
+   "zh": "有人想再来一份吗？",
+   "start": 364.2,
+   "end": 366.6
+  },
+  {
+   "id": 145,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 367.1,
+   "end": 367.4
+  },
+  {
+   "id": 146,
+   "speaker": "Emma",
+   "en": "And as a guest, asking for seconds is a compliment to the cook.",
+   "zh": "作为客人，要求再来一份是对厨师的赞美。",
+   "start": 367.9,
+   "end": 371.5
+  },
+  {
+   "id": 147,
+   "speaker": "Lily",
+   "en": "This pasta is amazing.",
+   "zh": "这意面太棒了。",
+   "start": 371.7,
+   "end": 373.2
+  },
+  {
+   "id": 148,
+   "speaker": "Lily",
+   "en": "May I go for seconds?",
+   "zh": "我可以再来一份吗？",
+   "start": 373.7,
+   "end": 375.3
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "That sentence will make any cook smile.",
+   "zh": "那句话会让任何厨师微笑。",
+   "start": 375.7,
+   "end": 377.7
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "You can also say, I would love a second helping.",
+   "zh": "你也可以说，我想再来一份。",
+   "start": 378.1,
+   "end": 381.1
+  },
+  {
+   "id": 151,
+   "speaker": "Lily",
+   "en": "A second helping means the same thing, another serving.",
+   "zh": "a second helping 是同样的意思，就是再来一份。",
+   "start": 381.5,
+   "end": 385.2
+  },
+  {
+   "id": 152,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 385.5,
+   "end": 385.8
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "Helping is a noun here.",
+   "zh": "helping 在这里是名词。",
+   "start": 386.1,
+   "end": 387.4
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "A big helping, a small helping, a second helping.",
+   "zh": "一大份、一小份、第二份。",
+   "start": 388.0,
+   "end": 391.2
+  },
+  {
+   "id": 155,
+   "speaker": "Lily",
+   "en": "I like that.",
+   "zh": "我喜欢这个说法。",
+   "start": 391.6,
+   "end": 392.1
+  },
+  {
+   "id": 156,
+   "speaker": "Lily",
+   "en": "Could I have a small second helping of the potatoes, please?",
+   "zh": "请给我一小份土豆，可以吗？",
+   "start": 392.1,
+   "end": 396.6
+  },
+  {
+   "id": 157,
+   "speaker": "Emma",
+   "en": "Perfect and polite.",
+   "zh": "完美又礼貌。",
+   "start": 396.9,
+   "end": 397.9
+  },
+  {
+   "id": 158,
+   "speaker": "Emma",
+   "en": "Now expression number six.",
+   "zh": "现在来看第六个表达。",
+   "start": 398.4,
+   "end": 399.9
+  },
+  {
+   "id": 159,
+   "speaker": "Emma",
+   "en": "Make a toast.",
+   "zh": "make a toast。",
+   "start": 400.3,
+   "end": 401.1
+  },
+  {
+   "id": 160,
+   "speaker": "Lily",
+   "en": "A toast.",
+   "zh": "a toast。",
+   "start": 401.4,
+   "end": 401.8
+  },
+  {
+   "id": 161,
+   "speaker": "Lily",
+   "en": "Not the bread we eat at breakfast.",
+   "zh": "不是我们早餐吃的吐司面包。",
+   "start": 402.2,
+   "end": 404.3
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "No, not that toast.",
+   "zh": "不，不是那个 toast。",
+   "start": 404.8,
+   "end": 406.0
+  },
+  {
+   "id": 163,
+   "speaker": "Emma",
+   "en": "At a dinner, a toast is a short, warm wish, usually with a glass raised.",
+   "zh": "在聚餐上，toast 是一句简短温暖的祝愿，通常伴随着举杯。",
+   "start": 406.5,
+   "end": 411.3
+  },
+  {
+   "id": 164,
+   "speaker": "Lily",
+   "en": "To raise your glass means to lift it up, toward the other people.",
+   "zh": "raise your glass 的意思是把杯子举起来，朝向其他人。",
+   "start": 411.5,
+   "end": 416.0
+  },
+  {
+   "id": 165,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 416.3,
+   "end": 416.6
+  },
+  {
+   "id": 166,
+   "speaker": "Emma",
+   "en": "Someone says, let us make a toast to our host, and everyone lifts their glass.",
+   "zh": "有人说，让我们为我们的主人干杯，然后大家都举起杯子。",
+   "start": 416.8,
+   "end": 421.2
+  },
+  {
+   "id": 167,
+   "speaker": "Lily",
+   "en": "And then people say, cheers, and drink a little.",
+   "zh": "然后人们说 cheers，并喝一点。",
+   "start": 421.2,
+   "end": 424.6
+  },
+  {
+   "id": 168,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 424.8,
+   "end": 425.1
+  },
+  {
+   "id": 169,
+   "speaker": "Emma",
+   "en": "A simple toast can be short.",
+   "zh": "一个简单的敬酒可以很简短。",
+   "start": 425.5,
+   "end": 427.1
+  },
+  {
+   "id": 170,
+   "speaker": "Emma",
+   "en": "To good friends and a warm winter.",
+   "zh": "为好朋友和温暖的冬天干杯。",
+   "start": 427.4,
+   "end": 429.5
+  },
+  {
+   "id": 171,
+   "speaker": "Emma",
+   "en": "Cheers.",
+   "zh": "干杯。",
+   "start": 430.0,
+   "end": 430.3
+  },
+  {
+   "id": 172,
+   "speaker": "Lily",
+   "en": "Or, here is to a healthy and happy new year.",
+   "zh": "或者，为健康快乐的新年干杯。",
+   "start": 430.6,
+   "end": 434.5
+  },
+  {
+   "id": 173,
+   "speaker": "Emma",
+   "en": "Here is to is a lovely pattern for a toast.",
+   "zh": "here is to 是敬酒时一个很好的句式。",
+   "start": 434.8,
+   "end": 437.5
+  },
+  {
+   "id": 174,
+   "speaker": "Emma",
+   "en": "Here is to you.",
+   "zh": "为你干杯。",
+   "start": 437.8,
+   "end": 438.7
+  },
+  {
+   "id": 175,
+   "speaker": "Emma",
+   "en": "Here is to old friends.",
+   "zh": "为老朋友干杯。",
+   "start": 439.1,
+   "end": 440.4
+  },
+  {
+   "id": 176,
+   "speaker": "Lily",
+   "en": "What if I do not drink alcohol?",
+   "zh": "如果我不喝酒怎么办？",
+   "start": 440.7,
+   "end": 443.2
+  },
+  {
+   "id": 177,
+   "speaker": "Emma",
+   "en": "No problem at all.",
+   "zh": "完全没问题。",
+   "start": 443.5,
+   "end": 444.3
+  },
+  {
+   "id": 178,
+   "speaker": "Emma",
+   "en": "You can toast with water, tea, or juice.",
+   "zh": "你可以用水、茶或果汁敬酒。",
+   "start": 444.6,
+   "end": 447.1
+  },
+  {
+   "id": 179,
+   "speaker": "Emma",
+   "en": "The wish is what matters, not the drink.",
+   "zh": "重要的是祝愿，而不是饮料。",
+   "start": 447.7,
+   "end": 449.8
+  },
+  {
+   "id": 180,
+   "speaker": "Lily",
+   "en": "That makes me feel better.",
+   "zh": "那让我感觉好多了。",
+   "start": 449.8,
+   "end": 451.1
+  },
+  {
+   "id": 181,
+   "speaker": "Lily",
+   "en": "I can join the toast with my tea.",
+   "zh": "我可以用我的茶加入敬酒。",
+   "start": 451.6,
+   "end": 453.8
+  },
+  {
+   "id": 182,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然可以。",
+   "start": 454.1,
+   "end": 454.4
+  },
+  {
+   "id": 183,
+   "speaker": "Emma",
+   "en": "And if someone toasts you, just smile and say thank you.",
+   "zh": "如果有人向你敬酒，微笑着说谢谢就好。",
+   "start": 454.6,
+   "end": 457.9
+  },
+  {
+   "id": 184,
+   "speaker": "Emma",
+   "en": "That is enough.",
+   "zh": "那就足够了。",
+   "start": 458.3,
+   "end": 459.1
+  },
+  {
+   "id": 185,
+   "speaker": "Lily",
+   "en": "Now the last expression, number seven.",
+   "zh": "现在是最后一个表达，第七个。",
+   "start": 459.3,
+   "end": 461.8
+  },
+  {
+   "id": 186,
+   "speaker": "Lily",
+   "en": "Call it a night.",
+   "zh": "call it a night。",
+   "start": 462.3,
+   "end": 463.1
+  },
+  {
+   "id": 187,
+   "speaker": "Emma",
+   "en": "To call it a night means to decide that the evening is finished, and it is time to go home.",
+   "zh": "call it a night 的意思是决定今晚就到这里，该回家了。",
+   "start": 463.4,
+   "end": 469.0
+  },
+  {
+   "id": 188,
+   "speaker": "Lily",
+   "en": "So after a long dinner, I might say, it is getting late.",
+   "zh": "所以一顿漫长的聚餐后，我可能会说，时间不早了。",
+   "start": 469.2,
+   "end": 473.5
+  },
+  {
+   "id": 189,
+   "speaker": "Lily",
+   "en": "I should call it a night.",
+   "zh": "我该告辞了。",
+   "start": 473.7,
+   "end": 474.9
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 475.1,
+   "end": 475.6
+  },
+  {
+   "id": 191,
+   "speaker": "Emma",
+   "en": "It is a friendly way to leave.",
+   "zh": "那是一种友好的离开方式。",
+   "start": 476.0,
+   "end": 477.5
+  },
+  {
+   "id": 192,
+   "speaker": "Emma",
+   "en": "You are not bored.",
+   "zh": "你不是无聊。",
+   "start": 477.5,
+   "end": 478.8
+  },
+  {
+   "id": 193,
+   "speaker": "Emma",
+   "en": "You are simply tired or it is late.",
+   "zh": "你只是累了，或者时间晚了。",
+   "start": 479.3,
+   "end": 481.4
+  },
+  {
+   "id": 194,
+   "speaker": "Lily",
+   "en": "I can add a thank you.",
+   "zh": "我可以加一句谢谢。",
+   "start": 481.7,
+   "end": 483.0
+  },
+  {
+   "id": 195,
+   "speaker": "Lily",
+   "en": "This was a wonderful evening, but I think I will call it a night.",
+   "zh": "今晚真美好，但我想我该告辞了。",
+   "start": 483.7,
+   "end": 487.3
+  },
+  {
+   "id": 196,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 487.6,
+   "end": 487.9
+  },
+  {
+   "id": 197,
+   "speaker": "Emma",
+   "en": "And the host might answer, thank you for coming.",
+   "zh": "主人可能会回答，谢谢你来。",
+   "start": 488.1,
+   "end": 490.7
+  },
+  {
+   "id": 198,
+   "speaker": "Emma",
+   "en": "Get home safely.",
+   "zh": "路上小心。",
+   "start": 491.1,
+   "end": 491.6
+  },
+  {
+   "id": 199,
+   "speaker": "Lily",
+   "en": "Get home safely is a warm goodbye on a winter night.",
+   "zh": "get home safely 是冬夜里一句温暖的告别。",
+   "start": 492.0,
+   "end": 496.1
+  },
+  {
+   "id": 200,
+   "speaker": "Emma",
+   "en": "It is.",
+   "zh": "确实如此。",
+   "start": 496.5,
+   "end": 496.8
+  },
+  {
+   "id": 201,
+   "speaker": "Emma",
+   "en": "Now, before the role-play, let me give you three bonus phrases for small talk.",
+   "zh": "现在，在角色扮演之前，让我给你三个闲聊的额外短语。",
+   "start": 497.4,
+   "end": 502.1
+  },
+  {
+   "id": 202,
+   "speaker": "Lily",
+   "en": "Bonus phrases.",
+   "zh": "额外短语。",
+   "start": 502.3,
+   "end": 503.2
+  },
+  {
+   "id": 203,
+   "speaker": "Lily",
+   "en": "I am ready.",
+   "zh": "我准备好了。",
+   "start": 503.8,
+   "end": 504.8
+  },
+  {
+   "id": 204,
+   "speaker": "Emma",
+   "en": "First, in ages.",
+   "zh": "第一个，in ages。",
+   "start": 504.8,
+   "end": 506.2
+  },
+  {
+   "id": 205,
+   "speaker": "Emma",
+   "en": "I have not seen you in ages means I have not seen you for a very long time.",
+   "zh": "I have not seen you in ages 的意思是我好久没见到你了。",
+   "start": 506.7,
+   "end": 511.5
+  },
+  {
+   "id": 206,
+   "speaker": "Lily",
+   "en": "In ages.",
+   "zh": "in ages。",
+   "start": 511.7,
+   "end": 512.4
+  },
+  {
+   "id": 207,
+   "speaker": "Lily",
+   "en": "That is friendly and a little dramatic, in a good way.",
+   "zh": "那很友好，还有一点夸张，是好的那种夸张。",
+   "start": 512.7,
+   "end": 516.7
+  },
+  {
+   "id": 208,
+   "speaker": "Emma",
+   "en": "Second, homemade.",
+   "zh": "第二个，homemade。",
+   "start": 517.1,
+   "end": 517.6
+  },
+  {
+   "id": 209,
+   "speaker": "Emma",
+   "en": "Homemade food is made at home, not bought in a store.",
+   "zh": "homemade 食物是在家做的，不是在商店买的。",
+   "start": 517.8,
+   "end": 521.4
+  },
+  {
+   "id": 210,
+   "speaker": "Lily",
+   "en": "This cake is homemade?",
+   "zh": "这蛋糕是自制的吗？",
+   "start": 521.6,
+   "end": 523.2
+  },
+  {
+   "id": 211,
+   "speaker": "Lily",
+   "en": "It tastes like a bakery made it.",
+   "zh": "尝起来像面包店做的。",
+   "start": 524.0,
+   "end": 526.1
+  },
+  {
+   "id": 212,
+   "speaker": "Emma",
+   "en": "That is a wonderful compliment.",
+   "zh": "那是一个极好的赞美。",
+   "start": 526.3,
+   "end": 527.6
+  },
+  {
+   "id": 213,
+   "speaker": "Emma",
+   "en": "And third, keep in touch.",
+   "zh": "第三个，keep in touch。",
+   "start": 528.2,
+   "end": 529.8
+  },
+  {
+   "id": 214,
+   "speaker": "Emma",
+   "en": "Let us keep in touch means let us stay in contact after tonight.",
+   "zh": "let us keep in touch 的意思是让我们今晚之后保持联系。",
+   "start": 530.4,
+   "end": 533.8
+  },
+  {
+   "id": 215,
+   "speaker": "Lily",
+   "en": "That is perfect for the end of a dinner with new friends.",
+   "zh": "那非常适合与新朋友聚餐结束时说。",
+   "start": 533.8,
+   "end": 537.7
+  },
+  {
+   "id": 216,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 538.0,
+   "end": 538.4
+  },
+  {
+   "id": 217,
+   "speaker": "Emma",
+   "en": "Before the role-play, let me share one small secret about good small talk.",
+   "zh": "在角色扮演之前，让我分享一个关于好好闲聊的小秘密。",
+   "start": 539.0,
+   "end": 543.7
+  },
+  {
+   "id": 218,
+   "speaker": "Lily",
+   "en": "A secret.",
+   "zh": "一个秘密。",
+   "start": 543.8,
+   "end": 544.4
+  },
+  {
+   "id": 219,
+   "speaker": "Lily",
+   "en": "I am listening.",
+   "zh": "我在听。",
+   "start": 545.1,
+   "end": 546.7
+  },
+  {
+   "id": 220,
+   "speaker": "Emma",
+   "en": "The best dinner guests ask follow-up questions.",
+   "zh": "最好的聚餐客人会问后续问题。",
+   "start": 547.1,
+   "end": 549.9
+  },
+  {
+   "id": 221,
+   "speaker": "Emma",
+   "en": "They do not only answer.",
+   "zh": "他们不只是回答。",
+   "start": 550.5,
+   "end": 551.7
+  },
+  {
+   "id": 222,
+   "speaker": "Emma",
+   "en": "They ask one more question.",
+   "zh": "他们还会再问一个问题。",
+   "start": 552.0,
+   "end": 553.6
+  },
+  {
+   "id": 223,
+   "speaker": "Lily",
+   "en": "A follow-up question comes after the first answer.",
+   "zh": "后续问题出现在第一个回答之后。",
+   "start": 553.9,
+   "end": 557.1
+  },
+  {
+   "id": 224,
+   "speaker": "Lily",
+   "en": "It shows I was really listening.",
+   "zh": "它表明我真的在认真听。",
+   "start": 557.3,
+   "end": 559.1
+  },
+  {
+   "id": 225,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 559.5,
+   "end": 559.8
+  },
+  {
+   "id": 226,
+   "speaker": "Emma",
+   "en": "If someone says, I just moved back to the city, you can ask, what do you like most about being back?",
+   "zh": "如果有人说，我刚搬回这座城市，你可以问，你最喜欢回来后的什么？",
+   "start": 560.0,
+   "end": 565.8
+  },
+  {
+   "id": 227,
+   "speaker": "Lily",
+   "en": "Or, have you found a favorite coffee shop near your new home yet?",
+   "zh": "或者，你在新家附近找到喜欢的咖啡店了吗？",
+   "start": 566.0,
+   "end": 570.3
+  },
+  {
+   "id": 228,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "完美。",
+   "start": 570.5,
+   "end": 570.8
+  },
+  {
+   "id": 229,
+   "speaker": "Emma",
+   "en": "Those questions are easy, warm, and personal in a good way.",
+   "zh": "那些问题简单、温暖，而且以一种好的方式显得亲切。",
+   "start": 571.3,
+   "end": 575.0
+  },
+  {
+   "id": 230,
+   "speaker": "Lily",
+   "en": "What topics are safest at a holiday dinner?",
+   "zh": "在节日聚餐上，什么话题最安全？",
+   "start": 575.2,
+   "end": 578.7
+  },
+  {
+   "id": 231,
+   "speaker": "Emma",
+   "en": "Food, travel, the city, movies, music, and plans for the holidays.",
+   "zh": "食物、旅行、这座城市、电影、音乐，还有假期计划。",
+   "start": 579.0,
+   "end": 583.9
+  },
+  {
+   "id": 232,
+   "speaker": "Emma",
+   "en": "Almost everyone enjoys those.",
+   "zh": "几乎每个人都喜欢这些。",
+   "start": 584.4,
+   "end": 586.1
+  },
+  {
+   "id": 233,
+   "speaker": "Lily",
+   "en": "And I should listen more than I speak, especially with new people.",
+   "zh": "我应该多听少说，尤其是和新认识的人在一起时。",
+   "start": 586.3,
+   "end": 590.4
+  },
+  {
+   "id": 234,
+   "speaker": "Emma",
+   "en": "That is the heart of it.",
+   "zh": "那正是核心。",
+   "start": 590.7,
+   "end": 591.8
+  },
+  {
+   "id": 235,
+   "speaker": "Emma",
+   "en": "People remember how relaxed they felt with you, not your perfect grammar.",
+   "zh": "人们记住的是和你在一起时有多放松，而不是你完美的语法。",
+   "start": 591.8,
+   "end": 596.2
+  },
+  {
+   "id": 236,
+   "speaker": "Lily",
+   "en": "That takes the pressure away.",
+   "zh": "那让我没有压力了。",
+   "start": 596.5,
+   "end": 597.8
+  },
+  {
+   "id": 237,
+   "speaker": "Lily",
+   "en": "My English does not need to be perfect.",
+   "zh": "我的英语不需要完美。",
+   "start": 598.4,
+   "end": 600.4
+  },
+  {
+   "id": 238,
+   "speaker": "Lily",
+   "en": "It needs to be friendly.",
+   "zh": "它需要友好。",
+   "start": 600.9,
+   "end": 602.1
+  },
+  {
+   "id": 239,
+   "speaker": "Emma",
+   "en": "Beautifully said.",
+   "zh": "说得真好。",
+   "start": 602.5,
+   "end": 603.2
+  },
+  {
+   "id": 240,
+   "speaker": "Emma",
+   "en": "Now, are you ready for the role-play?",
+   "zh": "现在，你准备好角色扮演了吗？",
+   "start": 603.7,
+   "end": 605.4
+  },
+  {
+   "id": 241,
+   "speaker": "Lily",
+   "en": "I am ready.",
+   "zh": "我准备好了。",
+   "start": 605.6,
+   "end": 606.4
+  },
+  {
+   "id": 242,
+   "speaker": "Lily",
+   "en": "You are the host, and I am arriving at your holiday dinner.",
+   "zh": "你是主人，我正来到你的节日聚餐。",
+   "start": 606.8,
+   "end": 610.7
+  },
+  {
+   "id": 243,
+   "speaker": "Emma",
+   "en": "Good evening, Lily.",
+   "zh": "晚上好，Lily。",
+   "start": 611.0,
+   "end": 611.9
+  },
+  {
+   "id": 244,
+   "speaker": "Emma",
+   "en": "Come in, come in.",
+   "zh": "进来，进来。",
+   "start": 612.4,
+   "end": 613.3
+  },
+  {
+   "id": 245,
+   "speaker": "Emma",
+   "en": "I am so glad you could make it tonight.",
+   "zh": "我很高兴你今晚能来。",
+   "start": 613.5,
+   "end": 615.4
+  },
+  {
+   "id": 246,
+   "speaker": "Lily",
+   "en": "Thank you for inviting me, Emma.",
+   "zh": "谢谢你邀请我，Emma。",
+   "start": 615.7,
+   "end": 617.4
+  },
+  {
+   "id": 247,
+   "speaker": "Lily",
+   "en": "Your home looks so cozy, and something smells wonderful.",
+   "zh": "你的家看起来真温馨，而且有什么东西闻起来很香。",
+   "start": 617.8,
+   "end": 621.4
+  },
+  {
+   "id": 248,
+   "speaker": "Emma",
+   "en": "That is the soup.",
+   "zh": "那是汤。",
+   "start": 621.9,
+   "end": 622.7
+  },
+  {
+   "id": 249,
+   "speaker": "Emma",
+   "en": "Please, sit down.",
+   "zh": "请坐下。",
+   "start": 623.2,
+   "end": 624.1
+  },
+  {
+   "id": 250,
+   "speaker": "Emma",
+   "en": "This is my friend Daniel.",
+   "zh": "这是我的朋友 Daniel。",
+   "start": 624.6,
+   "end": 625.5
+  },
+  {
+   "id": 251,
+   "speaker": "Emma",
+   "en": "Daniel, this is Lily.",
+   "zh": "Daniel，这是 Lily。",
+   "start": 626.0,
+   "end": 627.1
+  },
+  {
+   "id": 252,
+   "speaker": "Lily",
+   "en": "Nice to meet you, Daniel.",
+   "zh": "很高兴认识你，Daniel。",
+   "start": 627.4,
+   "end": 628.4
+  },
+  {
+   "id": 253,
+   "speaker": "Lily",
+   "en": "How do you know Emma?",
+   "zh": "你是怎么认识 Emma 的？",
+   "start": 628.9,
+   "end": 630.0
+  },
+  {
+   "id": 254,
+   "speaker": "Emma",
+   "en": "Daniel and I worked together a few years ago.",
+   "zh": "Daniel 和我几年前一起工作过。",
+   "start": 630.3,
+   "end": 632.3
+  },
+  {
+   "id": 255,
+   "speaker": "Emma",
+   "en": "He just moved back to the city last month.",
+   "zh": "他上个月刚搬回这座城市。",
+   "start": 632.8,
+   "end": 634.9
+  },
+  {
+   "id": 256,
+   "speaker": "Lily",
+   "en": "Oh, welcome back.",
+   "zh": "哦，欢迎回来。",
+   "start": 635.1,
+   "end": 636.0
+  },
+  {
+   "id": 257,
+   "speaker": "Lily",
+   "en": "What brought you back to the city?",
+   "zh": "是什么让你回到这座城市的？",
+   "start": 636.5,
+   "end": 637.9
+  },
+  {
+   "id": 258,
+   "speaker": "Emma",
+   "en": "Work, mostly.",
+   "zh": "主要是工作。",
+   "start": 638.1,
+   "end": 639.0
+  },
+  {
+   "id": 259,
+   "speaker": "Emma",
+   "en": "But I missed the winters here, believe it or not.",
+   "zh": "但说出来你可能不信，我想念这里的冬天。",
+   "start": 639.4,
+   "end": 642.0
+  },
+  {
+   "id": 260,
+   "speaker": "Emma",
+   "en": "The lights, the markets, everything.",
+   "zh": "灯光、市集，一切。",
+   "start": 642.3,
+   "end": 644.5
+  },
+  {
+   "id": 261,
+   "speaker": "Lily",
+   "en": "I understand.",
+   "zh": "我理解。",
+   "start": 644.9,
+   "end": 645.6
+  },
+  {
+   "id": 262,
+   "speaker": "Lily",
+   "en": "The street outside looks beautiful tonight.",
+   "zh": "今晚外面的街道看起来很美。",
+   "start": 646.1,
+   "end": 648.6
+  },
+  {
+   "id": 263,
+   "speaker": "Lily",
+   "en": "I walked here just to enjoy the lights.",
+   "zh": "我走路过来就是为了欣赏灯光。",
+   "start": 649.0,
+   "end": 651.2
+  },
+  {
+   "id": 264,
+   "speaker": "Emma",
+   "en": "That is a lovely walk.",
+   "zh": "那是一段愉快的散步。",
+   "start": 651.6,
+   "end": 652.7
+  },
+  {
+   "id": 265,
+   "speaker": "Emma",
+   "en": "Now, please help yourself to some salad and bread while the soup is finishing.",
+   "zh": "现在，在汤煮好的时候，请随便吃点沙拉和面包。",
+   "start": 653.3,
+   "end": 657.1
+  },
+  {
+   "id": 266,
+   "speaker": "Lily",
+   "en": "Thank you.",
+   "zh": "谢谢。",
+   "start": 657.4,
+   "end": 657.8
+  },
+  {
+   "id": 267,
+   "speaker": "Lily",
+   "en": "This bread is warm.",
+   "zh": "这面包是热的。",
+   "start": 658.1,
+   "end": 659.7
+  },
+  {
+   "id": 268,
+   "speaker": "Lily",
+   "en": "Is it homemade?",
+   "zh": "是自制的吗？",
+   "start": 660.2,
+   "end": 660.9
+  },
+  {
+   "id": 269,
+   "speaker": "Emma",
+   "en": "It is.",
+   "zh": "是的。",
+   "start": 661.3,
+   "end": 661.7
+  },
+  {
+   "id": 270,
+   "speaker": "Emma",
+   "en": "My mother taught me the recipe.",
+   "zh": "我妈妈教我这个食谱。",
+   "start": 662.1,
+   "end": 663.5
+  },
+  {
+   "id": 271,
+   "speaker": "Emma",
+   "en": "It is very simple, just flour, water, and patience.",
+   "zh": "很简单，只有面粉、水和耐心。",
+   "start": 663.9,
+   "end": 667.6
+  },
+  {
+   "id": 272,
+   "speaker": "Lily",
+   "en": "Patience is the hardest ingredient.",
+   "zh": "耐心是最难的配料。",
+   "start": 668.1,
+   "end": 670.4
+  },
+  {
+   "id": 273,
+   "speaker": "Lily",
+   "en": "I never have enough of it in the kitchen.",
+   "zh": "我在厨房里从来没有足够的耐心。",
+   "start": 670.8,
+   "end": 673.1
+  },
+  {
+   "id": 274,
+   "speaker": "Emma",
+   "en": "Ha, that is true for all of us.",
+   "zh": "哈，对我们所有人来说都是这样。",
+   "start": 673.4,
+   "end": 675.5
+  },
+  {
+   "id": 275,
+   "speaker": "Emma",
+   "en": "Daniel, would you like some wine with dinner?",
+   "zh": "Daniel，你想在晚餐时喝点酒吗？",
+   "start": 676.0,
+   "end": 677.9
+  },
+  {
+   "id": 276,
+   "speaker": "Lily",
+   "en": "Thank you, Emma, but I will pass on the wine tonight.",
+   "zh": "谢谢，Emma，但我今晚就不喝酒了。",
+   "start": 677.9,
+   "end": 681.6
+  },
+  {
+   "id": 277,
+   "speaker": "Lily",
+   "en": "I am driving later.",
+   "zh": "我之后要开车。",
+   "start": 682.2,
+   "end": 683.1
+  },
+  {
+   "id": 278,
+   "speaker": "Lily",
+   "en": "Some tea would be lovely, though.",
+   "zh": "不过来杯茶就很好。",
+   "start": 683.8,
+   "end": 685.1
+  },
+  {
+   "id": 279,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 685.4,
+   "end": 685.7
+  },
+  {
+   "id": 280,
+   "speaker": "Emma",
+   "en": "Tea coming right up.",
+   "zh": "茶马上就来。",
+   "start": 686.1,
+   "end": 686.9
+  },
+  {
+   "id": 281,
+   "speaker": "Emma",
+   "en": "Lily, how about you?",
+   "zh": "Lily，你呢？",
+   "start": 687.3,
+   "end": 688.3
+  },
+  {
+   "id": 282,
+   "speaker": "Lily",
+   "en": "Tea for me too, please.",
+   "zh": "我也要茶，谢谢。",
+   "start": 688.4,
+   "end": 689.7
+  },
+  {
+   "id": 283,
+   "speaker": "Lily",
+   "en": "I want to remember every dish tonight.",
+   "zh": "我想记住今晚的每一道菜。",
+   "start": 690.4,
+   "end": 692.8
+  },
+  {
+   "id": 284,
+   "speaker": "Emma",
+   "en": "Then let me bring up an important topic.",
+   "zh": "那让我提起一个重要的话题。",
+   "start": 693.2,
+   "end": 695.2
+  },
+  {
+   "id": 285,
+   "speaker": "Emma",
+   "en": "Dessert.",
+   "zh": "甜点。",
+   "start": 695.7,
+   "end": 696.1
+  },
+  {
+   "id": 286,
+   "speaker": "Emma",
+   "en": "I made a chocolate cake, and there is also fruit.",
+   "zh": "我做了一个巧克力蛋糕，还有水果。",
+   "start": 696.8,
+   "end": 699.5
+  },
+  {
+   "id": 287,
+   "speaker": "Lily",
+   "en": "Chocolate cake, always.",
+   "zh": "巧克力蛋糕，永远选它。",
+   "start": 699.8,
+   "end": 701.1
+  },
+  {
+   "id": 288,
+   "speaker": "Lily",
+   "en": "But first, this soup.",
+   "zh": "但先说这汤。",
+   "start": 701.5,
+   "end": 702.9
+  },
+  {
+   "id": 289,
+   "speaker": "Lily",
+   "en": "Emma, this is delicious.",
+   "zh": "Emma，这太好吃了。",
+   "start": 703.5,
+   "end": 704.9
+  },
+  {
+   "id": 290,
+   "speaker": "Lily",
+   "en": "What is in it?",
+   "zh": "里面有什么？",
+   "start": 705.5,
+   "end": 706.1
+  },
+  {
+   "id": 291,
+   "speaker": "Emma",
+   "en": "Pumpkin, ginger, and a little cream.",
+   "zh": "南瓜、生姜和一点奶油。",
+   "start": 706.1,
+   "end": 708.5
+  },
+  {
+   "id": 292,
+   "speaker": "Emma",
+   "en": "It is my favorite winter soup.",
+   "zh": "这是我最喜欢的冬日汤。",
+   "start": 708.9,
+   "end": 710.7
+  },
+  {
+   "id": 293,
+   "speaker": "Lily",
+   "en": "I can see why.",
+   "zh": "我能理解为什么。",
+   "start": 710.9,
+   "end": 711.8
+  },
+  {
+   "id": 294,
+   "speaker": "Lily",
+   "en": "May I go for seconds?",
+   "zh": "我可以再来一份吗？",
+   "start": 712.4,
+   "end": 713.7
+  },
+  {
+   "id": 295,
+   "speaker": "Lily",
+   "en": "Just a small second helping.",
+   "zh": "只要一小份就好。",
+   "start": 714.3,
+   "end": 715.9
+  },
+  {
+   "id": 296,
+   "speaker": "Emma",
+   "en": "Please do.",
+   "zh": "请吧。",
+   "start": 716.2,
+   "end": 716.8
+  },
+  {
+   "id": 297,
+   "speaker": "Emma",
+   "en": "That is the best compliment a cook can get.",
+   "zh": "那是厨师能得到的最好的赞美。",
+   "start": 717.2,
+   "end": 719.8
+  },
+  {
+   "id": 298,
+   "speaker": "Lily",
+   "en": "Daniel, you should try some more too, before I finish the whole pot.",
+   "zh": "Daniel，你也应该再吃一点，趁我还没把整锅吃完。",
+   "start": 720.1,
+   "end": 724.0
+  },
+  {
+   "id": 299,
+   "speaker": "Emma",
+   "en": "I already had two bowls.",
+   "zh": "我已经喝了两碗了。",
+   "start": 724.3,
+   "end": 725.4
+  },
+  {
+   "id": 300,
+   "speaker": "Emma",
+   "en": "I am saving space for that chocolate cake.",
+   "zh": "我在为那块巧克力蛋糕留空间。",
+   "start": 725.9,
+   "end": 728.3
+  },
+  {
+   "id": 301,
+   "speaker": "Lily",
+   "en": "Smart plan.",
+   "zh": "明智的计划。",
+   "start": 728.7,
+   "end": 729.2
+  },
+  {
+   "id": 302,
+   "speaker": "Lily",
+   "en": "Emma, before dessert, can we make a toast?",
+   "zh": "Emma，在甜点之前，我们可以敬一杯酒吗？",
+   "start": 729.8,
+   "end": 732.7
+  },
+  {
+   "id": 303,
+   "speaker": "Emma",
+   "en": "I would love that.",
+   "zh": "我很乐意。",
+   "start": 733.2,
+   "end": 734.1
+  },
+  {
+   "id": 304,
+   "speaker": "Emma",
+   "en": "Everyone, please raise your glass, or your cup of tea.",
+   "zh": "大家请举起你们的杯子，或者茶杯。",
+   "start": 734.1,
+   "end": 737.8
+  },
+  {
+   "id": 305,
+   "speaker": "Lily",
+   "en": "Here is to our host, to old friends and new friends, and to a warm winter.",
+   "zh": "为我们的主人干杯，为老朋友和新朋友干杯，也为温暖的冬天干杯。",
+   "start": 737.9,
+   "end": 743.2
+  },
+  {
+   "id": 306,
+   "speaker": "Emma",
+   "en": "Cheers.",
+   "zh": "干杯。",
+   "start": 743.5,
+   "end": 743.8
+  },
+  {
+   "id": 307,
+   "speaker": "Emma",
+   "en": "Thank you, Lily.",
+   "zh": "谢谢你，Lily。",
+   "start": 744.3,
+   "end": 744.9
+  },
+  {
+   "id": 308,
+   "speaker": "Emma",
+   "en": "That was a beautiful toast.",
+   "zh": "那是一次美丽的敬酒。",
+   "start": 745.3,
+   "end": 746.7
+  },
+  {
+   "id": 309,
+   "speaker": "Lily",
+   "en": "Cheers.",
+   "zh": "干杯。",
+   "start": 747.1,
+   "end": 747.4
+  },
+  {
+   "id": 310,
+   "speaker": "Lily",
+   "en": "And thank you for such a kind evening.",
+   "zh": "谢谢你带来这样一个温馨的夜晚。",
+   "start": 748.0,
+   "end": 750.8
+  },
+  {
+   "id": 311,
+   "speaker": "Lily",
+   "en": "I have not laughed this much in ages.",
+   "zh": "我好久没笑得这么多了。",
+   "start": 751.3,
+   "end": 753.8
+  },
+  {
+   "id": 312,
+   "speaker": "Emma",
+   "en": "Neither have I.",
+   "zh": "我也是。",
+   "start": 754.3,
+   "end": 754.9
+  },
+  {
+   "id": 313,
+   "speaker": "Emma",
+   "en": "We should do this again in the new year, before spring comes.",
+   "zh": "我们应该在新年里、春天到来之前再这样聚一次。",
+   "start": 755.3,
+   "end": 758.3
+  },
+  {
+   "id": 314,
+   "speaker": "Lily",
+   "en": "I would love that.",
+   "zh": "我很乐意。",
+   "start": 758.5,
+   "end": 759.4
+  },
+  {
+   "id": 315,
+   "speaker": "Lily",
+   "en": "Let us keep in touch.",
+   "zh": "让我们保持联系。",
+   "start": 759.8,
+   "end": 760.7
+  },
+  {
+   "id": 316,
+   "speaker": "Lily",
+   "en": "I will send you the photos from tonight.",
+   "zh": "我会把今晚的照片发给你。",
+   "start": 761.1,
+   "end": 762.9
+  },
+  {
+   "id": 317,
+   "speaker": "Emma",
+   "en": "Please do.",
+   "zh": "请发吧。",
+   "start": 762.9,
+   "end": 763.8
+  },
+  {
+   "id": 318,
+   "speaker": "Emma",
+   "en": "Now, who is ready for chocolate cake?",
+   "zh": "现在，谁准备好吃巧克力蛋糕了？",
+   "start": 764.5,
+   "end": 766.9
+  },
+  {
+   "id": 319,
+   "speaker": "Lily",
+   "en": "Me.",
+   "zh": "我。",
+   "start": 767.3,
+   "end": 767.6
+  },
+  {
+   "id": 320,
+   "speaker": "Lily",
+   "en": "But a small piece, please.",
+   "zh": "但请给我一小块。",
+   "start": 767.9,
+   "end": 769.9
+  },
+  {
+   "id": 321,
+   "speaker": "Lily",
+   "en": "After the soup, I am quite full.",
+   "zh": "喝了汤之后，我已经很饱了。",
+   "start": 770.4,
+   "end": 773.0
+  },
+  {
+   "id": 322,
+   "speaker": "Emma",
+   "en": "A small piece it is.",
+   "zh": "一小块，没问题。",
+   "start": 773.2,
+   "end": 774.3
+  },
+  {
+   "id": 323,
+   "speaker": "Emma",
+   "en": "And Daniel, a big piece for you, as planned.",
+   "zh": "Daniel，给你一大块，按计划来。",
+   "start": 774.5,
+   "end": 777.5
+  },
+  {
+   "id": 324,
+   "speaker": "Lily",
+   "en": "This cake is wonderful.",
+   "zh": "这蛋糕太棒了。",
+   "start": 777.8,
+   "end": 779.1
+  },
+  {
+   "id": 325,
+   "speaker": "Lily",
+   "en": "Emma, you could open a little bakery.",
+   "zh": "Emma，你可以开一家小面包店了。",
+   "start": 780.0,
+   "end": 782.1
+  },
+  {
+   "id": 326,
+   "speaker": "Emma",
+   "en": "You are too kind.",
+   "zh": "你太客气了。",
+   "start": 782.6,
+   "end": 783.7
+  },
+  {
+   "id": 327,
+   "speaker": "Emma",
+   "en": "Eat slowly, there is no hurry tonight.",
+   "zh": "慢慢吃，今晚不着急。",
+   "start": 784.3,
+   "end": 786.8
+  },
+  {
+   "id": 328,
+   "speaker": "Lily",
+   "en": "I wish I could stay longer, but it is getting late, and I have an early morning tomorrow.",
+   "zh": "我希望我能多待一会儿，但时间不早了，我明天还要早起。",
+   "start": 787.1,
+   "end": 792.7
+  },
+  {
+   "id": 329,
+   "speaker": "Emma",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 793.0,
+   "end": 793.5
+  },
+  {
+   "id": 330,
+   "speaker": "Emma",
+   "en": "Thank you so much for coming, Lily.",
+   "zh": "非常感谢你来，Lily。",
+   "start": 793.9,
+   "end": 795.5
+  },
+  {
+   "id": 331,
+   "speaker": "Lily",
+   "en": "Thank you for a wonderful dinner.",
+   "zh": "谢谢这顿美好的晚餐。",
+   "start": 795.8,
+   "end": 797.6
+  },
+  {
+   "id": 332,
+   "speaker": "Lily",
+   "en": "I think I will call it a night.",
+   "zh": "我想我该告辞了。",
+   "start": 798.2,
+   "end": 800.1
+  },
+  {
+   "id": 333,
+   "speaker": "Emma",
+   "en": "Get home safely, and text me when you arrive, please.",
+   "zh": "路上小心，到了请给我发短信。",
+   "start": 800.6,
+   "end": 803.4
+  },
+  {
+   "id": 334,
+   "speaker": "Lily",
+   "en": "I will.",
+   "zh": "我会的。",
+   "start": 803.8,
+   "end": 804.1
+  },
+  {
+   "id": 335,
+   "speaker": "Lily",
+   "en": "Good night, Emma.",
+   "zh": "晚安，Emma。",
+   "start": 804.6,
+   "end": 805.1
+  },
+  {
+   "id": 336,
+   "speaker": "Lily",
+   "en": "Good night, Daniel.",
+   "zh": "晚安，Daniel。",
+   "start": 805.7,
+   "end": 806.3
+  },
+  {
+   "id": 337,
+   "speaker": "Lily",
+   "en": "It was lovely meeting you.",
+   "zh": "很高兴认识你。",
+   "start": 806.9,
+   "end": 808.6
+  },
+  {
+   "id": 338,
+   "speaker": "Emma",
+   "en": "Good night, Lily.",
+   "zh": "晚安，Lily。",
+   "start": 808.9,
+   "end": 809.4
+  },
+  {
+   "id": 339,
+   "speaker": "Emma",
+   "en": "And that is the end of our role-play.",
+   "zh": "这就是我们角色扮演的结尾。",
+   "start": 809.8,
+   "end": 811.7
+  },
+  {
+   "id": 340,
+   "speaker": "Lily",
+   "en": "That felt natural.",
+   "zh": "感觉很自然。",
+   "start": 811.9,
+   "end": 813.0
+  },
+  {
+   "id": 341,
+   "speaker": "Lily",
+   "en": "I broke the ice, I passed on the wine, and I even went for seconds.",
+   "zh": "我打破了冷场，我婉拒了酒，我甚至还再来了一份。",
+   "start": 813.4,
+   "end": 817.8
+  },
+  {
+   "id": 342,
+   "speaker": "Emma",
+   "en": "You did everything.",
+   "zh": "你什么都做到了。",
+   "start": 818.2,
+   "end": 819.0
+  },
+  {
+   "id": 343,
+   "speaker": "Emma",
+   "en": "And notice how simple the sentences were.",
+   "zh": "注意这些句子有多简单。",
+   "start": 819.5,
+   "end": 821.7
+  },
+  {
+   "id": 344,
+   "speaker": "Emma",
+   "en": "Small talk is not about difficult words.",
+   "zh": "闲聊不在于难词。",
+   "start": 822.2,
+   "end": 824.7
+  },
+  {
+   "id": 345,
+   "speaker": "Lily",
+   "en": "It is about being warm, asking easy questions, and listening to the answers.",
+   "zh": "在于温暖、问简单的问题，并倾听回答。",
+   "start": 824.9,
+   "end": 830.2
+  },
+  {
+   "id": 346,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 830.6,
+   "end": 830.9
+  },
+  {
+   "id": 347,
+   "speaker": "Emma",
+   "en": "Now let us do a quick recap of today's seven expressions.",
+   "zh": "现在让我们快速回顾今天的七个表达。",
+   "start": 831.5,
+   "end": 835.0
+  },
+  {
+   "id": 348,
+   "speaker": "Lily",
+   "en": "Number one, break the ice, to start a friendly conversation so people relax.",
+   "zh": "第一个，break the ice，开始一段友好的对话，让人们放松。",
+   "start": 835.4,
+   "end": 840.6
+  },
+  {
+   "id": 349,
+   "speaker": "Emma",
+   "en": "Number two, bring something up, to start talking about a topic.",
+   "zh": "第二个，bring something up，开始谈论一个话题。",
+   "start": 841.0,
+   "end": 844.6
+  },
+  {
+   "id": 350,
+   "speaker": "Lily",
+   "en": "Number three, help yourself, take the food you want, please do not wait.",
+   "zh": "第三个，help yourself，拿你想吃的食物，请不要等。",
+   "start": 844.9,
+   "end": 850.2
+  },
+  {
+   "id": 351,
+   "speaker": "Emma",
+   "en": "Number four, pass on something, politely say no thank you.",
+   "zh": "第四个，pass on something，礼貌地说不用了，谢谢。",
+   "start": 850.8,
+   "end": 854.6
+  },
+  {
+   "id": 352,
+   "speaker": "Lily",
+   "en": "Number five, go for seconds, take another serving of food you enjoyed.",
+   "zh": "第五个，go for seconds，再拿一份你喜欢的食物。",
+   "start": 854.9,
+   "end": 859.4
+  },
+  {
+   "id": 353,
+   "speaker": "Emma",
+   "en": "Number six, make a toast, raise your glass and say a warm wish.",
+   "zh": "第六个，make a toast，举起杯子说一句温暖的祝愿。",
+   "start": 859.7,
+   "end": 863.8
+  },
+  {
+   "id": 354,
+   "speaker": "Lily",
+   "en": "And number seven, call it a night, decide the evening is finished and go home.",
+   "zh": "第七个，call it a night，决定今晚就到这里并回家。",
+   "start": 864.1,
+   "end": 869.3
+  },
+  {
+   "id": 355,
+   "speaker": "Emma",
+   "en": "Plus our bonus phrases.",
+   "zh": "再加上我们的额外短语。",
+   "start": 869.4,
+   "end": 870.6
+  },
+  {
+   "id": 356,
+   "speaker": "Emma",
+   "en": "In ages, homemade, and keep in touch.",
+   "zh": "in ages、homemade 和 keep in touch。",
+   "start": 871.0,
+   "end": 873.6
+  },
+  {
+   "id": 357,
+   "speaker": "Lily",
+   "en": "Tonight, I will try at least three of these at my dinner.",
+   "zh": "今晚，我会在聚餐上至少试用其中三个。",
+   "start": 873.6,
+   "end": 877.7
+  },
+  {
+   "id": 358,
+   "speaker": "Emma",
+   "en": "That is a great plan.",
+   "zh": "那是个很好的计划。",
+   "start": 878.1,
+   "end": 879.4
+  },
+  {
+   "id": 359,
+   "speaker": "Emma",
+   "en": "Start with one question to break the ice, and the rest will follow.",
+   "zh": "从一个打破冷场的问题开始，其余的会自然跟上。",
+   "start": 879.8,
+   "end": 883.2
+  },
+  {
+   "id": 360,
+   "speaker": "Lily",
+   "en": "And if the food is good, I will not be shy about seconds.",
+   "zh": "如果食物好吃，我不会不好意思再来一份。",
+   "start": 883.5,
+   "end": 887.7
+  },
+  {
+   "id": 361,
+   "speaker": "Emma",
+   "en": "A true holiday dinner guest.",
+   "zh": "一个真正的节日聚餐客人。",
+   "start": 888.1,
+   "end": 889.9
+  },
+  {
+   "id": 362,
+   "speaker": "Emma",
+   "en": "Thank you for listening, everyone.",
+   "zh": "谢谢大家的收听。",
+   "start": 890.3,
+   "end": 891.6
+  },
+  {
+   "id": 363,
+   "speaker": "Lily",
+   "en": "Practice the shadowing sentences, enjoy your dinner, and we will see you tomorrow.",
+   "zh": "练习跟读句，享受你的聚餐，我们明天见。",
+   "start": 891.9,
+   "end": 897.1
+  },
+  {
+   "id": 364,
+   "speaker": "Emma",
+   "en": "Goodbye for now, and happy holidays.",
+   "zh": "暂时再见，节日快乐。",
+   "start": 897.4,
+   "end": 899.7
+  }
+ ],
+ "expressions": [
+  {
+   "example_en": "A simple question can break the ice.",
+   "example_zh": "一个简单的问题就能打破冷场。",
+   "meaning_zh": "打破冷场、打开话匣子",
+   "phrase": "break the ice"
+  },
+  {
+   "example_en": "She brought up her trip to the mountains.",
+   "example_zh": "她提起了她去山里的旅行。",
+   "meaning_zh": "提起某个话题",
+   "phrase": "bring something up"
+  },
+  {
+   "example_en": "Please help yourself to more bread.",
+   "example_zh": "请随便再吃点面包。",
+   "meaning_zh": "请随便吃/自己拿",
+   "phrase": "help yourself (to something)"
+  },
+  {
+   "example_en": "Thank you, I will pass on the wine tonight.",
+   "example_zh": "谢谢，我今晚就不喝酒了。",
+   "meaning_zh": "礼貌婉拒食物、酒或活动",
+   "phrase": "pass on something"
+  },
+  {
+   "example_en": "This pasta is amazing. May I go for seconds?",
+   "example_zh": "这意面太棒了，我可以再来一份吗？",
+   "meaning_zh": "再来一份、添第二份",
+   "phrase": "go for seconds / a second helping"
+  },
+  {
+   "example_en": "Here is to good friends and a warm winter. Cheers.",
+   "example_zh": "为好朋友和温暖的冬天干杯。干杯！",
+   "meaning_zh": "举杯敬酒 / 为……干杯",
+   "phrase": "make a toast / Here is to..."
+  },
+  {
+   "example_en": "This was a wonderful evening, but I think I will call it a night.",
+   "example_zh": "今晚真美好，但我想我该告辞了。",
+   "meaning_zh": "今晚就到这儿、告辞回家",
+   "phrase": "call it a night"
+  }
+ ],
+ "shadowing": [
+  "The lights on this street are beautiful. Did you walk here?",
+  "Please help yourself to some salad and bread.",
+  "Thank you, but I will pass on the wine tonight. Some tea would be lovely.",
+  "Here is to old friends and new friends, and to a warm winter.",
+  "Thank you for a wonderful dinner. I think I will call it a night."
+ ]
+}
