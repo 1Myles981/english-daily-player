@@ -1,0 +1,2471 @@
+{
+ "date": "2026-12-23",
+ "episode": 11,
+ "title": "Walking the Ship with the Surveyor",
+ "topic": "shipyard",
+ "level": "intermediate",
+ "duration_sec": 867,
+ "audio": "audio.mp3",
+ "summary_zh": "船厂职场英语：陪验船师上船检查机舱修理工作，介绍已完成的工作、回应指出的问题、确认未完成项和签字放行。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, and welcome back.",
+   "zh": "大家好，欢迎回来。",
+   "start": 0.0,
+   "end": 1.5
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 1.9,
+   "end": 2.6
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 2.9,
+   "end": 4.0
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "Emma, imagine this.",
+   "zh": "Emma，想象一下这个场景。",
+   "start": 4.7,
+   "end": 5.9
+  },
+  {
+   "id": 5,
+   "speaker": "Lily",
+   "en": "You are new at a shipyard, and your manager says, please take the surveyor around the ship this afternoon.",
+   "zh": "你刚到一家船厂工作，经理说：今天下午请带验船师在船上走一圈。",
+   "start": 6.1,
+   "end": 12.3
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "Oh, that sounds simple, but it is not simple at all.",
+   "zh": "哦，这听起来简单，但一点也不简单。",
+   "start": 12.5,
+   "end": 15.6
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "A surveyor is the person who checks the work and decides whether it meets the rules.",
+   "zh": "验船师是检查工作、判断是否符合规范的人。",
+   "start": 16.0,
+   "end": 20.7
+  },
+  {
+   "id": 8,
+   "speaker": "Lily",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 20.9,
+   "end": 21.3
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "So today we are learning shipyard English for walking the ship with a surveyor during an inspection.",
+   "zh": "所以今天我们来学船厂英语：检查时陪验船师巡船怎么说。",
+   "start": 21.7,
+   "end": 27.9
+  },
+  {
+   "id": 10,
+   "speaker": "Emma",
+   "en": "This is perfect workplace English.",
+   "zh": "这是很好的职场英语。",
+   "start": 27.9,
+   "end": 29.9
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "You need to guide someone, answer questions, explain what is finished, and explain what still needs work.",
+   "zh": "你需要带路、回答问题、说明什么已完成、什么还需要做。",
+   "start": 30.3,
+   "end": 35.9
+  },
+  {
+   "id": 12,
+   "speaker": "Lily",
+   "en": "And you need to stay calm, even when the surveyor finds a problem right in front of you.",
+   "zh": "你还需要保持冷静，即使验船师当着你的面发现了问题。",
+   "start": 36.1,
+   "end": 41.8
+  },
+  {
+   "id": 13,
+   "speaker": "Emma",
+   "en": "Today we have seven key expressions.",
+   "zh": "今天我们有七个重点表达。",
+   "start": 42.1,
+   "end": 44.2
+  },
+  {
+   "id": 14,
+   "speaker": "Emma",
+   "en": "They will help you sound clear, honest, and professional.",
+   "zh": "它们能让你听起来清楚、诚实、专业。",
+   "start": 44.7,
+   "end": 47.8
+  },
+  {
+   "id": 15,
+   "speaker": "Lily",
+   "en": "At the end, we will do a role-play.",
+   "zh": "最后，我们会做一个角色扮演。",
+   "start": 48.1,
+   "end": 50.5
+  },
+  {
+   "id": 16,
+   "speaker": "Lily",
+   "en": "I will be the production trainee, and Emma will be the surveyor.",
+   "zh": "我来扮演生产管理培训生，Emma 扮演验船师。",
+   "start": 51.0,
+   "end": 55.3
+  },
+  {
+   "id": 17,
+   "speaker": "Emma",
+   "en": "I will be a fair surveyor, I promise.",
+   "zh": "我会做一个公正的验船师，我保证。",
+   "start": 55.3,
+   "end": 57.7
+  },
+  {
+   "id": 18,
+   "speaker": "Emma",
+   "en": "I might ask some tough questions, but I will not shout.",
+   "zh": "我可能会问一些难问题，但不会大喊大叫。",
+   "start": 58.3,
+   "end": 61.8
+  },
+  {
+   "id": 19,
+   "speaker": "Lily",
+   "en": "Good.",
+   "zh": "好。",
+   "start": 62.2,
+   "end": 62.5
+  },
+  {
+   "id": 20,
+   "speaker": "Lily",
+   "en": "Let us start with expression number one.",
+   "zh": "我们从第一个表达开始。",
+   "start": 62.6,
+   "end": 65.0
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "Walk through something.",
+   "zh": "Walk through something（逐项带看某事）。",
+   "start": 65.3,
+   "end": 66.5
+  },
+  {
+   "id": 22,
+   "speaker": "Emma",
+   "en": "To walk through something can mean two things.",
+   "zh": "Walk through something 可以有两种意思。",
+   "start": 66.8,
+   "end": 69.0
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "First, it can mean walk around a place and look at it.",
+   "zh": "第一，它可以指在某个地方走一圈、看一看。",
+   "start": 69.5,
+   "end": 73.0
+  },
+  {
+   "id": 24,
+   "speaker": "Emma",
+   "en": "Second, it can mean explain something step by step.",
+   "zh": "第二，它可以指一步步讲解某事。",
+   "start": 73.4,
+   "end": 76.8
+  },
+  {
+   "id": 25,
+   "speaker": "Lily",
+   "en": "So at a shipyard, both meanings can happen at the same time.",
+   "zh": "所以在船厂，两种意思可以同时发生。",
+   "start": 77.1,
+   "end": 80.8
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "We walk through the engine room, and I walk the surveyor through the repair plan.",
+   "zh": "我们巡看机舱，我向验船师逐步讲解修理计划。",
+   "start": 81.2,
+   "end": 86.3
+  },
+  {
+   "id": 27,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 86.5,
+   "end": 86.9
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "You can say, let me walk you through the work we finished this week.",
+   "zh": "你可以说：让我带你看一下我们本周完成的工作。",
+   "start": 87.4,
+   "end": 90.9
+  },
+  {
+   "id": 29,
+   "speaker": "Lily",
+   "en": "That sounds friendly and professional.",
+   "zh": "这听起来友善又专业。",
+   "start": 91.1,
+   "end": 92.9
+  },
+  {
+   "id": 30,
+   "speaker": "Lily",
+   "en": "It means, I will explain it in order, step by step.",
+   "zh": "意思是：我会按顺序、一步步讲解。",
+   "start": 93.3,
+   "end": 96.8
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 97.2,
+   "end": 97.5
+  },
+  {
+   "id": 32,
+   "speaker": "Emma",
+   "en": "And you can also say, shall we walk through the main deck first, and then go down to the engine room?",
+   "zh": "你也可以说：我们先巡看主甲板，然后再下到机舱，好吗？",
+   "start": 97.8,
+   "end": 103.5
+  },
+  {
+   "id": 33,
+   "speaker": "Lily",
+   "en": "I like that question.",
+   "zh": "我喜欢这个问题。",
+   "start": 103.6,
+   "end": 104.8
+  },
+  {
+   "id": 34,
+   "speaker": "Lily",
+   "en": "It gives a clear plan for the inspection.",
+   "zh": "它为检查给出了清楚的计划。",
+   "start": 105.1,
+   "end": 107.6
+  },
+  {
+   "id": 35,
+   "speaker": "Emma",
+   "en": "A clear plan helps everyone.",
+   "zh": "清楚的计划对所有人都有帮助。",
+   "start": 108.0,
+   "end": 109.5
+  },
+  {
+   "id": 36,
+   "speaker": "Emma",
+   "en": "The surveyor knows where you are going, and you do not waste time.",
+   "zh": "验船师知道你们要去哪里，你也不会浪费时间。",
+   "start": 109.9,
+   "end": 113.7
+  },
+  {
+   "id": 37,
+   "speaker": "Lily",
+   "en": "Let me try another example.",
+   "zh": "让我再试一个例子。",
+   "start": 113.9,
+   "end": 115.4
+  },
+  {
+   "id": 38,
+   "speaker": "Lily",
+   "en": "Before the meeting, my manager walked me through the schedule for the dry dock.",
+   "zh": "会议前，我的经理一步步给我讲了干船坞的排期。",
+   "start": 116.3,
+   "end": 120.7
+  },
+  {
+   "id": 39,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太对了。",
+   "start": 121.1,
+   "end": 121.4
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "Your manager explained the schedule step by step.",
+   "zh": "你的经理一步步讲解了排期。",
+   "start": 121.7,
+   "end": 124.0
+  },
+  {
+   "id": 41,
+   "speaker": "Emma",
+   "en": "Notice the pattern.",
+   "zh": "注意这个句式。",
+   "start": 124.4,
+   "end": 125.2
+  },
+  {
+   "id": 42,
+   "speaker": "Emma",
+   "en": "Walk someone through something.",
+   "zh": "Walk someone through something（带某人逐步看/讲某事）。",
+   "start": 125.6,
+   "end": 126.7
+  },
+  {
+   "id": 43,
+   "speaker": "Lily",
+   "en": "Walk someone through something.",
+   "zh": "Walk someone through something。",
+   "start": 127.0,
+   "end": 128.3
+  },
+  {
+   "id": 44,
+   "speaker": "Lily",
+   "en": "I will remember that pattern.",
+   "zh": "我会记住这个句式。",
+   "start": 128.7,
+   "end": 130.3
+  },
+  {
+   "id": 45,
+   "speaker": "Lily",
+   "en": "Now expression number two.",
+   "zh": "现在是第二个表达。",
+   "start": 130.9,
+   "end": 132.3
+  },
+  {
+   "id": 46,
+   "speaker": "Lily",
+   "en": "Point out.",
+   "zh": "Point out（指出）。",
+   "start": 132.6,
+   "end": 133.1
+  },
+  {
+   "id": 47,
+   "speaker": "Emma",
+   "en": "To point out means to show something to another person, or to bring their attention to it.",
+   "zh": "Point out 意思是把某样东西指给别人看，或者让他们注意到它。",
+   "start": 133.5,
+   "end": 138.9
+  },
+  {
+   "id": 48,
+   "speaker": "Lily",
+   "en": "So if I see a new pipe, I can point it out to the surveyor.",
+   "zh": "所以如果我看到一根新管子，我可以指给验船师看。",
+   "start": 138.9,
+   "end": 143.1
+  },
+  {
+   "id": 49,
+   "speaker": "Lily",
+   "en": "I say, I would like to point out the new pipe on the left.",
+   "zh": "我说：我想指出左边的那根新管子。",
+   "start": 143.5,
+   "end": 147.5
+  },
+  {
+   "id": 50,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 147.8,
+   "end": 148.1
+  },
+  {
+   "id": 51,
+   "speaker": "Emma",
+   "en": "You can point with your hand, but the expression also works in a meeting or in an email.",
+   "zh": "你可以用手指，但这个表达在会议或邮件里也管用。",
+   "start": 148.6,
+   "end": 153.3
+  },
+  {
+   "id": 52,
+   "speaker": "Lily",
+   "en": "For example, in the meeting, she pointed out that the painting work was one day behind schedule.",
+   "zh": "例如，在会议上，她指出涂装工作比计划晚了一天。",
+   "start": 153.7,
+   "end": 160.0
+  },
+  {
+   "id": 53,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 160.3,
+   "end": 160.6
+  },
+  {
+   "id": 54,
+   "speaker": "Emma",
+   "en": "She did not just say it.",
+   "zh": "她不只是说了一句。",
+   "start": 161.0,
+   "end": 162.5
+  },
+  {
+   "id": 55,
+   "speaker": "Emma",
+   "en": "She brought everyone's attention to an important fact.",
+   "zh": "她让所有人注意到一个重要的事实。",
+   "start": 162.8,
+   "end": 165.8
+  },
+  {
+   "id": 56,
+   "speaker": "Lily",
+   "en": "Point out can also be used for a problem.",
+   "zh": "Point out 也可以用来指问题。",
+   "start": 165.8,
+   "end": 168.7
+  },
+  {
+   "id": 57,
+   "speaker": "Lily",
+   "en": "The surveyor pointed out a small crack near the door.",
+   "zh": "验船师指出了门边的一道小裂缝。",
+   "start": 169.2,
+   "end": 172.8
+  },
+  {
+   "id": 58,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 173.1,
+   "end": 173.4
+  },
+  {
+   "id": 59,
+   "speaker": "Emma",
+   "en": "And when someone points out a problem, the best answer is calm and clear.",
+   "zh": "当有人指出问题时，最好的回答是冷静、清楚。",
+   "start": 173.8,
+   "end": 178.2
+  },
+  {
+   "id": 60,
+   "speaker": "Emma",
+   "en": "Thank you for pointing that out.",
+   "zh": "谢谢您指出这一点。",
+   "start": 178.7,
+   "end": 179.9
+  },
+  {
+   "id": 61,
+   "speaker": "Emma",
+   "en": "We will check it today.",
+   "zh": "我们今天会检查。",
+   "start": 180.2,
+   "end": 181.3
+  },
+  {
+   "id": 62,
+   "speaker": "Lily",
+   "en": "That is a great sentence.",
+   "zh": "这是个很好的句子。",
+   "start": 181.5,
+   "end": 182.9
+  },
+  {
+   "id": 63,
+   "speaker": "Lily",
+   "en": "It shows you are listening, and it does not sound defensive.",
+   "zh": "它表明你在认真听，而且听起来不带防御性。",
+   "start": 183.5,
+   "end": 186.9
+  },
+  {
+   "id": 64,
+   "speaker": "Emma",
+   "en": "Defensive means you sound like you are fighting back.",
+   "zh": "Defensive 意思是你听起来像在反击。",
+   "start": 187.4,
+   "end": 190.1
+  },
+  {
+   "id": 65,
+   "speaker": "Emma",
+   "en": "At work, calm is usually stronger.",
+   "zh": "在工作中，冷静通常更有力量。",
+   "start": 190.7,
+   "end": 193.2
+  },
+  {
+   "id": 66,
+   "speaker": "Lily",
+   "en": "So, thank you for pointing that out.",
+   "zh": "所以：谢谢您指出这一点。",
+   "start": 193.2,
+   "end": 195.3
+  },
+  {
+   "id": 67,
+   "speaker": "Lily",
+   "en": "I will write that down.",
+   "zh": "我会记下来。",
+   "start": 195.6,
+   "end": 197.1
+  },
+  {
+   "id": 68,
+   "speaker": "Lily",
+   "en": "Now expression number three.",
+   "zh": "现在是第三个表达。",
+   "start": 197.7,
+   "end": 199.1
+  },
+  {
+   "id": 69,
+   "speaker": "Lily",
+   "en": "On the spot.",
+   "zh": "On the spot（当场）。",
+   "start": 199.5,
+   "end": 200.2
+  },
+  {
+   "id": 70,
+   "speaker": "Emma",
+   "en": "On the spot means right there, right at that moment, in that place.",
+   "zh": "On the spot 意思就是在那里、在那个时刻、在那个地点。",
+   "start": 200.6,
+   "end": 204.7
+  },
+  {
+   "id": 71,
+   "speaker": "Lily",
+   "en": "For example, the surveyor asked me a question on the spot, and I did not know the answer.",
+   "zh": "例如：验船师当场问了我一个问题，我不知道答案。",
+   "start": 205.1,
+   "end": 210.9
+  },
+  {
+   "id": 72,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 211.3,
+   "end": 211.6
+  },
+  {
+   "id": 73,
+   "speaker": "Emma",
+   "en": "That can feel stressful.",
+   "zh": "那会让人有压力。",
+   "start": 212.0,
+   "end": 212.9
+  },
+  {
+   "id": 74,
+   "speaker": "Emma",
+   "en": "Someone asks you a hard question, and everyone is looking at you.",
+   "zh": "有人问你一个难问题，所有人都看着你。",
+   "start": 213.3,
+   "end": 217.1
+  },
+  {
+   "id": 75,
+   "speaker": "Lily",
+   "en": "What can I say in that moment?",
+   "zh": "那种时刻我能说什么？",
+   "start": 217.3,
+   "end": 219.0
+  },
+  {
+   "id": 76,
+   "speaker": "Lily",
+   "en": "I do not want to guess and give a wrong answer.",
+   "zh": "我不想猜，给出错误答案。",
+   "start": 219.5,
+   "end": 222.4
+  },
+  {
+   "id": 77,
+   "speaker": "Emma",
+   "en": "You can say, let me check with the team and get back to you this afternoon.",
+   "zh": "你可以说：让我跟团队确认一下，今天下午回复您。",
+   "start": 222.4,
+   "end": 226.6
+  },
+  {
+   "id": 78,
+   "speaker": "Emma",
+   "en": "That is honest and professional.",
+   "zh": "这既诚实又专业。",
+   "start": 227.2,
+   "end": 229.1
+  },
+  {
+   "id": 79,
+   "speaker": "Lily",
+   "en": "Let me check and get back to you.",
+   "zh": "让我确认一下再回复您。",
+   "start": 229.5,
+   "end": 231.1
+  },
+  {
+   "id": 80,
+   "speaker": "Lily",
+   "en": "That is much better than making up an answer.",
+   "zh": "这比编一个答案好得多。",
+   "start": 231.4,
+   "end": 234.5
+  },
+  {
+   "id": 81,
+   "speaker": "Emma",
+   "en": "Much better.",
+   "zh": "好得多。",
+   "start": 234.9,
+   "end": 235.5
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "Surveyors respect honest answers.",
+   "zh": "验船师尊重诚实的回答。",
+   "start": 236.0,
+   "end": 237.9
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "They do not respect guesses about safety or quality.",
+   "zh": "他们不尊重关于安全或质量的猜测。",
+   "start": 238.3,
+   "end": 241.7
+  },
+  {
+   "id": 84,
+   "speaker": "Lily",
+   "en": "Another example.",
+   "zh": "另一个例子。",
+   "start": 242.0,
+   "end": 242.7
+  },
+  {
+   "id": 85,
+   "speaker": "Lily",
+   "en": "We fixed the small problem on the spot, before we left the area.",
+   "zh": "我们在离开该区域前，当场修好了那个小问题。",
+   "start": 243.2,
+   "end": 247.4
+  },
+  {
+   "id": 86,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太对了。",
+   "start": 247.7,
+   "end": 248.1
+  },
+  {
+   "id": 87,
+   "speaker": "Emma",
+   "en": "You fixed it right there, at that moment.",
+   "zh": "你在那里、在那个时刻修好了它。",
+   "start": 248.6,
+   "end": 250.9
+  },
+  {
+   "id": 88,
+   "speaker": "Emma",
+   "en": "You did not wait for another day.",
+   "zh": "你没有等到另一天。",
+   "start": 250.9,
+   "end": 253.0
+  },
+  {
+   "id": 89,
+   "speaker": "Lily",
+   "en": "So on the spot can be about a question, or about fixing something immediately.",
+   "zh": "所以 on the spot 可以指当场提问，也可以指立即修好某样东西。",
+   "start": 253.4,
+   "end": 258.3
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 258.8,
+   "end": 259.1
+  },
+  {
+   "id": 91,
+   "speaker": "Emma",
+   "en": "Now expression number four.",
+   "zh": "现在是第四个表达。",
+   "start": 259.7,
+   "end": 261.1
+  },
+  {
+   "id": 92,
+   "speaker": "Emma",
+   "en": "Outstanding.",
+   "zh": "Outstanding（未完成的）。",
+   "start": 261.6,
+   "end": 262.1
+  },
+  {
+   "id": 93,
+   "speaker": "Lily",
+   "en": "Wait.",
+   "zh": "等一下。",
+   "start": 262.7,
+   "end": 263.0
+  },
+  {
+   "id": 94,
+   "speaker": "Lily",
+   "en": "Outstanding can mean excellent, right?",
+   "zh": "Outstanding 可以表示优秀，对吧？",
+   "start": 263.2,
+   "end": 265.5
+  },
+  {
+   "id": 95,
+   "speaker": "Lily",
+   "en": "Like, she did an outstanding job.",
+   "zh": "比如：她工作做得非常出色。",
+   "start": 265.9,
+   "end": 268.0
+  },
+  {
+   "id": 96,
+   "speaker": "Emma",
+   "en": "Yes, that is one meaning.",
+   "zh": "对，那是一种意思。",
+   "start": 268.3,
+   "end": 269.5
+  },
+  {
+   "id": 97,
+   "speaker": "Emma",
+   "en": "But at work, outstanding items means items that are still not finished.",
+   "zh": "但在工作中，outstanding items 指的是尚未完成的事项。",
+   "start": 270.0,
+   "end": 274.9
+  },
+  {
+   "id": 98,
+   "speaker": "Lily",
+   "en": "Oh, that is very different.",
+   "zh": "哦，那很不一样。",
+   "start": 275.2,
+   "end": 276.6
+  },
+  {
+   "id": 99,
+   "speaker": "Lily",
+   "en": "So if there are three outstanding items, there are three jobs still waiting.",
+   "zh": "所以如果有三个 outstanding items，就是还有三项工作在等着。",
+   "start": 276.9,
+   "end": 282.2
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 282.5,
+   "end": 282.9
+  },
+  {
+   "id": 101,
+   "speaker": "Emma",
+   "en": "In an inspection, the surveyor may give you a list of outstanding items to finish before the ship leaves.",
+   "zh": "检查时，验船师可能会给你一份未完成事项清单，要在船离开前完成。",
+   "start": 283.5,
+   "end": 289.3
+  },
+  {
+   "id": 102,
+   "speaker": "Lily",
+   "en": "For example, we still have two outstanding items in the engine room.",
+   "zh": "例如：机舱里我们还有两项未完成的事项。",
+   "start": 289.6,
+   "end": 293.8
+  },
+  {
+   "id": 103,
+   "speaker": "Lily",
+   "en": "The valve test and the final cleaning.",
+   "zh": "阀门试验和最终清洁。",
+   "start": 294.4,
+   "end": 297.1
+  },
+  {
+   "id": 104,
+   "speaker": "Emma",
+   "en": "Perfect sentence.",
+   "zh": "完美的句子。",
+   "start": 297.4,
+   "end": 298.2
+  },
+  {
+   "id": 105,
+   "speaker": "Emma",
+   "en": "It is clear, and it shows you know exactly what remains.",
+   "zh": "它很清楚，表明你确切知道还剩下什么。",
+   "start": 298.5,
+   "end": 301.9
+  },
+  {
+   "id": 106,
+   "speaker": "Lily",
+   "en": "You can also say, all outstanding items must be closed before Friday.",
+   "zh": "你也可以说：所有未完成事项必须在周五前关闭。",
+   "start": 302.2,
+   "end": 306.7
+  },
+  {
+   "id": 107,
+   "speaker": "Emma",
+   "en": "Closed is another useful word here.",
+   "zh": "Closed 在这里也是个有用的词。",
+   "start": 307.0,
+   "end": 309.1
+  },
+  {
+   "id": 108,
+   "speaker": "Emma",
+   "en": "To close an item means to finish it and show proof that it is done.",
+   "zh": "Close an item 意思是完成它，并出示已完成的证明。",
+   "start": 309.1,
+   "end": 313.7
+  },
+  {
+   "id": 109,
+   "speaker": "Lily",
+   "en": "So we do not just finish the work.",
+   "zh": "所以我们不只是完成工作。",
+   "start": 314.0,
+   "end": 316.2
+  },
+  {
+   "id": 110,
+   "speaker": "Lily",
+   "en": "We close the item with a photo, a test result, or a signature.",
+   "zh": "我们用照片、试验结果或签字来关闭该事项。",
+   "start": 316.4,
+   "end": 321.0
+  },
+  {
+   "id": 111,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 321.5,
+   "end": 321.8
+  },
+  {
+   "id": 112,
+   "speaker": "Emma",
+   "en": "In shipyard work, proof matters.",
+   "zh": "在船厂工作中，证明很重要。",
+   "start": 322.1,
+   "end": 324.3
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "A finished job with no record can still look unfinished.",
+   "zh": "一项完成的工作如果没有记录，仍然可能看起来没完成。",
+   "start": 324.9,
+   "end": 328.0
+  },
+  {
+   "id": 114,
+   "speaker": "Lily",
+   "en": "That is an important lesson.",
+   "zh": "这是重要的一课。",
+   "start": 328.5,
+   "end": 330.2
+  },
+  {
+   "id": 115,
+   "speaker": "Lily",
+   "en": "Do the work, and keep the record.",
+   "zh": "做工作，也留记录。",
+   "start": 330.7,
+   "end": 332.7
+  },
+  {
+   "id": 116,
+   "speaker": "Lily",
+   "en": "Now expression number five.",
+   "zh": "现在是第五个表达。",
+   "start": 333.4,
+   "end": 335.0
+  },
+  {
+   "id": 117,
+   "speaker": "Lily",
+   "en": "Follow up on something.",
+   "zh": "Follow up on something（跟进某事）。",
+   "start": 335.5,
+   "end": 336.7
+  },
+  {
+   "id": 118,
+   "speaker": "Emma",
+   "en": "To follow up on something means to check it again later, or to take the next step after a first action.",
+   "zh": "Follow up on something 意思是之后再检查它，或者在第一次行动后采取下一步。",
+   "start": 336.7,
+   "end": 343.4
+  },
+  {
+   "id": 119,
+   "speaker": "Lily",
+   "en": "For example, I will follow up on the valve test tomorrow morning.",
+   "zh": "例如：我明天上午会跟进阀门试验。",
+   "start": 343.6,
+   "end": 347.9
+  },
+  {
+   "id": 120,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太对了。",
+   "start": 348.2,
+   "end": 348.5
+  },
+  {
+   "id": 121,
+   "speaker": "Emma",
+   "en": "You are not finishing it now.",
+   "zh": "你不是现在完成它。",
+   "start": 348.9,
+   "end": 350.5
+  },
+  {
+   "id": 122,
+   "speaker": "Emma",
+   "en": "You are promising to check it and move it forward.",
+   "zh": "你承诺会检查它、推进它。",
+   "start": 350.7,
+   "end": 353.7
+  },
+  {
+   "id": 123,
+   "speaker": "Lily",
+   "en": "You can also follow up with a person.",
+   "zh": "你也可以 follow up with 一个人。",
+   "start": 354.0,
+   "end": 355.8
+  },
+  {
+   "id": 124,
+   "speaker": "Lily",
+   "en": "I will follow up with the painting team after lunch.",
+   "zh": "午饭后我会与涂装团队跟进。",
+   "start": 356.5,
+   "end": 359.3
+  },
+  {
+   "id": 125,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 359.7,
+   "end": 360.0
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "Follow up on a thing, and follow up with a person.",
+   "zh": "Follow up on 一件事，follow up with 一个人。",
+   "start": 360.3,
+   "end": 363.8
+  },
+  {
+   "id": 127,
+   "speaker": "Emma",
+   "en": "That small difference is useful.",
+   "zh": "这个小区别很有用。",
+   "start": 364.2,
+   "end": 366.0
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "Let me try.",
+   "zh": "让我试试。",
+   "start": 366.5,
+   "end": 367.1
+  },
+  {
+   "id": 129,
+   "speaker": "Lily",
+   "en": "After the inspection, I sent an email to follow up on the surveyor's comments.",
+   "zh": "检查之后，我发了一封邮件跟进验船师的意见。",
+   "start": 367.7,
+   "end": 372.8
+  },
+  {
+   "id": 130,
+   "speaker": "Emma",
+   "en": "Excellent.",
+   "zh": "太棒了。",
+   "start": 373.2,
+   "end": 373.6
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "That email shows the comments were not forgotten.",
+   "zh": "那封邮件表明那些意见没有被遗忘。",
+   "start": 374.1,
+   "end": 376.3
+  },
+  {
+   "id": 132,
+   "speaker": "Emma",
+   "en": "It also creates a clear record.",
+   "zh": "它也留下了清楚的记录。",
+   "start": 376.8,
+   "end": 378.7
+  },
+  {
+   "id": 133,
+   "speaker": "Lily",
+   "en": "What should a good follow-up email say?",
+   "zh": "一封好的跟进邮件应该写什么？",
+   "start": 379.0,
+   "end": 381.5
+  },
+  {
+   "id": 134,
+   "speaker": "Emma",
+   "en": "Keep it short.",
+   "zh": "写得简短些。",
+   "start": 381.8,
+   "end": 382.3
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "Thank the person, list the items, say who is responsible, and give a date for each item.",
+   "zh": "感谢对方、列出事项、说明谁负责、给出每项的日期。",
+   "start": 382.9,
+   "end": 388.3
+  },
+  {
+   "id": 136,
+   "speaker": "Lily",
+   "en": "Responsible means the person who owns the job.",
+   "zh": "Responsible 指的是负责这项工作的人。",
+   "start": 388.5,
+   "end": 391.3
+  },
+  {
+   "id": 137,
+   "speaker": "Lily",
+   "en": "This item is with the electrical team.",
+   "zh": "这一项在电气团队那里。",
+   "start": 391.8,
+   "end": 393.9
+  },
+  {
+   "id": 138,
+   "speaker": "Lily",
+   "en": "That item is with me.",
+   "zh": "那一项在我这里。",
+   "start": 394.4,
+   "end": 395.5
+  },
+  {
+   "id": 139,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 395.5,
+   "end": 396.1
+  },
+  {
+   "id": 140,
+   "speaker": "Emma",
+   "en": "When every item has an owner and a date, the plan feels real.",
+   "zh": "当每一项都有负责人和日期时，计划就显得真实了。",
+   "start": 396.5,
+   "end": 400.5
+  },
+  {
+   "id": 141,
+   "speaker": "Lily",
+   "en": "Now expression number six.",
+   "zh": "现在是第六个表达。",
+   "start": 400.8,
+   "end": 402.5
+  },
+  {
+   "id": 142,
+   "speaker": "Lily",
+   "en": "Sign off on something.",
+   "zh": "Sign off on something（签字批准某事）。",
+   "start": 403.0,
+   "end": 404.4
+  },
+  {
+   "id": 143,
+   "speaker": "Emma",
+   "en": "To sign off on something means to officially approve it, often with a signature.",
+   "zh": "Sign off on something 意思是正式批准它，通常要签字。",
+   "start": 404.7,
+   "end": 409.1
+  },
+  {
+   "id": 144,
+   "speaker": "Lily",
+   "en": "So the surveyor signs off on the repair after the final check.",
+   "zh": "所以验船师在最终检查后签字批准修理工作。",
+   "start": 409.5,
+   "end": 413.7
+  },
+  {
+   "id": 145,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 414.0,
+   "end": 414.3
+  },
+  {
+   "id": 146,
+   "speaker": "Emma",
+   "en": "And the shipowner's representative might sign off on the completed work as well.",
+   "zh": "船东代表也可能签字批准已完成的工作。",
+   "start": 414.6,
+   "end": 419.0
+  },
+  {
+   "id": 147,
+   "speaker": "Lily",
+   "en": "For example, once the test is passed, the surveyor will sign off on this section.",
+   "zh": "例如：试验一通过，验船师就会签字批准这一部分。",
+   "start": 419.2,
+   "end": 424.8
+  },
+  {
+   "id": 148,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太对了。",
+   "start": 424.8,
+   "end": 425.3
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "Notice we say sign off on, with the word on.",
+   "zh": "注意我们说 sign off on，带 on 这个词。",
+   "start": 425.8,
+   "end": 429.0
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "Sign off on the plan.",
+   "zh": "Sign off on the plan（签字批准计划）。",
+   "start": 429.4,
+   "end": 430.8
+  },
+  {
+   "id": 151,
+   "speaker": "Emma",
+   "en": "Sign off on the repair.",
+   "zh": "Sign off on the repair（签字批准修理）。",
+   "start": 431.1,
+   "end": 432.4
+  },
+  {
+   "id": 152,
+   "speaker": "Lily",
+   "en": "Can I ask, are you ready to sign off on this item, or do you need to see anything else?",
+   "zh": "我可以问：您准备好签字批准这一项了吗，还是需要再看其他东西？",
+   "start": 432.7,
+   "end": 438.0
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "That is a polite and professional question.",
+   "zh": "这是礼貌又专业的问题。",
+   "start": 438.4,
+   "end": 440.9
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "It invites the surveyor to tell you what is missing.",
+   "zh": "它邀请验船师告诉你还缺什么。",
+   "start": 441.3,
+   "end": 444.1
+  },
+  {
+   "id": 155,
+   "speaker": "Lily",
+   "en": "I like that.",
+   "zh": "我喜欢这个说法。",
+   "start": 444.4,
+   "end": 445.0
+  },
+  {
+   "id": 156,
+   "speaker": "Lily",
+   "en": "It is better than saying, please sign here, and hoping for the best.",
+   "zh": "这比说「请在这里签字」然后听天由命好。",
+   "start": 445.3,
+   "end": 450.0
+  },
+  {
+   "id": 157,
+   "speaker": "Emma",
+   "en": "Much better.",
+   "zh": "好得多。",
+   "start": 450.4,
+   "end": 451.0
+  },
+  {
+   "id": 158,
+   "speaker": "Emma",
+   "en": "And if the surveyor is not ready, you can ask, what do you need from us before you can sign off?",
+   "zh": "如果验船师还没准备好，你可以问：在您签字批准之前，您需要我们提供什么？",
+   "start": 451.5,
+   "end": 457.1
+  },
+  {
+   "id": 159,
+   "speaker": "Lily",
+   "en": "That question turns a no into a clear next step.",
+   "zh": "这个问题把一个「不」变成了一个清楚的下一步。",
+   "start": 457.5,
+   "end": 461.2
+  },
+  {
+   "id": 160,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 461.4,
+   "end": 461.7
+  },
+  {
+   "id": 161,
+   "speaker": "Emma",
+   "en": "Now our last expression, number seven.",
+   "zh": "现在是我们最后一个表达，第七个。",
+   "start": 462.4,
+   "end": 464.4
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "In line with.",
+   "zh": "In line with（与……一致）。",
+   "start": 465.0,
+   "end": 465.7
+  },
+  {
+   "id": 163,
+   "speaker": "Lily",
+   "en": "In line with means matching a rule, a plan, or a standard.",
+   "zh": "In line with 意思是符合某条规则、计划或标准。",
+   "start": 466.0,
+   "end": 470.4
+  },
+  {
+   "id": 164,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 470.8,
+   "end": 471.1
+  },
+  {
+   "id": 165,
+   "speaker": "Emma",
+   "en": "For example, the repair was done in line with the approved drawing.",
+   "zh": "例如：修理是按照批准的图纸完成的。",
+   "start": 471.4,
+   "end": 475.4
+  },
+  {
+   "id": 166,
+   "speaker": "Lily",
+   "en": "Approved means officially accepted.",
+   "zh": "Approved 意思是正式接受的。",
+   "start": 475.8,
+   "end": 478.0
+  },
+  {
+   "id": 167,
+   "speaker": "Lily",
+   "en": "So the work matches the drawing that everyone agreed on.",
+   "zh": "所以工作与大家一致同意的图纸相符。",
+   "start": 478.3,
+   "end": 481.9
+  },
+  {
+   "id": 168,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太对了。",
+   "start": 482.1,
+   "end": 482.4
+  },
+  {
+   "id": 169,
+   "speaker": "Emma",
+   "en": "You can also say, the new pipe is in line with the class requirements.",
+   "zh": "你也可以说：新管子符合船级要求。",
+   "start": 482.4,
+   "end": 486.6
+  },
+  {
+   "id": 170,
+   "speaker": "Lily",
+   "en": "Class requirements are the rules from the classification society, the organization that checks ships.",
+   "zh": "船级要求是船级社的规定，船级社是检查船舶的机构。",
+   "start": 487.0,
+   "end": 493.4
+  },
+  {
+   "id": 171,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 493.9,
+   "end": 494.2
+  },
+  {
+   "id": 172,
+   "speaker": "Emma",
+   "en": "And you might hear, this is not in line with the plan.",
+   "zh": "你还可能听到：这与计划不一致。",
+   "start": 494.3,
+   "end": 497.1
+  },
+  {
+   "id": 173,
+   "speaker": "Emma",
+   "en": "That means something does not match.",
+   "zh": "意思是某样东西对不上。",
+   "start": 497.5,
+   "end": 499.5
+  },
+  {
+   "id": 174,
+   "speaker": "Lily",
+   "en": "If I hear that, I should ask for details.",
+   "zh": "如果我听到这句话，我应该询问细节。",
+   "start": 499.8,
+   "end": 502.3
+  },
+  {
+   "id": 175,
+   "speaker": "Lily",
+   "en": "Could you show me where it is different from the plan?",
+   "zh": "您能给我看看它与计划哪里不同吗？",
+   "start": 503.0,
+   "end": 505.6
+  },
+  {
+   "id": 176,
+   "speaker": "Emma",
+   "en": "Great question.",
+   "zh": "好问题。",
+   "start": 505.9,
+   "end": 506.5
+  },
+  {
+   "id": 177,
+   "speaker": "Emma",
+   "en": "It is calm, and it asks for facts instead of opinions.",
+   "zh": "它很冷静，要求的是事实而不是意见。",
+   "start": 507.0,
+   "end": 511.0
+  },
+  {
+   "id": 178,
+   "speaker": "Lily",
+   "en": "Let me try a full sentence.",
+   "zh": "让我试一个完整的句子。",
+   "start": 511.0,
+   "end": 512.7
+  },
+  {
+   "id": 179,
+   "speaker": "Lily",
+   "en": "All the welding was completed in line with the approved procedure.",
+   "zh": "所有焊接都按照批准的工艺完成了。",
+   "start": 513.5,
+   "end": 518.0
+  },
+  {
+   "id": 180,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "说得好。",
+   "start": 518.3,
+   "end": 518.7
+  },
+  {
+   "id": 181,
+   "speaker": "Emma",
+   "en": "That is exactly the kind of sentence you might use in a report or an inspection.",
+   "zh": "这正是你可能在报告或检查中使用的那种句子。",
+   "start": 519.2,
+   "end": 523.6
+  },
+  {
+   "id": 182,
+   "speaker": "Lily",
+   "en": "Now, before the role-play, let us talk about how to prepare for an inspection.",
+   "zh": "现在，在角色扮演之前，我们来谈谈如何为检查做准备。",
+   "start": 524.1,
+   "end": 529.3
+  },
+  {
+   "id": 183,
+   "speaker": "Emma",
+   "en": "Good idea.",
+   "zh": "好主意。",
+   "start": 529.7,
+   "end": 530.1
+  },
+  {
+   "id": 184,
+   "speaker": "Emma",
+   "en": "First, know your list.",
+   "zh": "第一，了解你的清单。",
+   "start": 530.6,
+   "end": 532.0
+  },
+  {
+   "id": 185,
+   "speaker": "Emma",
+   "en": "What work is finished?",
+   "zh": "哪些工作完成了？",
+   "start": 532.3,
+   "end": 533.4
+  },
+  {
+   "id": 186,
+   "speaker": "Emma",
+   "en": "What work is still outstanding?",
+   "zh": "哪些工作还未完成？",
+   "start": 533.9,
+   "end": 535.3
+  },
+  {
+   "id": 187,
+   "speaker": "Lily",
+   "en": "Second, bring the records.",
+   "zh": "第二，带好记录。",
+   "start": 535.7,
+   "end": 537.3
+  },
+  {
+   "id": 188,
+   "speaker": "Lily",
+   "en": "Test results, photos, and drawings should be easy to find.",
+   "zh": "试验结果、照片和图纸应该容易找到。",
+   "start": 537.3,
+   "end": 541.4
+  },
+  {
+   "id": 189,
+   "speaker": "Emma",
+   "en": "Third, plan the route.",
+   "zh": "第三，规划路线。",
+   "start": 541.9,
+   "end": 543.1
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "Start at one end of the ship and move in order, so you do not walk back and forth.",
+   "zh": "从船的一端开始，按顺序移动，这样你就不用走来走去。",
+   "start": 543.5,
+   "end": 548.3
+  },
+  {
+   "id": 191,
+   "speaker": "Lily",
+   "en": "And wear the right safety equipment.",
+   "zh": "穿好合适的安全装备。",
+   "start": 548.6,
+   "end": 550.7
+  },
+  {
+   "id": 192,
+   "speaker": "Lily",
+   "en": "A helmet, safety shoes, and maybe ear protection in loud areas.",
+   "zh": "安全帽、安全鞋，在嘈杂区域可能还要耳部防护。",
+   "start": 551.1,
+   "end": 555.7
+  },
+  {
+   "id": 193,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 556.2,
+   "end": 556.5
+  },
+  {
+   "id": 194,
+   "speaker": "Emma",
+   "en": "Nothing says unprepared like arriving without your helmet.",
+   "zh": "没有什么比没戴安全帽到场更显得没准备了。",
+   "start": 556.9,
+   "end": 560.1
+  },
+  {
+   "id": 195,
+   "speaker": "Lily",
+   "en": "Also, bring a notebook.",
+   "zh": "还要带个笔记本。",
+   "start": 560.4,
+   "end": 561.7
+  },
+  {
+   "id": 196,
+   "speaker": "Lily",
+   "en": "When the surveyor points something out, write it down on the spot.",
+   "zh": "当验船师指出某样东西时，当场记下来。",
+   "start": 562.3,
+   "end": 566.1
+  },
+  {
+   "id": 197,
+   "speaker": "Emma",
+   "en": "Writing it down shows respect.",
+   "zh": "记下来表示尊重。",
+   "start": 566.1,
+   "end": 568.0
+  },
+  {
+   "id": 198,
+   "speaker": "Emma",
+   "en": "It also means you will not forget it later.",
+   "zh": "也意味着你之后不会忘记。",
+   "start": 568.5,
+   "end": 570.7
+  },
+  {
+   "id": 199,
+   "speaker": "Lily",
+   "en": "And if you do not know an answer, say so, and promise to follow up.",
+   "zh": "如果你不知道答案，就直说，并承诺跟进。",
+   "start": 571.0,
+   "end": 576.0
+  },
+  {
+   "id": 200,
+   "speaker": "Emma",
+   "en": "Honest and clear.",
+   "zh": "诚实、清楚。",
+   "start": 576.1,
+   "end": 577.2
+  },
+  {
+   "id": 201,
+   "speaker": "Emma",
+   "en": "That is the whole secret.",
+   "zh": "这就是全部秘诀。",
+   "start": 577.4,
+   "end": 578.7
+  },
+  {
+   "id": 202,
+   "speaker": "Emma",
+   "en": "Now, are you ready for the role-play?",
+   "zh": "现在，你准备好角色扮演了吗？",
+   "start": 579.3,
+   "end": 581.2
+  },
+  {
+   "id": 203,
+   "speaker": "Lily",
+   "en": "I am ready.",
+   "zh": "我准备好了。",
+   "start": 581.4,
+   "end": 582.1
+  },
+  {
+   "id": 204,
+   "speaker": "Lily",
+   "en": "I am the production trainee.",
+   "zh": "我是生产管理培训生。",
+   "start": 582.4,
+   "end": 583.8
+  },
+  {
+   "id": 205,
+   "speaker": "Lily",
+   "en": "You are the surveyor.",
+   "zh": "你是验船师。",
+   "start": 584.3,
+   "end": 585.6
+  },
+  {
+   "id": 206,
+   "speaker": "Lily",
+   "en": "We are standing near the gangway, the walkway onto the ship.",
+   "zh": "我们站在舷梯旁边，就是上船的通道。",
+   "start": 586.1,
+   "end": 589.4
+  },
+  {
+   "id": 207,
+   "speaker": "Emma",
+   "en": "Good afternoon.",
+   "zh": "下午好。",
+   "start": 589.7,
+   "end": 590.3
+  },
+  {
+   "id": 208,
+   "speaker": "Emma",
+   "en": "I am here for the inspection of the engine room repairs.",
+   "zh": "我是来检查机舱修理工作的。",
+   "start": 590.7,
+   "end": 594.0
+  },
+  {
+   "id": 209,
+   "speaker": "Lily",
+   "en": "Good afternoon, and welcome aboard.",
+   "zh": "下午好，欢迎登船。",
+   "start": 594.0,
+   "end": 596.5
+  },
+  {
+   "id": 210,
+   "speaker": "Lily",
+   "en": "I am Lily from the production team.",
+   "zh": "我是生产团队的 Lily。",
+   "start": 597.0,
+   "end": 599.0
+  },
+  {
+   "id": 211,
+   "speaker": "Lily",
+   "en": "Shall we walk through the engine room first?",
+   "zh": "我们先巡看机舱，好吗？",
+   "start": 599.5,
+   "end": 601.5
+  },
+  {
+   "id": 212,
+   "speaker": "Emma",
+   "en": "Yes, that sounds good.",
+   "zh": "好，听起来不错。",
+   "start": 601.9,
+   "end": 603.1
+  },
+  {
+   "id": 213,
+   "speaker": "Emma",
+   "en": "Can you walk me through the work that was finished this week?",
+   "zh": "你能带我看一下本周完成的工作吗？",
+   "start": 603.6,
+   "end": 606.5
+  },
+  {
+   "id": 214,
+   "speaker": "Lily",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 606.7,
+   "end": 607.0
+  },
+  {
+   "id": 215,
+   "speaker": "Lily",
+   "en": "We replaced two sections of pipe, we cleaned the oil tank, and we tested the main valve yesterday.",
+   "zh": "我们更换了两段管子，清洁了油舱，昨天还试验了主阀。",
+   "start": 607.4,
+   "end": 613.8
+  },
+  {
+   "id": 216,
+   "speaker": "Emma",
+   "en": "Let me point out something I noticed on the way in.",
+   "zh": "让我指出我在进来路上注意到的一件事。",
+   "start": 614.1,
+   "end": 617.0
+  },
+  {
+   "id": 217,
+   "speaker": "Emma",
+   "en": "There is a cable on the floor near the door.",
+   "zh": "门边的地板上有一根电缆。",
+   "start": 617.5,
+   "end": 620.4
+  },
+  {
+   "id": 218,
+   "speaker": "Lily",
+   "en": "Thank you for pointing that out.",
+   "zh": "谢谢您指出这一点。",
+   "start": 620.6,
+   "end": 621.8
+  },
+  {
+   "id": 219,
+   "speaker": "Lily",
+   "en": "I will ask the electrical team to move it on the spot.",
+   "zh": "我马上让电气团队把它移走。",
+   "start": 621.8,
+   "end": 625.5
+  },
+  {
+   "id": 220,
+   "speaker": "Emma",
+   "en": "Good.",
+   "zh": "好。",
+   "start": 625.8,
+   "end": 626.1
+  },
+  {
+   "id": 221,
+   "speaker": "Emma",
+   "en": "Now, is the pipe work in line with the approved drawing?",
+   "zh": "现在，管子工作符合批准的图纸吗？",
+   "start": 626.3,
+   "end": 629.7
+  },
+  {
+   "id": 222,
+   "speaker": "Lily",
+   "en": "Yes, it is.",
+   "zh": "是的，符合。",
+   "start": 630.0,
+   "end": 630.8
+  },
+  {
+   "id": 223,
+   "speaker": "Lily",
+   "en": "Here is the drawing, and here are the test results from yesterday afternoon.",
+   "zh": "这是图纸，这是昨天下午的试验结果。",
+   "start": 631.3,
+   "end": 635.7
+  },
+  {
+   "id": 224,
+   "speaker": "Emma",
+   "en": "The pressure test looks fine.",
+   "zh": "压力试验看起来没问题。",
+   "start": 636.1,
+   "end": 637.6
+  },
+  {
+   "id": 225,
+   "speaker": "Emma",
+   "en": "What about the painting in this area?",
+   "zh": "这个区域的涂装怎么样？",
+   "start": 637.9,
+   "end": 639.7
+  },
+  {
+   "id": 226,
+   "speaker": "Lily",
+   "en": "The painting is one of our outstanding items.",
+   "zh": "涂装是我们未完成的事项之一。",
+   "start": 640.0,
+   "end": 643.0
+  },
+  {
+   "id": 227,
+   "speaker": "Lily",
+   "en": "It will be finished tomorrow morning, after the final cleaning.",
+   "zh": "它将在明天上午、最终清洁之后完成。",
+   "start": 643.5,
+   "end": 646.8
+  },
+  {
+   "id": 228,
+   "speaker": "Emma",
+   "en": "I see.",
+   "zh": "我明白了。",
+   "start": 647.1,
+   "end": 647.6
+  },
+  {
+   "id": 229,
+   "speaker": "Emma",
+   "en": "And the valve test?",
+   "zh": "阀门试验呢？",
+   "start": 647.6,
+   "end": 649.4
+  },
+  {
+   "id": 230,
+   "speaker": "Lily",
+   "en": "The valve test is complete.",
+   "zh": "阀门试验已完成。",
+   "start": 649.4,
+   "end": 651.1
+  },
+  {
+   "id": 231,
+   "speaker": "Lily",
+   "en": "I can show you the record now, if you would like.",
+   "zh": "如果您愿意，我现在就可以给您看记录。",
+   "start": 651.6,
+   "end": 654.5
+  },
+  {
+   "id": 232,
+   "speaker": "Emma",
+   "en": "Yes, please.",
+   "zh": "好的，谢谢。",
+   "start": 654.8,
+   "end": 655.3
+  },
+  {
+   "id": 233,
+   "speaker": "Emma",
+   "en": "And after that, I may be ready to sign off on the pipe work.",
+   "zh": "之后，我可能就可以签字批准管子工作了。",
+   "start": 655.9,
+   "end": 659.0
+  },
+  {
+   "id": 234,
+   "speaker": "Lily",
+   "en": "Wonderful.",
+   "zh": "太好了。",
+   "start": 659.3,
+   "end": 659.6
+  },
+  {
+   "id": 235,
+   "speaker": "Lily",
+   "en": "I will follow up on the painting item tomorrow and send you a photo when it is done.",
+   "zh": "我明天会跟进涂装事项，完成后发照片给您。",
+   "start": 660.1,
+   "end": 665.5
+  },
+  {
+   "id": 236,
+   "speaker": "Emma",
+   "en": "That works for me.",
+   "zh": "这对我来说没问题。",
+   "start": 665.8,
+   "end": 666.5
+  },
+  {
+   "id": 237,
+   "speaker": "Emma",
+   "en": "Please also follow up with the electrical team about that cable.",
+   "zh": "也请与电气团队跟进那根电缆的事。",
+   "start": 667.0,
+   "end": 670.2
+  },
+  {
+   "id": 238,
+   "speaker": "Lily",
+   "en": "I will.",
+   "zh": "我会的。",
+   "start": 670.5,
+   "end": 670.8
+  },
+  {
+   "id": 239,
+   "speaker": "Lily",
+   "en": "I will send you a short email this evening with both items and their dates.",
+   "zh": "今晚我会给您发一封简短的邮件，列出这两项和它们的日期。",
+   "start": 671.0,
+   "end": 675.7
+  },
+  {
+   "id": 240,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太好了。",
+   "start": 676.0,
+   "end": 676.3
+  },
+  {
+   "id": 241,
+   "speaker": "Emma",
+   "en": "That is exactly what I need.",
+   "zh": "这正是我需要的。",
+   "start": 676.7,
+   "end": 678.0
+  },
+  {
+   "id": 242,
+   "speaker": "Emma",
+   "en": "Shall we walk through the upper deck next?",
+   "zh": "我们接下来巡看上甲板吗？",
+   "start": 678.0,
+   "end": 680.3
+  },
+  {
+   "id": 243,
+   "speaker": "Lily",
+   "en": "Yes, let us go this way.",
+   "zh": "好，我们走这边。",
+   "start": 680.6,
+   "end": 682.1
+  },
+  {
+   "id": 244,
+   "speaker": "Lily",
+   "en": "Please watch your step here.",
+   "zh": "请注意脚下。",
+   "start": 682.5,
+   "end": 684.3
+  },
+  {
+   "id": 245,
+   "speaker": "Lily",
+   "en": "The floor is still a little wet.",
+   "zh": "地板还有点湿。",
+   "start": 684.5,
+   "end": 686.3
+  },
+  {
+   "id": 246,
+   "speaker": "Emma",
+   "en": "And that is the end of our role-play.",
+   "zh": "我们的角色扮演到此结束。",
+   "start": 686.6,
+   "end": 688.5
+  },
+  {
+   "id": 247,
+   "speaker": "Emma",
+   "en": "Lily, you sounded calm and professional.",
+   "zh": "Lily，你听起来冷静又专业。",
+   "start": 688.9,
+   "end": 691.3
+  },
+  {
+   "id": 248,
+   "speaker": "Lily",
+   "en": "Thank you.",
+   "zh": "谢谢。",
+   "start": 691.6,
+   "end": 692.0
+  },
+  {
+   "id": 249,
+   "speaker": "Lily",
+   "en": "I used walk through, point out, on the spot, outstanding items, follow up on, sign off on, and in line with.",
+   "zh": "我用了 walk through、point out、on the spot、outstanding items、follow up on、sign off on 和 in line with。",
+   "start": 692.3,
+   "end": 701.0
+  },
+  {
+   "id": 250,
+   "speaker": "Emma",
+   "en": "You used all seven expressions, and each one sounded natural in the scene.",
+   "zh": "你用了全部七个表达，每一个在场景里听起来都很自然。",
+   "start": 701.2,
+   "end": 705.7
+  },
+  {
+   "id": 251,
+   "speaker": "Emma",
+   "en": "Before the recap, let us talk about two small habits that make inspections go smoothly.",
+   "zh": "在回顾之前，我们来谈谈两个让检查顺利进行的小习惯。",
+   "start": 705.9,
+   "end": 711.3
+  },
+  {
+   "id": 252,
+   "speaker": "Lily",
+   "en": "I am listening.",
+   "zh": "我在听。",
+   "start": 711.6,
+   "end": 712.3
+  },
+  {
+   "id": 253,
+   "speaker": "Lily",
+   "en": "What is the first habit?",
+   "zh": "第一个习惯是什么？",
+   "start": 712.8,
+   "end": 714.3
+  },
+  {
+   "id": 254,
+   "speaker": "Emma",
+   "en": "Repeat the request back in your own words.",
+   "zh": "用自己的话把要求复述一遍。",
+   "start": 714.7,
+   "end": 717.0
+  },
+  {
+   "id": 255,
+   "speaker": "Emma",
+   "en": "If the surveyor asks for a test record, you can say, just to confirm, you would like the pressure test record from yesterday.",
+   "zh": "如果验船师要求试验记录，你可以说：确认一下，您想要昨天的压力试验记录。",
+   "start": 717.5,
+   "end": 724.2
+  },
+  {
+   "id": 256,
+   "speaker": "Lily",
+   "en": "Just to confirm.",
+   "zh": "Just to confirm（确认一下）。",
+   "start": 724.6,
+   "end": 725.4
+  },
+  {
+   "id": 257,
+   "speaker": "Lily",
+   "en": "That phrase checks understanding without sounding unsure.",
+   "zh": "这个短语能核对理解，又不会显得不确定。",
+   "start": 725.9,
+   "end": 729.2
+  },
+  {
+   "id": 258,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 729.6,
+   "end": 730.1
+  },
+  {
+   "id": 259,
+   "speaker": "Emma",
+   "en": "It prevents mistakes.",
+   "zh": "它能防止错误。",
+   "start": 730.5,
+   "end": 731.4
+  },
+  {
+   "id": 260,
+   "speaker": "Emma",
+   "en": "Sometimes two people use the same word but mean different things.",
+   "zh": "有时候两个人用同一个词，意思却不同。",
+   "start": 731.7,
+   "end": 735.4
+  },
+  {
+   "id": 261,
+   "speaker": "Lily",
+   "en": "For example, finished can mean the work is done, or it can mean the work is done, tested, and signed off.",
+   "zh": "例如，finished 可以指工作做完了，也可以指工作做完、试验过、并签字批准了。",
+   "start": 735.4,
+   "end": 743.2
+  },
+  {
+   "id": 262,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 743.5,
+   "end": 743.8
+  },
+  {
+   "id": 263,
+   "speaker": "Emma",
+   "en": "So confirming the meaning saves time for everyone.",
+   "zh": "所以确认含义能为所有人省时间。",
+   "start": 744.1,
+   "end": 747.2
+  },
+  {
+   "id": 264,
+   "speaker": "Lily",
+   "en": "What is the second habit?",
+   "zh": "第二个习惯是什么？",
+   "start": 747.5,
+   "end": 749.4
+  },
+  {
+   "id": 265,
+   "speaker": "Emma",
+   "en": "End the walk with a short summary.",
+   "zh": "以简短的总结结束巡船。",
+   "start": 749.7,
+   "end": 751.6
+  },
+  {
+   "id": 266,
+   "speaker": "Emma",
+   "en": "Before you leave, say what was approved, what is outstanding, and what happens next.",
+   "zh": "离开前，说清楚什么已批准、什么未完成、接下来发生什么。",
+   "start": 752.0,
+   "end": 757.3
+  },
+  {
+   "id": 267,
+   "speaker": "Lily",
+   "en": "Like this.",
+   "zh": "像这样。",
+   "start": 757.6,
+   "end": 758.1
+  },
+  {
+   "id": 268,
+   "speaker": "Lily",
+   "en": "Today you signed off on the pipe work.",
+   "zh": "今天您签字批准了管子工作。",
+   "start": 758.3,
+   "end": 760.4
+  },
+  {
+   "id": 269,
+   "speaker": "Lily",
+   "en": "The painting is still outstanding, and I will follow up tomorrow with a photo.",
+   "zh": "涂装仍未完成，我明天会跟进并发照片。",
+   "start": 760.8,
+   "end": 765.1
+  },
+  {
+   "id": 270,
+   "speaker": "Emma",
+   "en": "Perfect summary.",
+   "zh": "完美的总结。",
+   "start": 765.4,
+   "end": 766.1
+  },
+  {
+   "id": 271,
+   "speaker": "Emma",
+   "en": "The surveyor can correct you on the spot if anything is wrong.",
+   "zh": "如果有什么不对，验船师可以当场纠正你。",
+   "start": 766.7,
+   "end": 769.8
+  },
+  {
+   "id": 272,
+   "speaker": "Lily",
+   "en": "And later, your follow-up email can use the same three points, so nothing changes between the ship and the inbox.",
+   "zh": "之后，你的跟进邮件可以用同样的三点，这样船上和收件箱之间不会有变化。",
+   "start": 770.1,
+   "end": 777.6
+  },
+  {
+   "id": 273,
+   "speaker": "Emma",
+   "en": "That consistency builds trust.",
+   "zh": "这种一致性建立信任。",
+   "start": 778.1,
+   "end": 779.6
+  },
+  {
+   "id": 274,
+   "speaker": "Emma",
+   "en": "People remember the trainee whose words match the record.",
+   "zh": "人们会记住那个言行与记录相符的培训生。",
+   "start": 780.1,
+   "end": 783.3
+  },
+  {
+   "id": 275,
+   "speaker": "Lily",
+   "en": "Calm, clear, and consistent.",
+   "zh": "冷静、清楚、一致。",
+   "start": 783.5,
+   "end": 785.6
+  },
+  {
+   "id": 276,
+   "speaker": "Lily",
+   "en": "That is a good rule for shipyard English, and for English everywhere.",
+   "zh": "这是船厂英语的好规则，也是所有英语的好规则。",
+   "start": 786.2,
+   "end": 791.1
+  },
+  {
+   "id": 277,
+   "speaker": "Emma",
+   "en": "Now let us do a quick recap for our listeners.",
+   "zh": "现在我们为听众快速回顾一下。",
+   "start": 791.1,
+   "end": 794.4
+  },
+  {
+   "id": 278,
+   "speaker": "Emma",
+   "en": "Number one, walk through something.",
+   "zh": "第一个，walk through something（逐项带看某事）。",
+   "start": 794.8,
+   "end": 796.6
+  },
+  {
+   "id": 279,
+   "speaker": "Emma",
+   "en": "Let me walk you through the repair plan.",
+   "zh": "让我带你看一下修理计划。",
+   "start": 797.1,
+   "end": 799.2
+  },
+  {
+   "id": 280,
+   "speaker": "Lily",
+   "en": "Number two, point out.",
+   "zh": "第二个，point out（指出）。",
+   "start": 799.5,
+   "end": 800.9
+  },
+  {
+   "id": 281,
+   "speaker": "Lily",
+   "en": "Thank you for pointing that out.",
+   "zh": "谢谢您指出这一点。",
+   "start": 801.4,
+   "end": 802.9
+  },
+  {
+   "id": 282,
+   "speaker": "Lily",
+   "en": "We will check it today.",
+   "zh": "我们今天会检查。",
+   "start": 803.1,
+   "end": 804.4
+  },
+  {
+   "id": 283,
+   "speaker": "Emma",
+   "en": "Number three, on the spot.",
+   "zh": "第三个，on the spot（当场）。",
+   "start": 804.6,
+   "end": 806.0
+  },
+  {
+   "id": 284,
+   "speaker": "Emma",
+   "en": "We fixed the small problem on the spot.",
+   "zh": "我们当场修好了那个小问题。",
+   "start": 806.5,
+   "end": 809.1
+  },
+  {
+   "id": 285,
+   "speaker": "Lily",
+   "en": "Number four, outstanding items.",
+   "zh": "第四个，outstanding items（未完成的事项）。",
+   "start": 809.3,
+   "end": 811.5
+  },
+  {
+   "id": 286,
+   "speaker": "Lily",
+   "en": "We still have two outstanding items in the engine room.",
+   "zh": "机舱里我们还有两项未完成的事项。",
+   "start": 812.1,
+   "end": 815.6
+  },
+  {
+   "id": 287,
+   "speaker": "Emma",
+   "en": "Number five, follow up on something.",
+   "zh": "第五个，follow up on something（跟进某事）。",
+   "start": 815.8,
+   "end": 817.7
+  },
+  {
+   "id": 288,
+   "speaker": "Emma",
+   "en": "I will follow up on the valve test tomorrow morning.",
+   "zh": "我明天上午会跟进阀门试验。",
+   "start": 818.3,
+   "end": 821.0
+  },
+  {
+   "id": 289,
+   "speaker": "Lily",
+   "en": "Number six, sign off on something.",
+   "zh": "第六个，sign off on something（签字批准某事）。",
+   "start": 821.0,
+   "end": 823.6
+  },
+  {
+   "id": 290,
+   "speaker": "Lily",
+   "en": "The surveyor will sign off on this section after the test.",
+   "zh": "验船师将在试验后签字批准这一部分。",
+   "start": 824.1,
+   "end": 827.7
+  },
+  {
+   "id": 291,
+   "speaker": "Emma",
+   "en": "And number seven, in line with.",
+   "zh": "第七个，in line with（与……一致）。",
+   "start": 827.9,
+   "end": 829.9
+  },
+  {
+   "id": 292,
+   "speaker": "Emma",
+   "en": "The repair was done in line with the approved drawing.",
+   "zh": "修理是按照批准的图纸完成的。",
+   "start": 830.5,
+   "end": 833.7
+  },
+  {
+   "id": 293,
+   "speaker": "Lily",
+   "en": "Here is a small practice idea.",
+   "zh": "这里有个小练习建议。",
+   "start": 833.9,
+   "end": 835.8
+  },
+  {
+   "id": 294,
+   "speaker": "Lily",
+   "en": "Tonight, write three sentences about your own work or studies using these expressions.",
+   "zh": "今晚，用这些表达写三句关于你自己工作或学习的话。",
+   "start": 836.3,
+   "end": 841.7
+  },
+  {
+   "id": 295,
+   "speaker": "Emma",
+   "en": "For example, I will follow up on my homework tomorrow.",
+   "zh": "例如：我明天会跟进我的作业。",
+   "start": 842.1,
+   "end": 845.3
+  },
+  {
+   "id": 296,
+   "speaker": "Emma",
+   "en": "Or, my plan is in line with my goal.",
+   "zh": "或者：我的计划与我的目标一致。",
+   "start": 845.3,
+   "end": 848.6
+  },
+  {
+   "id": 297,
+   "speaker": "Lily",
+   "en": "Small sentences, said out loud, build real confidence over time.",
+   "zh": "小句子，大声说出来，会随着时间建立真正的信心。",
+   "start": 848.6,
+   "end": 853.2
+  },
+  {
+   "id": 298,
+   "speaker": "Emma",
+   "en": "That is all for today.",
+   "zh": "今天就到这里。",
+   "start": 853.5,
+   "end": 854.6
+  },
+  {
+   "id": 299,
+   "speaker": "Emma",
+   "en": "Thank you for listening, and good luck with your next inspection, on a ship or anywhere else.",
+   "zh": "谢谢收听，祝你的下一次检查顺利，无论是在船上还是其他任何地方。",
+   "start": 855.0,
+   "end": 860.4
+  },
+  {
+   "id": 300,
+   "speaker": "Lily",
+   "en": "See you tomorrow.",
+   "zh": "明天见。",
+   "start": 860.7,
+   "end": 861.1
+  },
+  {
+   "id": 301,
+   "speaker": "Lily",
+   "en": "Keep practicing, and remember, calm and clear wins the day.",
+   "zh": "继续练习，记住，冷静和清楚能赢得一切。",
+   "start": 861.7,
+   "end": 866.1
+  }
+ ],
+ "expressions": [
+  {
+   "example_en": "Let me walk you through the work we finished this week.",
+   "example_zh": "让我带你看一下我们本周完成的工作。",
+   "meaning_zh": "逐项带看；一步步讲解",
+   "phrase": "walk through something / walk someone through something"
+  },
+  {
+   "example_en": "Thank you for pointing that out. We will check it today.",
+   "example_zh": "谢谢您指出这一点，我们今天会检查。",
+   "meaning_zh": "指出、提醒注意",
+   "phrase": "point out"
+  },
+  {
+   "example_en": "We fixed the small problem on the spot.",
+   "example_zh": "我们当场修好了那个小问题。",
+   "meaning_zh": "当场、立即",
+   "phrase": "on the spot"
+  },
+  {
+   "example_en": "We still have two outstanding items in the engine room.",
+   "example_zh": "机舱里我们还有两项未完成的事项。",
+   "meaning_zh": "尚未完成的事项",
+   "phrase": "outstanding items"
+  },
+  {
+   "example_en": "I will follow up on the valve test tomorrow morning.",
+   "example_zh": "我明天上午会跟进阀门试验。",
+   "meaning_zh": "跟进某事 / 与某人跟进",
+   "phrase": "follow up on something / follow up with someone"
+  },
+  {
+   "example_en": "The surveyor will sign off on this section after the test.",
+   "example_zh": "验船师将在试验后签字批准这一部分。",
+   "meaning_zh": "正式签字批准",
+   "phrase": "sign off on something"
+  },
+  {
+   "example_en": "The repair was done in line with the approved drawing.",
+   "example_zh": "修理是按照批准的图纸完成的。",
+   "meaning_zh": "与（图纸/规范/计划）一致",
+   "phrase": "in line with"
+  }
+ ],
+ "shadowing": [
+  "Shall we walk through the engine room first?",
+  "Thank you for pointing that out. I will ask the electrical team to move it on the spot.",
+  "The painting is one of our outstanding items. It will be finished tomorrow morning.",
+  "I will follow up on the painting item tomorrow and send you a photo when it is done.",
+  "Are you ready to sign off on this item, or do you need to see anything else?"
+ ]
+}

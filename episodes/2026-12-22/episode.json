@@ -1,0 +1,2679 @@
+{
+ "date": "2026-12-22",
+ "episode": 10,
+ "title": "Returning a Jacket That Does Not Fit",
+ "topic": "daily-life",
+ "level": "intermediate",
+ "duration_sec": 856,
+ "audio": "audio.mp3",
+ "summary_zh": "新买的外套回家一试太紧：怎样在客服柜台礼貌清楚地说明问题、凭小票退货或换大一号，并看懂退款、店内信用额度和退货期限等规则。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, and welcome back.",
+   "zh": "大家好，欢迎回来。",
+   "start": 0.0,
+   "end": 1.3
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 1.7,
+   "end": 2.4
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 2.7,
+   "end": 3.7
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "Emma, I need your honest opinion about something.",
+   "zh": "Emma，我需要你对一件事给出诚实的意见。",
+   "start": 4.6,
+   "end": 7.7
+  },
+  {
+   "id": 5,
+   "speaker": "Emma",
+   "en": "Oh, this sounds serious.",
+   "zh": "哦，这听起来很严肃。",
+   "start": 8.0,
+   "end": 9.4
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "What is it?",
+   "zh": "是什么事？",
+   "start": 10.1,
+   "end": 10.7
+  },
+  {
+   "id": 7,
+   "speaker": "Lily",
+   "en": "I bought a new jacket last week.",
+   "zh": "我上周买了一件新外套。",
+   "start": 10.8,
+   "end": 12.7
+  },
+  {
+   "id": 8,
+   "speaker": "Lily",
+   "en": "I loved the color.",
+   "zh": "我很喜欢它的颜色。",
+   "start": 13.1,
+   "end": 14.6
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "I loved the style.",
+   "zh": "我很喜欢它的款式。",
+   "start": 15.0,
+   "end": 16.1
+  },
+  {
+   "id": 10,
+   "speaker": "Lily",
+   "en": "I tried it on in the store, and I thought, yes, this is perfect.",
+   "zh": "我在店里试穿了，心想：对，就是它，太完美了。",
+   "start": 16.6,
+   "end": 21.0
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "That sounds like a success story.",
+   "zh": "这听起来像个成功故事。",
+   "start": 21.4,
+   "end": 23.0
+  },
+  {
+   "id": 12,
+   "speaker": "Emma",
+   "en": "What went wrong?",
+   "zh": "哪里出问题了？",
+   "start": 23.4,
+   "end": 24.1
+  },
+  {
+   "id": 13,
+   "speaker": "Lily",
+   "en": "I wore it at home for ten minutes.",
+   "zh": "我在家穿了它十分钟。",
+   "start": 24.4,
+   "end": 26.1
+  },
+  {
+   "id": 14,
+   "speaker": "Lily",
+   "en": "I sat down.",
+   "zh": "我坐了下来。",
+   "start": 26.5,
+   "end": 27.2
+  },
+  {
+   "id": 15,
+   "speaker": "Lily",
+   "en": "I reached up to get a book.",
+   "zh": "我抬手去拿一本书。",
+   "start": 27.7,
+   "end": 28.9
+  },
+  {
+   "id": 16,
+   "speaker": "Lily",
+   "en": "And suddenly I thought, wait.",
+   "zh": "突然我想：等一下。",
+   "start": 28.9,
+   "end": 31.0
+  },
+  {
+   "id": 17,
+   "speaker": "Lily",
+   "en": "This jacket is too tight across my shoulders.",
+   "zh": "这件外套肩膀处太紧了。",
+   "start": 31.7,
+   "end": 34.6
+  },
+  {
+   "id": 18,
+   "speaker": "Emma",
+   "en": "Ah.",
+   "zh": "啊。",
+   "start": 35.0,
+   "end": 35.4
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "The famous home test.",
+   "zh": "著名的「在家测试」。",
+   "start": 35.8,
+   "end": 37.1
+  },
+  {
+   "id": 20,
+   "speaker": "Emma",
+   "en": "It fits when you stand still and smile at the mirror, but real life is different.",
+   "zh": "你站着不动、对着镜子微笑时它合身，但真实生活不一样。",
+   "start": 37.8,
+   "end": 42.4
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 42.8,
+   "end": 43.2
+  },
+  {
+   "id": 22,
+   "speaker": "Lily",
+   "en": "So now I need to go back to the store.",
+   "zh": "所以我现在得回店里去。",
+   "start": 43.6,
+   "end": 45.9
+  },
+  {
+   "id": 23,
+   "speaker": "Lily",
+   "en": "And that gives us today's topic.",
+   "zh": "这就引出了今天的话题。",
+   "start": 46.2,
+   "end": 47.9
+  },
+  {
+   "id": 24,
+   "speaker": "Lily",
+   "en": "How do you return or exchange something in English, politely and clearly?",
+   "zh": "怎样用英语礼貌、清楚地退货或换货？",
+   "start": 48.5,
+   "end": 53.2
+  },
+  {
+   "id": 25,
+   "speaker": "Emma",
+   "en": "This is such useful everyday English.",
+   "zh": "这是非常有用的日常英语。",
+   "start": 53.6,
+   "end": 55.7
+  },
+  {
+   "id": 26,
+   "speaker": "Emma",
+   "en": "Maybe the size is wrong.",
+   "zh": "也许尺码不对。",
+   "start": 56.3,
+   "end": 57.5
+  },
+  {
+   "id": 27,
+   "speaker": "Emma",
+   "en": "Maybe the color looks different at home.",
+   "zh": "也许颜色在家看起来不一样。",
+   "start": 57.5,
+   "end": 59.5
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "Maybe you bought a gift, and the person already has one.",
+   "zh": "也许你买了件礼物，对方已经有一件了。",
+   "start": 60.1,
+   "end": 62.9
+  },
+  {
+   "id": 29,
+   "speaker": "Lily",
+   "en": "Or maybe something stops working after two days.",
+   "zh": "或者也许某个东西两天后就坏了。",
+   "start": 63.0,
+   "end": 65.7
+  },
+  {
+   "id": 30,
+   "speaker": "Lily",
+   "en": "In all of those moments, you need calm, clear words at the customer service desk.",
+   "zh": "在所有这些时刻，你都需要在客服柜台说冷静、清楚的话。",
+   "start": 66.3,
+   "end": 71.6
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "Today we have seven key expressions.",
+   "zh": "今天我们有七个重点表达。",
+   "start": 71.9,
+   "end": 73.8
+  },
+  {
+   "id": 32,
+   "speaker": "Emma",
+   "en": "They will help you explain the problem, ask for your money back, or choose a different size.",
+   "zh": "它们能帮你说明问题、要求退款，或者换一个不同的尺码。",
+   "start": 74.5,
+   "end": 79.4
+  },
+  {
+   "id": 33,
+   "speaker": "Lily",
+   "en": "And at the end, we will do a role-play.",
+   "zh": "最后，我们会做一个角色扮演。",
+   "start": 79.7,
+   "end": 82.1
+  },
+  {
+   "id": 34,
+   "speaker": "Lily",
+   "en": "I will be the customer with the tight jacket, and Emma will work at the store.",
+   "zh": "我来扮演那位外套太紧的顾客，Emma 在店里工作。",
+   "start": 82.6,
+   "end": 87.2
+  },
+  {
+   "id": 35,
+   "speaker": "Emma",
+   "en": "I will try to be a very kind store employee.",
+   "zh": "我会努力做一个非常友善的店员。",
+   "start": 87.2,
+   "end": 90.0
+  },
+  {
+   "id": 36,
+   "speaker": "Emma",
+   "en": "No scary questions, I promise.",
+   "zh": "没有吓人的问题，我保证。",
+   "start": 90.4,
+   "end": 91.8
+  },
+  {
+   "id": 37,
+   "speaker": "Lily",
+   "en": "Good.",
+   "zh": "好。",
+   "start": 92.1,
+   "end": 92.4
+  },
+  {
+   "id": 38,
+   "speaker": "Lily",
+   "en": "Let us start with expression number one.",
+   "zh": "我们从第一个表达开始。",
+   "start": 92.6,
+   "end": 95.0
+  },
+  {
+   "id": 39,
+   "speaker": "Lily",
+   "en": "Take something back.",
+   "zh": "Take something back（把东西退回商店）。",
+   "start": 95.4,
+   "end": 96.5
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "Take something back means return an item to the store where you bought it.",
+   "zh": "Take something back 意思是把一件商品退回你买它的商店。",
+   "start": 96.9,
+   "end": 100.8
+  },
+  {
+   "id": 41,
+   "speaker": "Emma",
+   "en": "You take it back because you do not want to keep it.",
+   "zh": "你把它退回去，因为你不想留着它。",
+   "start": 101.1,
+   "end": 103.9
+  },
+  {
+   "id": 42,
+   "speaker": "Lily",
+   "en": "So I can say, I need to take this jacket back.",
+   "zh": "所以我可以说：我需要把这件外套退掉。",
+   "start": 104.1,
+   "end": 107.1
+  },
+  {
+   "id": 43,
+   "speaker": "Lily",
+   "en": "It is too tight.",
+   "zh": "它太紧了。",
+   "start": 107.4,
+   "end": 108.6
+  },
+  {
+   "id": 44,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太对了。",
+   "start": 108.9,
+   "end": 109.3
+  },
+  {
+   "id": 45,
+   "speaker": "Emma",
+   "en": "That is natural and simple.",
+   "zh": "这很自然、很简单。",
+   "start": 109.6,
+   "end": 111.0
+  },
+  {
+   "id": 46,
+   "speaker": "Emma",
+   "en": "You can also use the verb return.",
+   "zh": "你也可以用动词 return。",
+   "start": 111.5,
+   "end": 113.3
+  },
+  {
+   "id": 47,
+   "speaker": "Emma",
+   "en": "I would like to return this jacket.",
+   "zh": "我想退掉这件外套。",
+   "start": 113.9,
+   "end": 115.7
+  },
+  {
+   "id": 48,
+   "speaker": "Lily",
+   "en": "Is one more formal than the other?",
+   "zh": "哪个更正式一点？",
+   "start": 115.7,
+   "end": 118.5
+  },
+  {
+   "id": 49,
+   "speaker": "Emma",
+   "en": "Return is a little more formal, and you will see it on signs and websites.",
+   "zh": "Return 稍微正式一点，你会在标牌和网站上看到它。",
+   "start": 118.8,
+   "end": 122.9
+  },
+  {
+   "id": 50,
+   "speaker": "Emma",
+   "en": "Take back is very common in speaking.",
+   "zh": "Take back 在口语中非常常见。",
+   "start": 123.6,
+   "end": 125.5
+  },
+  {
+   "id": 51,
+   "speaker": "Emma",
+   "en": "Both are correct.",
+   "zh": "两种说法都对。",
+   "start": 126.0,
+   "end": 126.8
+  },
+  {
+   "id": 52,
+   "speaker": "Lily",
+   "en": "Let me try another example.",
+   "zh": "让我再试一个例子。",
+   "start": 127.1,
+   "end": 128.6
+  },
+  {
+   "id": 53,
+   "speaker": "Lily",
+   "en": "I bought the wrong size, so I took the shoes back the next day.",
+   "zh": "我买错了尺码，所以第二天把鞋退了。",
+   "start": 129.2,
+   "end": 133.2
+  },
+  {
+   "id": 54,
+   "speaker": "Emma",
+   "en": "Great sentence.",
+   "zh": "好句子。",
+   "start": 133.4,
+   "end": 134.1
+  },
+  {
+   "id": 55,
+   "speaker": "Emma",
+   "en": "Notice we say take the shoes back, or take back the shoes.",
+   "zh": "注意我们说 take the shoes back，或者 take back the shoes。",
+   "start": 134.7,
+   "end": 138.6
+  },
+  {
+   "id": 56,
+   "speaker": "Emma",
+   "en": "Both word orders work.",
+   "zh": "两种语序都可以。",
+   "start": 138.9,
+   "end": 140.1
+  },
+  {
+   "id": 57,
+   "speaker": "Lily",
+   "en": "And if it is a gift?",
+   "zh": "如果是礼物呢？",
+   "start": 140.4,
+   "end": 141.8
+  },
+  {
+   "id": 58,
+   "speaker": "Lily",
+   "en": "My brother gave me a sweater, but I need to take it back and choose a smaller one.",
+   "zh": "我哥哥送了我一件毛衣，但我需要把它退掉，换一件小一点的。",
+   "start": 142.1,
+   "end": 147.0
+  },
+  {
+   "id": 59,
+   "speaker": "Emma",
+   "en": "Yes, that works too, although maybe do not tell your brother right away.",
+   "zh": "对，这样也可以，不过也许先别马上告诉你哥哥。",
+   "start": 147.2,
+   "end": 151.5
+  },
+  {
+   "id": 60,
+   "speaker": "Lily",
+   "en": "Good advice.",
+   "zh": "好建议。",
+   "start": 151.8,
+   "end": 152.2
+  },
+  {
+   "id": 61,
+   "speaker": "Lily",
+   "en": "Expression number two is one you hear in almost every store.",
+   "zh": "第二个表达是你在几乎每家店都能听到的。",
+   "start": 152.9,
+   "end": 156.8
+  },
+  {
+   "id": 62,
+   "speaker": "Lily",
+   "en": "Receipt.",
+   "zh": "Receipt（小票）。",
+   "start": 157.4,
+   "end": 157.7
+  },
+  {
+   "id": 63,
+   "speaker": "Emma",
+   "en": "A receipt is the paper, or the email, that proves you bought something.",
+   "zh": "小票是证明你买过某样东西的纸，或者邮件。",
+   "start": 158.2,
+   "end": 162.1
+  },
+  {
+   "id": 64,
+   "speaker": "Emma",
+   "en": "It shows the item, the price, and the date.",
+   "zh": "它上面有商品、价格和日期。",
+   "start": 162.6,
+   "end": 165.1
+  },
+  {
+   "id": 65,
+   "speaker": "Lily",
+   "en": "So the store employee might ask, do you have your receipt?",
+   "zh": "所以店员可能会问：你有小票吗？",
+   "start": 165.4,
+   "end": 169.2
+  },
+  {
+   "id": 66,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 169.6,
+   "end": 170.0
+  },
+  {
+   "id": 67,
+   "speaker": "Emma",
+   "en": "And the smart answer is yes, because you kept it.",
+   "zh": "聪明的回答是「有」，因为你留着它。",
+   "start": 170.0,
+   "end": 173.4
+  },
+  {
+   "id": 68,
+   "speaker": "Emma",
+   "en": "We often say, keep your receipt, just in case.",
+   "zh": "我们常说：留好你的小票，以防万一。",
+   "start": 173.9,
+   "end": 176.8
+  },
+  {
+   "id": 69,
+   "speaker": "Lily",
+   "en": "Just in case means if something happens later.",
+   "zh": "Just in case 意思是万一之后发生什么事。",
+   "start": 177.1,
+   "end": 180.2
+  },
+  {
+   "id": 70,
+   "speaker": "Lily",
+   "en": "Keep your receipt, just in case you need to take it back.",
+   "zh": "留好你的小票，以防你需要把它退掉。",
+   "start": 180.7,
+   "end": 184.0
+  },
+  {
+   "id": 71,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太对了。",
+   "start": 184.3,
+   "end": 184.6
+  },
+  {
+   "id": 72,
+   "speaker": "Emma",
+   "en": "Many stores also send an email receipt now.",
+   "zh": "现在很多商店也会发电子小票。",
+   "start": 185.1,
+   "end": 187.4
+  },
+  {
+   "id": 73,
+   "speaker": "Emma",
+   "en": "You can show it on your phone.",
+   "zh": "你可以在手机上出示它。",
+   "start": 187.7,
+   "end": 188.8
+  },
+  {
+   "id": 74,
+   "speaker": "Lily",
+   "en": "What if I lost the receipt?",
+   "zh": "如果我把小票弄丢了呢？",
+   "start": 189.0,
+   "end": 190.8
+  },
+  {
+   "id": 75,
+   "speaker": "Lily",
+   "en": "Can I still return the jacket?",
+   "zh": "我还能退这件外套吗？",
+   "start": 191.2,
+   "end": 193.0
+  },
+  {
+   "id": 76,
+   "speaker": "Emma",
+   "en": "Sometimes, yes.",
+   "zh": "有时候可以。",
+   "start": 193.4,
+   "end": 194.2
+  },
+  {
+   "id": 77,
+   "speaker": "Emma",
+   "en": "The store might find the purchase with your bank card, or they might offer you store credit.",
+   "zh": "商店可能用你的银行卡找到购买记录，或者给你店内信用额度。",
+   "start": 194.6,
+   "end": 199.2
+  },
+  {
+   "id": 78,
+   "speaker": "Emma",
+   "en": "We will talk about store credit soon.",
+   "zh": "我们很快会讲到店内信用额度。",
+   "start": 199.4,
+   "end": 201.2
+  },
+  {
+   "id": 79,
+   "speaker": "Lily",
+   "en": "I like that.",
+   "zh": "我喜欢这个说法。",
+   "start": 201.2,
+   "end": 202.0
+  },
+  {
+   "id": 80,
+   "speaker": "Lily",
+   "en": "No receipt does not always mean no help.",
+   "zh": "没有小票不总是意味着没人帮忙。",
+   "start": 202.3,
+   "end": 205.3
+  },
+  {
+   "id": 81,
+   "speaker": "Lily",
+   "en": "It just means fewer choices.",
+   "zh": "只是意味着选择更少。",
+   "start": 205.6,
+   "end": 207.2
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "That is a good way to think about it.",
+   "zh": "这是很好的理解方式。",
+   "start": 207.8,
+   "end": 209.2
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "Now, expression number three.",
+   "zh": "现在，第三个表达。",
+   "start": 209.7,
+   "end": 211.3
+  },
+  {
+   "id": 84,
+   "speaker": "Emma",
+   "en": "Get a refund.",
+   "zh": "Get a refund（得到退款）。",
+   "start": 211.9,
+   "end": 212.6
+  },
+  {
+   "id": 85,
+   "speaker": "Lily",
+   "en": "A refund is your money back.",
+   "zh": "退款就是把你的钱还给你。",
+   "start": 213.0,
+   "end": 214.6
+  },
+  {
+   "id": 86,
+   "speaker": "Lily",
+   "en": "If you return the jacket and the store gives you your money, you get a refund.",
+   "zh": "如果你退掉外套，商店把钱还给你，你就 get a refund。",
+   "start": 215.0,
+   "end": 219.1
+  },
+  {
+   "id": 87,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 219.6,
+   "end": 219.9
+  },
+  {
+   "id": 88,
+   "speaker": "Emma",
+   "en": "Refund can be a noun.",
+   "zh": "Refund 可以作名词。",
+   "start": 220.1,
+   "end": 221.7
+  },
+  {
+   "id": 89,
+   "speaker": "Emma",
+   "en": "I would like a refund.",
+   "zh": "我想退款。",
+   "start": 222.1,
+   "end": 223.3
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "It can also be a verb.",
+   "zh": "它也可以作动词。",
+   "start": 224.0,
+   "end": 225.1
+  },
+  {
+   "id": 91,
+   "speaker": "Emma",
+   "en": "The store refunded my money.",
+   "zh": "商店把钱退给了我。",
+   "start": 225.5,
+   "end": 227.2
+  },
+  {
+   "id": 92,
+   "speaker": "Lily",
+   "en": "So I can walk up and say, hello, I would like to return this jacket and get a refund, please.",
+   "zh": "所以我可以走过去说：你好，我想退掉这件外套并退款，谢谢。",
+   "start": 227.4,
+   "end": 233.8
+  },
+  {
+   "id": 93,
+   "speaker": "Emma",
+   "en": "That is clear and polite.",
+   "zh": "这很清楚，也很礼貌。",
+   "start": 234.4,
+   "end": 235.6
+  },
+  {
+   "id": 94,
+   "speaker": "Emma",
+   "en": "The employee might ask why.",
+   "zh": "店员可能会问为什么。",
+   "start": 236.1,
+   "end": 237.3
+  },
+  {
+   "id": 95,
+   "speaker": "Emma",
+   "en": "You can say, it does not fit, or, I changed my mind.",
+   "zh": "你可以说：它不合身，或者，我改变主意了。",
+   "start": 237.9,
+   "end": 241.7
+  },
+  {
+   "id": 96,
+   "speaker": "Lily",
+   "en": "Changed my mind means I decided something different.",
+   "zh": "Changed my mind 意思是我做了不同的决定。",
+   "start": 241.9,
+   "end": 244.8
+  },
+  {
+   "id": 97,
+   "speaker": "Lily",
+   "en": "I liked it yesterday, but today I do not want it.",
+   "zh": "我昨天喜欢它，但今天不想要了。",
+   "start": 245.3,
+   "end": 248.8
+  },
+  {
+   "id": 98,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 249.1,
+   "end": 249.5
+  },
+  {
+   "id": 99,
+   "speaker": "Emma",
+   "en": "Some stores accept that, and some stores do not.",
+   "zh": "有些商店接受这样，有些不接受。",
+   "start": 249.9,
+   "end": 252.8
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "It depends on the store policy.",
+   "zh": "这取决于商店的政策。",
+   "start": 253.1,
+   "end": 254.4
+  },
+  {
+   "id": 101,
+   "speaker": "Emma",
+   "en": "Policy means the store's rules.",
+   "zh": "Policy 意思是商店的规定。",
+   "start": 254.9,
+   "end": 257.0
+  },
+  {
+   "id": 102,
+   "speaker": "Lily",
+   "en": "And often the refund goes back to your original payment method.",
+   "zh": "退款通常会退回你原来的支付方式。",
+   "start": 257.0,
+   "end": 261.0
+  },
+  {
+   "id": 103,
+   "speaker": "Lily",
+   "en": "If you paid by card, the money goes back to that card.",
+   "zh": "如果你用卡支付，钱会退回那张卡。",
+   "start": 261.5,
+   "end": 264.4
+  },
+  {
+   "id": 104,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 264.7,
+   "end": 265.1
+  },
+  {
+   "id": 105,
+   "speaker": "Emma",
+   "en": "It might not be cash in your hand.",
+   "zh": "可能不是现金交到你手里。",
+   "start": 265.3,
+   "end": 267.2
+  },
+  {
+   "id": 106,
+   "speaker": "Emma",
+   "en": "It might take a few days to appear in your account.",
+   "zh": "可能需要几天才会出现在你的账户里。",
+   "start": 267.4,
+   "end": 270.1
+  },
+  {
+   "id": 107,
+   "speaker": "Lily",
+   "en": "So I should not panic if I do not see it the same evening.",
+   "zh": "所以如果当天晚上没看到，我不该慌。",
+   "start": 270.3,
+   "end": 274.7
+  },
+  {
+   "id": 108,
+   "speaker": "Emma",
+   "en": "No panic needed.",
+   "zh": "不用慌。",
+   "start": 275.0,
+   "end": 275.9
+  },
+  {
+   "id": 109,
+   "speaker": "Emma",
+   "en": "Ask, how long will the refund take?",
+   "zh": "问一句：退款需要多久？",
+   "start": 276.3,
+   "end": 278.6
+  },
+  {
+   "id": 110,
+   "speaker": "Emma",
+   "en": "That is a useful question.",
+   "zh": "这是个有用的问题。",
+   "start": 278.9,
+   "end": 280.5
+  },
+  {
+   "id": 111,
+   "speaker": "Lily",
+   "en": "How long will the refund take?",
+   "zh": "退款需要多久？",
+   "start": 280.8,
+   "end": 282.4
+  },
+  {
+   "id": 112,
+   "speaker": "Lily",
+   "en": "I will remember that.",
+   "zh": "我会记住这个。",
+   "start": 282.9,
+   "end": 284.1
+  },
+  {
+   "id": 113,
+   "speaker": "Lily",
+   "en": "Now expression number four.",
+   "zh": "现在是第四个表达。",
+   "start": 284.6,
+   "end": 286.3
+  },
+  {
+   "id": 114,
+   "speaker": "Lily",
+   "en": "Exchange something for something.",
+   "zh": "Exchange something for something（把某物换成另一物）。",
+   "start": 286.3,
+   "end": 288.9
+  },
+  {
+   "id": 115,
+   "speaker": "Emma",
+   "en": "To exchange means you give one item back and take a different item instead.",
+   "zh": "Exchange 意思是你退回一件商品，换取另一件不同的商品。",
+   "start": 289.1,
+   "end": 293.4
+  },
+  {
+   "id": 116,
+   "speaker": "Emma",
+   "en": "You do not get money.",
+   "zh": "你拿不到钱。",
+   "start": 293.8,
+   "end": 294.9
+  },
+  {
+   "id": 117,
+   "speaker": "Emma",
+   "en": "You swap.",
+   "zh": "你是在调换。",
+   "start": 295.1,
+   "end": 295.8
+  },
+  {
+   "id": 118,
+   "speaker": "Lily",
+   "en": "For example, can I exchange this jacket for a larger size?",
+   "zh": "例如：我能把这件外套换成大一号吗？",
+   "start": 296.1,
+   "end": 300.6
+  },
+  {
+   "id": 119,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太对了。",
+   "start": 300.9,
+   "end": 301.2
+  },
+  {
+   "id": 120,
+   "speaker": "Emma",
+   "en": "Exchange this for that.",
+   "zh": "Exchange this for that（把这个换成那个）。",
+   "start": 301.6,
+   "end": 303.3
+  },
+  {
+   "id": 121,
+   "speaker": "Emma",
+   "en": "Notice the little word for.",
+   "zh": "注意那个小词 for。",
+   "start": 303.6,
+   "end": 305.0
+  },
+  {
+   "id": 122,
+   "speaker": "Emma",
+   "en": "Exchange the medium for a large.",
+   "zh": "把中号换成大号。",
+   "start": 305.5,
+   "end": 307.6
+  },
+  {
+   "id": 123,
+   "speaker": "Lily",
+   "en": "Medium and large are sizes.",
+   "zh": "Medium 和 large 是尺码。",
+   "start": 307.9,
+   "end": 310.1
+  },
+  {
+   "id": 124,
+   "speaker": "Lily",
+   "en": "Small, medium, large, and extra large.",
+   "zh": "小号、中号、大号，还有特大号。",
+   "start": 310.6,
+   "end": 313.3
+  },
+  {
+   "id": 125,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 313.3,
+   "end": 313.8
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "And if the new size costs more, you pay the difference.",
+   "zh": "如果新尺码更贵，你付差价。",
+   "start": 314.1,
+   "end": 317.3
+  },
+  {
+   "id": 127,
+   "speaker": "Emma",
+   "en": "If it costs less, the store might refund the difference.",
+   "zh": "如果更便宜，商店可能会退差价。",
+   "start": 317.9,
+   "end": 320.6
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "Difference means the extra amount between two prices.",
+   "zh": "Difference 意思是两个价格之间多出的金额。",
+   "start": 321.0,
+   "end": 324.8
+  },
+  {
+   "id": 129,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 325.2,
+   "end": 325.6
+  },
+  {
+   "id": 130,
+   "speaker": "Emma",
+   "en": "Let me give you another example.",
+   "zh": "让我再给你一个例子。",
+   "start": 326.2,
+   "end": 327.6
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "The blue shirt was too dark, so she exchanged it for a white one.",
+   "zh": "那件蓝衬衫太深了，所以她把它换成了一件白的。",
+   "start": 328.1,
+   "end": 331.9
+  },
+  {
+   "id": 132,
+   "speaker": "Lily",
+   "en": "Or, I would like to exchange these shoes for the same style in black.",
+   "zh": "或者：我想把这双鞋换成同款黑色的。",
+   "start": 332.1,
+   "end": 336.5
+  },
+  {
+   "id": 133,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "说得好。",
+   "start": 336.9,
+   "end": 337.3
+  },
+  {
+   "id": 134,
+   "speaker": "Emma",
+   "en": "That sentence will work in almost any clothing store.",
+   "zh": "这句话在几乎任何服装店都管用。",
+   "start": 337.8,
+   "end": 340.8
+  },
+  {
+   "id": 135,
+   "speaker": "Lily",
+   "en": "Now, expression number five is the reason for my whole problem.",
+   "zh": "现在，第五个表达是我整个问题的根源。",
+   "start": 340.8,
+   "end": 345.6
+  },
+  {
+   "id": 136,
+   "speaker": "Lily",
+   "en": "It does not fit.",
+   "zh": "It does not fit（它不合身）。",
+   "start": 345.9,
+   "end": 347.3
+  },
+  {
+   "id": 137,
+   "speaker": "Emma",
+   "en": "Fit means the size is right for your body.",
+   "zh": "Fit 意思是尺码适合你的身体。",
+   "start": 347.6,
+   "end": 350.1
+  },
+  {
+   "id": 138,
+   "speaker": "Emma",
+   "en": "If a jacket does not fit, it is too big or too small.",
+   "zh": "如果一件外套不合身，它就是太大或太小。",
+   "start": 350.5,
+   "end": 354.1
+  },
+  {
+   "id": 139,
+   "speaker": "Lily",
+   "en": "My jacket is too tight.",
+   "zh": "我的外套太紧了。",
+   "start": 354.3,
+   "end": 356.2
+  },
+  {
+   "id": 140,
+   "speaker": "Lily",
+   "en": "Tight means it presses against my body.",
+   "zh": "Tight 意思是它紧贴着我的身体。",
+   "start": 356.5,
+   "end": 359.2
+  },
+  {
+   "id": 141,
+   "speaker": "Lily",
+   "en": "It is not comfortable.",
+   "zh": "穿着不舒服。",
+   "start": 359.6,
+   "end": 361.0
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "And the opposite is too loose.",
+   "zh": "相反的是 too loose（太松）。",
+   "start": 361.3,
+   "end": 362.9
+  },
+  {
+   "id": 143,
+   "speaker": "Emma",
+   "en": "Loose clothing has extra space.",
+   "zh": "宽松的衣服有多余的空间。",
+   "start": 363.4,
+   "end": 365.1
+  },
+  {
+   "id": 144,
+   "speaker": "Emma",
+   "en": "It hangs away from your body.",
+   "zh": "它垂在离身体有距离的地方。",
+   "start": 365.4,
+   "end": 367.0
+  },
+  {
+   "id": 145,
+   "speaker": "Lily",
+   "en": "So I can say, this jacket does not fit.",
+   "zh": "所以我可以说：这件外套不合身。",
+   "start": 367.0,
+   "end": 370.6
+  },
+  {
+   "id": 146,
+   "speaker": "Lily",
+   "en": "It is too tight across the shoulders.",
+   "zh": "它肩膀处太紧了。",
+   "start": 370.8,
+   "end": 372.9
+  },
+  {
+   "id": 147,
+   "speaker": "Emma",
+   "en": "Or, these pants are too long.",
+   "zh": "或者：这条裤子太长了。",
+   "start": 373.4,
+   "end": 375.5
+  },
+  {
+   "id": 148,
+   "speaker": "Emma",
+   "en": "Or, this dress is too loose around the waist.",
+   "zh": "或者：这条裙子腰部太松了。",
+   "start": 376.0,
+   "end": 378.7
+  },
+  {
+   "id": 149,
+   "speaker": "Lily",
+   "en": "Before you buy, you try something on.",
+   "zh": "买之前，你要 try something on（试穿）。",
+   "start": 378.9,
+   "end": 381.5
+  },
+  {
+   "id": 150,
+   "speaker": "Lily",
+   "en": "Try on means put on clothing in the store to check the size.",
+   "zh": "Try on 意思是在店里穿上衣服检查尺码。",
+   "start": 382.1,
+   "end": 386.0
+  },
+  {
+   "id": 151,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 386.4,
+   "end": 386.7
+  },
+  {
+   "id": 152,
+   "speaker": "Emma",
+   "en": "Where can I try this on?",
+   "zh": "我在哪里可以试穿这件？",
+   "start": 387.1,
+   "end": 388.3
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "That question takes you to the fitting room.",
+   "zh": "这个问题会把你带到试衣间。",
+   "start": 388.8,
+   "end": 390.9
+  },
+  {
+   "id": 154,
+   "speaker": "Lily",
+   "en": "The fitting room is the small room with a mirror and a curtain or a door.",
+   "zh": "试衣间就是那个有镜子、有帘子或门的 小房间。",
+   "start": 391.1,
+   "end": 396.3
+  },
+  {
+   "id": 155,
+   "speaker": "Emma",
+   "en": "And here is a small tip.",
+   "zh": "这里有个小提示。",
+   "start": 396.3,
+   "end": 398.0
+  },
+  {
+   "id": 156,
+   "speaker": "Emma",
+   "en": "When you try on a jacket, move your arms.",
+   "zh": "试穿外套时，动动你的胳膊。",
+   "start": 398.5,
+   "end": 400.9
+  },
+  {
+   "id": 157,
+   "speaker": "Emma",
+   "en": "Sit down if you can.",
+   "zh": "能坐下就坐下。",
+   "start": 401.2,
+   "end": 402.2
+  },
+  {
+   "id": 158,
+   "speaker": "Emma",
+   "en": "Walk a few steps.",
+   "zh": "走几步。",
+   "start": 402.5,
+   "end": 403.4
+  },
+  {
+   "id": 159,
+   "speaker": "Emma",
+   "en": "Do not just stand and smile like Lily did.",
+   "zh": "不要像 Lily 那样只是站着微笑。",
+   "start": 404.0,
+   "end": 406.9
+  },
+  {
+   "id": 160,
+   "speaker": "Lily",
+   "en": "Lesson learned.",
+   "zh": "吸取教训了。",
+   "start": 407.1,
+   "end": 407.8
+  },
+  {
+   "id": 161,
+   "speaker": "Lily",
+   "en": "My shoulders are still a little sad.",
+   "zh": "我的肩膀还有点难过。",
+   "start": 408.2,
+   "end": 410.7
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "Your shoulders will forgive you.",
+   "zh": "你的肩膀会原谅你的。",
+   "start": 411.1,
+   "end": 412.3
+  },
+  {
+   "id": 163,
+   "speaker": "Emma",
+   "en": "Expression number six.",
+   "zh": "第六个表达。",
+   "start": 412.9,
+   "end": 414.0
+  },
+  {
+   "id": 164,
+   "speaker": "Emma",
+   "en": "Store credit.",
+   "zh": "Store credit（店内信用额度）。",
+   "start": 414.5,
+   "end": 415.2
+  },
+  {
+   "id": 165,
+   "speaker": "Lily",
+   "en": "Store credit is not cash.",
+   "zh": "店内信用额度不是现金。",
+   "start": 415.5,
+   "end": 417.3
+  },
+  {
+   "id": 166,
+   "speaker": "Lily",
+   "en": "It is money you can only spend in that store, usually on a card or in your account.",
+   "zh": "它只能在那家店消费，通常在一张卡上或你的账户里。",
+   "start": 417.8,
+   "end": 423.4
+  },
+  {
+   "id": 167,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 423.4,
+   "end": 424.0
+  },
+  {
+   "id": 168,
+   "speaker": "Emma",
+   "en": "If you return something without a receipt, the store might say, we cannot give you a refund, but we can give you store credit.",
+   "zh": "如果你没有小票就退货，商店可能会说：我们不能给你退款，但可以给你店内信用额度。",
+   "start": 424.4,
+   "end": 431.7
+  },
+  {
+   "id": 169,
+   "speaker": "Lily",
+   "en": "So I give back the jacket, and I get credit to buy something else there later.",
+   "zh": "所以我退回外套，得到额度，之后在那里买别的东西。",
+   "start": 431.9,
+   "end": 436.5
+  },
+  {
+   "id": 170,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 436.8,
+   "end": 437.2
+  },
+  {
+   "id": 171,
+   "speaker": "Emma",
+   "en": "It can be a good solution if you like the store and you know you will shop there again.",
+   "zh": "如果你喜欢这家店，知道自己还会再来买，这可能是个好办法。",
+   "start": 437.6,
+   "end": 442.1
+  },
+  {
+   "id": 172,
+   "speaker": "Lily",
+   "en": "But if I am traveling and leaving tomorrow, store credit is less useful.",
+   "zh": "但如果我在旅行，明天就走，店内信用额度就不太有用了。",
+   "start": 442.3,
+   "end": 447.6
+  },
+  {
+   "id": 173,
+   "speaker": "Emma",
+   "en": "Very true.",
+   "zh": "非常对。",
+   "start": 447.9,
+   "end": 448.4
+  },
+  {
+   "id": 174,
+   "speaker": "Emma",
+   "en": "Then you might politely ask, is there any way to get a refund instead?",
+   "zh": "那时你可以礼貌地问：有没有办法改成退款？",
+   "start": 448.8,
+   "end": 452.9
+  },
+  {
+   "id": 175,
+   "speaker": "Lily",
+   "en": "Is there any way to...",
+   "zh": "Is there any way to...（有没有办法……？）",
+   "start": 452.9,
+   "end": 454.6
+  },
+  {
+   "id": 176,
+   "speaker": "Lily",
+   "en": "That is a soft, polite way to ask for help.",
+   "zh": "这是柔和、礼貌地请求帮助的说法。",
+   "start": 455.2,
+   "end": 458.6
+  },
+  {
+   "id": 177,
+   "speaker": "Emma",
+   "en": "Yes, it is much softer than, you must give me a refund.",
+   "zh": "对，这比「你必须给我退款」柔和得多。",
+   "start": 459.1,
+   "end": 462.6
+  },
+  {
+   "id": 178,
+   "speaker": "Emma",
+   "en": "Polite words often get better results.",
+   "zh": "礼貌的话往往能得到更好的结果。",
+   "start": 463.2,
+   "end": 465.5
+  },
+  {
+   "id": 179,
+   "speaker": "Lily",
+   "en": "Good point.",
+   "zh": "说得对。",
+   "start": 465.9,
+   "end": 466.3
+  },
+  {
+   "id": 180,
+   "speaker": "Lily",
+   "en": "Being kind costs nothing.",
+   "zh": "友善不花一分钱。",
+   "start": 466.8,
+   "end": 468.6
+  },
+  {
+   "id": 181,
+   "speaker": "Lily",
+   "en": "Now, expression number seven.",
+   "zh": "现在，第七个表达。",
+   "start": 469.3,
+   "end": 471.1
+  },
+  {
+   "id": 182,
+   "speaker": "Lily",
+   "en": "The tags are still on.",
+   "zh": "The tags are still on（吊牌还在）。",
+   "start": 471.6,
+   "end": 473.3
+  },
+  {
+   "id": 183,
+   "speaker": "Emma",
+   "en": "Tags are the small paper labels on new clothing.",
+   "zh": "吊牌是新衣服上的小纸标签。",
+   "start": 473.6,
+   "end": 476.6
+  },
+  {
+   "id": 184,
+   "speaker": "Emma",
+   "en": "They show the price and the size.",
+   "zh": "上面有价格和尺码。",
+   "start": 476.9,
+   "end": 478.6
+  },
+  {
+   "id": 185,
+   "speaker": "Lily",
+   "en": "If the tags are still on, it shows I did not really wear the jacket outside.",
+   "zh": "如果吊牌还在，说明我没有真的穿这件外套出门。",
+   "start": 478.9,
+   "end": 483.5
+  },
+  {
+   "id": 186,
+   "speaker": "Lily",
+   "en": "It is still new.",
+   "zh": "它还是新的。",
+   "start": 484.1,
+   "end": 485.3
+  },
+  {
+   "id": 187,
+   "speaker": "Emma",
+   "en": "Many stores want the item unworn, with the tags on, and in its original packaging.",
+   "zh": "很多商店要求商品没穿过、吊牌还在、原包装完好。",
+   "start": 485.6,
+   "end": 491.2
+  },
+  {
+   "id": 188,
+   "speaker": "Lily",
+   "en": "Packaging is the box or bag it came in.",
+   "zh": "Packaging 就是它来时的盒子或袋子。",
+   "start": 491.6,
+   "end": 494.5
+  },
+  {
+   "id": 189,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 494.8,
+   "end": 495.1
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "So you can say, I only tried it on at home, and the tags are still on.",
+   "zh": "所以你可以说：我只是在家试穿了一下，吊牌还在。",
+   "start": 495.2,
+   "end": 499.5
+  },
+  {
+   "id": 191,
+   "speaker": "Lily",
+   "en": "That sentence makes the employee's job easier.",
+   "zh": "这句话让店员的工作更容易。",
+   "start": 499.7,
+   "end": 502.7
+  },
+  {
+   "id": 192,
+   "speaker": "Lily",
+   "en": "They can see the item is new.",
+   "zh": "他们能看出商品是新的。",
+   "start": 503.1,
+   "end": 504.9
+  },
+  {
+   "id": 193,
+   "speaker": "Emma",
+   "en": "And there is usually a time limit.",
+   "zh": "通常还有时间限制。",
+   "start": 505.1,
+   "end": 506.8
+  },
+  {
+   "id": 194,
+   "speaker": "Emma",
+   "en": "Many stores say you can return items within thirty days.",
+   "zh": "很多商店说你可以在三十天内退货。",
+   "start": 507.2,
+   "end": 510.4
+  },
+  {
+   "id": 195,
+   "speaker": "Lily",
+   "en": "Within thirty days means before thirty days pass.",
+   "zh": "Within thirty days 意思是在三十天过去之前。",
+   "start": 510.7,
+   "end": 513.9
+  },
+  {
+   "id": 196,
+   "speaker": "Lily",
+   "en": "Not on day forty-five.",
+   "zh": "不是在第四十五天。",
+   "start": 514.2,
+   "end": 516.3
+  },
+  {
+   "id": 197,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 516.4,
+   "end": 516.8
+  },
+  {
+   "id": 198,
+   "speaker": "Emma",
+   "en": "Some sale items are final sale.",
+   "zh": "有些特价商品是 final sale（特价不退换）。",
+   "start": 517.5,
+   "end": 519.5
+  },
+  {
+   "id": 199,
+   "speaker": "Emma",
+   "en": "Final sale means you cannot return them at all.",
+   "zh": "Final sale 意思是你根本不能退。",
+   "start": 520.1,
+   "end": 522.8
+  },
+  {
+   "id": 200,
+   "speaker": "Lily",
+   "en": "So before I buy something on sale, I should ask, is this final sale?",
+   "zh": "所以买特价商品之前，我应该问：这是特价不退换吗？",
+   "start": 523.0,
+   "end": 528.5
+  },
+  {
+   "id": 201,
+   "speaker": "Emma",
+   "en": "Smart question.",
+   "zh": "聪明的问题。",
+   "start": 528.7,
+   "end": 529.3
+  },
+  {
+   "id": 202,
+   "speaker": "Emma",
+   "en": "Two seconds of asking can save a long, sad walk back to the store.",
+   "zh": "花两秒钟问一下，能省下一趟漫长又难过的回店之行。",
+   "start": 529.9,
+   "end": 533.7
+  },
+  {
+   "id": 203,
+   "speaker": "Lily",
+   "en": "I wish past Lily had asked more questions.",
+   "zh": "我真希望过去的 Lily 多问几个问题。",
+   "start": 533.7,
+   "end": 537.0
+  },
+  {
+   "id": 204,
+   "speaker": "Emma",
+   "en": "Past Lily was busy falling in love with the color.",
+   "zh": "过去的 Lily 忙着爱上那个颜色。",
+   "start": 537.5,
+   "end": 540.3
+  },
+  {
+   "id": 205,
+   "speaker": "Emma",
+   "en": "It happens to all of us.",
+   "zh": "我们所有人都会这样。",
+   "start": 540.8,
+   "end": 541.8
+  },
+  {
+   "id": 206,
+   "speaker": "Lily",
+   "en": "It really does.",
+   "zh": "确实如此。",
+   "start": 542.0,
+   "end": 542.8
+  },
+  {
+   "id": 207,
+   "speaker": "Lily",
+   "en": "Before the role-play, can we talk about gifts for a moment?",
+   "zh": "在角色扮演之前，我们能先聊聊礼物吗？",
+   "start": 543.4,
+   "end": 546.5
+  },
+  {
+   "id": 208,
+   "speaker": "Lily",
+   "en": "What if someone gives me a gift and the size is wrong?",
+   "zh": "如果有人送我一件礼物，尺码不对怎么办？",
+   "start": 547.1,
+   "end": 550.2
+  },
+  {
+   "id": 209,
+   "speaker": "Emma",
+   "en": "Great question.",
+   "zh": "好问题。",
+   "start": 550.6,
+   "end": 551.1
+  },
+  {
+   "id": 210,
+   "speaker": "Emma",
+   "en": "Some stores give a gift receipt.",
+   "zh": "有些商店会给 gift receipt（礼品小票）。",
+   "start": 551.5,
+   "end": 553.2
+  },
+  {
+   "id": 211,
+   "speaker": "Emma",
+   "en": "A gift receipt lets the person exchange the item, but it does not show the price.",
+   "zh": "礼品小票让收礼的人可以换货，但不显示价格。",
+   "start": 553.8,
+   "end": 558.2
+  },
+  {
+   "id": 212,
+   "speaker": "Lily",
+   "en": "That is clever.",
+   "zh": "这很巧妙。",
+   "start": 558.5,
+   "end": 559.3
+  },
+  {
+   "id": 213,
+   "speaker": "Lily",
+   "en": "I can exchange the sweater without knowing exactly what my friend paid.",
+   "zh": "我可以换那件毛衣，而不用确切知道朋友花了多少钱。",
+   "start": 559.8,
+   "end": 564.1
+  },
+  {
+   "id": 214,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "完全正确。",
+   "start": 564.3,
+   "end": 564.6
+  },
+  {
+   "id": 215,
+   "speaker": "Emma",
+   "en": "You can say, this was a gift.",
+   "zh": "你可以说：这是一件礼物。",
+   "start": 565.0,
+   "end": 566.7
+  },
+  {
+   "id": 216,
+   "speaker": "Emma",
+   "en": "I have a gift receipt.",
+   "zh": "我有礼品小票。",
+   "start": 567.0,
+   "end": 567.9
+  },
+  {
+   "id": 217,
+   "speaker": "Emma",
+   "en": "Can I exchange it for a smaller size?",
+   "zh": "我能把它换成小一号吗？",
+   "start": 568.1,
+   "end": 570.0
+  },
+  {
+   "id": 218,
+   "speaker": "Lily",
+   "en": "And what about things I buy online?",
+   "zh": "那我在网上买的东西呢？",
+   "start": 570.4,
+   "end": 572.3
+  },
+  {
+   "id": 219,
+   "speaker": "Lily",
+   "en": "I cannot try them on before they arrive.",
+   "zh": "到货之前我没法试穿。",
+   "start": 572.8,
+   "end": 574.8
+  },
+  {
+   "id": 220,
+   "speaker": "Emma",
+   "en": "Online shopping makes returns even more important.",
+   "zh": "网购让退货变得更加重要。",
+   "start": 575.3,
+   "end": 578.2
+  },
+  {
+   "id": 221,
+   "speaker": "Emma",
+   "en": "Before you order, check the return policy.",
+   "zh": "下单前，查看退货政策。",
+   "start": 578.8,
+   "end": 580.9
+  },
+  {
+   "id": 222,
+   "speaker": "Emma",
+   "en": "Is return shipping free, or do you pay to send it back?",
+   "zh": "退货邮寄是免费的，还是你要付钱寄回去？",
+   "start": 581.3,
+   "end": 584.7
+  },
+  {
+   "id": 223,
+   "speaker": "Lily",
+   "en": "Return shipping means sending the item back by mail.",
+   "zh": "Return shipping 意思是通过邮寄把商品寄回去。",
+   "start": 585.1,
+   "end": 588.3
+  },
+  {
+   "id": 224,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 588.6,
+   "end": 588.9
+  },
+  {
+   "id": 225,
+   "speaker": "Emma",
+   "en": "Some companies email you a return label.",
+   "zh": "有些公司会用邮件发给你一张退货标签。",
+   "start": 588.9,
+   "end": 591.6
+  },
+  {
+   "id": 226,
+   "speaker": "Emma",
+   "en": "You print the label, put it on the box, and drop the box off.",
+   "zh": "你打印标签，贴在盒子上，然后把盒子送交出去。",
+   "start": 592.0,
+   "end": 595.4
+  },
+  {
+   "id": 227,
+   "speaker": "Lily",
+   "en": "Drop off means leave it at a place, like a post office or a store.",
+   "zh": "Drop off 意思是把东西留在一个地方，比如邮局或商店。",
+   "start": 595.5,
+   "end": 600.0
+  },
+  {
+   "id": 228,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "对。",
+   "start": 600.4,
+   "end": 600.7
+  },
+  {
+   "id": 229,
+   "speaker": "Emma",
+   "en": "And keep the tracking number, so you can prove the package is on its way.",
+   "zh": "留好快递单号，这样你能证明包裹在路上。",
+   "start": 600.9,
+   "end": 604.6
+  },
+  {
+   "id": 230,
+   "speaker": "Lily",
+   "en": "So the same expressions work online and in a real store.",
+   "zh": "所以同样的表达在网上和实体店都管用。",
+   "start": 604.8,
+   "end": 608.4
+  },
+  {
+   "id": 231,
+   "speaker": "Lily",
+   "en": "Return, refund, exchange, receipt, and policy.",
+   "zh": "Return、refund、exchange、receipt 和 policy。",
+   "start": 609.0,
+   "end": 613.1
+  },
+  {
+   "id": 232,
+   "speaker": "Emma",
+   "en": "Exactly the same words, just with a box and a label.",
+   "zh": "完全一样的词，只是多了一个盒子和一张标签。",
+   "start": 613.4,
+   "end": 616.5
+  },
+  {
+   "id": 233,
+   "speaker": "Lily",
+   "en": "That makes me feel better.",
+   "zh": "这让我感觉好多了。",
+   "start": 616.8,
+   "end": 618.0
+  },
+  {
+   "id": 234,
+   "speaker": "Lily",
+   "en": "One set of expressions, many situations.",
+   "zh": "一套表达，很多场景。",
+   "start": 618.0,
+   "end": 621.2
+  },
+  {
+   "id": 235,
+   "speaker": "Emma",
+   "en": "That is the goal.",
+   "zh": "这就是目标。",
+   "start": 621.9,
+   "end": 622.8
+  },
+  {
+   "id": 236,
+   "speaker": "Emma",
+   "en": "Now, are you ready for the role-play?",
+   "zh": "现在，你准备好角色扮演了吗？",
+   "start": 623.2,
+   "end": 624.8
+  },
+  {
+   "id": 237,
+   "speaker": "Emma",
+   "en": "I am ready.",
+   "zh": "我准备好了。",
+   "start": 625.0,
+   "end": 625.7
+  },
+  {
+   "id": 238,
+   "speaker": "Emma",
+   "en": "I am now Emma, the friendly employee at the customer service desk.",
+   "zh": "我现在是 Emma，客服柜台友善的员工。",
+   "start": 626.2,
+   "end": 629.9
+  },
+  {
+   "id": 239,
+   "speaker": "Emma",
+   "en": "The customer service desk is where you go for returns, exchanges, and questions.",
+   "zh": "客服柜台是你办理退货、换货和咨询的地方。",
+   "start": 630.4,
+   "end": 634.6
+  },
+  {
+   "id": 240,
+   "speaker": "Lily",
+   "en": "And I am a customer with a jacket, a receipt, and a hopeful smile.",
+   "zh": "我是一位带着外套、小票和充满希望的微笑的顾客。",
+   "start": 635.0,
+   "end": 640.0
+  },
+  {
+   "id": 241,
+   "speaker": "Emma",
+   "en": "Hello, welcome in.",
+   "zh": "你好，欢迎光临。",
+   "start": 640.3,
+   "end": 641.4
+  },
+  {
+   "id": 242,
+   "speaker": "Emma",
+   "en": "How can I help you today?",
+   "zh": "今天我能帮你什么？",
+   "start": 641.8,
+   "end": 643.0
+  },
+  {
+   "id": 243,
+   "speaker": "Lily",
+   "en": "Hi.",
+   "zh": "你好。",
+   "start": 643.2,
+   "end": 643.5
+  },
+  {
+   "id": 244,
+   "speaker": "Lily",
+   "en": "I bought this jacket here last week, and I would like to take it back.",
+   "zh": "我上周在这里买了这件外套，想把它退掉。",
+   "start": 643.9,
+   "end": 648.4
+  },
+  {
+   "id": 245,
+   "speaker": "Lily",
+   "en": "It does not fit.",
+   "zh": "它不合身。",
+   "start": 648.8,
+   "end": 650.0
+  },
+  {
+   "id": 246,
+   "speaker": "Emma",
+   "en": "I am sorry to hear that.",
+   "zh": "听到这个我很抱歉。",
+   "start": 650.3,
+   "end": 651.5
+  },
+  {
+   "id": 247,
+   "speaker": "Emma",
+   "en": "What seems to be the problem with the fit?",
+   "zh": "合身方面有什么问题？",
+   "start": 652.1,
+   "end": 654.4
+  },
+  {
+   "id": 248,
+   "speaker": "Lily",
+   "en": "It is too tight across the shoulders.",
+   "zh": "它肩膀处太紧了。",
+   "start": 654.7,
+   "end": 656.6
+  },
+  {
+   "id": 249,
+   "speaker": "Lily",
+   "en": "I tried it on in the store, and it felt fine.",
+   "zh": "我在店里试穿时感觉挺好。",
+   "start": 657.3,
+   "end": 660.1
+  },
+  {
+   "id": 250,
+   "speaker": "Lily",
+   "en": "But at home, I could not reach up comfortably.",
+   "zh": "但在家，我没法舒服地抬手。",
+   "start": 660.3,
+   "end": 663.7
+  },
+  {
+   "id": 251,
+   "speaker": "Emma",
+   "en": "That happens more often than you would think.",
+   "zh": "这种情况比你想象的更常见。",
+   "start": 664.1,
+   "end": 666.3
+  },
+  {
+   "id": 252,
+   "speaker": "Emma",
+   "en": "Do you have your receipt with you?",
+   "zh": "你带小票了吗？",
+   "start": 666.7,
+   "end": 668.3
+  },
+  {
+   "id": 253,
+   "speaker": "Lily",
+   "en": "Yes, I kept it just in case.",
+   "zh": "带了，我留着以防万一。",
+   "start": 668.5,
+   "end": 670.5
+  },
+  {
+   "id": 254,
+   "speaker": "Lily",
+   "en": "Here it is.",
+   "zh": "在这里。",
+   "start": 670.9,
+   "end": 671.3
+  },
+  {
+   "id": 255,
+   "speaker": "Lily",
+   "en": "And the tags are still on the jacket.",
+   "zh": "外套上的吊牌也还在。",
+   "start": 671.3,
+   "end": 673.7
+  },
+  {
+   "id": 256,
+   "speaker": "Emma",
+   "en": "Thank you.",
+   "zh": "谢谢。",
+   "start": 674.1,
+   "end": 674.5
+  },
+  {
+   "id": 257,
+   "speaker": "Emma",
+   "en": "Let me check.",
+   "zh": "让我查一下。",
+   "start": 674.7,
+   "end": 675.2
+  },
+  {
+   "id": 258,
+   "speaker": "Emma",
+   "en": "You bought it six days ago, so you are well within thirty days.",
+   "zh": "你是六天前买的，所以完全在三十天内。",
+   "start": 675.2,
+   "end": 679.6
+  },
+  {
+   "id": 259,
+   "speaker": "Emma",
+   "en": "Would you like a refund, or would you like to exchange it for a larger size?",
+   "zh": "你想退款，还是想把它换成大一号？",
+   "start": 680.0,
+   "end": 684.2
+  },
+  {
+   "id": 260,
+   "speaker": "Lily",
+   "en": "I still love the color, so I would like to exchange it for a large, if you have one.",
+   "zh": "我还是很喜欢这个颜色，所以如果有大号，我想换成大号。",
+   "start": 684.6,
+   "end": 690.0
+  },
+  {
+   "id": 261,
+   "speaker": "Emma",
+   "en": "Let me look.",
+   "zh": "让我看一下。",
+   "start": 690.2,
+   "end": 690.6
+  },
+  {
+   "id": 262,
+   "speaker": "Emma",
+   "en": "Yes, we have the same jacket in a large.",
+   "zh": "有，我们有同款外套的大号。",
+   "start": 691.0,
+   "end": 693.2
+  },
+  {
+   "id": 263,
+   "speaker": "Emma",
+   "en": "Would you like to try it on first?",
+   "zh": "你想先试穿一下吗？",
+   "start": 693.6,
+   "end": 695.0
+  },
+  {
+   "id": 264,
+   "speaker": "Lily",
+   "en": "Yes, please.",
+   "zh": "好的，谢谢。",
+   "start": 695.4,
+   "end": 696.1
+  },
+  {
+   "id": 265,
+   "speaker": "Lily",
+   "en": "This time I will move my arms, sit down, and maybe even do a small dance.",
+   "zh": "这次我会动胳膊、坐下，甚至可能跳个小舞。",
+   "start": 696.5,
+   "end": 701.9
+  },
+  {
+   "id": 266,
+   "speaker": "Emma",
+   "en": "A small dance is allowed.",
+   "zh": "可以跳个小舞。",
+   "start": 702.2,
+   "end": 703.6
+  },
+  {
+   "id": 267,
+   "speaker": "Emma",
+   "en": "We encourage careful testing.",
+   "zh": "我们鼓励仔细测试。",
+   "start": 703.6,
+   "end": 706.0
+  },
+  {
+   "id": 268,
+   "speaker": "Lily",
+   "en": "How does this one look?",
+   "zh": "这件看起来怎么样？",
+   "start": 706.2,
+   "end": 707.3
+  },
+  {
+   "id": 269,
+   "speaker": "Lily",
+   "en": "It feels much better.",
+   "zh": "感觉好多了。",
+   "start": 707.8,
+   "end": 709.2
+  },
+  {
+   "id": 270,
+   "speaker": "Lily",
+   "en": "I can reach up, and I can sit down without holding my breath.",
+   "zh": "我能抬手，也能不用屏住呼吸就坐下。",
+   "start": 709.5,
+   "end": 713.3
+  },
+  {
+   "id": 271,
+   "speaker": "Emma",
+   "en": "It looks great, and it sounds much more comfortable.",
+   "zh": "看起来很棒，听起来也舒服多了。",
+   "start": 713.6,
+   "end": 716.2
+  },
+  {
+   "id": 272,
+   "speaker": "Emma",
+   "en": "Shall we do the exchange?",
+   "zh": "我们办理换货吗？",
+   "start": 716.8,
+   "end": 717.9
+  },
+  {
+   "id": 273,
+   "speaker": "Lily",
+   "en": "Yes, please.",
+   "zh": "好的，谢谢。",
+   "start": 718.3,
+   "end": 718.9
+  },
+  {
+   "id": 274,
+   "speaker": "Lily",
+   "en": "Is there a price difference?",
+   "zh": "有价格差吗？",
+   "start": 719.3,
+   "end": 720.5
+  },
+  {
+   "id": 275,
+   "speaker": "Emma",
+   "en": "No, the large is the same price, so there is nothing extra to pay.",
+   "zh": "没有，大号是同样的价格，所以不用多付钱。",
+   "start": 721.1,
+   "end": 725.2
+  },
+  {
+   "id": 276,
+   "speaker": "Emma",
+   "en": "I will print a new receipt for you.",
+   "zh": "我给你打印一张新小票。",
+   "start": 725.7,
+   "end": 727.4
+  },
+  {
+   "id": 277,
+   "speaker": "Lily",
+   "en": "Thank you so much.",
+   "zh": "太感谢你了。",
+   "start": 727.6,
+   "end": 728.6
+  },
+  {
+   "id": 278,
+   "speaker": "Lily",
+   "en": "And just so I know, if I change my mind, can I still return this one?",
+   "zh": "顺便问一下，如果我改变主意，还能退这件吗？",
+   "start": 728.8,
+   "end": 733.3
+  },
+  {
+   "id": 279,
+   "speaker": "Emma",
+   "en": "Yes.",
+   "zh": "可以。",
+   "start": 733.3,
+   "end": 733.8
+  },
+  {
+   "id": 280,
+   "speaker": "Emma",
+   "en": "Keep the new receipt, keep the tags on until you are sure, and bring it back within thirty days.",
+   "zh": "留好新小票，在确定之前别摘吊牌，三十天内拿回来退换。",
+   "start": 734.1,
+   "end": 740.1
+  },
+  {
+   "id": 281,
+   "speaker": "Lily",
+   "en": "Perfect.",
+   "zh": "太好了。",
+   "start": 740.4,
+   "end": 740.7
+  },
+  {
+   "id": 282,
+   "speaker": "Lily",
+   "en": "Thank you for your help.",
+   "zh": "谢谢你的帮助。",
+   "start": 741.1,
+   "end": 742.1
+  },
+  {
+   "id": 283,
+   "speaker": "Lily",
+   "en": "You made that very easy.",
+   "zh": "你让这件事变得非常容易。",
+   "start": 742.4,
+   "end": 744.1
+  },
+  {
+   "id": 284,
+   "speaker": "Emma",
+   "en": "You are very welcome.",
+   "zh": "不客气。",
+   "start": 744.3,
+   "end": 745.4
+  },
+  {
+   "id": 285,
+   "speaker": "Emma",
+   "en": "Enjoy the jacket, and enjoy moving your arms.",
+   "zh": "好好享受这件外套，也好好享受能活动胳膊的感觉。",
+   "start": 745.9,
+   "end": 748.8
+  },
+  {
+   "id": 286,
+   "speaker": "Lily",
+   "en": "And that is the end of our role-play.",
+   "zh": "我们的角色扮演到此结束。",
+   "start": 749.0,
+   "end": 751.3
+  },
+  {
+   "id": 287,
+   "speaker": "Lily",
+   "en": "Emma, I have to say, you were an excellent store employee.",
+   "zh": "Emma，我得说，你是个出色的店员。",
+   "start": 751.7,
+   "end": 755.5
+  },
+  {
+   "id": 288,
+   "speaker": "Emma",
+   "en": "Thank you.",
+   "zh": "谢谢。",
+   "start": 755.7,
+   "end": 756.2
+  },
+  {
+   "id": 289,
+   "speaker": "Emma",
+   "en": "And you were a perfect customer.",
+   "zh": "你也是个完美的顾客。",
+   "start": 756.3,
+   "end": 758.1
+  },
+  {
+   "id": 290,
+   "speaker": "Emma",
+   "en": "You explained the problem, you had your receipt, and you asked clear questions.",
+   "zh": "你说明了问题，带了小票，还问了清楚的问题。",
+   "start": 758.5,
+   "end": 762.8
+  },
+  {
+   "id": 291,
+   "speaker": "Lily",
+   "en": "Let us recap today's seven expressions, slowly, so listeners can repeat after us.",
+   "zh": "我们慢慢回顾今天的七个表达，让听众可以跟着重复。",
+   "start": 762.8,
+   "end": 769.2
+  },
+  {
+   "id": 292,
+   "speaker": "Emma",
+   "en": "Number one.",
+   "zh": "第一个。",
+   "start": 769.4,
+   "end": 769.9
+  },
+  {
+   "id": 293,
+   "speaker": "Emma",
+   "en": "Take something back, or return something.",
+   "zh": "Take something back（把东西退回商店），或者 return something。",
+   "start": 770.4,
+   "end": 772.9
+  },
+  {
+   "id": 294,
+   "speaker": "Emma",
+   "en": "I need to take this jacket back.",
+   "zh": "我需要把这件外套退掉。",
+   "start": 773.6,
+   "end": 775.3
+  },
+  {
+   "id": 295,
+   "speaker": "Lily",
+   "en": "Number two.",
+   "zh": "第二个。",
+   "start": 775.6,
+   "end": 776.1
+  },
+  {
+   "id": 296,
+   "speaker": "Lily",
+   "en": "Receipt.",
+   "zh": "Receipt（小票）。",
+   "start": 776.5,
+   "end": 776.8
+  },
+  {
+   "id": 297,
+   "speaker": "Lily",
+   "en": "Do you have your receipt?",
+   "zh": "你有小票吗？",
+   "start": 777.4,
+   "end": 778.4
+  },
+  {
+   "id": 298,
+   "speaker": "Lily",
+   "en": "Yes, I kept it just in case.",
+   "zh": "有，我留着以防万一。",
+   "start": 779.1,
+   "end": 780.9
+  },
+  {
+   "id": 299,
+   "speaker": "Emma",
+   "en": "Number three.",
+   "zh": "第三个。",
+   "start": 781.3,
+   "end": 781.8
+  },
+  {
+   "id": 300,
+   "speaker": "Emma",
+   "en": "Get a refund.",
+   "zh": "Get a refund（得到退款）。",
+   "start": 782.3,
+   "end": 782.9
+  },
+  {
+   "id": 301,
+   "speaker": "Emma",
+   "en": "I would like to return this and get a refund, please.",
+   "zh": "我想退掉这个并退款，谢谢。",
+   "start": 783.7,
+   "end": 786.5
+  },
+  {
+   "id": 302,
+   "speaker": "Lily",
+   "en": "Number four.",
+   "zh": "第四个。",
+   "start": 786.8,
+   "end": 787.3
+  },
+  {
+   "id": 303,
+   "speaker": "Lily",
+   "en": "Exchange something for something.",
+   "zh": "Exchange something for something（把某物换成另一物）。",
+   "start": 788.0,
+   "end": 790.0
+  },
+  {
+   "id": 304,
+   "speaker": "Lily",
+   "en": "Can I exchange this for a larger size?",
+   "zh": "我能把这个换成大一号吗？",
+   "start": 790.5,
+   "end": 793.2
+  },
+  {
+   "id": 305,
+   "speaker": "Emma",
+   "en": "Number five.",
+   "zh": "第五个。",
+   "start": 793.9,
+   "end": 794.2
+  },
+  {
+   "id": 306,
+   "speaker": "Emma",
+   "en": "It does not fit.",
+   "zh": "It does not fit（它不合身）。",
+   "start": 794.5,
+   "end": 795.3
+  },
+  {
+   "id": 307,
+   "speaker": "Emma",
+   "en": "It is too tight, or it is too loose.",
+   "zh": "它太紧了，或者太松了。",
+   "start": 795.7,
+   "end": 798.6
+  },
+  {
+   "id": 308,
+   "speaker": "Lily",
+   "en": "Number six.",
+   "zh": "第六个。",
+   "start": 799.1,
+   "end": 799.5
+  },
+  {
+   "id": 309,
+   "speaker": "Lily",
+   "en": "Store credit.",
+   "zh": "Store credit（店内信用额度）。",
+   "start": 799.8,
+   "end": 800.5
+  },
+  {
+   "id": 310,
+   "speaker": "Lily",
+   "en": "We cannot give a refund, but we can give you store credit.",
+   "zh": "我们不能退款，但可以给你店内信用额度。",
+   "start": 801.0,
+   "end": 804.7
+  },
+  {
+   "id": 311,
+   "speaker": "Emma",
+   "en": "Number seven.",
+   "zh": "第七个。",
+   "start": 804.9,
+   "end": 805.5
+  },
+  {
+   "id": 312,
+   "speaker": "Emma",
+   "en": "The tags are still on.",
+   "zh": "The tags are still on（吊牌还在）。",
+   "start": 806.0,
+   "end": 807.3
+  },
+  {
+   "id": 313,
+   "speaker": "Emma",
+   "en": "I only tried it on at home, and the tags are still on.",
+   "zh": "我只是在家试穿了一下，吊牌还在。",
+   "start": 807.7,
+   "end": 810.5
+  },
+  {
+   "id": 314,
+   "speaker": "Lily",
+   "en": "We also learned a few extra words.",
+   "zh": "我们还学了几个额外的词。",
+   "start": 810.7,
+   "end": 813.0
+  },
+  {
+   "id": 315,
+   "speaker": "Lily",
+   "en": "Customer service desk, fitting room, final sale, and store policy.",
+   "zh": "Customer service desk（客服柜台）、fitting room（试衣间）、final sale（特价不退换）和 store policy（店铺退换规则）。",
+   "start": 813.5,
+   "end": 818.9
+  },
+  {
+   "id": 316,
+   "speaker": "Emma",
+   "en": "And a polite question to remember.",
+   "zh": "还有一个要记住的礼貌问题。",
+   "start": 818.9,
+   "end": 821.0
+  },
+  {
+   "id": 317,
+   "speaker": "Emma",
+   "en": "Is there any way to get a refund instead?",
+   "zh": "有没有办法改成退款？",
+   "start": 821.6,
+   "end": 823.8
+  },
+  {
+   "id": 318,
+   "speaker": "Lily",
+   "en": "Here is a small challenge for this week.",
+   "zh": "这是本周的一个小挑战。",
+   "start": 824.1,
+   "end": 826.3
+  },
+  {
+   "id": 319,
+   "speaker": "Lily",
+   "en": "Next time you buy clothes, keep your receipt, and try the item on at home like real life.",
+   "zh": "下次买衣服时，留好小票，在家像真实生活一样试穿。",
+   "start": 826.9,
+   "end": 833.4
+  },
+  {
+   "id": 320,
+   "speaker": "Lily",
+   "en": "Move, sit, reach, and breathe.",
+   "zh": "动一动、坐一坐、抬抬手、呼吸一下。",
+   "start": 833.9,
+   "end": 836.7
+  },
+  {
+   "id": 321,
+   "speaker": "Emma",
+   "en": "And if it does not fit, you now have the English to fix it calmly.",
+   "zh": "如果它不合身，你现在已经有英语能冷静地解决它了。",
+   "start": 837.1,
+   "end": 841.2
+  },
+  {
+   "id": 322,
+   "speaker": "Lily",
+   "en": "That is all for today.",
+   "zh": "今天就到这里。",
+   "start": 841.5,
+   "end": 843.1
+  },
+  {
+   "id": 323,
+   "speaker": "Lily",
+   "en": "Thank you for listening, and thank you for learning with us.",
+   "zh": "谢谢收听，谢谢和我们一起学习。",
+   "start": 843.4,
+   "end": 846.6
+  },
+  {
+   "id": 324,
+   "speaker": "Emma",
+   "en": "We will see you tomorrow with a brand new topic.",
+   "zh": "我们明天带着全新话题再见。",
+   "start": 846.6,
+   "end": 849.3
+  },
+  {
+   "id": 325,
+   "speaker": "Emma",
+   "en": "Until then, take care, and keep your receipts.",
+   "zh": "在此之前，保重，留好你的小票。",
+   "start": 849.8,
+   "end": 852.7
+  },
+  {
+   "id": 326,
+   "speaker": "Lily",
+   "en": "Goodbye, everyone.",
+   "zh": "大家再见。",
+   "start": 852.9,
+   "end": 854.0
+  },
+  {
+   "id": 327,
+   "speaker": "Emma",
+   "en": "Goodbye.",
+   "zh": "再见。",
+   "start": 854.5,
+   "end": 854.8
+  }
+ ],
+ "expressions": [
+  {
+   "example_en": "I need to take this jacket back. It is too tight.",
+   "example_zh": "我需要把这件外套退掉，它太紧了。",
+   "meaning_zh": "把东西退回商店",
+   "phrase": "take something back / return something"
+  },
+  {
+   "example_en": "Do you have your receipt? Yes, I kept it just in case.",
+   "example_zh": "你有小票吗？有，我留着以防万一。",
+   "meaning_zh": "购物小票 / 留好小票以防万一",
+   "phrase": "receipt / keep your receipt just in case"
+  },
+  {
+   "example_en": "I would like to return this jacket and get a refund, please.",
+   "example_zh": "我想退掉这件外套并退款，谢谢。",
+   "meaning_zh": "得到退款",
+   "phrase": "get a refund"
+  },
+  {
+   "example_en": "Can I exchange this jacket for a larger size?",
+   "example_zh": "我能把这件外套换成大一号吗？",
+   "meaning_zh": "把某物换成另一物",
+   "phrase": "exchange something for something"
+  },
+  {
+   "example_en": "This jacket does not fit. It is too tight across the shoulders.",
+   "example_zh": "这件外套不合身，肩膀处太紧了。",
+   "meaning_zh": "不合身 / 太紧 / 太松 / 试穿",
+   "phrase": "it does not fit / too tight / too loose / try on"
+  },
+  {
+   "example_en": "We cannot give you a refund, but we can give you store credit.",
+   "example_zh": "我们不能给你退款，但可以给你店内信用额度。",
+   "meaning_zh": "店内信用额度（只能在本店消费）",
+   "phrase": "store credit"
+  },
+  {
+   "example_en": "I only tried it on at home, and the tags are still on.",
+   "example_zh": "我只是在家试穿了一下，吊牌还在。",
+   "meaning_zh": "吊牌还在",
+   "phrase": "the tags are still on"
+  }
+ ],
+ "shadowing": [
+  "I bought this jacket here last week, and I would like to take it back.",
+  "It is too tight across the shoulders, so it does not fit.",
+  "Do you have your receipt with you? Yes, I kept it just in case.",
+  "Can I exchange this jacket for a larger size?",
+  "Keep the new receipt, and bring it back within thirty days."
+ ]
+}
