@@ -1,0 +1,2215 @@
+{
+ "date": "2026-12-17",
+ "episode": 5,
+ "title": "Giving a Production Update to the Shipowner",
+ "topic": "shipyard",
+ "level": "intermediate",
+ "duration_sec": 860,
+ "audio": "audio.mp3",
+ "summary_zh": "船厂职场英语：船东代表问「我的船修得怎么样了」，怎么用英语汇报生产进度——哪些按计划走、哪些延期了、原因是什么、怎么补回来、什么时候能验收签字。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, everyone, and welcome back.",
+   "zh": "大家好，欢迎回来。",
+   "start": 0.0,
+   "end": 1.9
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 2.1,
+   "end": 2.9
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 3.3,
+   "end": 4.1
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "It is so good to have you with us today.",
+   "zh": "今天能和大家在一起，真是太好了。",
+   "start": 4.6,
+   "end": 7.0
+  },
+  {
+   "id": 5,
+   "speaker": "Emma",
+   "en": "Let me ask you a question first.",
+   "zh": "先让我问你一个问题。",
+   "start": 7.4,
+   "end": 8.4
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "Imagine you are standing in a meeting room at a shipyard.",
+   "zh": "想象一下，你站在船厂的一间会议室里。",
+   "start": 9.0,
+   "end": 12.2
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "Across the table sits a representative from the shipping company, the shipowner.",
+   "zh": "桌子对面坐着航运公司的代表，也就是船东。",
+   "start": 12.6,
+   "end": 16.9
+  },
+  {
+   "id": 8,
+   "speaker": "Emma",
+   "en": "He looks at the schedule on the wall, then he looks at you, and he asks, so, how is my ship coming along?",
+   "zh": "他看了看墙上的进度表，又看了看你，问道：那么，我的船修得怎么样了？",
+   "start": 17.3,
+   "end": 23.7
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "Oh, that is a big moment.",
+   "zh": "哦，这可是个大场面。",
+   "start": 24.0,
+   "end": 25.6
+  },
+  {
+   "id": 10,
+   "speaker": "Lily",
+   "en": "Your heart beats a little faster, right?",
+   "zh": "你的心跳会快一点，对吧？",
+   "start": 26.2,
+   "end": 28.1
+  },
+  {
+   "id": 11,
+   "speaker": "Lily",
+   "en": "Because you do not just need facts.",
+   "zh": "因为你需要的不仅仅是事实。",
+   "start": 28.1,
+   "end": 30.9
+  },
+  {
+   "id": 12,
+   "speaker": "Lily",
+   "en": "You need the right English words to sound calm, clear, and professional.",
+   "zh": "你还需要合适的英语表达，让自己听起来沉稳、清楚、专业。",
+   "start": 31.4,
+   "end": 36.3
+  },
+  {
+   "id": 13,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 36.8,
+   "end": 37.1
+  },
+  {
+   "id": 14,
+   "speaker": "Emma",
+   "en": "So today we are going to learn how to give a production update.",
+   "zh": "所以今天我们来学习如何汇报生产进度。",
+   "start": 37.6,
+   "end": 41.3
+  },
+  {
+   "id": 15,
+   "speaker": "Emma",
+   "en": "That means telling someone how the work is going, what is finished, what is late, and what happens next.",
+   "zh": "也就是说，告诉对方工作进展如何、哪些完成了、哪些延期了、接下来会发生什么。",
+   "start": 41.6,
+   "end": 47.4
+  },
+  {
+   "id": 16,
+   "speaker": "Lily",
+   "en": "And the good news is, you do not need long, complicated sentences.",
+   "zh": "好消息是，你不需要又长又复杂的句子。",
+   "start": 47.7,
+   "end": 52.1
+  },
+  {
+   "id": 17,
+   "speaker": "Lily",
+   "en": "In real meetings, people use short, natural expressions again and again.",
+   "zh": "在真实会议中，人们会反复使用简短、自然的表达。",
+   "start": 52.8,
+   "end": 58.3
+  },
+  {
+   "id": 18,
+   "speaker": "Lily",
+   "en": "Once you know them, you can build almost any update.",
+   "zh": "一旦掌握了它们，你几乎可以拼出任何汇报。",
+   "start": 58.9,
+   "end": 62.2
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "We have seven key expressions for you today.",
+   "zh": "今天我们为你准备了七个重点表达。",
+   "start": 62.5,
+   "end": 64.6
+  },
+  {
+   "id": 20,
+   "speaker": "Emma",
+   "en": "Some are about time, some are about problems, and some are about finishing work and getting approval.",
+   "zh": "有些是关于时间的，有些是关于问题的，还有些是关于完成工作和获得批准的。",
+   "start": 65.0,
+   "end": 70.5
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "And later in the episode, Emma and I will role-play a full meeting, so you can hear all seven expressions working together, just like in real life.",
+   "zh": "稍后在本期节目中，我和 Emma 会完整角色扮演一场会议，让你听到这七个表达如何像在真实生活中一样配合使用。",
+   "start": 70.8,
+   "end": 80.1
+  },
+  {
+   "id": 22,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太好了。",
+   "start": 80.3,
+   "end": 80.6
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "Let us start with a happy situation.",
+   "zh": "我们先从一个顺利的情况开始。",
+   "start": 80.9,
+   "end": 82.8
+  },
+  {
+   "id": 24,
+   "speaker": "Emma",
+   "en": "The work is going well.",
+   "zh": "工作进展顺利。",
+   "start": 83.4,
+   "end": 84.6
+  },
+  {
+   "id": 25,
+   "speaker": "Emma",
+   "en": "The steel cutting finished on Monday, the blocks are being assembled on time, and nobody is worried.",
+   "zh": "钢板切割周一完成了，分段正在按时组装，没有人担心。",
+   "start": 84.6,
+   "end": 90.7
+  },
+  {
+   "id": 26,
+   "speaker": "Emma",
+   "en": "How do we say that in natural English?",
+   "zh": "这用自然的英语怎么说？",
+   "start": 91.2,
+   "end": 93.1
+  },
+  {
+   "id": 27,
+   "speaker": "Lily",
+   "en": "We say the work is on track.",
+   "zh": "我们说工作 on track，按计划推进。",
+   "start": 93.5,
+   "end": 95.6
+  },
+  {
+   "id": 28,
+   "speaker": "Lily",
+   "en": "On track.",
+   "zh": "On track。",
+   "start": 95.9,
+   "end": 96.7
+  },
+  {
+   "id": 29,
+   "speaker": "Lily",
+   "en": "It is a very common expression, and it comes from the idea of a train running on its track, going in the right direction, at the right speed.",
+   "zh": "这是一个非常常见的表达，它源于火车在轨道上运行的画面：方向正确，速度也对。",
+   "start": 97.2,
+   "end": 105.3
+  },
+  {
+   "id": 30,
+   "speaker": "Emma",
+   "en": "So if a project is on track, it is moving according to the plan.",
+   "zh": "所以如果一个项目 on track，它就是在按计划推进。",
+   "start": 105.6,
+   "end": 109.5
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "It is not late, and it should finish on time.",
+   "zh": "它没有延期，应该能按时完成。",
+   "start": 109.8,
+   "end": 112.4
+  },
+  {
+   "id": 32,
+   "speaker": "Lily",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 112.7,
+   "end": 113.0
+  },
+  {
+   "id": 33,
+   "speaker": "Lily",
+   "en": "You can say, the hull assembly is on track.",
+   "zh": "你可以说：船体组装按计划推进。",
+   "start": 113.0,
+   "end": 116.3
+  },
+  {
+   "id": 34,
+   "speaker": "Lily",
+   "en": "Or, we are on track to finish the painting next week.",
+   "zh": "或者：我们按计划下周完成涂装。",
+   "start": 116.3,
+   "end": 120.3
+  },
+  {
+   "id": 35,
+   "speaker": "Lily",
+   "en": "Notice that little phrase, on track to do something.",
+   "zh": "注意这个小短语：on track to do something，按计划去做某事。",
+   "start": 120.7,
+   "end": 124.0
+  },
+  {
+   "id": 36,
+   "speaker": "Lily",
+   "en": "It tells people the goal.",
+   "zh": "它告诉人们目标是什么。",
+   "start": 124.3,
+   "end": 125.7
+  },
+  {
+   "id": 37,
+   "speaker": "Emma",
+   "en": "I love that, because it sounds confident without promising too much.",
+   "zh": "我很喜欢这个表达，因为它听起来自信，又不会承诺过多。",
+   "start": 125.9,
+   "end": 130.1
+  },
+  {
+   "id": 38,
+   "speaker": "Emma",
+   "en": "You are not saying everything is perfect.",
+   "zh": "你不是在说一切都完美无缺。",
+   "start": 130.5,
+   "end": 132.5
+  },
+  {
+   "id": 39,
+   "speaker": "Emma",
+   "en": "You are saying, so far, the plan is working.",
+   "zh": "你是在说：到目前为止，计划运转正常。",
+   "start": 133.1,
+   "end": 135.6
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "Now let us flip the situation.",
+   "zh": "现在我们把情况反过来。",
+   "start": 135.9,
+   "end": 137.6
+  },
+  {
+   "id": 41,
+   "speaker": "Emma",
+   "en": "What if the work is late?",
+   "zh": "如果工作延期了呢？",
+   "start": 138.1,
+   "end": 139.5
+  },
+  {
+   "id": 42,
+   "speaker": "Emma",
+   "en": "The delivery of pipes came five days late, and the installation team is still waiting.",
+   "zh": "管子交付晚了五天，安装团队还在等待。",
+   "start": 140.1,
+   "end": 144.6
+  },
+  {
+   "id": 43,
+   "speaker": "Emma",
+   "en": "Now we need our second expression.",
+   "zh": "现在我们需要第二个表达。",
+   "start": 145.3,
+   "end": 147.0
+  },
+  {
+   "id": 44,
+   "speaker": "Lily",
+   "en": "Then we say we are behind schedule.",
+   "zh": "那我们就说我们 behind schedule，落后于计划。",
+   "start": 147.3,
+   "end": 150.1
+  },
+  {
+   "id": 45,
+   "speaker": "Lily",
+   "en": "Behind schedule.",
+   "zh": "Behind schedule。",
+   "start": 150.5,
+   "end": 151.4
+  },
+  {
+   "id": 46,
+   "speaker": "Lily",
+   "en": "The schedule is the plan with dates, and behind means you are slower than that plan.",
+   "zh": "Schedule 是带日期的计划，behind 意味着你比计划慢。",
+   "start": 151.9,
+   "end": 157.9
+  },
+  {
+   "id": 47,
+   "speaker": "Lily",
+   "en": "You should be here, but you are still back there.",
+   "zh": "你本该在这里，但你还落在后面。",
+   "start": 158.4,
+   "end": 161.6
+  },
+  {
+   "id": 48,
+   "speaker": "Emma",
+   "en": "For example, the engine installation is two days behind schedule.",
+   "zh": "比如：主机安装比计划晚了两天。",
+   "start": 161.8,
+   "end": 165.5
+  },
+  {
+   "id": 49,
+   "speaker": "Emma",
+   "en": "That one short sentence tells the shipowner exactly how serious the problem is.",
+   "zh": "这一句短短的话，就准确告诉船东问题有多严重。",
+   "start": 166.0,
+   "end": 170.6
+  },
+  {
+   "id": 50,
+   "speaker": "Emma",
+   "en": "Two days.",
+   "zh": "两天。",
+   "start": 170.6,
+   "end": 171.4
+  },
+  {
+   "id": 51,
+   "speaker": "Emma",
+   "en": "Not two weeks.",
+   "zh": "不是两周。",
+   "start": 171.7,
+   "end": 172.6
+  },
+  {
+   "id": 52,
+   "speaker": "Emma",
+   "en": "Clear and honest.",
+   "zh": "清楚又诚实。",
+   "start": 172.8,
+   "end": 174.5
+  },
+  {
+   "id": 53,
+   "speaker": "Lily",
+   "en": "And there is a verb form too, to fall behind.",
+   "zh": "还有一个动词形式：to fall behind，落后。",
+   "start": 174.7,
+   "end": 178.1
+  },
+  {
+   "id": 54,
+   "speaker": "Lily",
+   "en": "The painting work fell behind because of the rain.",
+   "zh": "涂装工作因为下雨而落后了。",
+   "start": 178.8,
+   "end": 181.6
+  },
+  {
+   "id": 55,
+   "speaker": "Lily",
+   "en": "Fall behind sounds like you were walking with the group, and slowly, you dropped back.",
+   "zh": "Fall behind 听起来就像你和大家一起走着，慢慢地，你掉队了。",
+   "start": 182.1,
+   "end": 187.7
+  },
+  {
+   "id": 56,
+   "speaker": "Lily",
+   "en": "Slightly is a useful soft word there.",
+   "zh": "Slightly 是这里一个有用的缓和词。",
+   "start": 188.2,
+   "end": 190.9
+  },
+  {
+   "id": 57,
+   "speaker": "Lily",
+   "en": "Slightly behind schedule means a little late, not a disaster.",
+   "zh": "Slightly behind schedule 意味着稍微有点延期，不是灾难。",
+   "start": 191.3,
+   "end": 195.5
+  },
+  {
+   "id": 58,
+   "speaker": "Lily",
+   "en": "You can also say a bit behind schedule.",
+   "zh": "你也可以说 a bit behind schedule。",
+   "start": 196.1,
+   "end": 198.6
+  },
+  {
+   "id": 59,
+   "speaker": "Lily",
+   "en": "Both sound natural and calm.",
+   "zh": "两种说法都自然又平静。",
+   "start": 199.0,
+   "end": 201.2
+  },
+  {
+   "id": 60,
+   "speaker": "Emma",
+   "en": "Great.",
+   "zh": "很好。",
+   "start": 201.5,
+   "end": 201.8
+  },
+  {
+   "id": 61,
+   "speaker": "Emma",
+   "en": "Now, when something is behind schedule, there is usually a reason.",
+   "zh": "现在，当某件事落后于计划时，通常都有原因。",
+   "start": 202.0,
+   "end": 205.8
+  },
+  {
+   "id": 62,
+   "speaker": "Emma",
+   "en": "Maybe a crane broke down.",
+   "zh": "也许是起重机坏了。",
+   "start": 206.4,
+   "end": 207.6
+  },
+  {
+   "id": 63,
+   "speaker": "Emma",
+   "en": "Maybe the drawings arrived late.",
+   "zh": "也许是图纸到晚了。",
+   "start": 208.0,
+   "end": 209.4
+  },
+  {
+   "id": 64,
+   "speaker": "Emma",
+   "en": "Maybe bad weather stopped the outdoor work.",
+   "zh": "也许是恶劣天气让户外工作停了下来。",
+   "start": 209.8,
+   "end": 212.0
+  },
+  {
+   "id": 65,
+   "speaker": "Emma",
+   "en": "Our third expression explains the reason.",
+   "zh": "我们的第三个表达就是解释原因。",
+   "start": 212.6,
+   "end": 214.8
+  },
+  {
+   "id": 66,
+   "speaker": "Lily",
+   "en": "The expression is hold up, or be held up.",
+   "zh": "这个表达是 hold up，或者 be held up。",
+   "start": 215.1,
+   "end": 218.3
+  },
+  {
+   "id": 67,
+   "speaker": "Lily",
+   "en": "If something holds up the work, it delays the work.",
+   "zh": "如果某件事 hold up 了工作，它就耽误了工作。",
+   "start": 218.8,
+   "end": 222.0
+  },
+  {
+   "id": 68,
+   "speaker": "Lily",
+   "en": "It stops the work from moving forward.",
+   "zh": "它让工作无法向前推进。",
+   "start": 222.2,
+   "end": 224.3
+  },
+  {
+   "id": 69,
+   "speaker": "Emma",
+   "en": "For example, the late steel plates held up the block assembly.",
+   "zh": "比如：迟到的钢板拖住了分段组装。",
+   "start": 224.6,
+   "end": 227.7
+  },
+  {
+   "id": 70,
+   "speaker": "Emma",
+   "en": "The plates are the problem, and the assembly had to wait.",
+   "zh": "钢板是问题所在，组装不得不等待。",
+   "start": 228.0,
+   "end": 231.0
+  },
+  {
+   "id": 71,
+   "speaker": "Lily",
+   "en": "And in the passive form, we say, the work was held up by the bad weather.",
+   "zh": "被动形式我们说：工作被恶劣天气耽搁了。",
+   "start": 231.2,
+   "end": 236.2
+  },
+  {
+   "id": 72,
+   "speaker": "Lily",
+   "en": "Or, we were held up waiting for the new valves to arrive.",
+   "zh": "或者：我们被耽搁了，在等新阀门到货。",
+   "start": 236.2,
+   "end": 240.2
+  },
+  {
+   "id": 73,
+   "speaker": "Lily",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 240.6,
+   "end": 240.9
+  },
+  {
+   "id": 74,
+   "speaker": "Lily",
+   "en": "And a good answer is short and specific.",
+   "zh": "好的回答简短而具体。",
+   "start": 241.3,
+   "end": 243.8
+  },
+  {
+   "id": 75,
+   "speaker": "Lily",
+   "en": "The inspection is holding things up, because we are still waiting for two certificates.",
+   "zh": "检验在拖进度，因为我们还在等两份证书。",
+   "start": 244.6,
+   "end": 249.1
+  },
+  {
+   "id": 76,
+   "speaker": "Lily",
+   "en": "Reason, plus detail.",
+   "zh": "原因，加上细节。",
+   "start": 249.7,
+   "end": 251.2
+  },
+  {
+   "id": 77,
+   "speaker": "Lily",
+   "en": "That is a professional answer.",
+   "zh": "这就是专业的回答。",
+   "start": 251.7,
+   "end": 253.5
+  },
+  {
+   "id": 78,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 253.8,
+   "end": 254.1
+  },
+  {
+   "id": 79,
+   "speaker": "Emma",
+   "en": "Now let us say the delay already happened.",
+   "zh": "现在假设延期已经发生了。",
+   "start": 254.8,
+   "end": 256.9
+  },
+  {
+   "id": 80,
+   "speaker": "Emma",
+   "en": "You lost three days.",
+   "zh": "你损失了三天。",
+   "start": 256.9,
+   "end": 258.2
+  },
+  {
+   "id": 81,
+   "speaker": "Emma",
+   "en": "The shipowner is worried.",
+   "zh": "船东很担心。",
+   "start": 258.6,
+   "end": 259.6
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "What can you promise?",
+   "zh": "你能承诺什么？",
+   "start": 260.0,
+   "end": 260.8
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "That brings us to expression number four.",
+   "zh": "这就引出了第四个表达。",
+   "start": 261.6,
+   "end": 263.4
+  },
+  {
+   "id": 84,
+   "speaker": "Lily",
+   "en": "We can promise to make up for lost time.",
+   "zh": "我们可以承诺 make up for lost time，把耽误的时间补回来。",
+   "start": 263.7,
+   "end": 266.6
+  },
+  {
+   "id": 85,
+   "speaker": "Lily",
+   "en": "Make up for lost time means you work faster or smarter later, so the delay does not hurt the final deadline.",
+   "zh": "Make up for lost time 意味着你之后工作得更快或更聪明，这样延期就不会影响最终期限。",
+   "start": 266.9,
+   "end": 274.6
+  },
+  {
+   "id": 86,
+   "speaker": "Emma",
+   "en": "For example, we will add a night shift this week to make up for lost time.",
+   "zh": "比如：这周我们会加一个夜班，把耽误的时间补回来。",
+   "start": 274.9,
+   "end": 279.0
+  },
+  {
+   "id": 87,
+   "speaker": "Emma",
+   "en": "Or, the team worked through the weekend to make up for the days we lost in the rain.",
+   "zh": "或者：团队整个周末都在工作，弥补下雨损失的那几天。",
+   "start": 279.2,
+   "end": 283.8
+  },
+  {
+   "id": 88,
+   "speaker": "Lily",
+   "en": "Notice the grammar.",
+   "zh": "注意语法。",
+   "start": 283.8,
+   "end": 285.0
+  },
+  {
+   "id": 89,
+   "speaker": "Lily",
+   "en": "Make up for, plus the thing you lost.",
+   "zh": "Make up for，加上你失去的东西。",
+   "start": 285.4,
+   "end": 288.2
+  },
+  {
+   "id": 90,
+   "speaker": "Lily",
+   "en": "Make up for lost time.",
+   "zh": "Make up for lost time，把耽误的时间补回来。",
+   "start": 288.8,
+   "end": 290.3
+  },
+  {
+   "id": 91,
+   "speaker": "Lily",
+   "en": "Make up for the delay.",
+   "zh": "Make up for the delay，弥补这次延期。",
+   "start": 290.6,
+   "end": 292.0
+  },
+  {
+   "id": 92,
+   "speaker": "Lily",
+   "en": "Make up for the two days.",
+   "zh": "Make up for the two days，把那两天补回来。",
+   "start": 292.5,
+   "end": 294.1
+  },
+  {
+   "id": 93,
+   "speaker": "Lily",
+   "en": "In the shipyard, though, be careful.",
+   "zh": "不过在船厂要小心。",
+   "start": 294.6,
+   "end": 297.0
+  },
+  {
+   "id": 94,
+   "speaker": "Lily",
+   "en": "Making up for lost time sounds great, but you need a real plan behind it.",
+   "zh": "把时间补回来听起来很好，但你背后需要一个真正的计划。",
+   "start": 297.6,
+   "end": 302.3
+  },
+  {
+   "id": 95,
+   "speaker": "Lily",
+   "en": "More workers, longer hours, or two jobs done at the same time.",
+   "zh": "更多工人、更长工时，或者两项工作同时进行。",
+   "start": 302.6,
+   "end": 307.4
+  },
+  {
+   "id": 96,
+   "speaker": "Lily",
+   "en": "A promise without a plan is just nice words.",
+   "zh": "没有计划的承诺只是好听的话。",
+   "start": 307.9,
+   "end": 311.1
+  },
+  {
+   "id": 97,
+   "speaker": "Emma",
+   "en": "That is such good advice, for English and for work.",
+   "zh": "这是非常好的建议，对英语和工作都适用。",
+   "start": 311.4,
+   "end": 314.3
+  },
+  {
+   "id": 98,
+   "speaker": "Emma",
+   "en": "Say the expression, then give the plan.",
+   "zh": "说出这个表达，然后给出计划。",
+   "start": 314.8,
+   "end": 317.0
+  },
+  {
+   "id": 99,
+   "speaker": "Emma",
+   "en": "We will make up for lost time by starting the cable work two days early.",
+   "zh": "我们会提前两天开始电缆工作，把耽误的时间补回来。",
+   "start": 317.6,
+   "end": 321.5
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "Now the shipowner can relax a little.",
+   "zh": "现在船东可以稍微放松了。",
+   "start": 322.0,
+   "end": 324.0
+  },
+  {
+   "id": 101,
+   "speaker": "Lily",
+   "en": "All right, expression number five is about communication, and honestly, it might be the most important one in any job.",
+   "zh": "好，第五个表达是关于沟通的，说实话，它可能是任何工作中最重要的一个。",
+   "start": 324.3,
+   "end": 331.9
+  },
+  {
+   "id": 102,
+   "speaker": "Emma",
+   "en": "I agree.",
+   "zh": "我同意。",
+   "start": 332.1,
+   "end": 332.5
+  },
+  {
+   "id": 103,
+   "speaker": "Emma",
+   "en": "The expression is keep someone in the loop.",
+   "zh": "这个表达是 keep someone in the loop，让某人随时了解情况。",
+   "start": 332.8,
+   "end": 335.4
+  },
+  {
+   "id": 104,
+   "speaker": "Emma",
+   "en": "Keep someone in the loop.",
+   "zh": "Keep someone in the loop。",
+   "start": 335.8,
+   "end": 337.0
+  },
+  {
+   "id": 105,
+   "speaker": "Emma",
+   "en": "Imagine a circle of people sharing information.",
+   "zh": "想象一个分享信息的人组成的圈子。",
+   "start": 337.4,
+   "end": 339.5
+  },
+  {
+   "id": 106,
+   "speaker": "Emma",
+   "en": "If you are in the loop, you hear the news.",
+   "zh": "如果你在圈子里，你就能听到消息。",
+   "start": 339.5,
+   "end": 342.4
+  },
+  {
+   "id": 107,
+   "speaker": "Emma",
+   "en": "If you are out of the loop, nobody tells you anything.",
+   "zh": "如果你在圈子外，就没人告诉你任何事。",
+   "start": 342.8,
+   "end": 346.1
+  },
+  {
+   "id": 108,
+   "speaker": "Lily",
+   "en": "So in a meeting you can say, I will keep you in the loop.",
+   "zh": "所以在会议上你可以说：我会随时向您同步情况。",
+   "start": 346.5,
+   "end": 349.9
+  },
+  {
+   "id": 109,
+   "speaker": "Lily",
+   "en": "That means, I will send you updates, and you will not be surprised later.",
+   "zh": "这意味着：我会给您发最新进展，您之后不会感到意外。",
+   "start": 350.2,
+   "end": 354.8
+  },
+  {
+   "id": 110,
+   "speaker": "Emma",
+   "en": "Or, please keep me in the loop about the test results.",
+   "zh": "或者：请随时让我了解测试结果。",
+   "start": 355.1,
+   "end": 357.8
+  },
+  {
+   "id": 111,
+   "speaker": "Emma",
+   "en": "That is a polite way to say, do not forget to tell me.",
+   "zh": "这是礼貌地说：别忘了告诉我。",
+   "start": 358.4,
+   "end": 361.9
+  },
+  {
+   "id": 112,
+   "speaker": "Emma",
+   "en": "Send me the information when you have it.",
+   "zh": "你有信息时就发给我。",
+   "start": 362.2,
+   "end": 364.0
+  },
+  {
+   "id": 113,
+   "speaker": "Lily",
+   "en": "Shipowners love this sentence, because their biggest fear is a surprise.",
+   "zh": "船东很喜欢这句话，因为他们最大的恐惧就是意外。",
+   "start": 364.3,
+   "end": 368.3
+  },
+  {
+   "id": 114,
+   "speaker": "Lily",
+   "en": "A delay they hear about early is a problem they can plan for.",
+   "zh": "提前听说的延期，是他们可以提前规划的问题。",
+   "start": 368.9,
+   "end": 372.3
+  },
+  {
+   "id": 115,
+   "speaker": "Lily",
+   "en": "A delay they hear about at the last minute is a crisis.",
+   "zh": "最后一刻才听说的延期，就是一场危机。",
+   "start": 372.7,
+   "end": 376.0
+  },
+  {
+   "id": 116,
+   "speaker": "Emma",
+   "en": "Wonderful.",
+   "zh": "太好了。",
+   "start": 376.4,
+   "end": 376.7
+  },
+  {
+   "id": 117,
+   "speaker": "Emma",
+   "en": "Now let us move to the end of a job.",
+   "zh": "现在我们来到一项工作的尾声。",
+   "start": 377.2,
+   "end": 379.3
+  },
+  {
+   "id": 118,
+   "speaker": "Emma",
+   "en": "The work is almost done.",
+   "zh": "工作快完成了。",
+   "start": 379.8,
+   "end": 381.1
+  },
+  {
+   "id": 119,
+   "speaker": "Emma",
+   "en": "The last pipes are connected, the final tests are running, and the team is cleaning up the area.",
+   "zh": "最后的管子接好了，最终测试正在进行，团队在清理现场。",
+   "start": 381.4,
+   "end": 386.4
+  },
+  {
+   "id": 120,
+   "speaker": "Emma",
+   "en": "What do we say?",
+   "zh": "我们怎么说？",
+   "start": 386.9,
+   "end": 387.6
+  },
+  {
+   "id": 121,
+   "speaker": "Lily",
+   "en": "We say we are wrapping up.",
+   "zh": "我们说我们正在 wrapping up，收尾。",
+   "start": 387.8,
+   "end": 389.4
+  },
+  {
+   "id": 122,
+   "speaker": "Lily",
+   "en": "Wrap up.",
+   "zh": "Wrap up。",
+   "start": 389.8,
+   "end": 390.3
+  },
+  {
+   "id": 123,
+   "speaker": "Lily",
+   "en": "Think of wrapping a gift.",
+   "zh": "想想包装礼物。",
+   "start": 390.9,
+   "end": 392.2
+  },
+  {
+   "id": 124,
+   "speaker": "Lily",
+   "en": "You put the paper around it, you tie the ribbon, and you finish the last small details.",
+   "zh": "你把纸包在外面，系上丝带，完成最后的小细节。",
+   "start": 392.5,
+   "end": 397.6
+  },
+  {
+   "id": 125,
+   "speaker": "Lily",
+   "en": "At work, wrapping up means finishing the final steps of a task.",
+   "zh": "在工作中，wrapping up 意味着完成一项任务的最后几步。",
+   "start": 398.2,
+   "end": 402.3
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "For example, we are wrapping up the engine room installation this Friday.",
+   "zh": "比如：我们这周五收尾机舱安装工作。",
+   "start": 402.7,
+   "end": 406.4
+  },
+  {
+   "id": 127,
+   "speaker": "Emma",
+   "en": "Or, let us wrap up this meeting, because the next team needs the room.",
+   "zh": "或者：我们把这个会收个尾吧，因为下一个团队要用会议室。",
+   "start": 406.9,
+   "end": 411.1
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "I use that one all the time.",
+   "zh": "这个我经常用。",
+   "start": 411.3,
+   "end": 412.7
+  },
+  {
+   "id": 129,
+   "speaker": "Lily",
+   "en": "To wrap up a meeting means to bring it to a close, to say the last points and end politely.",
+   "zh": "Wrap up a meeting 意味着结束会议，说完最后的要点，礼貌地结束。",
+   "start": 413.0,
+   "end": 419.0
+  },
+  {
+   "id": 130,
+   "speaker": "Lily",
+   "en": "That difference matters in a production update.",
+   "zh": "这个区别在生产汇报中很重要。",
+   "start": 419.2,
+   "end": 421.7
+  },
+  {
+   "id": 131,
+   "speaker": "Lily",
+   "en": "If you say the job is finished, the shipowner expects to inspect it tomorrow.",
+   "zh": "如果你说工作完成了，船东就期待明天来检验。",
+   "start": 422.1,
+   "end": 426.4
+  },
+  {
+   "id": 132,
+   "speaker": "Lily",
+   "en": "If you say we are wrapping up, he knows to wait a few more days.",
+   "zh": "如果你说我们正在收尾，他就知道还要再等几天。",
+   "start": 427.0,
+   "end": 431.0
+  },
+  {
+   "id": 133,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太好了。",
+   "start": 431.3,
+   "end": 431.6
+  },
+  {
+   "id": 134,
+   "speaker": "Emma",
+   "en": "And that leads us to our seventh and final expression, which is all about approval.",
+   "zh": "这就引出了我们的第七个、也是最后一个表达，它完全是关于批准的。",
+   "start": 431.9,
+   "end": 436.4
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "After the work is wrapped up, someone important has to check it and say, yes, this is good.",
+   "zh": "工作收尾之后，某个重要的人必须检查它并说：是的，这很好。",
+   "start": 436.9,
+   "end": 442.0
+  },
+  {
+   "id": 136,
+   "speaker": "Emma",
+   "en": "We accept it.",
+   "zh": "我们接受它。",
+   "start": 442.4,
+   "end": 443.1
+  },
+  {
+   "id": 137,
+   "speaker": "Lily",
+   "en": "The expression is sign off on something.",
+   "zh": "这个表达是 sign off on something，正式批准某事。",
+   "start": 443.3,
+   "end": 446.2
+  },
+  {
+   "id": 138,
+   "speaker": "Lily",
+   "en": "Sign off on.",
+   "zh": "Sign off on。",
+   "start": 446.6,
+   "end": 447.4
+  },
+  {
+   "id": 139,
+   "speaker": "Lily",
+   "en": "In the old days, a manager would literally sign his name on a document to approve it.",
+   "zh": "过去，经理真的会在文件上签自己的名字来批准它。",
+   "start": 448.0,
+   "end": 453.2
+  },
+  {
+   "id": 140,
+   "speaker": "Lily",
+   "en": "Today we still use the words, even when the approval happens by email.",
+   "zh": "今天我们仍然使用这些词，即使批准是通过邮件完成的。",
+   "start": 453.8,
+   "end": 457.8
+  },
+  {
+   "id": 141,
+   "speaker": "Emma",
+   "en": "So you can say, the surveyor signed off on the welding work yesterday.",
+   "zh": "所以你可以说：验船师昨天签字批准了焊接工作。",
+   "start": 458.1,
+   "end": 462.0
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "That means the surveyor inspected it, was satisfied, and gave official approval.",
+   "zh": "这意味着验船师检验了它，很满意，并给予了正式批准。",
+   "start": 462.7,
+   "end": 467.6
+  },
+  {
+   "id": 143,
+   "speaker": "Lily",
+   "en": "Or, we are still waiting for the shipowner to sign off on the new schedule.",
+   "zh": "或者：我们还在等船东批准新的进度表。",
+   "start": 467.9,
+   "end": 472.7
+  },
+  {
+   "id": 144,
+   "speaker": "Lily",
+   "en": "The schedule is ready, but it is not official until he approves it.",
+   "zh": "进度表已经准备好了，但在他批准之前，它还不算正式生效。",
+   "start": 473.4,
+   "end": 477.9
+  },
+  {
+   "id": 145,
+   "speaker": "Emma",
+   "en": "I like how this expression shows respect.",
+   "zh": "我喜欢这个表达所展现的尊重。",
+   "start": 478.2,
+   "end": 480.1
+  },
+  {
+   "id": 146,
+   "speaker": "Emma",
+   "en": "You are not deciding alone.",
+   "zh": "你不是独自做决定。",
+   "start": 480.5,
+   "end": 481.9
+  },
+  {
+   "id": 147,
+   "speaker": "Emma",
+   "en": "You are saying, this needs your approval, and we will wait for it.",
+   "zh": "你是在说：这需要您的批准，我们会等待。",
+   "start": 482.2,
+   "end": 486.2
+  },
+  {
+   "id": 148,
+   "speaker": "Emma",
+   "en": "All right, let us quickly check our seven expressions before the role-play.",
+   "zh": "好，在角色扮演之前，我们快速检查一下七个表达。",
+   "start": 486.3,
+   "end": 489.8
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "One, on track, going according to plan.",
+   "zh": "一，on track，按计划推进。",
+   "start": 490.6,
+   "end": 493.0
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "Two, behind schedule, slower than the plan.",
+   "zh": "二，behind schedule，比计划慢。",
+   "start": 493.6,
+   "end": 496.5
+  },
+  {
+   "id": 151,
+   "speaker": "Lily",
+   "en": "Three, hold up, to delay something.",
+   "zh": "三，hold up，耽误某事。",
+   "start": 496.8,
+   "end": 499.0
+  },
+  {
+   "id": 152,
+   "speaker": "Lily",
+   "en": "Four, make up for lost time, to work faster later so a delay does not hurt the deadline.",
+   "zh": "四，make up for lost time，之后加快速度，让延期不影响期限。",
+   "start": 499.5,
+   "end": 505.5
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "Five, keep someone in the loop, to share updates with them.",
+   "zh": "五，keep someone in the loop，向他们同步最新情况。",
+   "start": 505.9,
+   "end": 509.1
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "Six, wrap up, to finish the final steps.",
+   "zh": "六，wrap up，完成最后几步。",
+   "start": 509.7,
+   "end": 512.5
+  },
+  {
+   "id": 155,
+   "speaker": "Lily",
+   "en": "And seven, sign off on, to officially approve something.",
+   "zh": "七，sign off on，正式批准某事。",
+   "start": 512.8,
+   "end": 516.4
+  },
+  {
+   "id": 156,
+   "speaker": "Lily",
+   "en": "Now, are you ready to hear them all in a real meeting?",
+   "zh": "现在，你准备好在一场真实会议中听到它们全部了吗？",
+   "start": 517.1,
+   "end": 519.7
+  },
+  {
+   "id": 157,
+   "speaker": "Emma",
+   "en": "I am ready.",
+   "zh": "我准备好了。",
+   "start": 520.0,
+   "end": 520.5
+  },
+  {
+   "id": 158,
+   "speaker": "Emma",
+   "en": "Let me set the scene.",
+   "zh": "让我设定场景。",
+   "start": 521.0,
+   "end": 521.9
+  },
+  {
+   "id": 159,
+   "speaker": "Emma",
+   "en": "It is Tuesday morning at the shipyard.",
+   "zh": "这是船厂的周二上午。",
+   "start": 522.6,
+   "end": 524.5
+  },
+  {
+   "id": 160,
+   "speaker": "Emma",
+   "en": "Lily is the production manager, and I will play Mr.",
+   "zh": "Lily 是生产经理，我来扮演卡特",
+   "start": 525.0,
+   "end": 528.3
+  },
+  {
+   "id": 161,
+   "speaker": "Emma",
+   "en": "Carter, the representative from the shipping company.",
+   "zh": "先生，也就是航运公司的代表。",
+   "start": 528.4,
+   "end": 531.0
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "We are talking about a repair project, a ship in dry dock.",
+   "zh": "我们在谈一个修理项目，一艘在干船坞里的船。",
+   "start": 531.5,
+   "end": 535.4
+  },
+  {
+   "id": 163,
+   "speaker": "Emma",
+   "en": "Good morning, Lily.",
+   "zh": "早上好，Lily。",
+   "start": 535.7,
+   "end": 536.3
+  },
+  {
+   "id": 164,
+   "speaker": "Emma",
+   "en": "Thank you for meeting me.",
+   "zh": "谢谢你和我见面。",
+   "start": 536.7,
+   "end": 537.7
+  },
+  {
+   "id": 165,
+   "speaker": "Emma",
+   "en": "So, how is the repair work coming along?",
+   "zh": "那么，修理工作进展怎么样？",
+   "start": 537.7,
+   "end": 540.5
+  },
+  {
+   "id": 166,
+   "speaker": "Emma",
+   "en": "Are we still going to finish on the twentieth?",
+   "zh": "我们还能在二十号完成吗？",
+   "start": 541.0,
+   "end": 543.0
+  },
+  {
+   "id": 167,
+   "speaker": "Lily",
+   "en": "Good morning, Mr.",
+   "zh": "早上好，卡特",
+   "start": 543.1,
+   "end": 544.1
+  },
+  {
+   "id": 168,
+   "speaker": "Lily",
+   "en": "Carter.",
+   "zh": "先生。",
+   "start": 544.2,
+   "end": 544.5
+  },
+  {
+   "id": 169,
+   "speaker": "Lily",
+   "en": "Thank you for coming.",
+   "zh": "谢谢您来。",
+   "start": 544.8,
+   "end": 545.7
+  },
+  {
+   "id": 170,
+   "speaker": "Lily",
+   "en": "I will give you the honest picture.",
+   "zh": "我会给您讲真实情况。",
+   "start": 546.3,
+   "end": 548.7
+  },
+  {
+   "id": 171,
+   "speaker": "Lily",
+   "en": "Most of the work is on track, but one part is behind schedule, and I want to explain our plan.",
+   "zh": "大部分工作都在按计划推进，但有一部分落后于计划，我想解释一下我们的方案。",
+   "start": 549.1,
+   "end": 555.9
+  },
+  {
+   "id": 172,
+   "speaker": "Emma",
+   "en": "I appreciate the honesty.",
+   "zh": "我很欣赏这份坦诚。",
+   "start": 556.2,
+   "end": 557.2
+  },
+  {
+   "id": 173,
+   "speaker": "Emma",
+   "en": "Tell me more.",
+   "zh": "跟我多说说。",
+   "start": 557.6,
+   "end": 558.4
+  },
+  {
+   "id": 174,
+   "speaker": "Lily",
+   "en": "The hull painting is on track to finish on Thursday.",
+   "zh": "船体涂装按计划周四完成。",
+   "start": 558.6,
+   "end": 561.6
+  },
+  {
+   "id": 175,
+   "speaker": "Lily",
+   "en": "The team started the final coat this morning, and the weather looks good for the next two days.",
+   "zh": "团队今早开始了最后一道涂层，未来两天天气看起来不错。",
+   "start": 562.3,
+   "end": 567.7
+  },
+  {
+   "id": 176,
+   "speaker": "Emma",
+   "en": "That is good news.",
+   "zh": "这是个好消息。",
+   "start": 568.2,
+   "end": 569.1
+  },
+  {
+   "id": 177,
+   "speaker": "Emma",
+   "en": "And what about the engine work?",
+   "zh": "那主机工作呢？",
+   "start": 569.5,
+   "end": 571.3
+  },
+  {
+   "id": 178,
+   "speaker": "Lily",
+   "en": "The engine overhaul is about three days behind schedule.",
+   "zh": "主机大修比计划晚了大约三天。",
+   "start": 571.6,
+   "end": 574.9
+  },
+  {
+   "id": 179,
+   "speaker": "Lily",
+   "en": "The new parts arrived late from the supplier, and that held up the reassembly work last week.",
+   "zh": "新零件从供应商那里到晚了，上周拖住了重新组装的工作。",
+   "start": 575.3,
+   "end": 581.0
+  },
+  {
+   "id": 180,
+   "speaker": "Emma",
+   "en": "Three days.",
+   "zh": "三天。",
+   "start": 581.3,
+   "end": 582.0
+  },
+  {
+   "id": 181,
+   "speaker": "Emma",
+   "en": "That worries me a little.",
+   "zh": "这让我有点担心。",
+   "start": 582.8,
+   "end": 583.8
+  },
+  {
+   "id": 182,
+   "speaker": "Emma",
+   "en": "The ship has cargo waiting in Singapore, so the finishing date really matters to us.",
+   "zh": "这艘船在新加坡有货物在等，所以完工日期对我们真的很重要。",
+   "start": 584.3,
+   "end": 589.1
+  },
+  {
+   "id": 183,
+   "speaker": "Lily",
+   "en": "I understand, and we take that seriously.",
+   "zh": "我理解，我们对此非常重视。",
+   "start": 589.3,
+   "end": 591.7
+  },
+  {
+   "id": 184,
+   "speaker": "Lily",
+   "en": "We have added a second shift in the engine room, and the team will work on Saturday to make up for lost time.",
+   "zh": "我们在机舱加了第二个班次，团队周六也会工作，把耽误的时间补回来。",
+   "start": 592.2,
+   "end": 598.6
+  },
+  {
+   "id": 185,
+   "speaker": "Lily",
+   "en": "With that plan, we still expect to finish on the twentieth.",
+   "zh": "按照这个计划，我们仍然预计在二十号完成。",
+   "start": 599.1,
+   "end": 602.6
+  },
+  {
+   "id": 186,
+   "speaker": "Emma",
+   "en": "All right, that sounds reasonable.",
+   "zh": "好，这听起来合理。",
+   "start": 602.8,
+   "end": 604.1
+  },
+  {
+   "id": 187,
+   "speaker": "Emma",
+   "en": "What about the safety equipment, the lifeboats and the fire system?",
+   "zh": "那安全设备呢，救生艇和消防系统？",
+   "start": 604.6,
+   "end": 608.3
+  },
+  {
+   "id": 188,
+   "speaker": "Lily",
+   "en": "We are wrapping up the fire system tests today.",
+   "zh": "我们今天正在收尾消防系统测试。",
+   "start": 608.6,
+   "end": 611.6
+  },
+  {
+   "id": 189,
+   "speaker": "Lily",
+   "en": "The lifeboat davits were inspected yesterday, and the surveyor has already signed off on them.",
+   "zh": "救生艇吊艇架昨天检验过了，验船师已经签字批准了。",
+   "start": 612.1,
+   "end": 617.6
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "Excellent.",
+   "zh": "太好了。",
+   "start": 617.8,
+   "end": 618.2
+  },
+  {
+   "id": 191,
+   "speaker": "Emma",
+   "en": "And the fire system, when will that be approved?",
+   "zh": "那消防系统，什么时候能批准？",
+   "start": 618.2,
+   "end": 620.7
+  },
+  {
+   "id": 192,
+   "speaker": "Lily",
+   "en": "The surveyor will come back tomorrow morning.",
+   "zh": "验船师明天上午会回来。",
+   "start": 620.7,
+   "end": 623.3
+  },
+  {
+   "id": 193,
+   "speaker": "Lily",
+   "en": "If the test goes well, he should sign off on the whole system by tomorrow afternoon.",
+   "zh": "如果测试顺利，他应该在明天下午之前批准整个系统。",
+   "start": 623.8,
+   "end": 628.8
+  },
+  {
+   "id": 194,
+   "speaker": "Emma",
+   "en": "Good.",
+   "zh": "好。",
+   "start": 629.2,
+   "end": 629.5
+  },
+  {
+   "id": 195,
+   "speaker": "Emma",
+   "en": "And please, if anything changes, I need to know right away.",
+   "zh": "还有请注意，如果有任何变化，我需要马上知道。",
+   "start": 629.5,
+   "end": 633.1
+  },
+  {
+   "id": 196,
+   "speaker": "Emma",
+   "en": "Last year, on another project, we only heard about a delay at the very end, and it caused real problems for our planning.",
+   "zh": "去年在另一个项目上，我们直到最后才听说延期，给我们的计划造成了真正的问题。",
+   "start": 633.6,
+   "end": 640.5
+  },
+  {
+   "id": 197,
+   "speaker": "Lily",
+   "en": "You have my word, Mr.",
+   "zh": "我向您保证，卡特",
+   "start": 640.8,
+   "end": 642.2
+  },
+  {
+   "id": 198,
+   "speaker": "Lily",
+   "en": "Carter.",
+   "zh": "先生。",
+   "start": 642.4,
+   "end": 642.7
+  },
+  {
+   "id": 199,
+   "speaker": "Lily",
+   "en": "I will keep you in the loop every day.",
+   "zh": "我每天都会向您同步最新情况。",
+   "start": 643.0,
+   "end": 645.2
+  },
+  {
+   "id": 200,
+   "speaker": "Lily",
+   "en": "I will send you a short update each evening, and if there is any new problem, I will call you the same day.",
+   "zh": "我每天晚上都会给您发一份简短的进展，如果有任何新问题，我当天就会给您打电话。",
+   "start": 645.6,
+   "end": 652.2
+  },
+  {
+   "id": 201,
+   "speaker": "Emma",
+   "en": "That is exactly what I wanted to hear.",
+   "zh": "这正是我想听到的。",
+   "start": 652.5,
+   "end": 654.5
+  },
+  {
+   "id": 202,
+   "speaker": "Emma",
+   "en": "One more question.",
+   "zh": "还有一个问题。",
+   "start": 655.0,
+   "end": 655.7
+  },
+  {
+   "id": 203,
+   "speaker": "Emma",
+   "en": "Is there anything else that might hold things up before the twentieth?",
+   "zh": "在二十号之前，还有什么可能拖进度吗？",
+   "start": 656.2,
+   "end": 659.5
+  },
+  {
+   "id": 204,
+   "speaker": "Lily",
+   "en": "The only risk is the weather on Sunday.",
+   "zh": "唯一的风险是周日的天气。",
+   "start": 659.6,
+   "end": 661.9
+  },
+  {
+   "id": 205,
+   "speaker": "Lily",
+   "en": "If the rain is heavy, the final painting on deck may wait until Monday.",
+   "zh": "如果雨下得大，甲板上的最终涂装可能要等到周一。",
+   "start": 662.5,
+   "end": 666.6
+  },
+  {
+   "id": 206,
+   "speaker": "Lily",
+   "en": "But even then, we can make up for it with extra workers on Monday and Tuesday.",
+   "zh": "但即便如此，我们也可以在周一和周二增加工人来补回来。",
+   "start": 667.0,
+   "end": 671.5
+  },
+  {
+   "id": 207,
+   "speaker": "Emma",
+   "en": "Fair enough.",
+   "zh": "说得通。",
+   "start": 671.9,
+   "end": 672.3
+  },
+  {
+   "id": 208,
+   "speaker": "Emma",
+   "en": "Thank you, Lily.",
+   "zh": "谢谢你，Lily。",
+   "start": 672.7,
+   "end": 673.2
+  },
+  {
+   "id": 209,
+   "speaker": "Emma",
+   "en": "This was a clear update.",
+   "zh": "这是一次清楚的汇报。",
+   "start": 673.5,
+   "end": 674.8
+  },
+  {
+   "id": 210,
+   "speaker": "Emma",
+   "en": "Let us meet again on Friday to wrap up the final schedule together.",
+   "zh": "我们周五再见面，一起把最终进度表收尾定下来。",
+   "start": 675.2,
+   "end": 678.6
+  },
+  {
+   "id": 211,
+   "speaker": "Lily",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 678.6,
+   "end": 679.3
+  },
+  {
+   "id": 212,
+   "speaker": "Lily",
+   "en": "I will bring the updated plan, and once you are happy with it, you can sign off on it, and we will share it with all the teams.",
+   "zh": "我会带上更新后的计划，等您满意了，您就可以签字批准，我们再分享给所有团队。",
+   "start": 679.6,
+   "end": 686.9
+  },
+  {
+   "id": 213,
+   "speaker": "Emma",
+   "en": "Perfect.",
+   "zh": "太好了。",
+   "start": 687.3,
+   "end": 687.6
+  },
+  {
+   "id": 214,
+   "speaker": "Emma",
+   "en": "See you on Friday, then.",
+   "zh": "那周五见。",
+   "start": 688.0,
+   "end": 689.1
+  },
+  {
+   "id": 215,
+   "speaker": "Lily",
+   "en": "See you on Friday, Mr.",
+   "zh": "周五见，卡特",
+   "start": 689.4,
+   "end": 690.4
+  },
+  {
+   "id": 216,
+   "speaker": "Lily",
+   "en": "Carter.",
+   "zh": "先生。",
+   "start": 690.5,
+   "end": 690.8
+  },
+  {
+   "id": 217,
+   "speaker": "Lily",
+   "en": "And thank you again for your time today.",
+   "zh": "再次感谢您今天的时间。",
+   "start": 690.8,
+   "end": 693.4
+  },
+  {
+   "id": 218,
+   "speaker": "Emma",
+   "en": "And scene.",
+   "zh": "表演结束。",
+   "start": 693.7,
+   "end": 694.5
+  },
+  {
+   "id": 219,
+   "speaker": "Emma",
+   "en": "Wow, Lily, that felt like a real meeting.",
+   "zh": "哇，Lily，那感觉像一场真正的会议。",
+   "start": 695.0,
+   "end": 697.3
+  },
+  {
+   "id": 220,
+   "speaker": "Emma",
+   "en": "Did you notice, listeners, how every expression had a clear job to do?",
+   "zh": "听众朋友们，你们注意到了吗，每个表达都有明确的作用？",
+   "start": 697.7,
+   "end": 701.5
+  },
+  {
+   "id": 221,
+   "speaker": "Lily",
+   "en": "Let us walk through it once more, slowly.",
+   "zh": "我们再慢慢过一遍。",
+   "start": 701.7,
+   "end": 704.4
+  },
+  {
+   "id": 222,
+   "speaker": "Lily",
+   "en": "The painting was on track to finish on Thursday.",
+   "zh": "涂装按计划周四完成。",
+   "start": 705.0,
+   "end": 707.7
+  },
+  {
+   "id": 223,
+   "speaker": "Lily",
+   "en": "Good news first, with a clear date.",
+   "zh": "先说好消息，并给出明确日期。",
+   "start": 708.2,
+   "end": 710.8
+  },
+  {
+   "id": 224,
+   "speaker": "Emma",
+   "en": "Then the honest part.",
+   "zh": "然后是坦诚的部分。",
+   "start": 711.1,
+   "end": 712.2
+  },
+  {
+   "id": 225,
+   "speaker": "Emma",
+   "en": "The engine work was three days behind schedule, because the late parts held up the reassembly.",
+   "zh": "主机工作比计划晚了三天，因为迟到的零件拖住了重新组装。",
+   "start": 712.8,
+   "end": 718.0
+  },
+  {
+   "id": 226,
+   "speaker": "Emma",
+   "en": "A delay, a number, and a reason.",
+   "zh": "一次延期、一个数字、一个原因。",
+   "start": 718.6,
+   "end": 721.2
+  },
+  {
+   "id": 227,
+   "speaker": "Lily",
+   "en": "Then the plan.",
+   "zh": "然后是计划。",
+   "start": 721.6,
+   "end": 722.6
+  },
+  {
+   "id": 228,
+   "speaker": "Lily",
+   "en": "A second shift and Saturday work to make up for lost time.",
+   "zh": "加第二个班次和周六工作，把耽误的时间补回来。",
+   "start": 723.1,
+   "end": 726.9
+  },
+  {
+   "id": 229,
+   "speaker": "Lily",
+   "en": "That is the sentence that helps the shipowner relax.",
+   "zh": "这句话能帮助船东放松下来。",
+   "start": 727.2,
+   "end": 730.7
+  },
+  {
+   "id": 230,
+   "speaker": "Emma",
+   "en": "Then the finishing stage.",
+   "zh": "然后是收尾阶段。",
+   "start": 731.2,
+   "end": 732.3
+  },
+  {
+   "id": 231,
+   "speaker": "Emma",
+   "en": "Wrapping up the fire system tests, and the surveyor signing off on the lifeboats.",
+   "zh": "收尾消防系统测试，验船师签字批准救生艇。",
+   "start": 732.8,
+   "end": 737.0
+  },
+  {
+   "id": 232,
+   "speaker": "Emma",
+   "en": "Final steps, then official approval.",
+   "zh": "最后几步，然后正式批准。",
+   "start": 737.5,
+   "end": 740.1
+  },
+  {
+   "id": 233,
+   "speaker": "Lily",
+   "en": "And finally, the promise that builds trust.",
+   "zh": "最后是建立信任的承诺。",
+   "start": 740.5,
+   "end": 743.1
+  },
+  {
+   "id": 234,
+   "speaker": "Lily",
+   "en": "I will keep you in the loop every day.",
+   "zh": "我每天都会向您同步最新情况。",
+   "start": 743.8,
+   "end": 745.8
+  },
+  {
+   "id": 235,
+   "speaker": "Lily",
+   "en": "Short, warm, and professional.",
+   "zh": "简短、温暖、专业。",
+   "start": 746.3,
+   "end": 748.3
+  },
+  {
+   "id": 236,
+   "speaker": "Emma",
+   "en": "Now it is your turn to practise.",
+   "zh": "现在轮到你们练习了。",
+   "start": 748.7,
+   "end": 750.8
+  },
+  {
+   "id": 237,
+   "speaker": "Emma",
+   "en": "We will say a sentence, and you repeat it out loud after us.",
+   "zh": "我们说一句话，你们在我们之后大声重复。",
+   "start": 751.0,
+   "end": 754.4
+  },
+  {
+   "id": 238,
+   "speaker": "Emma",
+   "en": "Speaking out loud, even quietly, helps your mouth learn the rhythm of English.",
+   "zh": "大声说出来，哪怕很小声，也能帮助你的嘴巴学会英语的节奏。",
+   "start": 754.9,
+   "end": 759.5
+  },
+  {
+   "id": 239,
+   "speaker": "Lily",
+   "en": "Ready?",
+   "zh": "准备好了吗？",
+   "start": 759.8,
+   "end": 760.1
+  },
+  {
+   "id": 240,
+   "speaker": "Lily",
+   "en": "Here is the first one.",
+   "zh": "这是第一句。",
+   "start": 760.5,
+   "end": 761.9
+  },
+  {
+   "id": 241,
+   "speaker": "Lily",
+   "en": "The painting work is on track to finish on Thursday.",
+   "zh": "涂装工作按计划周四完成。",
+   "start": 762.4,
+   "end": 765.7
+  },
+  {
+   "id": 242,
+   "speaker": "Emma",
+   "en": "The engine installation is three days behind schedule.",
+   "zh": "主机安装比计划晚了三天。",
+   "start": 765.7,
+   "end": 770.0
+  },
+  {
+   "id": 243,
+   "speaker": "Lily",
+   "en": "The late parts held up the reassembly work.",
+   "zh": "迟到的零件拖住了重新组装的工作。",
+   "start": 770.3,
+   "end": 773.2
+  },
+  {
+   "id": 244,
+   "speaker": "Emma",
+   "en": "We will work on Saturday to make up for lost time.",
+   "zh": "我们周六工作，把耽误的时间补回来。",
+   "start": 773.6,
+   "end": 776.7
+  },
+  {
+   "id": 245,
+   "speaker": "Lily",
+   "en": "I will keep you in the loop every day.",
+   "zh": "我每天都会向您同步最新情况。",
+   "start": 776.9,
+   "end": 779.3
+  },
+  {
+   "id": 246,
+   "speaker": "Emma",
+   "en": "We are wrapping up the final tests today.",
+   "zh": "我们今天正在收尾最终测试。",
+   "start": 779.6,
+   "end": 782.1
+  },
+  {
+   "id": 247,
+   "speaker": "Lily",
+   "en": "The surveyor has signed off on the lifeboat inspection.",
+   "zh": "验船师已经签字批准了救生艇检验。",
+   "start": 782.4,
+   "end": 785.4
+  },
+  {
+   "id": 248,
+   "speaker": "Emma",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 785.7,
+   "end": 786.1
+  },
+  {
+   "id": 249,
+   "speaker": "Emma",
+   "en": "If those sentences felt easy, try changing the details.",
+   "zh": "如果这些句子感觉很容易，试着改变细节。",
+   "start": 786.6,
+   "end": 789.6
+  },
+  {
+   "id": 250,
+   "speaker": "Emma",
+   "en": "Change painting to welding.",
+   "zh": "把涂装换成焊接。",
+   "start": 790.1,
+   "end": 791.4
+  },
+  {
+   "id": 251,
+   "speaker": "Emma",
+   "en": "Change Thursday to next Monday.",
+   "zh": "把周四换成下周一。",
+   "start": 792.0,
+   "end": 793.7
+  },
+  {
+   "id": 252,
+   "speaker": "Emma",
+   "en": "Make the sentences about your own work, your own studies, your own life.",
+   "zh": "让这些句子关于你自己的工作、你的学习、你的生活。",
+   "start": 794.1,
+   "end": 798.0
+  },
+  {
+   "id": 253,
+   "speaker": "Lily",
+   "en": "Let us do our final recap, nice and clear.",
+   "zh": "我们做最后的回顾，清楚明了。",
+   "start": 798.3,
+   "end": 800.9
+  },
+  {
+   "id": 254,
+   "speaker": "Lily",
+   "en": "On track means going according to plan.",
+   "zh": "On track 意味着按计划推进。",
+   "start": 801.6,
+   "end": 804.1
+  },
+  {
+   "id": 255,
+   "speaker": "Lily",
+   "en": "Behind schedule means slower than the plan.",
+   "zh": "Behind schedule 意味着比计划慢。",
+   "start": 804.8,
+   "end": 807.9
+  },
+  {
+   "id": 256,
+   "speaker": "Emma",
+   "en": "Hold up means to delay.",
+   "zh": "Hold up 意味着耽误。",
+   "start": 808.1,
+   "end": 809.7
+  },
+  {
+   "id": 257,
+   "speaker": "Emma",
+   "en": "Make up for lost time means to work faster later, so the delay does not hurt the deadline.",
+   "zh": "Make up for lost time 意味着之后加快速度，让延期不影响期限。",
+   "start": 810.3,
+   "end": 815.8
+  },
+  {
+   "id": 258,
+   "speaker": "Lily",
+   "en": "Keep someone in the loop means to share updates with them.",
+   "zh": "Keep someone in the loop 意味着向他们同步最新情况。",
+   "start": 816.1,
+   "end": 820.0
+  },
+  {
+   "id": 259,
+   "speaker": "Lily",
+   "en": "Wrap up means to finish the final steps of a job or a meeting.",
+   "zh": "Wrap up 意味着完成一项工作或会议的最后几步。",
+   "start": 820.4,
+   "end": 825.1
+  },
+  {
+   "id": 260,
+   "speaker": "Emma",
+   "en": "And sign off on means to officially approve something.",
+   "zh": "Sign off on 意味着正式批准某事。",
+   "start": 825.5,
+   "end": 828.4
+  },
+  {
+   "id": 261,
+   "speaker": "Emma",
+   "en": "Seven expressions, and you can use every one of them at work and in daily life.",
+   "zh": "七个表达，你在工作和日常生活中都能用到每一个。",
+   "start": 828.9,
+   "end": 833.3
+  },
+  {
+   "id": 262,
+   "speaker": "Lily",
+   "en": "Thank you so much for listening today, everyone.",
+   "zh": "非常感谢大家今天收听。",
+   "start": 833.5,
+   "end": 835.8
+  },
+  {
+   "id": 263,
+   "speaker": "Lily",
+   "en": "We are proud of you for showing up and practising, one episode at a time.",
+   "zh": "我们为你们坚持出现、一次一期地练习感到骄傲。",
+   "start": 836.3,
+   "end": 841.4
+  },
+  {
+   "id": 264,
+   "speaker": "Emma",
+   "en": "Keep going, keep speaking, and remember, clear and honest English will take you far, in the shipyard and everywhere else.",
+   "zh": "继续加油，继续开口说，记住，清楚诚实的英语会带你走得很远，在船厂和任何地方都是如此。",
+   "start": 841.6,
+   "end": 849.5
+  },
+  {
+   "id": 265,
+   "speaker": "Lily",
+   "en": "We will see you tomorrow with a brand new topic.",
+   "zh": "我们明天见，带来一个全新的话题。",
+   "start": 849.5,
+   "end": 852.6
+  },
+  {
+   "id": 266,
+   "speaker": "Lily",
+   "en": "Until then, take care, and keep practising.",
+   "zh": "在那之前，保重，继续练习。",
+   "start": 853.0,
+   "end": 856.2
+  },
+  {
+   "id": 267,
+   "speaker": "Emma",
+   "en": "Bye for now, everyone.",
+   "zh": "大家再见啦。",
+   "start": 856.5,
+   "end": 857.5
+  },
+  {
+   "id": 268,
+   "speaker": "Lily",
+   "en": "Bye, everyone.",
+   "zh": "大家再见。",
+   "start": 857.7,
+   "end": 858.4
+  },
+  {
+   "id": 269,
+   "speaker": "Lily",
+   "en": "See you tomorrow.",
+   "zh": "明天见。",
+   "start": 858.9,
+   "end": 859.3
+  }
+ ],
+ "expressions": [
+  {
+   "example_en": "The hull painting is on track to finish on Thursday.",
+   "example_zh": "船体涂装按计划周四完成。",
+   "meaning_zh": "按计划推进、进度正常",
+   "phrase": "be on track (to do something)"
+  },
+  {
+   "example_en": "The engine overhaul is about three days behind schedule.",
+   "example_zh": "主机大修比计划晚了大约三天。",
+   "meaning_zh": "落后于计划、延期了",
+   "phrase": "be behind schedule / fall behind"
+  },
+  {
+   "example_en": "The late parts held up the reassembly work. / What is holding things up?",
+   "example_zh": "迟到的零件拖住了重新组装的工作。/ 是什么在拖进度？",
+   "meaning_zh": "拖住、耽误",
+   "phrase": "hold up / be held up"
+  },
+  {
+   "example_en": "We will work on Saturday to make up for lost time.",
+   "example_zh": "我们周六工作，把耽误的时间补回来。",
+   "meaning_zh": "把耽误的时间补回来",
+   "phrase": "make up for lost time"
+  },
+  {
+   "example_en": "I will keep you in the loop every day.",
+   "example_zh": "我每天都会向您同步最新情况。",
+   "meaning_zh": "随时同步消息、不让对方蒙在鼓里",
+   "phrase": "keep someone in the loop"
+  },
+  {
+   "example_en": "We are wrapping up the fire system tests today.",
+   "example_zh": "我们今天正在收尾消防系统测试。",
+   "meaning_zh": "收尾、做最后几步",
+   "phrase": "wrap up"
+  },
+  {
+   "example_en": "The surveyor has signed off on the lifeboat inspection. / We are waiting for the shipowner to sign off on the new schedule.",
+   "example_zh": "验船师已经签字批准了救生艇检验。/ 我们在等船东批准新的进度表。",
+   "meaning_zh": "正式批准、签字验收",
+   "phrase": "sign off on something"
+  }
+ ],
+ "shadowing": [
+  "The painting work is on track to finish on Thursday.",
+  "The engine installation is three days behind schedule.",
+  "The late parts held up the reassembly work.",
+  "We will work on Saturday to make up for lost time.",
+  "I will keep you in the loop every day."
+ ]
+}

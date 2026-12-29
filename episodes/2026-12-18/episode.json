@@ -1,0 +1,2191 @@
+{
+ "date": "2026-12-18",
+ "episode": 6,
+ "title": "How to Say No Without Sounding Rude",
+ "topic": "social",
+ "level": "intermediate",
+ "duration_sec": 833,
+ "audio": "audio.mp3",
+ "summary_zh": "朋友周末喊你帮忙搬家、领导周五又塞一个新报告，心里想拒绝嘴上却说没问题。这一期教你用英语温和又坚定地说不：先感谢、给一个简短理由、再给一个替代方案。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Hello, everyone, and welcome back.",
+   "zh": "大家好，欢迎回来。",
+   "start": 0.0,
+   "end": 1.9
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma.",
+   "zh": "我是 Emma。",
+   "start": 2.3,
+   "end": 2.9
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "And I am Lily.",
+   "zh": "我是 Lily。",
+   "start": 3.2,
+   "end": 4.1
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "It is great to have you here with us today.",
+   "zh": "今天能和大家在一起，真是太好了。",
+   "start": 4.7,
+   "end": 7.2
+  },
+  {
+   "id": 5,
+   "speaker": "Emma",
+   "en": "Let me start with a little scene.",
+   "zh": "让我先从一个小场景开始。",
+   "start": 7.5,
+   "end": 8.8
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "It is Friday afternoon.",
+   "zh": "这是周五下午。",
+   "start": 9.2,
+   "end": 10.5
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "You are tired, you have plans for the weekend, and then your phone lights up.",
+   "zh": "你很累，周末已经有安排了，然后你的手机亮了。",
+   "start": 10.9,
+   "end": 15.5
+  },
+  {
+   "id": 8,
+   "speaker": "Emma",
+   "en": "A friend writes, hey, can you help me move apartments tomorrow morning?",
+   "zh": "一个朋友写道：嘿，你明天上午能帮我搬家吗？",
+   "start": 15.9,
+   "end": 19.3
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "Oh no.",
+   "zh": "哦，不。",
+   "start": 19.6,
+   "end": 20.2
+  },
+  {
+   "id": 10,
+   "speaker": "Lily",
+   "en": "I know that feeling so well.",
+   "zh": "我太懂那种感觉了。",
+   "start": 20.7,
+   "end": 22.5
+  },
+  {
+   "id": 11,
+   "speaker": "Lily",
+   "en": "Your heart says, I really cannot do that.",
+   "zh": "你的心里说：我真的做不到。",
+   "start": 23.1,
+   "end": 26.0
+  },
+  {
+   "id": 12,
+   "speaker": "Lily",
+   "en": "But your mouth says, um, sure, no problem.",
+   "zh": "但你的嘴说：嗯，当然，没问题。",
+   "start": 26.3,
+   "end": 29.6
+  },
+  {
+   "id": 13,
+   "speaker": "Emma",
+   "en": "And then you spend the whole weekend carrying boxes, feeling tired and a little angry at yourself.",
+   "zh": "然后你整个周末都在搬箱子，累得不行，还对自己有点生气。",
+   "start": 29.6,
+   "end": 35.5
+  },
+  {
+   "id": 14,
+   "speaker": "Emma",
+   "en": "Today, we are going to fix that.",
+   "zh": "今天，我们来解决这个问题。",
+   "start": 36.1,
+   "end": 38.1
+  },
+  {
+   "id": 15,
+   "speaker": "Lily",
+   "en": "Yes.",
+   "zh": "是的。",
+   "start": 38.4,
+   "end": 38.7
+  },
+  {
+   "id": 16,
+   "speaker": "Lily",
+   "en": "Today's topic is how to say no without sounding rude.",
+   "zh": "今天的话题是如何说不，又不显得没礼貌。",
+   "start": 39.0,
+   "end": 42.8
+  },
+  {
+   "id": 17,
+   "speaker": "Lily",
+   "en": "This is useful with friends, with family, and at work, when a boss or a coworker asks you to do one more thing.",
+   "zh": "这对朋友、家人和工作都很有用，当老板或同事让你再多做一件事的时候。",
+   "start": 43.4,
+   "end": 51.1
+  },
+  {
+   "id": 18,
+   "speaker": "Emma",
+   "en": "Saying no in English is not just about the word no.",
+   "zh": "用英语说不，不仅仅是说 no 这个词。",
+   "start": 51.4,
+   "end": 54.5
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "Native speakers usually soften it.",
+   "zh": "母语者通常会把它说得委婉一些。",
+   "start": 54.7,
+   "end": 57.0
+  },
+  {
+   "id": 20,
+   "speaker": "Emma",
+   "en": "They thank the person, they give a short reason, and sometimes they offer another time or another kind of help.",
+   "zh": "他们会感谢对方，给一个简短的理由，有时还会提出另一个时间或另一种帮助方式。",
+   "start": 57.0,
+   "end": 63.5
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "We have seven key expressions for you today.",
+   "zh": "今天我们为你准备了七个重点表达。",
+   "start": 63.8,
+   "end": 66.1
+  },
+  {
+   "id": 22,
+   "speaker": "Lily",
+   "en": "By the end, you will be able to say no in a warm, clear, and confident way.",
+   "zh": "到节目结束时，你就能以温暖、清楚、自信的方式说不。",
+   "start": 66.6,
+   "end": 72.1
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "And later, Lily and I will role-play two short scenes, one with a friend and one at work, so you can hear everything together.",
+   "zh": "稍后，我和 Lily 会角色扮演两个小场景，一个是和朋友的，一个是工作中的，让你听到所有表达一起使用。",
+   "start": 72.3,
+   "end": 79.7
+  },
+  {
+   "id": 24,
+   "speaker": "Lily",
+   "en": "Let us start with the most basic expression.",
+   "zh": "我们从最基本的表达开始。",
+   "start": 80.0,
+   "end": 82.5
+  },
+  {
+   "id": 25,
+   "speaker": "Lily",
+   "en": "To turn something down.",
+   "zh": "To turn something down，婉拒某事。",
+   "start": 83.0,
+   "end": 84.3
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "Turn down.",
+   "zh": "Turn down。",
+   "start": 84.8,
+   "end": 85.4
+  },
+  {
+   "id": 27,
+   "speaker": "Emma",
+   "en": "To turn something down means to say no to an offer or an invitation.",
+   "zh": "To turn something down 意味着拒绝一个提议或邀请。",
+   "start": 85.4,
+   "end": 89.6
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "You turn down an invitation.",
+   "zh": "你婉拒一个邀请。",
+   "start": 90.3,
+   "end": 91.3
+  },
+  {
+   "id": 29,
+   "speaker": "Emma",
+   "en": "You turn down a job offer.",
+   "zh": "你婉拒一份工作邀约。",
+   "start": 92.0,
+   "end": 93.4
+  },
+  {
+   "id": 30,
+   "speaker": "Emma",
+   "en": "You turn down extra work.",
+   "zh": "你婉拒额外的工作。",
+   "start": 93.8,
+   "end": 95.3
+  },
+  {
+   "id": 31,
+   "speaker": "Lily",
+   "en": "For example, I had to turn down the invitation because I was working that weekend.",
+   "zh": "比如：我不得不婉拒这个邀请，因为那个周末我在工作。",
+   "start": 95.6,
+   "end": 100.7
+  },
+  {
+   "id": 32,
+   "speaker": "Lily",
+   "en": "Or, she turned down the promotion because she did not want to move to another city.",
+   "zh": "或者：她拒绝了升职，因为她不想搬到另一个城市。",
+   "start": 101.0,
+   "end": 106.2
+  },
+  {
+   "id": 33,
+   "speaker": "Emma",
+   "en": "Notice, turn down is a little more formal than just saying no.",
+   "zh": "注意，turn down 比直接说 no 稍微正式一点。",
+   "start": 106.5,
+   "end": 110.3
+  },
+  {
+   "id": 34,
+   "speaker": "Emma",
+   "en": "It sounds polite and grown up.",
+   "zh": "它听起来礼貌又成熟。",
+   "start": 110.8,
+   "end": 112.8
+  },
+  {
+   "id": 35,
+   "speaker": "Emma",
+   "en": "You can also turn a person down, but that sounds stronger, so be careful with that one.",
+   "zh": "你也可以 turn a person down，拒绝一个人，但那听起来更强硬，所以用的时候要小心。",
+   "start": 113.2,
+   "end": 118.4
+  },
+  {
+   "id": 36,
+   "speaker": "Lily",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 118.7,
+   "end": 119.0
+  },
+  {
+   "id": 37,
+   "speaker": "Lily",
+   "en": "If someone invites you to dinner and you cannot go, you can say, I hate to turn you down, but I already have plans.",
+   "zh": "如果有人邀请你吃饭而你去不了，你可以说：我真不想拒绝你，但我已经有安排了。",
+   "start": 119.1,
+   "end": 127.9
+  },
+  {
+   "id": 38,
+   "speaker": "Lily",
+   "en": "That little phrase, I hate to, makes it softer.",
+   "zh": "I hate to 这个小短语让语气更柔和。",
+   "start": 128.7,
+   "end": 131.9
+  },
+  {
+   "id": 39,
+   "speaker": "Lily",
+   "en": "It shows you feel bad about saying no.",
+   "zh": "它表明你为说不感到过意不去。",
+   "start": 132.3,
+   "end": 134.6
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "I love that.",
+   "zh": "我很喜欢这个。",
+   "start": 134.8,
+   "end": 135.6
+  },
+  {
+   "id": 41,
+   "speaker": "Emma",
+   "en": "I hate to turn you down, but...",
+   "zh": "我真不想拒绝你，但是……",
+   "start": 136.2,
+   "end": 137.6
+  },
+  {
+   "id": 42,
+   "speaker": "Emma",
+   "en": "It is kind, and it is honest.",
+   "zh": "它既体贴，又诚实。",
+   "start": 137.6,
+   "end": 140.2
+  },
+  {
+   "id": 43,
+   "speaker": "Lily",
+   "en": "Now, why do we say yes too often?",
+   "zh": "现在，为什么我们太常说好？",
+   "start": 140.2,
+   "end": 143.6
+  },
+  {
+   "id": 44,
+   "speaker": "Lily",
+   "en": "Usually because we already have too much to do.",
+   "zh": "通常是因为我们已经有太多事要做了。",
+   "start": 144.1,
+   "end": 147.4
+  },
+  {
+   "id": 45,
+   "speaker": "Lily",
+   "en": "That brings us to our second expression, to take on too much.",
+   "zh": "这就引出了我们的第二个表达：to take on too much，接了太多活。",
+   "start": 147.9,
+   "end": 152.7
+  },
+  {
+   "id": 46,
+   "speaker": "Emma",
+   "en": "Take on.",
+   "zh": "Take on。",
+   "start": 152.9,
+   "end": 153.4
+  },
+  {
+   "id": 47,
+   "speaker": "Emma",
+   "en": "To take on work means to accept work or accept a responsibility.",
+   "zh": "To take on work 意味着接下工作或承担责任。",
+   "start": 153.7,
+   "end": 158.2
+  },
+  {
+   "id": 48,
+   "speaker": "Emma",
+   "en": "So to take on too much means you accept more than you can really handle.",
+   "zh": "所以 to take on too much 意味着你接下的超过了你真正能应付的。",
+   "start": 158.9,
+   "end": 163.3
+  },
+  {
+   "id": 49,
+   "speaker": "Lily",
+   "en": "For example, I took on too much this month, and now I am working every evening.",
+   "zh": "比如：这个月我接了太多活，现在每天晚上都在工作。",
+   "start": 163.6,
+   "end": 169.3
+  },
+  {
+   "id": 50,
+   "speaker": "Lily",
+   "en": "Or, be careful, do not take on too much in your first month at a new job.",
+   "zh": "或者：小心点，新工作的第一个月不要揽太多事。",
+   "start": 169.3,
+   "end": 175.3
+  },
+  {
+   "id": 51,
+   "speaker": "Emma",
+   "en": "This is a great sentence for work.",
+   "zh": "这是一句很好的工作用语。",
+   "start": 175.6,
+   "end": 177.3
+  },
+  {
+   "id": 52,
+   "speaker": "Emma",
+   "en": "I am sorry, I cannot take on another project right now.",
+   "zh": "抱歉，我现在接不了另一个项目了。",
+   "start": 177.8,
+   "end": 180.9
+  },
+  {
+   "id": 53,
+   "speaker": "Emma",
+   "en": "It does not sound lazy.",
+   "zh": "这听起来不懒惰。",
+   "start": 181.3,
+   "end": 182.6
+  },
+  {
+   "id": 54,
+   "speaker": "Emma",
+   "en": "It sounds responsible.",
+   "zh": "它听起来很负责任。",
+   "start": 183.0,
+   "end": 184.1
+  },
+  {
+   "id": 55,
+   "speaker": "Emma",
+   "en": "You are protecting the quality of your work.",
+   "zh": "你在保护自己工作的质量。",
+   "start": 184.6,
+   "end": 186.6
+  },
+  {
+   "id": 56,
+   "speaker": "Lily",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 186.8,
+   "end": 187.2
+  },
+  {
+   "id": 57,
+   "speaker": "Lily",
+   "en": "A good manager respects that.",
+   "zh": "好的经理会尊重这一点。",
+   "start": 187.8,
+   "end": 189.7
+  },
+  {
+   "id": 58,
+   "speaker": "Lily",
+   "en": "Saying yes to everything and then doing everything badly helps nobody.",
+   "zh": "对一切都说好，然后把一切都做得很糟，对谁都没有帮助。",
+   "start": 190.0,
+   "end": 194.4
+  },
+  {
+   "id": 59,
+   "speaker": "Emma",
+   "en": "Our third expression describes how you feel when you have taken on too much.",
+   "zh": "我们的第三个表达描述了你接了太多活时的感受。",
+   "start": 194.7,
+   "end": 199.1
+  },
+  {
+   "id": 60,
+   "speaker": "Emma",
+   "en": "To stretch yourself too thin.",
+   "zh": "To stretch yourself too thin，把精力摊得太薄。",
+   "start": 199.1,
+   "end": 201.2
+  },
+  {
+   "id": 61,
+   "speaker": "Lily",
+   "en": "Stretch yourself too thin.",
+   "zh": "Stretch yourself too thin。",
+   "start": 201.5,
+   "end": 202.9
+  },
+  {
+   "id": 62,
+   "speaker": "Lily",
+   "en": "Imagine a piece of butter on a very big piece of bread.",
+   "zh": "想象一小块黄油涂在一片很大的面包上。",
+   "start": 203.5,
+   "end": 206.9
+  },
+  {
+   "id": 63,
+   "speaker": "Lily",
+   "en": "The butter is so thin, you can almost see through it.",
+   "zh": "黄油薄得几乎能透光。",
+   "start": 207.4,
+   "end": 210.8
+  },
+  {
+   "id": 64,
+   "speaker": "Lily",
+   "en": "That is you, when your time and energy are spread over too many things.",
+   "zh": "当你的时间和精力分散在太多事情上时，你就是这样。",
+   "start": 211.2,
+   "end": 215.8
+  },
+  {
+   "id": 65,
+   "speaker": "Emma",
+   "en": "For example, I am stretching myself too thin with work, study, and family.",
+   "zh": "比如：工作、学习和家庭让我精力摊得太薄了。",
+   "start": 216.1,
+   "end": 220.5
+  },
+  {
+   "id": 66,
+   "speaker": "Emma",
+   "en": "Or, if I help with the move, I will be stretched too thin this weekend.",
+   "zh": "或者：如果我帮忙搬家，这个周末我会顾不过来。",
+   "start": 220.9,
+   "end": 225.0
+  },
+  {
+   "id": 67,
+   "speaker": "Lily",
+   "en": "You can say it about yourself, and people will understand right away.",
+   "zh": "你可以这样说自己，人们马上就能理解。",
+   "start": 225.0,
+   "end": 229.4
+  },
+  {
+   "id": 68,
+   "speaker": "Lily",
+   "en": "I do not want to stretch myself too thin.",
+   "zh": "我不想把自己精力摊得太薄。",
+   "start": 229.9,
+   "end": 232.3
+  },
+  {
+   "id": 69,
+   "speaker": "Lily",
+   "en": "It is honest, and it is not an excuse about the other person.",
+   "zh": "它很诚实，而且不是在拿对方当借口。",
+   "start": 232.8,
+   "end": 236.7
+  },
+  {
+   "id": 70,
+   "speaker": "Lily",
+   "en": "It is about your limits.",
+   "zh": "它说的是你的极限。",
+   "start": 237.2,
+   "end": 238.9
+  },
+  {
+   "id": 71,
+   "speaker": "Emma",
+   "en": "And that is the secret of a good no.",
+   "zh": "这就是一个好的拒绝的秘诀。",
+   "start": 239.2,
+   "end": 241.0
+  },
+  {
+   "id": 72,
+   "speaker": "Emma",
+   "en": "Talk about your limits, not about the other person's request.",
+   "zh": "谈你的极限，而不是对方的请求。",
+   "start": 241.4,
+   "end": 244.4
+  },
+  {
+   "id": 73,
+   "speaker": "Emma",
+   "en": "The request is fine.",
+   "zh": "这个请求本身没问题。",
+   "start": 244.9,
+   "end": 245.7
+  },
+  {
+   "id": 74,
+   "speaker": "Emma",
+   "en": "You just do not have the time or energy.",
+   "zh": "你只是没有时间或精力。",
+   "start": 246.1,
+   "end": 248.1
+  },
+  {
+   "id": 75,
+   "speaker": "Lily",
+   "en": "Now, sometimes you cannot say yes today, but you really want to do it later.",
+   "zh": "现在，有时你今天不能答应，但你真的想以后做。",
+   "start": 248.4,
+   "end": 253.4
+  },
+  {
+   "id": 76,
+   "speaker": "Lily",
+   "en": "For friends, we have a lovely expression.",
+   "zh": "对于朋友，我们有一个很可爱的表达。",
+   "start": 253.9,
+   "end": 256.3
+  },
+  {
+   "id": 77,
+   "speaker": "Lily",
+   "en": "A rain check.",
+   "zh": "A rain check，改天再约。",
+   "start": 256.9,
+   "end": 257.6
+  },
+  {
+   "id": 78,
+   "speaker": "Emma",
+   "en": "A rain check.",
+   "zh": "A rain check。",
+   "start": 258.0,
+   "end": 258.5
+  },
+  {
+   "id": 79,
+   "speaker": "Emma",
+   "en": "Originally, in American baseball, if rain stopped the game, you got a ticket to come back another day.",
+   "zh": "最初在美国棒球比赛中，如果下雨中止了比赛，你会得到一张票，可以改天再来。",
+   "start": 259.3,
+   "end": 264.9
+  },
+  {
+   "id": 80,
+   "speaker": "Emma",
+   "en": "Now we use it for any plan we need to move.",
+   "zh": "现在我们用它指任何需要改期的计划。",
+   "start": 265.5,
+   "end": 267.9
+  },
+  {
+   "id": 81,
+   "speaker": "Lily",
+   "en": "You say, can I take a rain check?",
+   "zh": "你说：可以改天再约吗？",
+   "start": 268.1,
+   "end": 270.0
+  },
+  {
+   "id": 82,
+   "speaker": "Lily",
+   "en": "That means, I cannot do it today, but please invite me again another time.",
+   "zh": "这意味着：我今天不行，但请改天再邀请我。",
+   "start": 270.4,
+   "end": 275.7
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "For example, I cannot make dinner tonight, but can I take a rain check?",
+   "zh": "比如：我今晚吃不了饭了，但可以改天再约吗？",
+   "start": 276.0,
+   "end": 279.7
+  },
+  {
+   "id": 84,
+   "speaker": "Emma",
+   "en": "Or, I will have to take a rain check on the movie.",
+   "zh": "或者：电影我得改天了。",
+   "start": 280.1,
+   "end": 282.8
+  },
+  {
+   "id": 85,
+   "speaker": "Emma",
+   "en": "Let us go next week instead.",
+   "zh": "我们改到下周去吧。",
+   "start": 282.8,
+   "end": 284.3
+  },
+  {
+   "id": 86,
+   "speaker": "Lily",
+   "en": "Notice, a rain check only works if you really mean it.",
+   "zh": "注意，rain check 只有在你真心实意时才管用。",
+   "start": 284.7,
+   "end": 288.3
+  },
+  {
+   "id": 87,
+   "speaker": "Lily",
+   "en": "If you say rain check three times and never go, your friend will understand that you are really saying no forever.",
+   "zh": "如果你说三次改天却从不去，你的朋友就会明白，你其实是在永远说不。",
+   "start": 288.8,
+   "end": 296.2
+  },
+  {
+   "id": 88,
+   "speaker": "Emma",
+   "en": "True.",
+   "zh": "没错。",
+   "start": 296.7,
+   "end": 297.0
+  },
+  {
+   "id": 89,
+   "speaker": "Emma",
+   "en": "So use it when you truly want another chance.",
+   "zh": "所以当你真心想要另一个机会时再用它。",
+   "start": 297.3,
+   "end": 300.0
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "And if you can, suggest the new time yourself.",
+   "zh": "如果可以，主动提出新的时间。",
+   "start": 300.0,
+   "end": 302.8
+  },
+  {
+   "id": 91,
+   "speaker": "Emma",
+   "en": "That shows you care.",
+   "zh": "这表明你在乎。",
+   "start": 303.3,
+   "end": 304.4
+  },
+  {
+   "id": 92,
+   "speaker": "Lily",
+   "en": "Now let us move to work.",
+   "zh": "现在我们转到工作场景。",
+   "start": 304.7,
+   "end": 306.2
+  },
+  {
+   "id": 93,
+   "speaker": "Lily",
+   "en": "At work, you often need a little time before you answer.",
+   "zh": "在工作中，你常常需要在回答前有一点时间。",
+   "start": 306.8,
+   "end": 310.6
+  },
+  {
+   "id": 94,
+   "speaker": "Lily",
+   "en": "You do not want to say yes too fast, and you do not want to say no too fast either.",
+   "zh": "你不想答应得太快，也不想拒绝得太快。",
+   "start": 311.0,
+   "end": 316.7
+  },
+  {
+   "id": 95,
+   "speaker": "Emma",
+   "en": "That is expression number five.",
+   "zh": "这是第五个表达。",
+   "start": 317.1,
+   "end": 318.8
+  },
+  {
+   "id": 96,
+   "speaker": "Emma",
+   "en": "Let me get back to you.",
+   "zh": "Let me get back to you，我确认后再回复你。",
+   "start": 319.4,
+   "end": 320.1
+  },
+  {
+   "id": 97,
+   "speaker": "Lily",
+   "en": "Let me get back to you means, I will answer you later, after I check something.",
+   "zh": "Let me get back to you 意味着：我稍后回答你，等我确认一些事情之后。",
+   "start": 320.3,
+   "end": 325.5
+  },
+  {
+   "id": 98,
+   "speaker": "Lily",
+   "en": "I need to check my schedule.",
+   "zh": "我需要确认我的日程。",
+   "start": 326.1,
+   "end": 327.5
+  },
+  {
+   "id": 99,
+   "speaker": "Lily",
+   "en": "I need to check with my team.",
+   "zh": "我需要和我的团队确认。",
+   "start": 328.0,
+   "end": 329.5
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "For example, let me get back to you by tomorrow morning.",
+   "zh": "比如：我明天上午之前回复你。",
+   "start": 329.9,
+   "end": 333.0
+  },
+  {
+   "id": 101,
+   "speaker": "Emma",
+   "en": "Or, I need to check my calendar first.",
+   "zh": "或者：我需要先看一下我的日历。",
+   "start": 333.0,
+   "end": 335.7
+  },
+  {
+   "id": 102,
+   "speaker": "Emma",
+   "en": "Can I get back to you this afternoon?",
+   "zh": "我今天下午回复你可以吗？",
+   "start": 335.8,
+   "end": 337.5
+  },
+  {
+   "id": 103,
+   "speaker": "Lily",
+   "en": "This is one of the most useful sentences in professional English.",
+   "zh": "这是职场英语中最有用的句子之一。",
+   "start": 337.5,
+   "end": 342.0
+  },
+  {
+   "id": 104,
+   "speaker": "Lily",
+   "en": "It gives you time to think.",
+   "zh": "它给你思考的时间。",
+   "start": 342.4,
+   "end": 344.0
+  },
+  {
+   "id": 105,
+   "speaker": "Lily",
+   "en": "And thinking time often saves you from a yes you will regret.",
+   "zh": "而思考时间常常能让你避免一个会后悔的答应。",
+   "start": 344.0,
+   "end": 348.6
+  },
+  {
+   "id": 106,
+   "speaker": "Emma",
+   "en": "But here is the important part.",
+   "zh": "但重要的是这一点。",
+   "start": 348.9,
+   "end": 350.4
+  },
+  {
+   "id": 107,
+   "speaker": "Emma",
+   "en": "You must really get back to them.",
+   "zh": "你必须真的回复他们。",
+   "start": 350.8,
+   "end": 352.7
+  },
+  {
+   "id": 108,
+   "speaker": "Emma",
+   "en": "If you say, let me get back to you, and then you disappear, people lose trust in you.",
+   "zh": "如果你说我稍后回复你，然后就消失了，人们会对你失去信任。",
+   "start": 353.2,
+   "end": 358.2
+  },
+  {
+   "id": 109,
+   "speaker": "Lily",
+   "en": "Yes.",
+   "zh": "是的。",
+   "start": 358.4,
+   "end": 358.7
+  },
+  {
+   "id": 110,
+   "speaker": "Lily",
+   "en": "So always add a time.",
+   "zh": "所以一定要加上时间。",
+   "start": 358.8,
+   "end": 360.5
+  },
+  {
+   "id": 111,
+   "speaker": "Lily",
+   "en": "Let me get back to you by Friday.",
+   "zh": "我周五之前回复你。",
+   "start": 361.0,
+   "end": 362.6
+  },
+  {
+   "id": 112,
+   "speaker": "Lily",
+   "en": "Then, on Friday, you answer, even if the answer is no.",
+   "zh": "然后到了周五，你要回答，哪怕答案是否定的。",
+   "start": 363.0,
+   "end": 367.1
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "Our sixth expression is a little more modern, and you will hear it a lot in offices.",
+   "zh": "我们的第六个表达稍微现代一点，你在办公室会经常听到。",
+   "start": 367.1,
+   "end": 372.1
+  },
+  {
+   "id": 114,
+   "speaker": "Emma",
+   "en": "To be at capacity.",
+   "zh": "To be at capacity，已经满负荷。",
+   "start": 372.1,
+   "end": 374.2
+  },
+  {
+   "id": 115,
+   "speaker": "Lily",
+   "en": "At capacity.",
+   "zh": "At capacity。",
+   "start": 374.5,
+   "end": 375.2
+  },
+  {
+   "id": 116,
+   "speaker": "Lily",
+   "en": "Capacity means how much something can hold.",
+   "zh": "Capacity 意味着某样东西能容纳多少。",
+   "start": 375.6,
+   "end": 378.4
+  },
+  {
+   "id": 117,
+   "speaker": "Lily",
+   "en": "A bus at capacity is completely full.",
+   "zh": "一辆 at capacity 的公交车是完全满的。",
+   "start": 378.9,
+   "end": 381.9
+  },
+  {
+   "id": 118,
+   "speaker": "Lily",
+   "en": "No more people can get on.",
+   "zh": "再也上不去人了。",
+   "start": 382.2,
+   "end": 383.5
+  },
+  {
+   "id": 119,
+   "speaker": "Emma",
+   "en": "So if a person or a team is at capacity, they are completely full of work.",
+   "zh": "所以如果一个人或一个团队 at capacity，他们就完全被工作填满了。",
+   "start": 383.8,
+   "end": 389.2
+  },
+  {
+   "id": 120,
+   "speaker": "Emma",
+   "en": "They cannot take anything more.",
+   "zh": "他们再也接不了任何东西了。",
+   "start": 389.4,
+   "end": 391.3
+  },
+  {
+   "id": 121,
+   "speaker": "Lily",
+   "en": "For example, our team is at capacity this week, so we cannot start a new project until Monday.",
+   "zh": "比如：我们团队这周已经满负荷了，所以周一之前我们无法开始新项目。",
+   "start": 391.5,
+   "end": 397.7
+  },
+  {
+   "id": 122,
+   "speaker": "Lily",
+   "en": "Or, I am at capacity right now, but I can help you next week.",
+   "zh": "或者：我现在已经满负荷了，但我下周可以帮你。",
+   "start": 398.1,
+   "end": 402.1
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "This sounds professional, not personal.",
+   "zh": "这听起来很专业，不带个人情绪。",
+   "start": 402.5,
+   "end": 404.6
+  },
+  {
+   "id": 124,
+   "speaker": "Emma",
+   "en": "You are not saying, I do not want to.",
+   "zh": "你不是在说：我不想做。",
+   "start": 405.0,
+   "end": 407.3
+  },
+  {
+   "id": 125,
+   "speaker": "Emma",
+   "en": "You are saying, there is no space.",
+   "zh": "你是在说：没有空间了。",
+   "start": 407.6,
+   "end": 409.5
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "And again, offering a later time makes it much softer.",
+   "zh": "同样，提出一个更晚的时间会让它柔和得多。",
+   "start": 410.1,
+   "end": 413.4
+  },
+  {
+   "id": 127,
+   "speaker": "Lily",
+   "en": "And that brings us to our last expression, and maybe the kindest one.",
+   "zh": "这就引出了我们的最后一个表达，也许是最体贴的一个。",
+   "start": 413.7,
+   "end": 417.9
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "To set a boundary.",
+   "zh": "To set a boundary，划定界限。",
+   "start": 418.3,
+   "end": 419.3
+  },
+  {
+   "id": 129,
+   "speaker": "Emma",
+   "en": "A boundary is a line.",
+   "zh": "Boundary 是一条线。",
+   "start": 419.7,
+   "end": 420.7
+  },
+  {
+   "id": 130,
+   "speaker": "Emma",
+   "en": "It shows where something ends.",
+   "zh": "它表明某样东西在哪里结束。",
+   "start": 421.1,
+   "end": 422.7
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "To set a boundary means to clearly say what you can and cannot do, to protect your time and your health.",
+   "zh": "To set a boundary 意味着清楚地说出你能做什么、不能做什么，以保护你的时间和健康。",
+   "start": 423.1,
+   "end": 430.0
+  },
+  {
+   "id": 132,
+   "speaker": "Lily",
+   "en": "For example, I am setting a boundary.",
+   "zh": "比如：我在划定界限。",
+   "start": 430.3,
+   "end": 432.2
+  },
+  {
+   "id": 133,
+   "speaker": "Lily",
+   "en": "I do not check work messages after nine in the evening.",
+   "zh": "我晚上九点之后不看工作消息。",
+   "start": 432.6,
+   "end": 435.9
+  },
+  {
+   "id": 134,
+   "speaker": "Lily",
+   "en": "Or, she set a boundary with her coworker and stopped doing his reports for him.",
+   "zh": "或者：她和同事划定了界限，不再替他做报告了。",
+   "start": 435.9,
+   "end": 441.3
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "Setting a boundary is not rude, and it is not selfish.",
+   "zh": "划定界限不是没礼貌，也不是自私。",
+   "start": 441.6,
+   "end": 445.0
+  },
+  {
+   "id": 136,
+   "speaker": "Emma",
+   "en": "It is how you stay healthy and keep good relationships.",
+   "zh": "这是你保持健康、维持良好关系的方式。",
+   "start": 445.4,
+   "end": 448.3
+  },
+  {
+   "id": 137,
+   "speaker": "Emma",
+   "en": "People who care about you will respect it.",
+   "zh": "关心你的人会尊重它。",
+   "start": 448.8,
+   "end": 451.0
+  },
+  {
+   "id": 138,
+   "speaker": "Lily",
+   "en": "And the key is to say it calmly and clearly, early, before you feel angry.",
+   "zh": "关键是要平静、清楚地、趁早说出来，在你感到生气之前。",
+   "start": 451.0,
+   "end": 456.7
+  },
+  {
+   "id": 139,
+   "speaker": "Lily",
+   "en": "A calm boundary today is much better than an angry explosion next month.",
+   "zh": "今天平静地划定界限，远胜于下个月愤怒地爆发。",
+   "start": 457.2,
+   "end": 462.1
+  },
+  {
+   "id": 140,
+   "speaker": "Emma",
+   "en": "All right.",
+   "zh": "好。",
+   "start": 462.4,
+   "end": 462.7
+  },
+  {
+   "id": 141,
+   "speaker": "Emma",
+   "en": "Now let us put it all together.",
+   "zh": "现在我们把一切放在一起。",
+   "start": 462.9,
+   "end": 464.5
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "We will role-play two scenes.",
+   "zh": "我们会角色扮演两个场景。",
+   "start": 465.0,
+   "end": 466.6
+  },
+  {
+   "id": 143,
+   "speaker": "Emma",
+   "en": "In the first scene, I will play a friend who asks Lily for help moving.",
+   "zh": "在第一个场景中，我扮演一个请 Lily 帮忙搬家的朋友。",
+   "start": 467.2,
+   "end": 471.3
+  },
+  {
+   "id": 144,
+   "speaker": "Emma",
+   "en": "Lily is tired and already has plans.",
+   "zh": "Lily 很累，而且已经有安排了。",
+   "start": 471.9,
+   "end": 474.2
+  },
+  {
+   "id": 145,
+   "speaker": "Emma",
+   "en": "Listen to how she says no.",
+   "zh": "听听她如何说不。",
+   "start": 474.7,
+   "end": 476.4
+  },
+  {
+   "id": 146,
+   "speaker": "Lily",
+   "en": "And in the second scene, we will switch.",
+   "zh": "在第二个场景中，我们交换角色。",
+   "start": 476.5,
+   "end": 478.9
+  },
+  {
+   "id": 147,
+   "speaker": "Lily",
+   "en": "I will play a manager at work, and Emma will be an employee who is already very busy.",
+   "zh": "我扮演工作中的经理，Emma 扮演一个已经非常忙的员工。",
+   "start": 479.3,
+   "end": 485.4
+  },
+  {
+   "id": 148,
+   "speaker": "Lily",
+   "en": "Ready?",
+   "zh": "准备好了吗？",
+   "start": 485.9,
+   "end": 486.2
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "Ready.",
+   "zh": "准备好了。",
+   "start": 486.5,
+   "end": 486.8
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "Scene one.",
+   "zh": "场景一。",
+   "start": 487.0,
+   "end": 487.4
+  },
+  {
+   "id": 151,
+   "speaker": "Emma",
+   "en": "Ring, ring.",
+   "zh": "叮铃铃。",
+   "start": 488.2,
+   "end": 488.6
+  },
+  {
+   "id": 152,
+   "speaker": "Emma",
+   "en": "Hey, Lily.",
+   "zh": "嘿，Lily。",
+   "start": 489.2,
+   "end": 489.6
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "Quick question.",
+   "zh": "快速问个问题。",
+   "start": 490.0,
+   "end": 490.5
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "I am moving apartments tomorrow morning, and my brother just canceled on me.",
+   "zh": "我明天上午搬家，我弟弟刚刚放了我鸽子。",
+   "start": 491.2,
+   "end": 495.3
+  },
+  {
+   "id": 155,
+   "speaker": "Emma",
+   "en": "Can you come help me carry boxes for a few hours?",
+   "zh": "你能来帮我搬几个小时箱子吗？",
+   "start": 495.7,
+   "end": 498.1
+  },
+  {
+   "id": 156,
+   "speaker": "Lily",
+   "en": "Oh, Emma, I hate to turn you down, but I really cannot tomorrow.",
+   "zh": "哦，Emma，我真不想拒绝你，但我明天真的不行。",
+   "start": 498.5,
+   "end": 503.4
+  },
+  {
+   "id": 157,
+   "speaker": "Lily",
+   "en": "I have been taking on too much at work this week, and I promised my family I would rest this weekend.",
+   "zh": "这周我在工作中接了太多活，我答应家人这个周末要休息。",
+   "start": 503.8,
+   "end": 510.1
+  },
+  {
+   "id": 158,
+   "speaker": "Emma",
+   "en": "Are you sure?",
+   "zh": "你确定吗？",
+   "start": 510.4,
+   "end": 511.0
+  },
+  {
+   "id": 159,
+   "speaker": "Emma",
+   "en": "It would only be two or three hours.",
+   "zh": "只需要两三个小时。",
+   "start": 511.5,
+   "end": 513.1
+  },
+  {
+   "id": 160,
+   "speaker": "Emma",
+   "en": "I will buy you lunch afterwards.",
+   "zh": "之后我请你吃午饭。",
+   "start": 513.7,
+   "end": 514.9
+  },
+  {
+   "id": 161,
+   "speaker": "Lily",
+   "en": "I wish I could, honestly.",
+   "zh": "说实话，我真希望我能帮。",
+   "start": 515.4,
+   "end": 516.7
+  },
+  {
+   "id": 162,
+   "speaker": "Lily",
+   "en": "But I am stretching myself too thin right now, and I need a quiet weekend to recover.",
+   "zh": "但我现在精力摊得太薄了，我需要一个安静的周末来恢复。",
+   "start": 517.0,
+   "end": 523.3
+  },
+  {
+   "id": 163,
+   "speaker": "Lily",
+   "en": "Can I take a rain check on lunch, though?",
+   "zh": "不过，午饭可以改天再约吗？",
+   "start": 523.9,
+   "end": 525.9
+  },
+  {
+   "id": 164,
+   "speaker": "Lily",
+   "en": "I would love to see your new place next week, and I will bring you a housewarming gift.",
+   "zh": "我很想下周去看看你的新住处，我会给你带一份乔迁礼物。",
+   "start": 526.3,
+   "end": 531.1
+  },
+  {
+   "id": 165,
+   "speaker": "Emma",
+   "en": "That actually sounds great.",
+   "zh": "这听起来其实很棒。",
+   "start": 531.4,
+   "end": 532.5
+  },
+  {
+   "id": 166,
+   "speaker": "Emma",
+   "en": "Next Saturday?",
+   "zh": "下周六怎么样？",
+   "start": 532.9,
+   "end": 533.4
+  },
+  {
+   "id": 167,
+   "speaker": "Emma",
+   "en": "I will cook something simple, and you can tell me where to put the sofa.",
+   "zh": "我做点简单的吃的，你可以告诉我沙发放在哪里。",
+   "start": 534.0,
+   "end": 537.2
+  },
+  {
+   "id": 168,
+   "speaker": "Lily",
+   "en": "Perfect.",
+   "zh": "太好了。",
+   "start": 537.5,
+   "end": 537.8
+  },
+  {
+   "id": 169,
+   "speaker": "Lily",
+   "en": "And good luck tomorrow.",
+   "zh": "明天祝你好运。",
+   "start": 537.8,
+   "end": 539.2
+  },
+  {
+   "id": 170,
+   "speaker": "Lily",
+   "en": "I hope the move goes smoothly.",
+   "zh": "希望搬家顺利。",
+   "start": 539.6,
+   "end": 541.2
+  },
+  {
+   "id": 171,
+   "speaker": "Emma",
+   "en": "See what Lily did there?",
+   "zh": "看到 Lily 刚才做了什么吗？",
+   "start": 541.4,
+   "end": 542.3
+  },
+  {
+   "id": 172,
+   "speaker": "Emma",
+   "en": "She thanked me, she gave a short honest reason, she did not change her answer when I pushed a little, and she offered a new plan.",
+   "zh": "她感谢了我，给了一个简短诚实的理由，在我稍微坚持时没有改变答案，还提出了一个新计划。",
+   "start": 542.8,
+   "end": 550.2
+  },
+  {
+   "id": 173,
+   "speaker": "Emma",
+   "en": "That is a warm no.",
+   "zh": "这就是一个温暖的拒绝。",
+   "start": 550.5,
+   "end": 552.0
+  },
+  {
+   "id": 174,
+   "speaker": "Lily",
+   "en": "And I did not make a long list of excuses.",
+   "zh": "而且我没有列出一长串借口。",
+   "start": 552.2,
+   "end": 555.3
+  },
+  {
+   "id": 175,
+   "speaker": "Lily",
+   "en": "One short reason is enough.",
+   "zh": "一个简短的理由就够了。",
+   "start": 555.9,
+   "end": 557.9
+  },
+  {
+   "id": 176,
+   "speaker": "Lily",
+   "en": "Long excuses actually make a no sound less honest.",
+   "zh": "长长的借口实际上会让拒绝听起来不那么诚实。",
+   "start": 558.4,
+   "end": 562.5
+  },
+  {
+   "id": 177,
+   "speaker": "Emma",
+   "en": "Now scene two, at work.",
+   "zh": "现在场景二，在工作中。",
+   "start": 562.9,
+   "end": 564.4
+  },
+  {
+   "id": 178,
+   "speaker": "Emma",
+   "en": "Lily, you are my manager.",
+   "zh": "Lily，你是我的经理。",
+   "start": 564.9,
+   "end": 566.7
+  },
+  {
+   "id": 179,
+   "speaker": "Emma",
+   "en": "Ask me to take a new report, please.",
+   "zh": "请让我接一份新报告。",
+   "start": 567.1,
+   "end": 569.2
+  },
+  {
+   "id": 180,
+   "speaker": "Lily",
+   "en": "Emma, do you have a minute?",
+   "zh": "Emma，你有空吗？",
+   "start": 569.6,
+   "end": 570.7
+  },
+  {
+   "id": 181,
+   "speaker": "Lily",
+   "en": "A client just asked for a special report by Friday.",
+   "zh": "一个客户刚刚要求周五之前交一份特别报告。",
+   "start": 571.3,
+   "end": 574.5
+  },
+  {
+   "id": 182,
+   "speaker": "Lily",
+   "en": "Can you take it on?",
+   "zh": "你能接下吗？",
+   "start": 575.2,
+   "end": 576.2
+  },
+  {
+   "id": 183,
+   "speaker": "Lily",
+   "en": "I know you are busy, but you know this client best.",
+   "zh": "我知道你很忙，但你最了解这个客户。",
+   "start": 576.8,
+   "end": 579.8
+  },
+  {
+   "id": 184,
+   "speaker": "Emma",
+   "en": "Thanks for thinking of me.",
+   "zh": "谢谢你想到我。",
+   "start": 580.3,
+   "end": 581.2
+  },
+  {
+   "id": 185,
+   "speaker": "Emma",
+   "en": "Let me get back to you by this afternoon.",
+   "zh": "我今天下午之前回复你。",
+   "start": 581.6,
+   "end": 583.3
+  },
+  {
+   "id": 186,
+   "speaker": "Emma",
+   "en": "I need to check what I already have due this week, and I want to give you an honest answer.",
+   "zh": "我需要确认我这周已经有哪些到期的工作，我想给你一个诚实的答复。",
+   "start": 583.8,
+   "end": 588.5
+  },
+  {
+   "id": 187,
+   "speaker": "Lily",
+   "en": "Of course.",
+   "zh": "当然。",
+   "start": 588.8,
+   "end": 589.3
+  },
+  {
+   "id": 188,
+   "speaker": "Lily",
+   "en": "Take your time.",
+   "zh": "慢慢来。",
+   "start": 589.7,
+   "end": 590.5
+  },
+  {
+   "id": 189,
+   "speaker": "Emma",
+   "en": "So, I checked my schedule, and I am at capacity until Friday.",
+   "zh": "我确认了我的日程，周五之前我已经满负荷了。",
+   "start": 590.9,
+   "end": 594.7
+  },
+  {
+   "id": 190,
+   "speaker": "Emma",
+   "en": "I have two safety reports and a production meeting to prepare.",
+   "zh": "我有两份安全报告和一个生产会议要准备。",
+   "start": 595.4,
+   "end": 598.3
+  },
+  {
+   "id": 191,
+   "speaker": "Emma",
+   "en": "If I take on the client report as well, I will stretch myself too thin, and something will suffer.",
+   "zh": "如果我再接下客户报告，我的精力会摊得太薄，有些事就会受影响。",
+   "start": 599.0,
+   "end": 604.7
+  },
+  {
+   "id": 192,
+   "speaker": "Lily",
+   "en": "I understand.",
+   "zh": "我理解。",
+   "start": 605.0,
+   "end": 605.4
+  },
+  {
+   "id": 193,
+   "speaker": "Lily",
+   "en": "What do you suggest?",
+   "zh": "你有什么建议？",
+   "start": 606.0,
+   "end": 607.4
+  },
+  {
+   "id": 194,
+   "speaker": "Emma",
+   "en": "I can start the client report on Monday morning and finish it by Tuesday.",
+   "zh": "我可以周一上午开始客户报告，周二之前完成。",
+   "start": 607.9,
+   "end": 611.1
+  },
+  {
+   "id": 195,
+   "speaker": "Emma",
+   "en": "Or, if Friday is truly urgent, I can hand one of my safety reports to a coworker, but I need your help deciding which one matters most.",
+   "zh": "或者，如果周五真的很紧急，我可以把我的一份安全报告交给同事，但我需要你帮忙决定哪一份最重要。",
+   "start": 611.5,
+   "end": 619.8
+  },
+  {
+   "id": 196,
+   "speaker": "Lily",
+   "en": "That is very helpful.",
+   "zh": "这非常有帮助。",
+   "start": 620.1,
+   "end": 621.5
+  },
+  {
+   "id": 197,
+   "speaker": "Lily",
+   "en": "Monday is fine.",
+   "zh": "周一可以。",
+   "start": 621.5,
+   "end": 622.6
+  },
+  {
+   "id": 198,
+   "speaker": "Lily",
+   "en": "The client can wait until Tuesday, and I appreciate you telling me clearly instead of just saying yes and missing the deadline.",
+   "zh": "客户可以等到周二，我很欣赏你清楚地告诉我，而不是直接答应然后错过期限。",
+   "start": 623.1,
+   "end": 630.7
+  },
+  {
+   "id": 199,
+   "speaker": "Emma",
+   "en": "Thank you.",
+   "zh": "谢谢你。",
+   "start": 631.1,
+   "end": 631.5
+  },
+  {
+   "id": 200,
+   "speaker": "Emma",
+   "en": "I will keep you updated, and I will start first thing on Monday.",
+   "zh": "我会随时向你同步情况，周一第一件事就开始。",
+   "start": 631.7,
+   "end": 635.4
+  },
+  {
+   "id": 201,
+   "speaker": "Lily",
+   "en": "Beautiful.",
+   "zh": "太棒了。",
+   "start": 635.6,
+   "end": 636.0
+  },
+  {
+   "id": 202,
+   "speaker": "Lily",
+   "en": "Emma did three smart things.",
+   "zh": "Emma 做了三件聪明的事。",
+   "start": 636.6,
+   "end": 638.4
+  },
+  {
+   "id": 203,
+   "speaker": "Lily",
+   "en": "She bought time with, let me get back to you.",
+   "zh": "她用我确认后再回复你争取了时间。",
+   "start": 638.8,
+   "end": 641.3
+  },
+  {
+   "id": 204,
+   "speaker": "Lily",
+   "en": "She explained she was at capacity.",
+   "zh": "她解释了她已经满负荷。",
+   "start": 641.7,
+   "end": 643.6
+  },
+  {
+   "id": 205,
+   "speaker": "Lily",
+   "en": "And she offered two clear choices.",
+   "zh": "她提出了两个清楚的选择。",
+   "start": 644.2,
+   "end": 646.2
+  },
+  {
+   "id": 206,
+   "speaker": "Lily",
+   "en": "That is not saying no to her manager.",
+   "zh": "这不是在对经理说不。",
+   "start": 646.7,
+   "end": 648.9
+  },
+  {
+   "id": 207,
+   "speaker": "Lily",
+   "en": "That is solving a problem with her manager.",
+   "zh": "这是和经理一起解决问题。",
+   "start": 648.9,
+   "end": 651.6
+  },
+  {
+   "id": 208,
+   "speaker": "Emma",
+   "en": "And notice, she set a boundary without ever using the word boundary.",
+   "zh": "注意，她划定了界限，却从未用 boundary 这个词。",
+   "start": 652.0,
+   "end": 656.2
+  },
+  {
+   "id": 209,
+   "speaker": "Emma",
+   "en": "Sometimes you set a boundary simply by being clear about your limits.",
+   "zh": "有时你只要清楚地说出你的极限，就是在划定界限。",
+   "start": 656.7,
+   "end": 660.2
+  },
+  {
+   "id": 210,
+   "speaker": "Emma",
+   "en": "Before we recap, let us talk about two small softeners that make almost any no sound warmer.",
+   "zh": "在回顾之前，我们来谈谈两个小缓和语，它们能让几乎任何拒绝听起来更温暖。",
+   "start": 660.6,
+   "end": 667.2
+  },
+  {
+   "id": 211,
+   "speaker": "Emma",
+   "en": "The first one is simply, thank you for asking me.",
+   "zh": "第一个很简单：谢谢你问我。",
+   "start": 667.8,
+   "end": 670.9
+  },
+  {
+   "id": 212,
+   "speaker": "Lily",
+   "en": "Thank you for asking me.",
+   "zh": "谢谢你问我。",
+   "start": 671.0,
+   "end": 672.2
+  },
+  {
+   "id": 213,
+   "speaker": "Lily",
+   "en": "Or at work, thank you for thinking of me.",
+   "zh": "或者在工作中：谢谢你想到我。",
+   "start": 672.2,
+   "end": 675.2
+  },
+  {
+   "id": 214,
+   "speaker": "Lily",
+   "en": "Those few words tell the other person, I feel honored that you chose me, even though my answer is no.",
+   "zh": "这几个词告诉对方：即使我的答案是否定的，你选择了我，我感到很荣幸。",
+   "start": 675.6,
+   "end": 682.5
+  },
+  {
+   "id": 215,
+   "speaker": "Emma",
+   "en": "The second softener is, I wish I could.",
+   "zh": "第二个缓和语是：我真希望我能。",
+   "start": 682.7,
+   "end": 685.3
+  },
+  {
+   "id": 216,
+   "speaker": "Emma",
+   "en": "I wish I could help you move.",
+   "zh": "我真希望我能帮你搬家。",
+   "start": 685.9,
+   "end": 687.2
+  },
+  {
+   "id": 217,
+   "speaker": "Emma",
+   "en": "I wish I could join you for dinner.",
+   "zh": "我真希望我能和你一起吃饭。",
+   "start": 687.7,
+   "end": 689.0
+  },
+  {
+   "id": 218,
+   "speaker": "Emma",
+   "en": "It shows your heart is willing, even if your schedule is not.",
+   "zh": "它表明你的心是愿意的，即使你的日程不允许。",
+   "start": 689.7,
+   "end": 693.1
+  },
+  {
+   "id": 219,
+   "speaker": "Lily",
+   "en": "Put them together and you get a beautiful pattern.",
+   "zh": "把它们放在一起，你就得到一个漂亮的模式。",
+   "start": 693.4,
+   "end": 695.9
+  },
+  {
+   "id": 220,
+   "speaker": "Lily",
+   "en": "Thank you for thinking of me.",
+   "zh": "谢谢你想到我。",
+   "start": 696.5,
+   "end": 697.8
+  },
+  {
+   "id": 221,
+   "speaker": "Lily",
+   "en": "I wish I could, but I am at capacity this week.",
+   "zh": "我真希望我能，但我这周已经满负荷了。",
+   "start": 698.2,
+   "end": 701.3
+  },
+  {
+   "id": 222,
+   "speaker": "Lily",
+   "en": "Can I help you next week instead?",
+   "zh": "我改到下周帮你可以吗？",
+   "start": 701.8,
+   "end": 703.3
+  },
+  {
+   "id": 223,
+   "speaker": "Emma",
+   "en": "Thank, wish, reason, alternative.",
+   "zh": "感谢、真心想帮、理由、替代方案。",
+   "start": 703.3,
+   "end": 706.0
+  },
+  {
+   "id": 224,
+   "speaker": "Emma",
+   "en": "Four small steps.",
+   "zh": "四个小步骤。",
+   "start": 706.4,
+   "end": 707.6
+  },
+  {
+   "id": 225,
+   "speaker": "Emma",
+   "en": "You can use that pattern with a friend, with a coworker, and even with your boss.",
+   "zh": "你可以用这个模式对待朋友、同事，甚至老板。",
+   "start": 708.0,
+   "end": 711.9
+  },
+  {
+   "id": 226,
+   "speaker": "Lily",
+   "en": "And one last warning.",
+   "zh": "最后一个警告。",
+   "start": 712.3,
+   "end": 713.7
+  },
+  {
+   "id": 227,
+   "speaker": "Lily",
+   "en": "Do not apologize ten times.",
+   "zh": "不要道歉十次。",
+   "start": 714.3,
+   "end": 716.4
+  },
+  {
+   "id": 228,
+   "speaker": "Lily",
+   "en": "One sincere sorry is enough.",
+   "zh": "一次真诚的抱歉就够了。",
+   "start": 716.9,
+   "end": 719.2
+  },
+  {
+   "id": 229,
+   "speaker": "Lily",
+   "en": "If you apologize again and again, the other person feels they should push you, and you start to feel guilty for no reason.",
+   "zh": "如果你一遍遍道歉，对方会觉得他们应该再坚持一下，而你会开始无缘无故感到内疚。",
+   "start": 719.8,
+   "end": 727.1
+  },
+  {
+   "id": 230,
+   "speaker": "Emma",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 727.5,
+   "end": 727.8
+  },
+  {
+   "id": 231,
+   "speaker": "Emma",
+   "en": "Be kind, be clear, and then stop talking.",
+   "zh": "要体贴，要清楚，然后停止说话。",
+   "start": 728.1,
+   "end": 731.1
+  },
+  {
+   "id": 232,
+   "speaker": "Emma",
+   "en": "A short, warm no is a complete sentence, and it does not need a long defense.",
+   "zh": "一个简短、温暖的拒绝是一个完整的句子，它不需要长长的辩护。",
+   "start": 731.4,
+   "end": 737.0
+  },
+  {
+   "id": 233,
+   "speaker": "Lily",
+   "en": "Now, let us do a quick recap of all seven expressions, slowly, so you can repeat after us.",
+   "zh": "现在，我们快速回顾全部七个表达，慢慢来，这样你可以跟着我们重复。",
+   "start": 737.3,
+   "end": 744.5
+  },
+  {
+   "id": 234,
+   "speaker": "Emma",
+   "en": "Number one, to turn something down.",
+   "zh": "第一，to turn something down，婉拒某事。",
+   "start": 745.0,
+   "end": 746.9
+  },
+  {
+   "id": 235,
+   "speaker": "Emma",
+   "en": "I had to turn down the invitation because I was working.",
+   "zh": "我不得不婉拒这个邀请，因为我在工作。",
+   "start": 747.5,
+   "end": 750.4
+  },
+  {
+   "id": 236,
+   "speaker": "Lily",
+   "en": "Number two, to take on too much.",
+   "zh": "第二，to take on too much，接了太多活。",
+   "start": 750.8,
+   "end": 753.4
+  },
+  {
+   "id": 237,
+   "speaker": "Lily",
+   "en": "I cannot take on another project right now.",
+   "zh": "我现在接不了另一个项目了。",
+   "start": 753.8,
+   "end": 756.5
+  },
+  {
+   "id": 238,
+   "speaker": "Emma",
+   "en": "Number three, to stretch yourself too thin.",
+   "zh": "第三，to stretch yourself too thin，把精力摊得太薄。",
+   "start": 756.7,
+   "end": 759.6
+  },
+  {
+   "id": 239,
+   "speaker": "Emma",
+   "en": "I do not want to stretch myself too thin this weekend.",
+   "zh": "这个周末我不想把精力摊得太薄。",
+   "start": 759.6,
+   "end": 762.6
+  },
+  {
+   "id": 240,
+   "speaker": "Lily",
+   "en": "Number four, a rain check.",
+   "zh": "第四，a rain check，改天再约。",
+   "start": 763.1,
+   "end": 764.7
+  },
+  {
+   "id": 241,
+   "speaker": "Lily",
+   "en": "Can I take a rain check?",
+   "zh": "可以改天再约吗？",
+   "start": 765.3,
+   "end": 766.7
+  },
+  {
+   "id": 242,
+   "speaker": "Lily",
+   "en": "Let us have dinner next week instead.",
+   "zh": "我们改到下周一起吃饭吧。",
+   "start": 767.1,
+   "end": 768.8
+  },
+  {
+   "id": 243,
+   "speaker": "Emma",
+   "en": "Number five, let me get back to you.",
+   "zh": "第五，let me get back to you，我确认后再回复你。",
+   "start": 769.2,
+   "end": 771.3
+  },
+  {
+   "id": 244,
+   "speaker": "Emma",
+   "en": "Let me get back to you by tomorrow morning.",
+   "zh": "我明天上午之前回复你。",
+   "start": 771.7,
+   "end": 774.2
+  },
+  {
+   "id": 245,
+   "speaker": "Lily",
+   "en": "Number six, to be at capacity.",
+   "zh": "第六，to be at capacity，已经满负荷。",
+   "start": 774.6,
+   "end": 776.9
+  },
+  {
+   "id": 246,
+   "speaker": "Lily",
+   "en": "Our team is at capacity this week.",
+   "zh": "我们团队这周已经满负荷了。",
+   "start": 777.6,
+   "end": 780.0
+  },
+  {
+   "id": 247,
+   "speaker": "Emma",
+   "en": "And number seven, to set a boundary.",
+   "zh": "第七，to set a boundary，划定界限。",
+   "start": 780.3,
+   "end": 782.4
+  },
+  {
+   "id": 248,
+   "speaker": "Emma",
+   "en": "I am setting a boundary.",
+   "zh": "我在划定界限。",
+   "start": 782.9,
+   "end": 784.0
+  },
+  {
+   "id": 249,
+   "speaker": "Emma",
+   "en": "I do not check work messages after nine in the evening.",
+   "zh": "我晚上九点之后不看工作消息。",
+   "start": 784.4,
+   "end": 787.5
+  },
+  {
+   "id": 250,
+   "speaker": "Lily",
+   "en": "Here is a small challenge for you this week.",
+   "zh": "这是这周给你的一个小挑战。",
+   "start": 787.5,
+   "end": 790.2
+  },
+  {
+   "id": 251,
+   "speaker": "Lily",
+   "en": "The next time someone asks you for something, do not answer right away.",
+   "zh": "下次有人请你做某事时，不要马上回答。",
+   "start": 790.8,
+   "end": 795.4
+  },
+  {
+   "id": 252,
+   "speaker": "Lily",
+   "en": "Take a breath.",
+   "zh": "深呼吸。",
+   "start": 796.0,
+   "end": 796.6
+  },
+  {
+   "id": 253,
+   "speaker": "Lily",
+   "en": "Check your schedule.",
+   "zh": "确认你的日程。",
+   "start": 797.2,
+   "end": 798.1
+  },
+  {
+   "id": 254,
+   "speaker": "Lily",
+   "en": "Then use one of today's expressions.",
+   "zh": "然后使用今天的一个表达。",
+   "start": 798.7,
+   "end": 801.3
+  },
+  {
+   "id": 255,
+   "speaker": "Emma",
+   "en": "And remember, saying no to one thing means saying yes to something else.",
+   "zh": "记住，对一件事说不，意味着对另一件事说是。",
+   "start": 801.6,
+   "end": 805.9
+  },
+  {
+   "id": 256,
+   "speaker": "Emma",
+   "en": "Yes to rest.",
+   "zh": "对休息说是。",
+   "start": 806.3,
+   "end": 807.2
+  },
+  {
+   "id": 257,
+   "speaker": "Emma",
+   "en": "Yes to your family.",
+   "zh": "对你的家人说是。",
+   "start": 807.6,
+   "end": 808.5
+  },
+  {
+   "id": 258,
+   "speaker": "Emma",
+   "en": "Yes to doing your real work well.",
+   "zh": "对把你真正的工作做好说是。",
+   "start": 808.9,
+   "end": 811.0
+  },
+  {
+   "id": 259,
+   "speaker": "Lily",
+   "en": "You are not rude for having limits.",
+   "zh": "有极限并不意味着你没礼貌。",
+   "start": 811.2,
+   "end": 813.1
+  },
+  {
+   "id": 260,
+   "speaker": "Lily",
+   "en": "You are honest, and honest people are easy to trust.",
+   "zh": "你很诚实，而诚实的人容易被信任。",
+   "start": 813.5,
+   "end": 816.9
+  },
+  {
+   "id": 261,
+   "speaker": "Emma",
+   "en": "That is all for today.",
+   "zh": "今天就到这里。",
+   "start": 816.9,
+   "end": 818.4
+  },
+  {
+   "id": 262,
+   "speaker": "Emma",
+   "en": "Thank you for listening, and thank you for learning with us.",
+   "zh": "谢谢你的收听，谢谢你和我们一起学习。",
+   "start": 818.9,
+   "end": 821.6
+  },
+  {
+   "id": 263,
+   "speaker": "Lily",
+   "en": "We will see you tomorrow with a fresh new topic.",
+   "zh": "我们明天见，带来一个全新的话题。",
+   "start": 821.8,
+   "end": 824.8
+  },
+  {
+   "id": 264,
+   "speaker": "Lily",
+   "en": "Until then, take care of yourself, and practice your warm, confident no.",
+   "zh": "在那之前，照顾好自己，练习你温暖、自信的拒绝。",
+   "start": 825.3,
+   "end": 830.1
+  },
+  {
+   "id": 265,
+   "speaker": "Emma",
+   "en": "Bye for now, everyone.",
+   "zh": "大家再见啦。",
+   "start": 830.4,
+   "end": 831.4
+  },
+  {
+   "id": 266,
+   "speaker": "Lily",
+   "en": "Bye bye.",
+   "zh": "拜拜。",
+   "start": 831.8,
+   "end": 832.3
+  }
+ ],
+ "expressions": [
+  {
+   "example_en": "I had to turn down the invitation because I was working that weekend.",
+   "example_zh": "我不得不婉拒这个邀请，因为那个周末我在工作。",
+   "meaning_zh": "婉拒邀请、提议或工作",
+   "phrase": "turn something down"
+  },
+  {
+   "example_en": "I cannot take on another project right now.",
+   "example_zh": "我现在实在接不了另一个项目了。",
+   "meaning_zh": "接了太多活、揽太多事",
+   "phrase": "take on too much"
+  },
+  {
+   "example_en": "I do not want to stretch myself too thin this weekend.",
+   "example_zh": "这个周末我不想把精力摊得太薄。",
+   "meaning_zh": "精力被摊得太薄、顾不过来",
+   "phrase": "stretch yourself too thin"
+  },
+  {
+   "example_en": "Can I take a rain check? Let us have dinner next week instead.",
+   "example_zh": "这次先欠着行吗？我们改到下周一起吃饭吧。",
+   "meaning_zh": "这次不行，改天再约",
+   "phrase": "take a rain check"
+  },
+  {
+   "example_en": "Let me get back to you by tomorrow morning.",
+   "example_zh": "我明天上午之前回复你。",
+   "meaning_zh": "我确认后再回复你",
+   "phrase": "let me get back to you"
+  },
+  {
+   "example_en": "Our team is at capacity this week, so we cannot start a new project until Monday.",
+   "example_zh": "我们团队这周已经满负荷了，所以周一之前我们无法开始新项目。",
+   "meaning_zh": "已经满负荷、实在接不了新活",
+   "phrase": "be at capacity"
+  },
+  {
+   "example_en": "I am setting a boundary. I do not check work messages after nine in the evening.",
+   "example_zh": "我在划定界限。我晚上九点之后不看工作消息。",
+   "meaning_zh": "划定界限、明确自己能做和不能做的",
+   "phrase": "set a boundary"
+  }
+ ],
+ "shadowing": [
+  "I hate to turn you down, but I really cannot tomorrow.",
+  "I cannot take on another project right now.",
+  "Let me get back to you by tomorrow morning.",
+  "Our team is at capacity this week.",
+  "Can I take a rain check? Let us have dinner next week instead."
+ ]
+}
