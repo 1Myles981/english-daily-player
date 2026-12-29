@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#D95D39">
+  <title>每日英语对话</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20.5 10a8.5 8.5 0 1 0-2 8M21 4v6h-6"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14.4A9 9 0 0 1 9.6 3.2a9 9 0 1 0 11.2 11.2Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4.8Q6 2.5 8 3.7L20 11q1.6 1 0 2L8 20.3q-2 1.2-2-1.1Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-travel" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="4"/><path d="M5 11h14M12 4v7m-3 3h.1m5.8 0h.1M8 18l-2 3m10-3 2 3"/></symbol>
+    <symbol id="i-level" viewBox="0 0 24 24"><path d="M5 19v-4m5 4v-8m5 8V7m5 12V3" stroke-width="2.8"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 3v9l9 9 9-9-9-9Z"/><circle cx="8" cy="8" r="1"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.1M3 12h.1M3 19h.1" stroke-width="2.5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m10 5-7 7 7 7M3 12h18"/></symbol>
+    <symbol id="i-follow" viewBox="0 0 24 24"><path d="M3 8V4h4m10 0h4v4M3 16v4h4m10 0h4v-4M7 12h10"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m16 2 4 4-4 4m4-4H8q-5 0-5 6M8 22l-4-4 4-4m-4 4h12q5 0 5-6"/></symbol>
+    <symbol id="i-loop" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.4 7M4 4v6h6"/></symbol>
+    <symbol id="i-forward" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1.4 7M20 4v6h-6"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v7H5q-2 0-2-2zm18 0h-4v7h2q2 0 2-2z"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 10v4M7.5 6v12M12 3v18m4.5-12v6M21 10v4" stroke-width="2.6"/></symbol>
+  </svg>
+
+  <main id="home" class="wrap">
+    <header class="masthead">
+      <img src="./icons/icon.svg" width="48" height="48" alt="">
+      <div class="brand"><h1>每日英语对话</h1><p>Daily English Dialogue</p></div>
+      <button id="refresh" class="circle" aria-label="刷新节目列表" title="刷新节目列表"><svg><use href="#i-refresh"/></svg></button>
+      <button id="theme" class="circle" aria-label="切换主题" title="切换主题"><svg><use href="#i-moon"/></svg></button>
+    </header>
+    <p id="home-error" class="notice error" role="alert" hidden></p>
+    <section id="hero" class="hero card" hidden>
+      <div class="hero-art">
+        <div class="topic-art"><svg><use href="#i-wave"/></svg><span id="hero-topic"></span></div>
+        <img alt="" id="hero-cover" hidden>
+      </div>
+      <div class="hero-copy">
+        <div class="eyebrow"><svg><use href="#i-wave"/></svg><span id="hero-label"></span><span id="hero-ep"></span></div>
+        <h2 id="hero-title" lang="en"></h2>
+        <div id="hero-meta" class="meta"></div>
+        <p id="hero-summary" class="summary"></p>
+        <button id="start" class="primary"><svg><use href="#i-play"/></svg><span></span></button>
+      </div>
+    </section>
+    <section class="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <h2 id="library-title">全部节目</h2><span id="count" class="count"></span>
+        <span class="schedule"><svg><use href="#i-clock"/></svg>每日 07:30 更新</span>
+      </div>
+      <div id="filters" hidden>
+        <label class="search"><svg><use href="#i-search"/></svg><input id="query" type="search" placeholder="搜索标题、主题或期数" aria-label="搜索节目"></label>
+        <div id="topics" class="chips"></div>
+      </div>
+      <div id="empty" class="empty" hidden>
+        <svg class="coffee" viewBox="0 0 100 76" aria-hidden="true">
+          <circle cx="50" cy="38" r="36" fill="var(--tint)" stroke="none"/>
+          <path d="M12 60h75M23 66h55M35 12c-8 7 8 8 0 16m12-22c-9 10 9 10 0 20m12-14c-8 7 8 8 0 16" stroke="var(--accent)" stroke-width="2.2"/>
+          <path d="M26 34q0 25 20 25t21-25ZM67 36q14-4 10 7-2 6-12 6" fill="var(--card)" stroke-width="2.3"/>
+          <path d="M32 40q2 11 13 13" stroke="var(--accent)" stroke-width="3"/>
+        </svg>
+        <h3>第一期对话正在路上</h3>
+        <p>Muse 将于每天 07:30 自动推送新节目到 <code>episodes/YYYY-MM-DD/</code></p>
+      </div>
+      <div id="list"></div>
+      <button id="preview" class="link" hidden>预览演示期数（第 17 期样板）</button>
+      <p id="loading" class="center" role="status">正在加载节目…</p>
+    </section>
+  </main>
+
+  <main id="player" hidden>
+    <header class="player-head">
+      <div class="reading">
+        <div class="now"><button id="back" class="circle" aria-label="返回首页"><svg><use href="#i-back"/></svg></button>
+          <span id="episode-number" class="badge"></span><h1 id="now-title" lang="en"></h1>
+        </div>
+        <div class="view-controls">
+          <div class="segmented" aria-label="显示模式">
+            <button data-mode="bilingual">中英</button><button data-mode="english">仅英</button><button data-mode="blind">盲听</button>
+          </div>
+          <button id="follow" class="pill"><svg><use href="#i-follow"/></svg>跟随</button>
+        </div>
+      </div>
+    </header>
+    <div class="reading">
+      <p id="player-error" role="alert" class="notice error" hidden></p>
+      <section id="intro" class="intro card">
+        <div class="art"><span id="banner"></span><img id="cover" alt="" hidden></div>
+        <div class="details">
+          <div class="meta" id="meta"></div><p id="summary" class="summary"></p>
+          <p id="demo-note" hidden>演示音频用轻柔提示音标记每句开头，无人声。</p>
+        </div>
+      </section>
+      <nav class="tabs" aria-label="学习内容">
+        <button data-tab="dialogue">对话精听</button><button data-tab="expressions">重点表达</button><button data-tab="shadowing">跟读练习</button>
+      </nav>
+      <section id="panel"></section>
+    </div>
+    <footer class="dock">
+      <div class="reading">
+        <div id="loop-banner" hidden><svg><use href="#i-repeat"/></svg><span></span><button id="cancel-loop">取消</button></div>
+        <div class="seek"><span id="time">00:00</span><input type="range" id="scrub" min="0" max="0" value="0" step="0.01" aria-label="播放进度"><span id="total">00:00</span></div>
+        <div class="transport">
+          <button id="speed" aria-label="切换播放速度">1.0x</button>
+          <button id="rewind" aria-label="后退 5 秒"><svg><use href="#i-loop"/></svg><span>5</span></button>
+          <button id="play" class="primary" aria-label="播放"><svg><use href="#i-play"/></svg></button>
+          <button id="forward" aria-label="前进 10 秒"><svg><use href="#i-forward"/></svg><span>10</span></button>
+          <button id="repeat" aria-label="整期循环" aria-pressed="false"><svg><use href="#i-repeat"/></svg></button>
+        </div>
+      </div>
+    </footer>
+    <audio id="audio" preload="metadata"></audio>
+  </main>
+  <noscript>请启用 JavaScript 以使用每日英语对话播放器。</noscript>
+</body>
+</html>

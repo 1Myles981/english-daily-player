@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "episode": 17,
+  "title": "Catching Your Train Without the Panic",
+  "topic": "travel",
+  "level": "intermediate",
+  "summary_zh": "站台临时变了，怎么赶上火车？跟着 Emma 和 Lily 学会查看发车信息、确认站台。",
+  "summary_en": "A last-minute platform change puts Emma and Lily to the test. Can they catch their train?",
+  "duration_sec": 16,
+  "audio": "audio.wav",
+  "sentences": [
+    { "id": 1, "speaker": "Emma", "en": "Lily, are we on the right platform?", "zh": "莉莉，我们在正确的站台吗？", "start": 0.2, "end": 2.35 },
+    { "id": 2, "speaker": "Lily", "en": "Let me check the departure board.", "zh": "我看一下发车信息屏。", "start": 2.6, "end": 4.6 },
+    { "id": 3, "speaker": "Emma", "en": "Oh no, they’ve changed it!", "zh": "糟了，他们换站台了！", "start": 4.9, "end": 6.5 },
+    { "id": 4, "speaker": "Lily", "en": "Platform six, just across the bridge.", "zh": "六号站台，过了天桥就到。", "start": 6.8, "end": 8.95 },
+    { "id": 5, "speaker": "Emma", "en": "Do you think we’ll make it?", "zh": "你觉得我们还赶得上吗？", "start": 9.2, "end": 11.05 },
+    { "id": 6, "speaker": "Lily", "en": "Take it easy. We’ve got plenty of time.", "zh": "别急，时间还很宽裕。", "start": 11.3, "end": 13.65 },
+    { "id": 7, "speaker": "Emma", "en": "Look! The train’s just pulling in.", "zh": "看！火车刚进站。", "start": 13.95, "end": 15.8 }
+  ],
+  "expressions": [
+    { "phrase": "departure board", "meaning_zh": "发车信息屏，列车出发时刻表", "example_en": "Our train isn’t on the departure board yet.", "example_zh": "发车信息屏上还没显示我们的车次。" },
+    { "phrase": "make it", "meaning_zh": "及时赶到，赶得上", "example_en": "If we leave now, we can still make it.", "example_zh": "现在出发的话，我们还赶得上。" },
+    { "phrase": "take it easy", "meaning_zh": "放轻松，别着急", "example_en": "Take it easy. The next train is in ten minutes.", "example_zh": "别急，下一班车十分钟后就到。" },
+    { "phrase": "pull in", "meaning_zh": "（列车等）进站，靠站", "example_en": "We waved as the train pulled in.", "example_zh": "列车进站时，我们挥了挥手。" }
+  ],
+  "shadowing": [
+    { "text": "Let me check the departure board.", "sentence_id": 2 },
+    "Do you think we’ll make it?",
+    { "text": "We’ve got plenty of time." }
+  ]
+}

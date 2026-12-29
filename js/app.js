@@ -1,0 +1,637 @@
+import {
+  filterEpisodes, findActiveSentenceIndex, formatTime, getSentenceLoopRange,
+  hasTiming, isExternalUrl, matchShadowingSentence, resolveAssetUrl
+} from './utils.js';
+import { getChecks, getPreferences, getProgress, saveChecks, savePreferences, saveProgress } from './storage.js';
+
+const $ = selector => document.querySelector(selector);
+const audio = $('#audio');
+const prefs = getPreferences();
+const rates = [0.75, 0.85, 1, 1.25, 1.5];
+const train = './icons/morning-train.svg';
+const demoPath = './demo/episode.json';
+const topics = { travel: '旅行', daily: '日常', work: '职场', food: '美食', shopping: '购物' };
+const levels = { beginner: '初级', elementary: '初级', intermediate: '中级', advanced: '高级' };
+const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+let episodes = [];
+let demo;
+let topic = 'all';
+let episode;
+let key;
+let tab;
+let active = -1;
+let loopIndex = -1;
+let quiz = false;
+let lastSaved = 0;
+let finished = false;
+let frame;
+let routeId = 0;
+let localBlob;
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text != null) node.textContent = text;
+  return node;
+}
+
+function icon(name) {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  const use = document.createElementNS(ns, 'use');
+  use.setAttribute('href', '#i-' + name);
+  svg.setAttribute('aria-hidden', 'true');
+  svg.append(use);
+  return svg;
+}
+
+function button(label, className, action, symbol) {
+  const node = element('button', className, label);
+  if (symbol) node.prepend(icon(symbol));
+  node.onclick = action;
+  return node;
+}
+
+function pressed(node, value) {
+  node.setAttribute('aria-pressed', String(value));
+}
+
+function message(node, text = '') {
+  node.textContent = text;
+  node.hidden = !text;
+}
+
+function theme() {
+  const dark = prefs.theme === 'dark' || (prefs.theme === 'system' && systemTheme.matches);
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  $('#theme use').setAttribute('href', dark ? '#i-sun' : '#i-moon');
+  $('#theme').ariaLabel = dark ? '切换到浅色' : '切换到深色';
+}
+
+$('#theme').onclick = () => {
+  prefs.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  savePreferences(prefs);
+  theme();
+};
+systemTheme.addEventListener('change', theme);
+theme();
+
+async function fetchJson(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error('HTTP ' + response.status);
+  return response.json();
+}
+
+function label(map, value) {
+  return Object.hasOwn(map, value) ? map[value] : value;
+}
+
+function number(ep) {
+  return ep.episode == null ? ep.date : 'EP. ' + ep.episode;
+}
+
+function metadata(node, ep) {
+  node.replaceChildren();
+  function item(symbol, text) {
+    const span = element('span', '', text);
+    span.prepend(icon(symbol));
+    node.append(span);
+  }
+  if (ep.topic) item(ep.topic === 'travel' ? 'travel' : 'tag', label(topics, ep.topic));
+  if (ep.level) item('level', label(levels, ep.level));
+  if (ep.duration_sec) item('clock', formatTime(ep.duration_sec));
+}
+
+function setCover(img, url) {
+  img.hidden = !url;
+  img.onerror = () => { img.hidden = true; };
+  if (url) img.src = url;
+  else img.removeAttribute('src');
+}
+
+function renderHero() {
+  const ep = episodes[0] || demo;
+  $('#hero').hidden = !ep;
+  if (!ep) return;
+  const sample = ep === demo;
+  const progress = getProgress(sample ? 'demo:17' : 'ep:' + ep.slug);
+  $('#hero-label').textContent = sample ? '演示节目' : '最新一期';
+  $('#hero-ep').textContent = number(ep);
+  $('#hero-title').textContent = ep.title;
+  $('#hero-summary').textContent = ep.summary_zh || '';
+  metadata($('#hero-meta'), ep);
+  $('#hero-topic').textContent = ep.topic || 'Daily English';
+  setCover($('#hero-cover'), sample ? train : ep.cover);
+  $('#start span').textContent = sample ? '预览演示期数（第 17 期样板）' :
+    progress.completed ? '重新播放' : progress.time > 0 ? '继续收听 · ' + formatTime(progress.time) : '开始收听';
+  $('#start').onclick = () => openEpisode(sample ? null : ep);
+}
+
+function renderList() {
+  const list = $('#list');
+  list.replaceChildren();
+  const filtered = filterEpisodes(episodes, { query: $('#query').value, topic });
+  if (!filtered.length && episodes.length) list.append(element('p', 'center', '没有匹配的节目，试试其他关键词或主题。'));
+  for (const ep of filtered) {
+    const row = button('', 'row card', () => openEpisode(ep, false));
+    const info = element('span', 'row-info');
+    info.append(element('span', 'badge', number(ep)), element('span', '', ep.date));
+    const saved = getProgress('ep:' + ep.slug);
+    if (saved.completed) info.append(element('span', 'done', '已听完'));
+    row.append(info, element('strong', 'title', ep.title));
+    if (ep.summary_zh) row.append(element('span', 'summary', ep.summary_zh));
+    const meta = element('span', 'meta');
+    metadata(meta, ep);
+    row.append(meta);
+    const progress = element('progress');
+    progress.max = saved.duration || ep.duration_sec || 1;
+    progress.value = saved.completed ? progress.max : saved.time;
+    progress.ariaLabel = '收听进度';
+    row.append(progress);
+    list.append(row);
+  }
+}
+
+function renderHome() {
+  renderHero();
+  $('#count').textContent = episodes.length;
+  $('#filters').hidden = $('#preview').hidden = !episodes.length;
+  $('#empty').hidden = episodes.length > 0;
+  const choices = ['all', ...new Set(episodes.map(ep => ep.topic).filter(Boolean))];
+  if (!choices.includes(topic)) topic = 'all';
+  $('#topics').replaceChildren(...choices.map(value => {
+    const chip = button(value === 'all' ? '全部' : label(topics, value), 'pill', () => {
+      topic = value;
+      renderHome();
+    });
+    pressed(chip, value === topic);
+    return chip;
+  }));
+  renderList();
+}
+
+async function loadHome(refresh = false) {
+  $('#refresh').disabled = true;
+  message($('#home-error'));
+  try {
+    const url = './episodes/index.json' + (refresh ? '?t=' + Date.now() : '');
+    const index = await fetchJson(url);
+    if (!Array.isArray(index.episodes)) throw new Error('索引格式错误');
+    episodes = index.episodes;
+    if (!episodes.length) demo = await fetchJson(demoPath);
+    renderHome();
+  } catch (error) {
+    message($('#home-error'), '节目加载失败，请检查网络后点击刷新。' + error.message);
+  } finally {
+    $('#loading').hidden = true;
+    $('#refresh').disabled = false;
+  }
+}
+
+$('#refresh').onclick = () => loadHome(true);
+$('#query').oninput = renderList;
+$('#preview').onclick = () => openEpisode(null);
+
+function openEpisode(ep, autoplay = true) {
+  history.pushState({ player: true }, '', ep ? '#episode=' + encodeURIComponent(ep.slug) : '#demo');
+  route(autoplay);
+}
+
+$('#back').onclick = () => {
+  if (history.state?.player) history.back();
+  else {
+    history.replaceState(null, '', './');
+    route();
+  }
+};
+window.addEventListener('popstate', () => route());
+
+async function route(autoplay = false) {
+  const id = ++routeId;
+  if (episode) {
+    persist();
+    audio.pause();
+    episode = null;
+    audio.onloadedmetadata = null;
+    audio.removeAttribute('src');
+    audio.load();
+    if (localBlob) URL.revokeObjectURL(localBlob);
+    localBlob = null;
+    if ('mediaSession' in navigator) navigator.mediaSession.metadata = null;
+  }
+  const sample = location.hash === '#demo' || new URLSearchParams(location.search).get('demo') === '1';
+  const playing = sample || location.hash.startsWith('#episode=');
+  $('#player').hidden = !playing;
+  $('#home').hidden = playing;
+  window.scrollTo(0, 0);
+  if (!playing) {
+    document.title = '每日英语对话';
+    if (episodes.length || demo) renderHome();
+    else await loadHome();
+    return;
+  }
+  $('#now-title').textContent = '正在加载…';
+  $('#episode-number').textContent = '';
+  $('#intro').hidden = $('.tabs').hidden = $('.dock').hidden = true;
+  $('#panel').replaceChildren();
+  message($('#player-error'));
+  try {
+    if (!sample && !episodes.length) {
+      episodes = (await fetchJson('./episodes/index.json')).episodes;
+    }
+    const entry = sample ? null : episodes.find(item => encodeURIComponent(item.slug) === location.hash.slice(9));
+    if (!sample && !entry) throw new Error('未找到这一期节目');
+    const data = sample && demo ? demo : await fetchJson(sample ? demoPath : entry.json);
+    if (id !== routeId) return;
+    const base = sample ? './demo' : entry.path;
+    const source = resolveAssetUrl(base, data.audio);
+    if (!source || !Array.isArray(data.sentences)) throw new Error('节目数据不完整');
+    episode = data;
+    key = sample ? 'demo:17' : 'ep:' + entry.slug;
+    const cover = sample ? train : resolveAssetUrl(base, data.cover) || entry.cover;
+    setupPlayer(source, cover, sample, autoplay);
+  } catch (error) {
+    if (id === routeId) {
+      $('#now-title').textContent = '加载失败';
+      message($('#player-error'), '无法打开节目，请返回首页刷新后重试。' + error.message);
+    }
+  }
+}
+
+function setupPlayer(source, cover, sample, autoplay) {
+  const saved = getProgress(key);
+  finished = saved.completed;
+  active = loopIndex = -1;
+  lastSaved = 0;
+  tab = 'dialogue';
+  quiz = false;
+  $('#intro').hidden = $('.tabs').hidden = $('.dock').hidden = false;
+  document.title = episode.title + ' · 每日英语对话';
+  $('#now-title').textContent = episode.title;
+  $('#episode-number').textContent = number(episode);
+  $('#banner').textContent = episode.topic || 'Daily English';
+  setCover($('#cover'), cover);
+  metadata($('#meta'), episode);
+  $('#meta').prepend(element('span', '', episode.date));
+  $('#summary').textContent = episode.summary_zh || '';
+  $('#demo-note').hidden = !sample;
+  audio.loop = false;
+  pressed($('#repeat'), false);
+  loadAudio(source, finished ? 0 : saved.time);
+  updatePrefs();
+  renderPanel();
+  showLoop();
+  updatePlay();
+  sync();
+  setupMediaSession(cover);
+  if (autoplay) play();
+}
+
+function loadAudio(source, resumeAt) {
+  const id = routeId;
+  audio.onloadedmetadata = async () => {
+    // Python's http.server can return the entire file with a zero-length seekable range.
+    if (!localBlob && !isExternalUrl(source) && audio.seekable.length && audio.seekable.end(0) === 0) {
+      try {
+        const response = await fetch(source);
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        const blob = await response.blob();
+        if (id !== routeId) return;
+        const playing = !audio.paused;
+        localBlob = URL.createObjectURL(blob);
+        audio.src = localBlob;
+        audio.playbackRate = prefs.rate;
+        if (playing) play();
+        return;
+      } catch {
+        if (id === routeId) message($('#player-error'), '音频仅支持顺序播放，暂时无法跳转。');
+      }
+    }
+    if (id !== routeId) return;
+    if (resumeAt > 0 && resumeAt < duration()) audio.currentTime = resumeAt;
+    sync();
+  };
+  audio.src = source;
+}
+
+function updatePrefs() {
+  for (const mode of document.querySelectorAll('[data-mode]')) pressed(mode, mode.dataset.mode === prefs.displayMode);
+  pressed($('#follow'), prefs.autoScroll);
+  audio.playbackRate = prefs.rate;
+  $('#speed').textContent = (prefs.rate === 1 ? '1.0' : prefs.rate) + 'x';
+  $('#player').dataset.mode = prefs.displayMode;
+}
+
+for (const mode of document.querySelectorAll('[data-mode]')) {
+  mode.onclick = () => {
+    prefs.displayMode = mode.dataset.mode;
+    savePreferences(prefs);
+    updatePrefs();
+    if (tab === 'dialogue') renderPanel();
+  };
+}
+$('#follow').onclick = () => {
+  prefs.autoScroll = !prefs.autoScroll;
+  savePreferences(prefs);
+  updatePrefs();
+  if (prefs.autoScroll) follow();
+};
+$('#speed').onclick = () => {
+  prefs.rate = rates[(rates.indexOf(prefs.rate) + 1) % rates.length];
+  savePreferences(prefs);
+  updatePrefs();
+};
+for (const item of document.querySelectorAll('[data-tab]')) {
+  item.onclick = () => {
+    tab = item.dataset.tab;
+    renderPanel();
+    $('.tabs').scrollIntoView({ block: 'nearest' });
+  };
+}
+
+function translation(text, masked) {
+  if (!masked) return element('p', 'translation', text);
+  const node = button('', 'translation mask', () => {
+    const hidden = node.classList.toggle('mask');
+    node.ariaLabel = hidden ? '点击查看中文' : text + '，点击隐藏';
+  });
+  node.append(element('span', '', text));
+  node.ariaLabel = '点击查看中文';
+  return node;
+}
+
+function dialogue(panel) {
+  if (!episode.sentences.some(hasTiming)) {
+    panel.append(element('p', 'notice', '本期未提供句子时间，可听完整音频并对照阅读。'));
+  }
+  episode.sentences.forEach((s, i) => {
+    const timed = hasTiming(s);
+    const card = element('article', 'line card');
+    card.id = 'line-' + i;
+    const head = element('div', 'line-head');
+    head.append(element('span', s.speaker === 'Lily' ? 'speaker lily' : 'speaker', s.speaker || '#' + (i + 1)));
+    if (timed) {
+      const loop = button('', 'line-loop', () => toggleLoop(i), 'loop');
+      loop.ariaLabel = '单句复读 #' + (i + 1);
+      pressed(loop, i === loopIndex);
+      head.append(element('span', 'stamp', formatTime(s.start)), loop);
+      card.classList.add('timed');
+      card.onclick = event => {
+        if (!event.target.closest('button')) listen(i);
+      };
+    }
+    const en = timed ? button(s.en, 'en', () => listen(i)) : element('p', 'en', s.en);
+    en.lang = 'en';
+    card.append(head, en);
+    if (s.zh) card.append(translation(s.zh, prefs.displayMode === 'blind'));
+    card.classList.toggle('active', i === active);
+    panel.append(card);
+  });
+}
+
+function expressions(panel) {
+  const items = episode.expressions || [];
+  if (!items.length) return;
+  const toggle = button('遮住释义自测', 'pill', () => {
+    quiz = !quiz;
+    renderPanel();
+  });
+  pressed(toggle, quiz);
+  panel.append(toggle);
+  for (const item of items) {
+    const card = element('article', 'expression card');
+    card.append(element('h3', '', item.phrase));
+    if (item.meaning_zh) card.append(translation(item.meaning_zh, quiz));
+    if (item.example_en) card.append(element('p', 'example', item.example_en));
+    if (item.example_zh) card.append(translation(item.example_zh, quiz));
+    panel.append(card);
+  }
+}
+
+function shadowing(panel) {
+  const checks = getChecks(key);
+  (episode.shadowing || []).forEach((item, i) => {
+    const card = element('article', 'practice card');
+    const check = element('input');
+    check.type = 'checkbox';
+    check.checked = checks.has(i);
+    check.onchange = () => {
+      if (check.checked) checks.add(i);
+      else checks.delete(i);
+      saveChecks(key, checks);
+    };
+    const title = element('label');
+    title.append(check, element('span', '', typeof item === 'string' ? item : item.text));
+    card.append(title);
+    const match = matchShadowingSentence(item, episode.sentences);
+    if (hasTiming(match)) {
+      const index = episode.sentences.indexOf(match);
+      const loop = button('单句跟读', 'pill', () => toggleLoop(index), 'loop');
+      loop.dataset.loop = index;
+      pressed(loop, loopIndex === index);
+      card.append(button('听原声', 'pill', () => listen(index), 'play'), loop);
+    }
+    panel.append(card);
+  });
+}
+
+function renderPanel() {
+  for (const item of document.querySelectorAll('[data-tab]')) pressed(item, item.dataset.tab === tab);
+  const panel = $('#panel');
+  panel.replaceChildren();
+  if (tab === 'dialogue') dialogue(panel);
+  if (tab === 'expressions') expressions(panel);
+  if (tab === 'shadowing') shadowing(panel);
+  if (!panel.childElementCount) panel.append(element('p', 'center', '本期暂无相关内容。'));
+}
+
+function duration() {
+  return Number.isFinite(audio.duration) ? audio.duration : episode?.duration_sec || 0;
+}
+
+function persist() {
+  if (!episode) return;
+  const time = audio.currentTime;
+  const total = duration();
+  finished ||= audio.ended || (total > 0 && time >= total * 0.95);
+  saveProgress(key, { time, duration: total, completed: finished });
+  lastSaved = Date.now();
+}
+
+function follow() {
+  if (tab === 'dialogue' && active !== -1 && prefs.autoScroll) {
+    const card = $('#line-' + active);
+    if (active === 0 && card.getBoundingClientRect().bottom <= $('.dock').getBoundingClientRect().top && !window.scrollY) return;
+    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
+
+function sync() {
+  if (!episode) return;
+  const total = duration();
+  if (loopIndex >= 0 && !audio.paused) {
+    const range = getSentenceLoopRange(episode.sentences[loopIndex], total);
+    if (audio.currentTime >= range.end && range.start < range.end) audio.currentTime = range.start;
+  }
+  const time = audio.currentTime;
+  const next = findActiveSentenceIndex(episode.sentences, time);
+  if (next !== active) {
+    $('#line-' + active)?.classList.remove('active');
+    active = next;
+    $('#line-' + active)?.classList.add('active');
+    if (!audio.paused) follow();
+  }
+  $('#time').textContent = formatTime(time);
+  $('#total').textContent = formatTime(total);
+  $('#scrub').max = total;
+  $('#scrub').value = time;
+  $('#scrub').style.setProperty('--fill', (total ? 100 * time / total : 0) + '%');
+  if (!audio.paused && (Date.now() - lastSaved >= 2000 || (!finished && total > 0 && time >= total * 0.95))) persist();
+}
+
+function showLoop() {
+  const line = episode.sentences[loopIndex];
+  cancelAnimationFrame(frame);
+  if (line && !audio.paused) watchLoop();
+  $('#loop-banner').hidden = !line;
+  if (line) {
+    $('#loop-banner span').textContent = '单句复读中：#' + (loopIndex + 1) + ' · ' +
+      formatTime(line.start) + '–' + formatTime(line.end);
+  }
+  for (const node of document.querySelectorAll('.line-loop')) {
+    pressed(node, node.closest('article').id === 'line-' + loopIndex);
+  }
+  for (const node of document.querySelectorAll('[data-loop]')) pressed(node, Number(node.dataset.loop) === loopIndex);
+}
+
+function cancelLoop() {
+  if (loopIndex < 0) return;
+  loopIndex = -1;
+  showLoop();
+}
+
+function toggleLoop(index) {
+  if (loopIndex === index) return cancelLoop();
+  const range = getSentenceLoopRange(episode.sentences[index], duration());
+  if (!range || range.start >= range.end) return;
+  loopIndex = index;
+  audio.loop = false;
+  pressed($('#repeat'), false);
+  showLoop();
+  audio.currentTime = range.start;
+  play();
+}
+
+function listen(index) {
+  seek(episode.sentences[index].start - 0.12);
+  play();
+}
+
+function seek(time) {
+  if (!episode || !Number.isFinite(time)) return;
+  cancelLoop();
+  audio.currentTime = Math.max(0, Math.min(time, duration() || Infinity));
+  sync();
+  if (audio.paused) persist();
+}
+
+function updatePlay() {
+  $('#play use').setAttribute('href', audio.paused ? '#i-play' : '#i-pause');
+  $('#play').ariaLabel = audio.paused ? '播放' : '暂停';
+}
+
+function audioError() {
+  if (episode) message($('#player-error'), '音频无法播放，请检查网络或音频文件后重试。');
+}
+
+async function play() {
+  if (!episode) return;
+  message($('#player-error'));
+  try {
+    await audio.play();
+  } catch (error) {
+    if (error.name === 'NotAllowedError') message($('#player-error'), '浏览器已阻止自动播放，请点底部播放按钮。');
+    else if (error.name !== 'AbortError') audioError();
+  }
+}
+
+function togglePlay() {
+  if (audio.paused) play();
+  else audio.pause();
+}
+
+$('#cancel-loop').onclick = cancelLoop;
+$('#play').onclick = togglePlay;
+$('#rewind').onclick = () => seek(audio.currentTime - 5);
+$('#forward').onclick = () => seek(audio.currentTime + 10);
+$('#scrub').oninput = event => seek(event.target.valueAsNumber);
+$('#repeat').onclick = () => {
+  cancelLoop();
+  audio.loop = !audio.loop;
+  pressed($('#repeat'), audio.loop);
+};
+
+// timeupdate alone can arrive a quarter-second late at a sentence boundary.
+function watchLoop() {
+  if (!episode || audio.paused || loopIndex < 0) return;
+  const range = getSentenceLoopRange(episode.sentences[loopIndex], duration());
+  if (audio.currentTime >= range.end) sync();
+  frame = requestAnimationFrame(watchLoop);
+}
+
+audio.onplay = () => {
+  updatePlay();
+  cancelAnimationFrame(frame);
+  watchLoop();
+};
+audio.onpause = () => {
+  cancelAnimationFrame(frame);
+  updatePlay();
+  persist();
+};
+audio.onended = () => {
+  if (episode && loopIndex >= 0) {
+    audio.currentTime = getSentenceLoopRange(episode.sentences[loopIndex], duration()).start;
+    play();
+  } else persist();
+};
+audio.onerror = audioError;
+audio.ontimeupdate = audio.ondurationchange = sync;
+window.addEventListener('beforeunload', persist);
+window.addEventListener('pagehide', persist);
+
+function setupMediaSession(cover) {
+  if (!('mediaSession' in navigator) || !('MediaMetadata' in window)) return;
+  navigator.mediaSession.metadata = new MediaMetadata({
+    title: episode.title, artist: '每日英语对话',
+    artwork: [{ src: cover || './icons/icon-512.png' }]
+  });
+  const handlers = {
+    play, pause: () => audio.pause(),
+    seekbackward: event => seek(audio.currentTime - (event.seekOffset || 5)),
+    seekforward: event => seek(audio.currentTime + (event.seekOffset || 10)),
+    seekto: event => seek(event.seekTime)
+  };
+  for (const [action, handler] of Object.entries(handlers)) {
+    try {
+      navigator.mediaSession.setActionHandler(action, handler);
+    } catch {
+      // Some browsers expose only a subset of Media Session actions.
+    }
+  }
+}
+
+window.addEventListener('keydown', event => {
+  if (!episode || event.target.matches('input, textarea') || event.ctrlKey || event.altKey || event.metaKey) return;
+  if (event.code === 'Space') togglePlay();
+  else if (event.key === 'ArrowLeft') $('#rewind').click();
+  else if (event.key === 'ArrowRight') $('#forward').click();
+  else if (event.key.toLowerCase() === 'r' && (active >= 0 || loopIndex >= 0)) toggleLoop(loopIndex >= 0 ? loopIndex : active);
+  else return;
+  event.preventDefault();
+});
+
+route();
+if (window.isSecureContext && 'serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.register('./sw.js').catch(error => console.warn('离线缓存暂不可用', error));
+}
