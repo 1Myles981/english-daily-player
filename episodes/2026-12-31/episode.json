@@ -1,0 +1,1407 @@
+{
+ "date": "2026-12-31",
+ "episode": 19,
+ "title": "The Hidden Cost of Convenience",
+ "topic": "technology and society discussion",
+ "level": "upper-intermediate",
+ "duration_sec": 969,
+ "audio": "audio.mp3",
+ "summary_zh": "便利是否在悄悄让我们失去能力？从导航、外卖、无现金支付到写作工具，Emma 和 Lily 用七个高阶表达讨论便利的隐性代价，以及如何有意识地使用便利、在便利与独立之间找到平衡。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Welcome back, everyone.",
+   "zh": "欢迎回来，各位听众。",
+   "start": 0.0,
+   "end": 0.8
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma, and today Lily and I are asking a question that sounds simple, but becomes more complicated the longer you think about it.",
+   "zh": "我是 Emma，今天我和 Lily 要讨论一个听起来简单、但越想越复杂的问题。",
+   "start": 1.2,
+   "end": 9.1
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "I am Lily, and the question is this.",
+   "zh": "我是 Lily，这个问题是这样的。",
+   "start": 9.3,
+   "end": 11.3
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "Has modern convenience quietly made us less capable, even while it has made our lives easier?",
+   "zh": "现代生活的便利，是否在让生活变容易的同时，悄悄让我们变得不那么有能力了？",
+   "start": 11.8,
+   "end": 17.7
+  },
+  {
+   "id": 5,
+   "speaker": "Emma",
+   "en": "It is a question I started thinking about last week, when my phone battery died in a part of the city I did not know very well, and I suddenly realized that I could not check a map, call a car, or even pay for a bottle of water.",
+   "zh": "上周我的手机在一个不太熟悉的城区没电了，我才开始思考这个问题，因为我突然意识到，我既看不了地图，也叫不了车，甚至连一瓶水都付不了款。",
+   "start": 17.9,
+   "end": 30.7
+  },
+  {
+   "id": 6,
+   "speaker": "Lily",
+   "en": "That is such a revealing moment, because nothing about the city itself had changed, yet you felt almost helpless without one small device.",
+   "zh": "那一刻很能说明问题，因为城市本身没有任何变化，但没有了那一台小小的设备，你却几乎感到无能为力。",
+   "start": 31.0,
+   "end": 39.1
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 39.5,
+   "end": 39.8
+  },
+  {
+   "id": 8,
+   "speaker": "Emma",
+   "en": "And that is really our topic today: the hidden cost of convenience.",
+   "zh": "这正是我们今天的话题：便利背后的隐性代价。",
+   "start": 39.8,
+   "end": 43.3
+  },
+  {
+   "id": 9,
+   "speaker": "Emma",
+   "en": "We will look at navigation, food delivery, cashless payment, and even writing tools, and we will ask what we gain, and what we might gradually be losing.",
+   "zh": "我们会聊导航、外卖、无现金支付，甚至写作工具，并追问我们得到了什么，又可能在逐渐失去什么。",
+   "start": 44.0,
+   "end": 52.5
+  },
+  {
+   "id": 10,
+   "speaker": "Lily",
+   "en": "We have seven key expressions for you, and they are expressions you can use in almost any serious discussion about technology, work, money, health, or society.",
+   "zh": "我们为你准备了七个重点表达，这些表达几乎可以用在任何关于科技、工作、金钱、健康或社会的严肃讨论中。",
+   "start": 52.8,
+   "end": 63.2
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "Let us start with the most useful one of all.",
+   "zh": "先从最有用的一个说起。",
+   "start": 63.5,
+   "end": 65.6
+  },
+  {
+   "id": 12,
+   "speaker": "Emma",
+   "en": "A trade-off.",
+   "zh": "a trade-off，权衡取舍。",
+   "start": 66.3,
+   "end": 66.9
+  },
+  {
+   "id": 13,
+   "speaker": "Lily",
+   "en": "A trade-off is a situation in which you gain one advantage, but you have to accept a disadvantage at the same time.",
+   "zh": "trade-off 指的是一种处境：你得到一个好处，但同时必须接受一个不利之处。",
+   "start": 67.1,
+   "end": 74.5
+  },
+  {
+   "id": 14,
+   "speaker": "Lily",
+   "en": "In other words, you cannot have everything, so you choose what matters most.",
+   "zh": "换句话说，你不可能什么都拥有，所以要选择对你最重要的东西。",
+   "start": 74.9,
+   "end": 79.7
+  },
+  {
+   "id": 15,
+   "speaker": "Emma",
+   "en": "For example, living in the city center is a trade-off.",
+   "zh": "比如，住在市中心就是一种权衡。",
+   "start": 80.1,
+   "end": 82.8
+  },
+  {
+   "id": 16,
+   "speaker": "Emma",
+   "en": "You get shorter journeys and better public transport, but you pay much higher rent and put up with more noise.",
+   "zh": "你通勤更短、公共交通更好，但房租高得多，还要忍受更多噪音。",
+   "start": 82.8,
+   "end": 88.9
+  },
+  {
+   "id": 17,
+   "speaker": "Lily",
+   "en": "Or take working from home.",
+   "zh": "或者以居家办公为例。",
+   "start": 89.2,
+   "end": 90.5
+  },
+  {
+   "id": 18,
+   "speaker": "Lily",
+   "en": "The trade-off is flexibility and no commute, against fewer casual conversations with colleagues and, for some people, a weaker sense of belonging to a team.",
+   "zh": "它的权衡是：灵活、不用通勤，但和同事的日常闲聊变少了，对有些人来说，对团队的归属感也会变弱。",
+   "start": 90.8,
+   "end": 100.2
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "Notice that we often say the trade-off is, and then we name both sides.",
+   "zh": "注意我们常说 the trade-off is，然后把两面都说出来。",
+   "start": 100.5,
+   "end": 104.5
+  },
+  {
+   "id": 20,
+   "speaker": "Emma",
+   "en": "The trade-off is speed against quality, or convenience against independence.",
+   "zh": "比如速度与质量之间的权衡，或者便利与独立之间的权衡。",
+   "start": 105.0,
+   "end": 109.2
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "That pattern is worth remembering, because in a good discussion you rarely say that something is simply good or simply bad.",
+   "zh": "这个句式值得记住，因为在一次好的讨论中，你很少会说某件事纯粹是好或纯粹是坏。",
+   "start": 109.2,
+   "end": 116.7
+  },
+  {
+   "id": 22,
+   "speaker": "Lily",
+   "en": "You weigh the trade-offs.",
+   "zh": "你要权衡其中的利弊得失。",
+   "start": 117.1,
+   "end": 118.4
+  },
+  {
+   "id": 23,
+   "speaker": "Emma",
+   "en": "Which brings us to expression number two, at the expense of.",
+   "zh": "这就引出了第二个表达：at the expense of，以……为代价。",
+   "start": 118.8,
+   "end": 122.2
+  },
+  {
+   "id": 24,
+   "speaker": "Lily",
+   "en": "If something happens at the expense of something else, it means the first thing improves or succeeds, but the second thing suffers as a result.",
+   "zh": "如果一件事以另一件事为代价发生，意思是前者得到改善或成功，但后者因此受损。",
+   "start": 122.4,
+   "end": 130.9
+  },
+  {
+   "id": 25,
+   "speaker": "Emma",
+   "en": "So a company might increase its profits at the expense of its employees' health, if people are expected to answer messages late into the evening and never properly switch off.",
+   "zh": "比如一家公司可能以员工健康为代价提高利润，如果员工被要求深夜回复消息、永远无法真正下线。",
+   "start": 131.3,
+   "end": 140.8
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "Or, closer to our topic, we might save time at the expense of our own skills.",
+   "zh": "或者离我们的话题更近一点：我们可能以自己的技能为代价来节省时间。",
+   "start": 141.1,
+   "end": 145.8
+  },
+  {
+   "id": 27,
+   "speaker": "Lily",
+   "en": "If an application always plans the route for us, we arrive quickly, but we may slowly stop building a mental map of the city.",
+   "zh": "如果一个应用总是替我们规划路线，我们确实很快到达，但也可能慢慢不再在脑中构建城市的地图。",
+   "start": 146.4,
+   "end": 153.8
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "I have definitely noticed that.",
+   "zh": "我确实明显注意到了这一点。",
+   "start": 154.1,
+   "end": 155.4
+  },
+  {
+   "id": 29,
+   "speaker": "Emma",
+   "en": "When I was younger, I could remember a route after driving it twice, whereas now I sometimes follow turn-by-turn instructions to the same place for months and still could not describe the way.",
+   "zh": "年轻时我开两次就能记住一条路线，而现在我有时连续几个月跟着逐段导航去同一个地方，却仍然说不出怎么走。",
+   "start": 155.9,
+   "end": 166.1
+  },
+  {
+   "id": 30,
+   "speaker": "Lily",
+   "en": "And the interesting part is that the loss is almost invisible while it is happening, because the technology works so well that you never feel the skill fading.",
+   "zh": "有意思的是，这种退化在发生时几乎看不见，因为技术太好用了，你根本感觉不到技能在消退。",
+   "start": 166.4,
+   "end": 175.5
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "That leads naturally to expression number three, to take something for granted.",
+   "zh": "这自然引出了第三个表达：take something for granted，把某事视为理所当然。",
+   "start": 175.9,
+   "end": 179.8
+  },
+  {
+   "id": 32,
+   "speaker": "Lily",
+   "en": "To take something for granted means to assume that it will always be there, so you stop appreciating it or thinking about what would happen without it.",
+   "zh": "take something for granted 的意思是假定它永远都在，于是你不再珍惜它，也不再想没有它会怎样。",
+   "start": 180.1,
+   "end": 188.3
+  },
+  {
+   "id": 33,
+   "speaker": "Emma",
+   "en": "We take electricity for granted, for instance, until there is a power cut and we discover how many ordinary activities depend on it, from cooking and heating to charging the phone we use for everything else.",
+   "zh": "比如我们把电视为理所当然，直到停电时才发现，有多少日常活动依赖它，从做饭、取暖到给我们做一切事情都要用的手机充电。",
+   "start": 188.4,
+   "end": 200.0
+  },
+  {
+   "id": 34,
+   "speaker": "Lily",
+   "en": "We also take our own abilities for granted.",
+   "zh": "我们也会把自己的能力视为理所当然。",
+   "start": 200.3,
+   "end": 202.4
+  },
+  {
+   "id": 35,
+   "speaker": "Lily",
+   "en": "Memory, a sense of direction, basic mental arithmetic, even the patience to wait in a queue.",
+   "zh": "记忆力、方向感、基本的心算，甚至排队等待的耐心。",
+   "start": 202.9,
+   "end": 208.5
+  },
+  {
+   "id": 36,
+   "speaker": "Lily",
+   "en": "These feel permanent, but in fact they need practice, rather like muscles.",
+   "zh": "这些感觉像是永久的，但实际上它们需要练习，就像肌肉一样。",
+   "start": 209.1,
+   "end": 213.1
+  },
+  {
+   "id": 37,
+   "speaker": "Emma",
+   "en": "That is a nice comparison.",
+   "zh": "这个比喻很好。",
+   "start": 213.4,
+   "end": 214.7
+  },
+  {
+   "id": 38,
+   "speaker": "Emma",
+   "en": "A skill that is never used does not usually disappear overnight.",
+   "zh": "一项从不使用的技能通常不会一夜消失。",
+   "start": 215.2,
+   "end": 218.7
+  },
+  {
+   "id": 39,
+   "speaker": "Emma",
+   "en": "It weakens slowly, which is exactly what our fourth expression describes.",
+   "zh": "它会慢慢变弱，这正是我们第四个表达所描述的。",
+   "start": 218.7,
+   "end": 222.9
+  },
+  {
+   "id": 40,
+   "speaker": "Lily",
+   "en": "Expression number four is the verb erode, and the noun is erosion.",
+   "zh": "第四个表达是动词 erode，名词是 erosion。",
+   "start": 223.1,
+   "end": 227.8
+  },
+  {
+   "id": 41,
+   "speaker": "Lily",
+   "en": "To erode means to gradually wear something away, or to slowly reduce its strength or quality.",
+   "zh": "erode 的意思是逐渐磨损某物，或慢慢削弱它的强度或质量。",
+   "start": 228.6,
+   "end": 235.3
+  },
+  {
+   "id": 42,
+   "speaker": "Emma",
+   "en": "We use it literally for cliffs and riverbanks, where wind and water remove material over many years, but we also use it figuratively, which is much more common in discussion.",
+   "zh": "我们字面地用它形容悬崖和河岸，风和水在许多年里带走物质；但我们也比喻地使用它，这在讨论中要常见得多。",
+   "start": 235.5,
+   "end": 244.8
+  },
+  {
+   "id": 43,
+   "speaker": "Lily",
+   "en": "For example, constant interruptions can erode your concentration, because every notification pulls your attention away and it takes time to return to deep, focused work.",
+   "zh": "比如，持续不断的打扰会侵蚀你的专注力，因为每一条通知都会把你的注意力拉走，而回到深度专注的工作状态需要时间。",
+   "start": 244.8,
+   "end": 255.4
+  },
+  {
+   "id": 44,
+   "speaker": "Emma",
+   "en": "Or low wages and long hours can erode people's trust in an organization, even if nobody can point to one single event that destroyed that trust.",
+   "zh": "或者，低工资和长工时可能侵蚀人们对一个组织的信任，即使没有人能指出某一个摧毁信任的具体事件。",
+   "start": 255.6,
+   "end": 264.2
+  },
+  {
+   "id": 45,
+   "speaker": "Lily",
+   "en": "So in today's context, we might ask whether over-reliance on technology is eroding basic life skills, such as cooking, remembering phone numbers, or solving small problems without immediately searching for an answer.",
+   "zh": "所以在今天的语境里，我们可以问：对技术的过度依赖，是否正在侵蚀基本的生活技能，比如做饭、记电话号码，或不立刻搜索答案就解决小问题。",
+   "start": 264.5,
+   "end": 279.1
+  },
+  {
+   "id": 46,
+   "speaker": "Emma",
+   "en": "And there is another word in that sentence that is worth slowing down for.",
+   "zh": "这句话里还有一个词值得放慢讲一下。",
+   "start": 279.3,
+   "end": 283.2
+  },
+  {
+   "id": 47,
+   "speaker": "Emma",
+   "en": "Reliance.",
+   "zh": "reliance，依赖。",
+   "start": 283.9,
+   "end": 284.5
+  },
+  {
+   "id": 48,
+   "speaker": "Lily",
+   "en": "Yes, expression number five.",
+   "zh": "对，第五个表达。",
+   "start": 284.9,
+   "end": 286.4
+  },
+  {
+   "id": 49,
+   "speaker": "Lily",
+   "en": "To rely on something means to depend on it, and to rely heavily on something means to depend on it a great deal.",
+   "zh": "rely on something 的意思是依赖某物，rely heavily on something 则是高度依赖某物。",
+   "start": 286.9,
+   "end": 293.9
+  },
+  {
+   "id": 50,
+   "speaker": "Lily",
+   "en": "The noun is reliance, and over-reliance means depending on something too much.",
+   "zh": "名词是 reliance，over-reliance 指过度依赖。",
+   "start": 294.3,
+   "end": 299.4
+  },
+  {
+   "id": 51,
+   "speaker": "Emma",
+   "en": "For instance, many small restaurants now rely heavily on delivery platforms, which bring them customers, but also take a percentage of every order and control how visible the restaurant is.",
+   "zh": "比如，许多小餐馆现在高度依赖外卖平台，平台给它们带来顾客，但也从每一单中抽成，并决定这家餐馆有多容易被看到。",
+   "start": 299.4,
+   "end": 309.6
+  },
+  {
+   "id": 52,
+   "speaker": "Lily",
+   "en": "That is a really good example, because the reliance is not foolish.",
+   "zh": "这是个很好的例子，因为这种依赖并不愚蠢。",
+   "start": 309.7,
+   "end": 313.5
+  },
+  {
+   "id": 53,
+   "speaker": "Lily",
+   "en": "The platform genuinely helps the business survive, yet the business becomes vulnerable if the platform changes its fees or its rules.",
+   "zh": "平台确实帮助生意活下去，但如果平台改变收费或规则，这家店就会变得脆弱。",
+   "start": 314.0,
+   "end": 322.2
+  },
+  {
+   "id": 54,
+   "speaker": "Emma",
+   "en": "The same logic applies to individuals.",
+   "zh": "同样的逻辑也适用于个人。",
+   "start": 322.6,
+   "end": 323.9
+  },
+  {
+   "id": 55,
+   "speaker": "Emma",
+   "en": "Relying on a navigation application is sensible in an unfamiliar city, especially if you are under time pressure, but relying on it for every short journey, even in your own neighborhood, is probably over-reliance.",
+   "zh": "在陌生的城市依赖导航应用是明智的，尤其当你时间紧迫时；但每一次短途出行都依赖它，哪怕在自己的社区里，也大概是过度依赖了。",
+   "start": 324.4,
+   "end": 336.9
+  },
+  {
+   "id": 56,
+   "speaker": "Lily",
+   "en": "I like that distinction, because the argument is not that technology is bad.",
+   "zh": "我喜欢这个区分，因为论点并不是说技术不好。",
+   "start": 337.1,
+   "end": 341.1
+  },
+  {
+   "id": 57,
+   "speaker": "Lily",
+   "en": "The argument is about degree, and about whether we keep any ability to cope when the system fails.",
+   "zh": "论点关乎程度，以及当系统失效时，我们是否还保留应对的能力。",
+   "start": 341.1,
+   "end": 347.2
+  },
+  {
+   "id": 58,
+   "speaker": "Emma",
+   "en": "Let us test that with food, because food delivery is probably the clearest everyday example.",
+   "zh": "我们用食物来检验一下，因为外卖大概是最清楚的日常例子。",
+   "start": 347.5,
+   "end": 352.2
+  },
+  {
+   "id": 59,
+   "speaker": "Emma",
+   "en": "What do we gain, and what do we lose?",
+   "zh": "我们得到了什么，又失去了什么？",
+   "start": 352.6,
+   "end": 354.9
+  },
+  {
+   "id": 60,
+   "speaker": "Lily",
+   "en": "Well, the gains are obvious.",
+   "zh": "好处是显而易见的。",
+   "start": 354.9,
+   "end": 356.5
+  },
+  {
+   "id": 61,
+   "speaker": "Lily",
+   "en": "After a long day, you can eat something hot and varied without shopping, cooking, or washing up, and for parents or people working shifts, that can be a genuine relief rather than a luxury.",
+   "zh": "漫长的一天之后，你不用买菜、做饭、洗碗就能吃上热乎多样的饭菜；对父母或轮班工作的人来说，这可能是真正的解脱，而不是奢侈。",
+   "start": 356.9,
+   "end": 368.6
+  },
+  {
+   "id": 62,
+   "speaker": "Emma",
+   "en": "But the losses are spread out, which makes them easy to ignore.",
+   "zh": "但损失是分散的，这让它们容易被忽略。",
+   "start": 369.0,
+   "end": 372.0
+  },
+  {
+   "id": 63,
+   "speaker": "Emma",
+   "en": "Delivery meals often cost considerably more than home cooking, they tend to contain more salt, oil, and sugar, and they arrive in layers of packaging that are thrown away within minutes.",
+   "zh": "外卖往往比自己做饭贵得多，往往含有更多的盐、油和糖，而且装在层层包装里，几分钟内就被扔掉。",
+   "start": 372.5,
+   "end": 382.4
+  },
+  {
+   "id": 64,
+   "speaker": "Lily",
+   "en": "And there is a skill question as well.",
+   "zh": "还有技能的问题。",
+   "start": 382.4,
+   "end": 384.8
+  },
+  {
+   "id": 65,
+   "speaker": "Lily",
+   "en": "If someone orders almost every meal, they may never learn the handful of simple dishes that would give them confidence in the kitchen, so cooking starts to feel like a special occasion instead of an ordinary ability.",
+   "zh": "如果一个人几乎每餐都点外卖，他可能永远学不会那几道能让自己在厨房里有信心的简单菜肴，于是做饭开始感觉像特殊场合，而不是日常能力。",
+   "start": 385.3,
+   "end": 397.5
+  },
+  {
+   "id": 66,
+   "speaker": "Emma",
+   "en": "Although, to be fair, some people discover new flavors through delivery and then try to recreate those dishes at home, so the effect is not always negative.",
+   "zh": "不过公平地说，有些人通过外卖发现新口味，然后试着在家复刻，所以影响并不总是负面的。",
+   "start": 397.7,
+   "end": 405.9
+  },
+  {
+   "id": 67,
+   "speaker": "Lily",
+   "en": "That is true, and that is why this topic needs hedging language, words like tend to, may, and in many cases, rather than absolute claims.",
+   "zh": "确实如此，这也是为什么这个话题需要留有余地的语言，比如 tend to、may、in many cases，而不是绝对化的断言。",
+   "start": 406.2,
+   "end": 416.3
+  },
+  {
+   "id": 68,
+   "speaker": "Emma",
+   "en": "Cashless payment is another interesting case.",
+   "zh": "无现金支付是另一个有意思的例子。",
+   "start": 416.6,
+   "end": 418.6
+  },
+  {
+   "id": 69,
+   "speaker": "Emma",
+   "en": "Tapping a phone is faster than counting coins, it reduces queues, and it creates a clear record of what you have spent.",
+   "zh": "用手机一碰比数硬币快，减少排队，还能清楚记录你花了什么。",
+   "start": 418.9,
+   "end": 425.3
+  },
+  {
+   "id": 70,
+   "speaker": "Lily",
+   "en": "On the other hand, when money becomes invisible, it can feel less real, so people may spend more freely than they would if they were handing over physical notes and watching their wallet become thinner.",
+   "zh": "另一方面，当钱变得看不见，它可能感觉不那么真实，于是人们花钱可能比掏出现金、看着钱包变薄时更随意。",
+   "start": 425.6,
+   "end": 437.1
+  },
+  {
+   "id": 71,
+   "speaker": "Emma",
+   "en": "There is also an inclusion issue.",
+   "zh": "还有包容性的问题。",
+   "start": 437.4,
+   "end": 438.8
+  },
+  {
+   "id": 72,
+   "speaker": "Emma",
+   "en": "Older people, or people without a smartphone or a bank account, can be excluded from services that younger, wealthier customers barely think about.",
+   "zh": "老年人，或者没有智能手机、没有银行账户的人，可能被排除在那些年轻、更富裕的顾客几乎不会多想的服务之外。",
+   "start": 438.8,
+   "end": 447.1
+  },
+  {
+   "id": 73,
+   "speaker": "Lily",
+   "en": "So convenience for the majority can quietly become inconvenience, or even exclusion, for a minority.",
+   "zh": "所以，对大多数人的便利，可能悄悄变成对少数人的不便，甚至排斥。",
+   "start": 447.6,
+   "end": 454.6
+  },
+  {
+   "id": 74,
+   "speaker": "Lily",
+   "en": "That is a point worth making in any discussion about technology and society.",
+   "zh": "这是任何关于技术与社会的讨论中都值得提出的一点。",
+   "start": 455.0,
+   "end": 459.6
+  },
+  {
+   "id": 75,
+   "speaker": "Emma",
+   "en": "Now let us move to writing and thinking, because that is where the debate becomes sharper.",
+   "zh": "现在我们来聊写作和思考，因为争论在这里变得更尖锐。",
+   "start": 460.0,
+   "end": 464.5
+  },
+  {
+   "id": 76,
+   "speaker": "Emma",
+   "en": "If a tool can draft an email, summarize a report, or suggest ideas, should we use it?",
+   "zh": "如果一个工具能起草邮件、总结报告或提出想法，我们应该用它吗？",
+   "start": 465.1,
+   "end": 470.4
+  },
+  {
+   "id": 77,
+   "speaker": "Lily",
+   "en": "My honest answer is yes, but with a condition.",
+   "zh": "我诚实的回答是：应该，但有一个条件。",
+   "start": 470.6,
+   "end": 473.3
+  },
+  {
+   "id": 78,
+   "speaker": "Lily",
+   "en": "The tool is most useful when you already understand the subject well enough to judge whether the output is accurate, relevant, and written in an appropriate tone.",
+   "zh": "当你对主题已经足够了解、能判断输出是否准确、相关、语气是否恰当时，这个工具最有用。",
+   "start": 473.9,
+   "end": 483.5
+  },
+  {
+   "id": 79,
+   "speaker": "Emma",
+   "en": "Whereas if you use it to avoid thinking altogether, you might produce a polished document while learning almost nothing, and then you would struggle to defend those ideas in a meeting.",
+   "zh": "而如果你用它来完全逃避思考，你可能产出一份光鲜的文件，却几乎什么都没学到，然后在会议上难以为那些想法辩护。",
+   "start": 483.7,
+   "end": 492.5
+  },
+  {
+   "id": 80,
+   "speaker": "Lily",
+   "en": "That is the trade-off in a professional setting.",
+   "zh": "这就是职业场景中的权衡。",
+   "start": 492.8,
+   "end": 495.4
+  },
+  {
+   "id": 81,
+   "speaker": "Lily",
+   "en": "Speed and polish, at the expense of understanding and, eventually, professional judgment.",
+   "zh": "速度和光鲜，以理解、以及最终的职业判断力为代价。",
+   "start": 495.4,
+   "end": 501.4
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "And judgment is precisely what employers value in more senior roles, because routine tasks are the easiest ones to automate, while deciding what matters, and what could go wrong, is much harder to hand over to a machine.",
+   "zh": "而判断力正是雇主在更资深岗位上看重的，因为常规任务最容易自动化，而决定什么重要、什么可能出错，要难得多交给机器。",
+   "start": 501.8,
+   "end": 514.2
+  },
+  {
+   "id": 83,
+   "speaker": "Lily",
+   "en": "Which brings us to expression number six, in the long run.",
+   "zh": "这就引出了第六个表达：in the long run，从长远来看。",
+   "start": 514.4,
+   "end": 518.1
+  },
+  {
+   "id": 84,
+   "speaker": "Emma",
+   "en": "In the long run means over a longer period of time, considering the eventual result rather than the immediate effect.",
+   "zh": "in the long run 的意思是在更长的时间里考虑最终结果，而不是眼前的影响。",
+   "start": 518.3,
+   "end": 524.6
+  },
+  {
+   "id": 85,
+   "speaker": "Emma",
+   "en": "It is often used to contrast short-term benefits with long-term consequences.",
+   "zh": "它常用来对比短期收益和长期后果。",
+   "start": 524.6,
+   "end": 529.5
+  },
+  {
+   "id": 86,
+   "speaker": "Lily",
+   "en": "For example, skipping exercise saves time today, but in the long run it increases the risk of health problems that will cost far more time and money.",
+   "zh": "比如，跳过锻炼今天省了时间，但从长远来看，它会增加健康问题的风险，而那将花费多得多的时间和金钱。",
+   "start": 529.9,
+   "end": 538.8
+  },
+  {
+   "id": 87,
+   "speaker": "Emma",
+   "en": "Or, a company that cuts training to save money this year may find, in the long run, that it has no experienced staff ready to take on more complex work.",
+   "zh": "或者，一家今年为了省钱削减培训的公司，从长远来看可能会发现，它没有经验丰富的员工来承担更复杂的工作。",
+   "start": 539.1,
+   "end": 547.5
+  },
+  {
+   "id": 88,
+   "speaker": "Lily",
+   "en": "So we can say that convenience usually wins in the short term, because the benefit is immediate and measurable, while the cost is delayed and harder to measure.",
+   "zh": "所以我们可以说，便利通常在短期内胜出，因为好处立竿见影、可衡量，而代价是延迟的、更难衡量的。",
+   "start": 547.7,
+   "end": 557.0
+  },
+  {
+   "id": 89,
+   "speaker": "Emma",
+   "en": "That measurement problem is important.",
+   "zh": "这种衡量问题很重要。",
+   "start": 557.3,
+   "end": 558.9
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "We can count the twenty minutes saved by ordering food, but we cannot easily count the confidence, health, or money we might have gained from cooking.",
+   "zh": "我们能算出点外卖省下的二十分钟，却很难算出做饭本可以带来的信心、健康或金钱。",
+   "start": 559.2,
+   "end": 566.5
+  },
+  {
+   "id": 91,
+   "speaker": "Lily",
+   "en": "And because the benefit is visible and the cost is diffuse, we naturally drift toward the convenient option, even when we suspect it is not the best choice overall.",
+   "zh": "而因为好处可见、代价分散，我们自然会滑向便利的选项，即使我们怀疑它总体上并不是最好的选择。",
+   "start": 566.8,
+   "end": 577.7
+  },
+  {
+   "id": 92,
+   "speaker": "Emma",
+   "en": "So what is the answer?",
+   "zh": "那答案是什么？",
+   "start": 578.0,
+   "end": 578.9
+  },
+  {
+   "id": 93,
+   "speaker": "Emma",
+   "en": "Should we reject convenience and go back to paper maps, cash, and cooking every meal from scratch?",
+   "zh": "我们应该拒绝便利，回到纸质地图、现金和每餐从零做起吗？",
+   "start": 579.2,
+   "end": 584.4
+  },
+  {
+   "id": 94,
+   "speaker": "Lily",
+   "en": "I do not think so, and that brings us to our final expression, to strike a balance.",
+   "zh": "我不这么认为，这就引出了我们最后一个表达：strike a balance，找到平衡。",
+   "start": 584.8,
+   "end": 590.5
+  },
+  {
+   "id": 95,
+   "speaker": "Emma",
+   "en": "To strike a balance means to find a sensible middle position between two extremes, so that you get some of the benefits of each without the worst disadvantages of either.",
+   "zh": "strike a balance 的意思是在两个极端之间找到明智的中间位置，让你得到两边的一部分好处，又避免两边最糟的缺点。",
+   "start": 590.8,
+   "end": 600.2
+  },
+  {
+   "id": 96,
+   "speaker": "Lily",
+   "en": "We often say strike a balance between two things.",
+   "zh": "我们常说 strike a balance between 两件事。",
+   "start": 600.5,
+   "end": 603.3
+  },
+  {
+   "id": 97,
+   "speaker": "Lily",
+   "en": "For example, parents try to strike a balance between giving children freedom and keeping them safe.",
+   "zh": "比如，父母试图在给孩子自由和保证孩子安全之间找到平衡。",
+   "start": 603.7,
+   "end": 609.3
+  },
+  {
+   "id": 98,
+   "speaker": "Emma",
+   "en": "Or a good manager strikes a balance between trusting a team to work independently and checking progress often enough to catch problems early.",
+   "zh": "或者，一位好经理在信任团队独立工作和足够频繁地检查进度以尽早发现问题之间找到平衡。",
+   "start": 609.6,
+   "end": 617.1
+  },
+  {
+   "id": 99,
+   "speaker": "Lily",
+   "en": "In our case, striking a balance might mean using navigation in a new city, but deliberately learning the route on a journey you make every week.",
+   "zh": "在我们的例子里，找到平衡可能意味着在新城市使用导航，但对每周都要走的路线，有意识地把它学会。",
+   "start": 617.3,
+   "end": 625.7
+  },
+  {
+   "id": 100,
+   "speaker": "Emma",
+   "en": "Or ordering delivery on genuinely busy evenings, while keeping two or three simple meals you can cook without thinking, so that cooking remains an option rather than a burden.",
+   "zh": "或者在真正忙碌的晚上点外卖，同时保留两三道不用动脑就能做的简单饭菜，让做饭始终是一个选项，而不是负担。",
+   "start": 625.9,
+   "end": 635.8
+  },
+  {
+   "id": 101,
+   "speaker": "Lily",
+   "en": "Now, let us put all of this into a discussion, because that is where these expressions really come alive.",
+   "zh": "现在，我们把这些放进一场讨论里，因为表达正是在讨论中真正活起来的。",
+   "start": 636.1,
+   "end": 642.1
+  },
+  {
+   "id": 102,
+   "speaker": "Lily",
+   "en": "Emma, I am going to argue for a low-convenience weekend, and I want you to push back.",
+   "zh": "Emma，我要为一个“低便利周末”辩护，我希望你反驳我。",
+   "start": 642.7,
+   "end": 648.3
+  },
+  {
+   "id": 103,
+   "speaker": "Emma",
+   "en": "All right, make your case.",
+   "zh": "好，说说你的理由。",
+   "start": 648.7,
+   "end": 649.7
+  },
+  {
+   "id": 104,
+   "speaker": "Emma",
+   "en": "What exactly are you proposing?",
+   "zh": "你具体提议什么？",
+   "start": 650.1,
+   "end": 651.6
+  },
+  {
+   "id": 105,
+   "speaker": "Lily",
+   "en": "I am proposing that for one weekend, we navigate without turn-by-turn directions, cook at least two meals from basic ingredients, pay in cash where possible, and write our own messages without asking a tool to draft them.",
+   "zh": "我提议用一个周末：不用逐段导航、至少用基本食材做两顿饭、能用现金时用现金、自己写消息而不让工具起草。",
+   "start": 652.0,
+   "end": 666.0
+  },
+  {
+   "id": 106,
+   "speaker": "Emma",
+   "en": "My first objection is that this sounds like a performance rather than a practical improvement.",
+   "zh": "我的第一个反对意见是，这听起来像一场表演，而不是实际的改进。",
+   "start": 666.1,
+   "end": 670.9
+  },
+  {
+   "id": 107,
+   "speaker": "Emma",
+   "en": "If I am late for an appointment, refusing to use a map does not make me more capable.",
+   "zh": "如果我约会要迟到了，拒绝用地图并不会让我更有能力。",
+   "start": 671.4,
+   "end": 675.5
+  },
+  {
+   "id": 108,
+   "speaker": "Emma",
+   "en": "It just makes me late.",
+   "zh": "那只会让我迟到。",
+   "start": 675.8,
+   "end": 676.8
+  },
+  {
+   "id": 109,
+   "speaker": "Lily",
+   "en": "That is fair, which is why I would choose a relaxed weekend rather than a working day.",
+   "zh": "有道理，所以我会选一个轻松的周末，而不是工作日。",
+   "start": 677.0,
+   "end": 682.0
+  },
+  {
+   "id": 110,
+   "speaker": "Lily",
+   "en": "The point is not to suffer.",
+   "zh": "重点不是吃苦。",
+   "start": 682.5,
+   "end": 684.0
+  },
+  {
+   "id": 111,
+   "speaker": "Lily",
+   "en": "The point is to discover which skills have eroded, because you cannot fix a weakness you have never noticed.",
+   "zh": "重点是发现哪些技能已经退化，因为你无法修复一个你从未注意到的弱点。",
+   "start": 684.4,
+   "end": 691.2
+  },
+  {
+   "id": 112,
+   "speaker": "Emma",
+   "en": "That is actually a persuasive argument.",
+   "zh": "这其实是个有说服力的论点。",
+   "start": 691.6,
+   "end": 693.4
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "When my phone died, the uncomfortable part was not the inconvenience itself.",
+   "zh": "当我手机没电时，不舒服的并不是不便本身。",
+   "start": 694.1,
+   "end": 698.6
+  },
+  {
+   "id": 114,
+   "speaker": "Emma",
+   "en": "It was realizing how many separate abilities I had handed over to a single device.",
+   "zh": "而是意识到我把多少种彼此独立的能力交给了同一台设备。",
+   "start": 699.0,
+   "end": 703.7
+  },
+  {
+   "id": 115,
+   "speaker": "Lily",
+   "en": "Exactly, and there is a resilience argument too.",
+   "zh": "没错，而且还有抗风险的论点。",
+   "start": 704.0,
+   "end": 706.7
+  },
+  {
+   "id": 116,
+   "speaker": "Lily",
+   "en": "Systems fail.",
+   "zh": "系统会失效。",
+   "start": 707.2,
+   "end": 707.9
+  },
+  {
+   "id": 117,
+   "speaker": "Lily",
+   "en": "Batteries run out, networks go down, and payment services occasionally stop working, so a person who can cope without them is simply less vulnerable.",
+   "zh": "电池会耗尽，网络会中断，支付服务偶尔也会停止工作，所以一个没有它们也能应对的人，就是不那么脆弱。",
+   "start": 708.4,
+   "end": 717.5
+  },
+  {
+   "id": 118,
+   "speaker": "Emma",
+   "en": "But is resilience the main benefit, or is there something more positive?",
+   "zh": "但抗风险是主要好处吗，还是有更积极的东西？",
+   "start": 717.8,
+   "end": 721.6
+  },
+  {
+   "id": 119,
+   "speaker": "Emma",
+   "en": "Because if the only argument is preparing for emergencies, most people will reasonably decide that the risk is too small to bother with.",
+   "zh": "因为如果唯一的论点是为紧急情况做准备，大多数人会合理地认为风险太小，不值得费事。",
+   "start": 722.0,
+   "end": 729.4
+  },
+  {
+   "id": 120,
+   "speaker": "Lily",
+   "en": "I think the positive argument is stronger.",
+   "zh": "我认为积极的论点更有力。",
+   "start": 729.6,
+   "end": 731.6
+  },
+  {
+   "id": 121,
+   "speaker": "Lily",
+   "en": "Cooking a meal for friends, finding your way through a new neighborhood, or writing a thoughtful message in your own words are satisfying in themselves, and that satisfaction is part of what convenience removes.",
+   "zh": "为朋友做一顿饭、在新社区里找到路、用自己的话写一条用心的消息，这些本身就令人满足，而这种满足感正是便利所带走的一部分。",
+   "start": 732.4,
+   "end": 744.1
+  },
+  {
+   "id": 122,
+   "speaker": "Emma",
+   "en": "I agree, although I would add a caution.",
+   "zh": "我同意，不过我会加一个提醒。",
+   "start": 744.5,
+   "end": 746.4
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "We should not romanticize the past.",
+   "zh": "我们不应该美化过去。",
+   "start": 746.9,
+   "end": 748.6
+  },
+  {
+   "id": 124,
+   "speaker": "Emma",
+   "en": "Before these tools existed, people spent enormous amounts of time on washing, carrying, queuing, and traveling, and that burden fell most heavily on women and on people with low incomes.",
+   "zh": "在这些工具出现之前，人们在洗涤、搬运、排队和出行上花费了大量时间，而这种负担最沉重地落在女性和低收入人群身上。",
+   "start": 749.2,
+   "end": 760.3
+  },
+  {
+   "id": 125,
+   "speaker": "Lily",
+   "en": "That is an essential point.",
+   "zh": "这是一个至关重要的观点。",
+   "start": 760.6,
+   "end": 762.0
+  },
+  {
+   "id": 126,
+   "speaker": "Lily",
+   "en": "Convenience has genuinely freed up time, and time is one of the most valuable resources anyone has.",
+   "zh": "便利确实解放了时间，而时间是任何人拥有的最宝贵的资源之一。",
+   "start": 762.4,
+   "end": 769.0
+  },
+  {
+   "id": 127,
+   "speaker": "Lily",
+   "en": "The question is what we do with the time we save.",
+   "zh": "问题是，我们用省下的时间做什么。",
+   "start": 769.4,
+   "end": 772.2
+  },
+  {
+   "id": 128,
+   "speaker": "Emma",
+   "en": "And that might be the sharpest question of all.",
+   "zh": "这也许是所有问题中最尖锐的一个。",
+   "start": 772.5,
+   "end": 774.5
+  },
+  {
+   "id": 129,
+   "speaker": "Emma",
+   "en": "If delivery saves you an hour and you spend that hour exercising, studying, or talking to your family, then the trade-off looks very favorable.",
+   "zh": "如果外卖为你省下一小时，而你用这一小时锻炼、学习或陪家人聊天，那么这种权衡看起来就非常划算。",
+   "start": 775.0,
+   "end": 783.0
+  },
+  {
+   "id": 130,
+   "speaker": "Lily",
+   "en": "Whereas if the saved hour disappears into scrolling through short videos, then you have paid more money for a less healthy meal in order to do something you do not even particularly enjoy.",
+   "zh": "而如果省下的一小时消失在刷短视频里，那么你就是花了更多的钱吃一顿更不健康的饭，去做一件你甚至并不特别享受的事。",
+   "start": 783.3,
+   "end": 794.3
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "So the problem is not convenience itself, but the combination of convenience and distraction, because the same phone that saves us time also competes very effectively for our attention.",
+   "zh": "所以问题不在于便利本身，而在于便利与分心的结合，因为同一部为我们省时间的手机，也在非常有效地争夺我们的注意力。",
+   "start": 794.7,
+   "end": 805.2
+  },
+  {
+   "id": 132,
+   "speaker": "Lily",
+   "en": "Which suggests a more realistic rule.",
+   "zh": "这提示了一条更现实的规则。",
+   "start": 805.5,
+   "end": 807.9
+  },
+  {
+   "id": 133,
+   "speaker": "Lily",
+   "en": "Use convenience deliberately, for a purpose you can name, rather than automatically, simply because the option is in front of you.",
+   "zh": "有意识地使用便利，为一个你能说得出的目的，而不是自动地、仅仅因为选项就在眼前。",
+   "start": 807.9,
+   "end": 815.4
+  },
+  {
+   "id": 134,
+   "speaker": "Emma",
+   "en": "I like that.",
+   "zh": "我喜欢这句话。",
+   "start": 815.6,
+   "end": 816.3
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "Deliberately rather than automatically.",
+   "zh": "有意识地，而不是自动地。",
+   "start": 816.6,
+   "end": 818.5
+  },
+  {
+   "id": 136,
+   "speaker": "Emma",
+   "en": "Can we turn that into practical advice for listeners?",
+   "zh": "我们能把它变成给听众的实用建议吗？",
+   "start": 819.1,
+   "end": 821.5
+  },
+  {
+   "id": 137,
+   "speaker": "Lily",
+   "en": "I think we can offer three small experiments.",
+   "zh": "我想我们可以提出三个小实验。",
+   "start": 821.9,
+   "end": 824.4
+  },
+  {
+   "id": 138,
+   "speaker": "Lily",
+   "en": "First, learn one regular route properly, so that you could explain it to someone else without looking at a screen.",
+   "zh": "第一，真正学会一条常走的路线，这样你不用看屏幕也能向别人说明怎么走。",
+   "start": 824.9,
+   "end": 831.4
+  },
+  {
+   "id": 139,
+   "speaker": "Emma",
+   "en": "Second, keep a small repertoire of simple meals, perhaps three dishes that use inexpensive ingredients and take less than thirty minutes, so that cooking is always a realistic option.",
+   "zh": "第二，保留一小套简单饭菜的拿手清单，比如三道用便宜食材、不到三十分钟就能做好的菜，这样做饭永远是现实的选项。",
+   "start": 831.8,
+   "end": 841.7
+  },
+  {
+   "id": 140,
+   "speaker": "Lily",
+   "en": "And third, when you use a tool to write or summarize something important, read the result critically and change it in your own words, because that is how you keep your judgment sharp.",
+   "zh": "第三，当你用工具写作或总结重要的东西时，批判性地阅读结果，并用自己的话改写，因为这是保持判断力敏锐的方法。",
+   "start": 841.9,
+   "end": 852.3
+  },
+  {
+   "id": 141,
+   "speaker": "Emma",
+   "en": "Those are modest suggestions, but that is precisely why they might work.",
+   "zh": "这些建议并不夸张，但正因如此它们才可能管用。",
+   "start": 852.5,
+   "end": 856.4
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "Nobody is going to abandon their phone, and honestly, nobody should have to.",
+   "zh": "没有人会抛弃自己的手机，说实话，也没有人应该被迫这样做。",
+   "start": 856.8,
+   "end": 860.9
+  },
+  {
+   "id": 143,
+   "speaker": "Lily",
+   "en": "Right.",
+   "zh": "对。",
+   "start": 861.1,
+   "end": 861.4
+  },
+  {
+   "id": 144,
+   "speaker": "Lily",
+   "en": "The goal is not to reject modern life.",
+   "zh": "目标不是拒绝现代生活。",
+   "start": 861.6,
+   "end": 863.7
+  },
+  {
+   "id": 145,
+   "speaker": "Lily",
+   "en": "The goal is to remain a person who could cope without it for a while, and who chooses convenience rather than depending on it completely.",
+   "zh": "目标是做一个没有它也能应对一阵子的人，一个选择便利、而不是完全依赖它的人。",
+   "start": 864.0,
+   "end": 871.5
+  },
+  {
+   "id": 146,
+   "speaker": "Emma",
+   "en": "Let us do a quick recap of today's seven expressions before we finish.",
+   "zh": "在结束之前，我们快速回顾一下今天的七个表达。",
+   "start": 872.0,
+   "end": 875.8
+  },
+  {
+   "id": 147,
+   "speaker": "Lily",
+   "en": "Number one, a trade-off, a choice in which gaining one advantage means accepting a disadvantage.",
+   "zh": "第一，a trade-off，一种得到一个好处就意味着接受一个不利之处的选择。",
+   "start": 876.3,
+   "end": 882.0
+  },
+  {
+   "id": 148,
+   "speaker": "Lily",
+   "en": "The trade-off is speed against quality.",
+   "zh": "比如速度与质量之间的权衡。",
+   "start": 882.8,
+   "end": 885.3
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "Number two, at the expense of, meaning one thing improves while another suffers.",
+   "zh": "第二，at the expense of，意思是一件事改善而另一件事受损。",
+   "start": 885.5,
+   "end": 890.4
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "We should not save time at the expense of our health.",
+   "zh": "我们不应该以健康为代价节省时间。",
+   "start": 890.9,
+   "end": 893.9
+  },
+  {
+   "id": 151,
+   "speaker": "Lily",
+   "en": "Number three, take something for granted, to assume it will always be available and stop appreciating it.",
+   "zh": "第三，take something for granted，假定它永远可用而不再珍惜它。",
+   "start": 893.9,
+   "end": 899.9
+  },
+  {
+   "id": 152,
+   "speaker": "Lily",
+   "en": "We take electricity for granted until the power goes out.",
+   "zh": "我们把电视为理所当然，直到停电。",
+   "start": 900.3,
+   "end": 903.5
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "Number four, erode, to gradually wear away or weaken something.",
+   "zh": "第四，erode，逐渐磨损或削弱某物。",
+   "start": 903.7,
+   "end": 907.7
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "Constant interruptions can erode your concentration.",
+   "zh": "持续不断的打扰会侵蚀你的专注力。",
+   "start": 908.2,
+   "end": 910.9
+  },
+  {
+   "id": 155,
+   "speaker": "Lily",
+   "en": "Number five, rely heavily on, and its noun, over-reliance.",
+   "zh": "第五，rely heavily on，以及它的名词 over-reliance。",
+   "start": 911.2,
+   "end": 915.7
+  },
+  {
+   "id": 156,
+   "speaker": "Lily",
+   "en": "Many small businesses rely heavily on delivery platforms.",
+   "zh": "许多小企业高度依赖外卖平台。",
+   "start": 916.2,
+   "end": 919.4
+  },
+  {
+   "id": 157,
+   "speaker": "Emma",
+   "en": "Number six, in the long run, considering the eventual result over time.",
+   "zh": "第六，in the long run，从长远考虑最终结果。",
+   "start": 919.9,
+   "end": 924.0
+  },
+  {
+   "id": 158,
+   "speaker": "Emma",
+   "en": "In the long run, small daily habits matter more than occasional big efforts.",
+   "zh": "从长远来看，每天的小习惯比偶尔的大努力更重要。",
+   "start": 924.5,
+   "end": 928.8
+  },
+  {
+   "id": 159,
+   "speaker": "Lily",
+   "en": "And number seven, strike a balance, to find a sensible middle position between two extremes.",
+   "zh": "第七，strike a balance，在两个极端之间找到明智的中间位置。",
+   "start": 929.3,
+   "end": 934.6
+  },
+  {
+   "id": 160,
+   "speaker": "Lily",
+   "en": "We need to strike a balance between convenience and independence.",
+   "zh": "我们需要在便利与独立之间找到平衡。",
+   "start": 935.1,
+   "end": 938.4
+  },
+  {
+   "id": 161,
+   "speaker": "Emma",
+   "en": "Here is a small challenge for this week.",
+   "zh": "这是本周的一个小挑战。",
+   "start": 938.9,
+   "end": 940.5
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "Choose one convenience you use automatically, and ask yourself two questions.",
+   "zh": "选择一个你自动使用的便利，问自己两个问题。",
+   "start": 940.9,
+   "end": 944.8
+  },
+  {
+   "id": 163,
+   "speaker": "Emma",
+   "en": "What does it save me, and what might it be costing me in the long run?",
+   "zh": "它为我省下了什么？从长远来看，它又可能让我付出什么代价？",
+   "start": 945.3,
+   "end": 949.2
+  },
+  {
+   "id": 164,
+   "speaker": "Lily",
+   "en": "And if you discover a skill that has quietly eroded, do not feel guilty about it.",
+   "zh": "如果你发现一项技能悄悄退化了，不要为此感到内疚。",
+   "start": 949.2,
+   "end": 954.3
+  },
+  {
+   "id": 165,
+   "speaker": "Lily",
+   "en": "Just practice it once, in a low-pressure situation, and notice how quickly it starts to come back.",
+   "zh": "只需要在低压力的情形下练习一次，你就会注意到它开始恢复得有多快。",
+   "start": 954.6,
+   "end": 960.2
+  },
+  {
+   "id": 166,
+   "speaker": "Emma",
+   "en": "That is a good place to stop.",
+   "zh": "这是个很好的收尾点。",
+   "start": 960.5,
+   "end": 961.7
+  },
+  {
+   "id": 167,
+   "speaker": "Emma",
+   "en": "Thank you for listening, and we will see you tomorrow with a brand new topic.",
+   "zh": "感谢收听，我们明天带着全新的话题再见。",
+   "start": 962.1,
+   "end": 965.5
+  },
+  {
+   "id": 168,
+   "speaker": "Lily",
+   "en": "Take care, everyone, and enjoy the rest of your day.",
+   "zh": "大家保重，享受今天剩下的时光。",
+   "start": 965.7,
+   "end": 968.2
+  }
+ ],
+ "expressions": [
+  {
+   "phrase": "a trade-off",
+   "meaning_zh": "权衡取舍：得到一个好处就必须接受一个不利之处",
+   "example_en": "The trade-off is speed against quality.",
+   "example_zh": "这是速度与质量之间的权衡。"
+  },
+  {
+   "phrase": "at the expense of",
+   "meaning_zh": "以……为代价",
+   "example_en": "We should not save time at the expense of our health.",
+   "example_zh": "我们不应该以健康为代价节省时间。"
+  },
+  {
+   "phrase": "take something for granted",
+   "meaning_zh": "把某事视为理所当然，不再珍惜",
+   "example_en": "We take electricity for granted until the power goes out.",
+   "example_zh": "我们把电视为理所当然，直到停电。"
+  },
+  {
+   "phrase": "erode",
+   "meaning_zh": "逐渐磨损、侵蚀、削弱",
+   "example_en": "Constant interruptions can erode your concentration.",
+   "example_zh": "持续不断的打扰会侵蚀你的专注力。"
+  },
+  {
+   "phrase": "rely heavily on / over-reliance",
+   "meaning_zh": "高度依赖 / 过度依赖",
+   "example_en": "Many small businesses rely heavily on delivery platforms.",
+   "example_zh": "许多小企业高度依赖外卖平台。"
+  },
+  {
+   "phrase": "in the long run",
+   "meaning_zh": "从长远来看",
+   "example_en": "In the long run, small daily habits matter more than occasional big efforts.",
+   "example_zh": "从长远来看，每天的小习惯比偶尔的大努力更重要。"
+  },
+  {
+   "phrase": "strike a balance",
+   "meaning_zh": "在两个极端之间找到平衡",
+   "example_en": "We need to strike a balance between convenience and independence.",
+   "example_zh": "我们需要在便利与独立之间找到平衡。"
+  }
+ ],
+ "shadowing": [
+  "The trade-off is speed against quality, or convenience against independence.",
+  "We might save time at the expense of our own skills.",
+  "Constant interruptions can erode your concentration.",
+  "Use convenience deliberately, for a purpose you can name, rather than automatically.",
+  "We need to strike a balance between convenience and independence."
+ ]
+}
