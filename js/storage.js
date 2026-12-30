@@ -1,5 +1,5 @@
 const memory = new Map();
-const defaults = { rate: 1, displayMode: 'bilingual', autoScroll: true, theme: 'system' };
+const defaults = { rate: 1, displayMode: 'bilingual', autoScroll: true, theme: 'system', playMode: 'list' };
 
 function read(key, fallback) {
   if (memory.has(key)) return memory.get(key);

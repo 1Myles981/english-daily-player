@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   escapeHtml, isExternalUrl, resolveAssetUrl, formatTime, findActiveSentenceIndex,
-  getSentenceLoopRange, matchShadowingSentence, filterEpisodes
+  getSentenceLoopRange, matchShadowingSentence, filterEpisodes,
+  PLAY_MODES, normalizePlayMode, nextPlayMode, pickNextEpisode
 } from '../js/utils.js';
 
 test('escapeHtml encodes HTML metacharacters and tolerates empty values', () => {
@@ -70,4 +71,42 @@ test('episode filtering combines free text with exact topic', () => {
   assert.deepEqual(filterEpisodes(episodes, { query: 'station', topic: 'daily' }), []);
   assert.deepEqual(filterEpisodes(episodes, { topic: 'trav' }), []);
   assert.deepEqual(filterEpisodes(episodes, { topic: '' }), episodes);
+});
+
+test('normalizePlayMode accepts valid modes and falls back to list', () => {
+  assert.deepEqual(PLAY_MODES, ['list', 'single', 'shuffle']);
+  assert.equal(normalizePlayMode('list'), 'list');
+  assert.equal(normalizePlayMode('single'), 'single');
+  assert.equal(normalizePlayMode('shuffle'), 'shuffle');
+  for (const bad of ['invalid', '', null, undefined, 123]) {
+    assert.equal(normalizePlayMode(bad), 'list');
+  }
+});
+
+test('nextPlayMode cycles list -> single -> shuffle -> list', () => {
+  assert.equal(nextPlayMode('list'), 'single');
+  assert.equal(nextPlayMode('single'), 'shuffle');
+  assert.equal(nextPlayMode('shuffle'), 'list');
+  assert.equal(nextPlayMode('unknown'), 'single');
+});
+
+test('pickNextEpisode handles empty, single, list wrap, and non-repeating shuffle', () => {
+  assert.equal(pickNextEpisode([], 'a', 'list'), null);
+  assert.equal(pickNextEpisode(null, 'a', 'shuffle'), null);
+  const only = [{ slug: 'only' }];
+  for (const mode of PLAY_MODES) {
+    assert.equal(pickNextEpisode(only, 'only', mode), only[0]);
+  }
+  const eps = [{ slug: 'a' }, { slug: 'b' }, { slug: 'c' }];
+  assert.equal(pickNextEpisode(eps, 'b', 'single'), eps[1]);
+  assert.equal(pickNextEpisode(eps, 'missing', 'single'), eps[0]);
+  assert.equal(pickNextEpisode(eps, 'a', 'list'), eps[1]);
+  assert.equal(pickNextEpisode(eps, 'c', 'list'), eps[0]);
+  assert.equal(pickNextEpisode(eps, 'missing', 'list'), eps[0]);
+  assert.equal(pickNextEpisode(eps, 'b', 'shuffle', () => 0), eps[0]);
+  assert.equal(pickNextEpisode(eps, 'b', 'shuffle', () => 0.5), eps[2]);
+  assert.equal(pickNextEpisode(eps, 'b', 'shuffle', () => 0.9999), eps[2]);
+  assert.equal(pickNextEpisode(eps, 'b', 'shuffle', () => 1), eps[2]);
+  assert.equal(pickNextEpisode(eps, 'missing', 'shuffle', () => 0.5), eps[1]);
+  assert.equal(pickNextEpisode(eps, 'a', 'shuffle', () => NaN), eps[1]);
 });

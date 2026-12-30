@@ -298,6 +298,22 @@ progress::-webkit-progress-value { background: var(--accent) }
   box-shadow: 0 -8px 28px #42271009;
   padding: 10px 0 calc(14px + var(--bottom));
 }
+.dock .reading { position: relative }
+.mode-toast {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 10px);
+  transform: translateX(-50%);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  pointer-events: none;
+  white-space: nowrap;
+}
 #loop-banner { display: flex; gap: 8px; align-items: center; font-size: 13px; padding: 6px 12px; background: var(--tint); color: var(--rust); border-radius: 10px }
 #loop-banner button { margin-left: auto; padding: 4px 0 4px 8px; font-weight: 600 }
 #loop-banner svg { width: 16px }
@@ -319,7 +335,8 @@ progress::-webkit-progress-value { background: var(--accent) }
 #rewind svg, #forward svg { width: 32px; height: 32px; stroke-width: 1.5 }
 #play { width: 60px; height: 60px }
 #play svg { width: 28px; height: 28px }
-#repeat[aria-pressed="true"] { color: var(--rust); background: var(--tint); border-radius: 50% }
+#repeat { border-radius: 50% }
+#repeat[data-play-mode="single"], #repeat[data-play-mode="shuffle"] { color: var(--rust); background: var(--tint) }
 
 @media (min-width: 520px) {
   .wrap, .reading { width: calc(100% - 64px) }

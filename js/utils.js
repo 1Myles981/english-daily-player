@@ -60,3 +60,27 @@ export function filterEpisodes(episodes, { query = '', topic = 'all' } = {}) {
     [ep.title, ep.summary_zh, ep.date, ep.episode, ep.topic, ep.level]
       .some(value => String(value ?? '').toLowerCase().includes(term)));
 }
+
+export const PLAY_MODES = ['list', 'single', 'shuffle'];
+
+export function normalizePlayMode(mode) {
+  return PLAY_MODES.includes(mode) ? mode : 'list';
+}
+
+export function nextPlayMode(mode) {
+  const current = normalizePlayMode(mode);
+  return PLAY_MODES[(PLAY_MODES.indexOf(current) + 1) % PLAY_MODES.length];
+}
+
+export function pickNextEpisode(episodes, currentSlug, playMode, randomFn = Math.random) {
+  if (!Array.isArray(episodes) || episodes.length === 0) return null;
+  const mode = normalizePlayMode(playMode);
+  const idx = episodes.findIndex(ep => ep.slug === currentSlug);
+  if (mode === 'single') return idx >= 0 ? episodes[idx] : episodes[0];
+  if (mode === 'list') return idx >= 0 ? episodes[(idx + 1) % episodes.length] : episodes[0];
+  if (episodes.length === 1) return episodes[0];
+  const candidates = idx >= 0 ? episodes.filter((_, i) => i !== idx) : episodes;
+  const r = Number(randomFn());
+  const pick = Math.min(candidates.length - 1, Math.max(0, Math.floor((Number.isFinite(r) ? r : 0) * candidates.length)));
+  return candidates[pick];
+}

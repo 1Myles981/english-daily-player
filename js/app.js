@@ -1,13 +1,20 @@
 import {
   filterEpisodes, findActiveSentenceIndex, formatTime, getSentenceLoopRange,
-  hasTiming, isExternalUrl, matchShadowingSentence, resolveAssetUrl
+  hasTiming, isExternalUrl, matchShadowingSentence, nextPlayMode,
+  normalizePlayMode, pickNextEpisode, resolveAssetUrl
 } from './utils.js';
 import { getChecks, getPreferences, getProgress, saveChecks, savePreferences, saveProgress } from './storage.js';
 
 const $ = selector => document.querySelector(selector);
 const audio = $('#audio');
 const prefs = getPreferences();
+prefs.playMode = normalizePlayMode(prefs.playMode);
 const rates = [0.75, 0.85, 1, 1.25, 1.5];
+const playModes = {
+  list: { icon: 'repeat', label: '列表循环', next: '单曲循环' },
+  single: { icon: 'repeat-one', label: '单曲循环', next: '随机播放' },
+  shuffle: { icon: 'shuffle', label: '随机播放', next: '列表循环' }
+};
 const train = './icons/morning-train.svg';
 const demoPath = './demo/episode.json';
 const topics = { travel: '旅行', daily: '日常', work: '职场', food: '美食', shopping: '购物' };
@@ -17,6 +24,7 @@ let episodes = [];
 let demo;
 let topic = 'all';
 let episode;
+let currentEntry = null;
 let key;
 let tab;
 let active = -1;
@@ -25,6 +33,7 @@ let quiz = false;
 let lastSaved = 0;
 let finished = false;
 let frame;
+let toastTimer;
 let routeId = 0;
 let localBlob;
 
@@ -206,12 +215,15 @@ $('#back').onclick = () => {
 };
 window.addEventListener('popstate', () => route());
 
-async function route(autoplay = false) {
+async function route(autoplay = false, restart = false) {
   const id = ++routeId;
+  clearTimeout(toastTimer);
+  $('#mode-toast').hidden = true;
   if (episode) {
     persist();
     audio.pause();
     episode = null;
+    currentEntry = null;
     audio.onloadedmetadata = null;
     audio.removeAttribute('src');
     audio.load();
@@ -247,9 +259,10 @@ async function route(autoplay = false) {
     const source = resolveAssetUrl(base, data.audio);
     if (!source || !Array.isArray(data.sentences)) throw new Error('节目数据不完整');
     episode = data;
+    currentEntry = entry;
     key = sample ? 'demo:17' : 'ep:' + entry.slug;
     const cover = sample ? train : resolveAssetUrl(base, data.cover) || entry.cover;
-    setupPlayer(source, cover, sample, autoplay);
+    setupPlayer(source, cover, sample, autoplay, restart);
   } catch (error) {
     if (id === routeId) {
       $('#now-title').textContent = '加载失败';
@@ -258,7 +271,7 @@ async function route(autoplay = false) {
   }
 }
 
-function setupPlayer(source, cover, sample, autoplay) {
+function setupPlayer(source, cover, sample, autoplay, restart = false) {
   const saved = getProgress(key);
   finished = saved.completed;
   active = loopIndex = -1;
@@ -275,9 +288,7 @@ function setupPlayer(source, cover, sample, autoplay) {
   $('#meta').prepend(element('span', '', episode.date));
   $('#summary').textContent = episode.summary_zh || '';
   $('#demo-note').hidden = !sample;
-  audio.loop = false;
-  pressed($('#repeat'), false);
-  loadAudio(source, finished ? 0 : saved.time);
+  loadAudio(source, restart || finished ? 0 : saved.time);
   updatePrefs();
   renderPanel();
   showLoop();
@@ -314,12 +325,31 @@ function loadAudio(source, resumeAt) {
   audio.src = source;
 }
 
+function syncPlayMode() {
+  const mode = normalizePlayMode(prefs.playMode);
+  const info = playModes[mode];
+  $('#repeat use').setAttribute('href', '#i-' + info.icon);
+  $('#repeat').dataset.playMode = mode;
+  $('#repeat').ariaLabel = '当前播放模式：' + info.label + '，点击切换为' + info.next;
+  $('#repeat').title = info.label + '（点击切换）';
+  audio.loop = mode === 'single' && loopIndex < 0;
+}
+
+function showModeToast(text) {
+  const toast = $('#mode-toast');
+  toast.textContent = text;
+  toast.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { toast.hidden = true; }, 1600);
+}
+
 function updatePrefs() {
   for (const mode of document.querySelectorAll('[data-mode]')) pressed(mode, mode.dataset.mode === prefs.displayMode);
   pressed($('#follow'), prefs.autoScroll);
   audio.playbackRate = prefs.rate;
   $('#speed').textContent = (prefs.rate === 1 ? '1.0' : prefs.rate) + 'x';
   $('#player').dataset.mode = prefs.displayMode;
+  syncPlayMode();
 }
 
 for (const mode of document.querySelectorAll('[data-mode]')) {
@@ -507,6 +537,7 @@ function showLoop() {
 function cancelLoop() {
   if (loopIndex < 0) return;
   loopIndex = -1;
+  syncPlayMode();
   showLoop();
 }
 
@@ -515,8 +546,7 @@ function toggleLoop(index) {
   const range = getSentenceLoopRange(episode.sentences[index], duration());
   if (!range || range.start >= range.end) return;
   loopIndex = index;
-  audio.loop = false;
-  pressed($('#repeat'), false);
+  syncPlayMode();
   showLoop();
   audio.currentTime = range.start;
   play();
@@ -567,8 +597,10 @@ $('#forward').onclick = () => seek(audio.currentTime + 10);
 $('#scrub').oninput = event => seek(event.target.valueAsNumber);
 $('#repeat').onclick = () => {
   cancelLoop();
-  audio.loop = !audio.loop;
-  pressed($('#repeat'), audio.loop);
+  prefs.playMode = nextPlayMode(prefs.playMode);
+  savePreferences(prefs);
+  syncPlayMode();
+  showModeToast('已切换：' + playModes[prefs.playMode].label);
 };
 
 // timeupdate alone can arrive a quarter-second late at a sentence boundary.
@@ -590,10 +622,23 @@ audio.onpause = () => {
   persist();
 };
 audio.onended = () => {
-  if (episode && loopIndex >= 0) {
+  if (!episode) return;
+  if (loopIndex >= 0) {
     audio.currentTime = getSentenceLoopRange(episode.sentences[loopIndex], duration()).start;
     play();
-  } else persist();
+    return;
+  }
+  persist();
+  const mode = normalizePlayMode(prefs.playMode);
+  if (mode === 'single' || !currentEntry || episodes.length <= 1) {
+    audio.currentTime = 0;
+    play();
+    return;
+  }
+  const nextEp = pickNextEpisode(episodes, currentEntry.slug, mode);
+  if (!nextEp) return;
+  history.replaceState(history.state, '', '#episode=' + encodeURIComponent(nextEp.slug));
+  route(true, true);
 };
 audio.onerror = audioError;
 audio.ontimeupdate = audio.ondurationchange = sync;
