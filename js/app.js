@@ -36,6 +36,8 @@ let frame;
 let toastTimer;
 let routeId = 0;
 let localBlob;
+let primedSource = '';
+let wantPlay = false;
 let scroller = null;
 let guide = null;
 let guideBtn = null;
@@ -153,7 +155,7 @@ function renderList() {
   const filtered = filterEpisodes(episodes, { query: $('#query').value, topic });
   if (!filtered.length && episodes.length) list.append(element('p', 'center', '没有匹配的节目，试试其他关键词或主题。'));
   for (const ep of filtered) {
-    const row = button('', 'row card', () => openEpisode(ep, false));
+    const row = button('', 'row card', () => openEpisode(ep, true));
     const info = element('span', 'row-info');
     info.append(element('span', 'badge', number(ep)), element('span', '', ep.date));
     const saved = getProgress('ep:' + ep.slug);
@@ -212,9 +214,21 @@ $('#refresh').onclick = () => loadHome(true);
 $('#query').oninput = renderList;
 $('#preview').onclick = () => openEpisode(null);
 
+function switchToEpisode(ep, { replace = false, restart = false, autoplay = true } = {}) {
+  if (episode) persist();
+  const source = ep ? ep.audio : './demo/audio.wav';
+  const saved = getProgress(ep ? 'ep:' + ep.slug : 'demo:17');
+  const resumeAt = restart || saved.completed ? 0 : saved.time;
+  const hash = ep ? '#episode=' + encodeURIComponent(ep.slug) : '#demo';
+  const preloaded = autoplay && source ? source : '';
+  if (preloaded) primeAudio(source, resumeAt, true);
+  if (replace) history.replaceState(history.state, '', hash);
+  else history.pushState({ player: true }, '', hash);
+  route(autoplay, restart, preloaded);
+}
+
 function openEpisode(ep, autoplay = true) {
-  history.pushState({ player: true }, '', ep ? '#episode=' + encodeURIComponent(ep.slug) : '#demo');
-  route(autoplay);
+  switchToEpisode(ep, { replace: false, restart: false, autoplay });
 }
 
 $('#back').onclick = () => {
@@ -243,7 +257,7 @@ function clearBrowsing(refollow = false) {
   if (refollow && prefs.autoScroll && !audio.paused && active >= 0) follow();
 }
 
-async function route(autoplay = false, restart = false) {
+async function route(autoplay = false, restart = false, preloadedSource = '') {
   const id = ++routeId;
   clearTimeout(toastTimer);
   $('#mode-toast').hidden = true;
@@ -253,20 +267,33 @@ async function route(autoplay = false, restart = false) {
   scroller = guide = guideBtn = guideTime = leadDots = null;
   lineNodes = [];
   timedEntries = [];
+  const sample = location.hash === '#demo' || new URLSearchParams(location.search).get('demo') === '1';
+  const playing = sample || location.hash.startsWith('#episode=');
   if (episode) {
-    persist();
-    audio.pause();
+    if (!preloadedSource) persist();
     episode = null;
     currentEntry = null;
+    if (!preloadedSource || !playing) {
+      primedSource = '';
+      wantPlay = false;
+      audio.pause();
+      audio.onloadedmetadata = null;
+      audio.removeAttribute('src');
+      audio.load();
+      if (localBlob) URL.revokeObjectURL(localBlob);
+      localBlob = null;
+    }
+    if ('mediaSession' in navigator) navigator.mediaSession.metadata = null;
+  } else if (!playing) {
+    primedSource = '';
+    wantPlay = false;
+    audio.pause();
     audio.onloadedmetadata = null;
     audio.removeAttribute('src');
     audio.load();
     if (localBlob) URL.revokeObjectURL(localBlob);
     localBlob = null;
-    if ('mediaSession' in navigator) navigator.mediaSession.metadata = null;
   }
-  const sample = location.hash === '#demo' || new URLSearchParams(location.search).get('demo') === '1';
-  const playing = sample || location.hash.startsWith('#episode=');
   $('#player').hidden = !playing;
   $('#home').hidden = playing;
   window.scrollTo(0, 0);
@@ -298,7 +325,7 @@ async function route(autoplay = false, restart = false) {
     currentEntry = entry;
     key = sample ? 'demo:17' : 'ep:' + entry.slug;
     const cover = sample ? train : resolveAssetUrl(base, data.cover) || entry.cover;
-    setupPlayer(source, cover, sample, autoplay, restart);
+    setupPlayer(source, cover, sample, autoplay, restart, preloadedSource);
   } catch (error) {
     if (id === routeId) {
       $('#now-title').textContent = '加载失败';
@@ -307,7 +334,7 @@ async function route(autoplay = false, restart = false) {
   }
 }
 
-function setupPlayer(source, cover, sample, autoplay, restart = false) {
+function setupPlayer(source, cover, sample, autoplay, restart = false, preloadedSource = '') {
   const saved = getProgress(key);
   finished = saved.completed;
   active = loopIndex = -1;
@@ -326,41 +353,64 @@ function setupPlayer(source, cover, sample, autoplay, restart = false) {
   $('#meta').prepend(element('span', '', episode.date));
   $('#summary').textContent = episode.summary_zh || '';
   $('#demo-note').hidden = !sample;
-  loadAudio(source, restart || finished ? 0 : saved.time);
+  if (!(preloadedSource && source === preloadedSource)) {
+    primeAudio(source, restart || finished ? 0 : saved.time, autoplay);
+  }
   updatePrefs();
   renderPanel();
   showLoop();
   updatePlay();
   sync();
   setupMediaSession(cover);
-  if (autoplay) play();
+  if (autoplay && audio.paused && wantPlay) play();
 }
 
-function loadAudio(source, resumeAt) {
-  const id = routeId;
+function primeAudio(source, resumeAt = 0, autoplay = true) {
+  if (localBlob) {
+    URL.revokeObjectURL(localBlob);
+    localBlob = null;
+  }
+  primedSource = source;
+  wantPlay = Boolean(autoplay);
+  audio.loop = false;
+  loadAudio(source, resumeAt, autoplay);
+}
+
+function loadAudio(source, resumeAt, autoplay = false) {
+  const targetSource = source;
   audio.onloadedmetadata = async () => {
+    if (targetSource !== primedSource) return;
+    audio.playbackRate = prefs.rate;
     // Python's http.server can return the entire file with a zero-length seekable range.
     if (!localBlob && !isExternalUrl(source) && audio.seekable.length && audio.seekable.end(0) === 0) {
       try {
         const response = await fetch(source);
         if (!response.ok) throw new Error('HTTP ' + response.status);
         const blob = await response.blob();
-        if (id !== routeId) return;
-        const playing = !audio.paused;
+        if (targetSource !== primedSource) return;
+        const shouldPlay = wantPlay || !audio.paused;
         localBlob = URL.createObjectURL(blob);
         audio.src = localBlob;
         audio.playbackRate = prefs.rate;
-        if (playing) play();
+        if (shouldPlay) play();
         return;
       } catch {
-        if (id === routeId) message($('#player-error'), '音频仅支持顺序播放，暂时无法跳转。');
+        if (targetSource === primedSource) message($('#player-error'), '音频仅支持顺序播放，暂时无法跳转。');
       }
     }
-    if (id !== routeId) return;
+    if (targetSource !== primedSource) return;
     if (resumeAt > 0 && resumeAt < duration()) audio.currentTime = resumeAt;
     sync();
+    if (wantPlay && audio.paused) play();
   };
   audio.src = source;
+  audio.playbackRate = prefs.rate;
+  if (autoplay) {
+    audio.play().catch(error => {
+      if (error.name === 'NotAllowedError') message($('#player-error'), '浏览器已阻止自动播放，请点底部播放按钮。');
+      else if (error.name !== 'AbortError') audioError();
+    });
+  }
 }
 
 function syncPlayMode() {
@@ -715,8 +765,14 @@ function audioError() {
   if (episode) message($('#player-error'), '音频无法播放，请检查网络或音频文件后重试。');
 }
 
+function pauseAudio() {
+  wantPlay = false;
+  audio.pause();
+}
+
 async function play() {
-  if (!episode) return;
+  if (!episode && !primedSource) return;
+  wantPlay = true;
   message($('#player-error'));
   try {
     await audio.play();
@@ -728,7 +784,7 @@ async function play() {
 
 function togglePlay() {
   if (audio.paused) play();
-  else audio.pause();
+  else pauseAudio();
 }
 
 $('#cancel-loop').onclick = cancelLoop;
@@ -753,6 +809,8 @@ function watchLoop() {
 }
 
 audio.onplay = () => {
+  audio.playbackRate = prefs.rate;
+  wantPlay = true;
   updatePlay();
   cancelAnimationFrame(frame);
   watchLoop();
@@ -778,8 +836,7 @@ audio.onended = () => {
   }
   const nextEp = pickNextEpisode(episodes, currentEntry.slug, mode);
   if (!nextEp) return;
-  history.replaceState(history.state, '', '#episode=' + encodeURIComponent(nextEp.slug));
-  route(true, true);
+  switchToEpisode(nextEp, { replace: true, restart: true, autoplay: true });
 };
 audio.onerror = audioError;
 audio.ontimeupdate = audio.ondurationchange = sync;
@@ -792,11 +849,24 @@ function setupMediaSession(cover) {
     title: episode.title, artist: '每日英语对话',
     artwork: [{ src: cover || './icons/icon-512.png' }]
   });
+  const canSwitch = Boolean(currentEntry && episodes.length > 1);
   const handlers = {
-    play, pause: () => audio.pause(),
+    play,
+    pause: pauseAudio,
     seekbackward: event => seek(audio.currentTime - (event.seekOffset || 5)),
     seekforward: event => seek(audio.currentTime + (event.seekOffset || 10)),
-    seekto: event => seek(event.seekTime)
+    seekto: event => seek(event.seekTime),
+    nexttrack: canSwitch ? () => {
+      const mode = normalizePlayMode(prefs.playMode) === 'shuffle' ? 'shuffle' : 'list';
+      const nextEp = pickNextEpisode(episodes, currentEntry.slug, mode);
+      if (nextEp) switchToEpisode(nextEp, { replace: true, restart: true, autoplay: true });
+    } : null,
+    previoustrack: canSwitch ? () => {
+      const idx = episodes.findIndex(e => e.slug === currentEntry.slug);
+      if (idx < 0) return;
+      const prevEp = episodes[(idx - 1 + episodes.length) % episodes.length];
+      switchToEpisode(prevEp, { replace: true, restart: true, autoplay: true });
+    } : null
   };
   for (const [action, handler] of Object.entries(handlers)) {
     try {
