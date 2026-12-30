@@ -1,5 +1,5 @@
 const prefix = 'english-daily-player-';
-const cacheName = prefix + 'v2';
+const cacheName = prefix + 'v3';
 const shell = [
   './', './index.html', './css/styles.css', './js/app.js', './js/utils.js', './js/storage.js',
   './manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png',

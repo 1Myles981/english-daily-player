@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import {
   escapeHtml, isExternalUrl, resolveAssetUrl, formatTime, findActiveSentenceIndex,
   getSentenceLoopRange, matchShadowingSentence, filterEpisodes,
-  PLAY_MODES, normalizePlayMode, nextPlayMode, pickNextEpisode
+  PLAY_MODES, normalizePlayMode, nextPlayMode, pickNextEpisode,
+  getLineDistanceBucket, findClosestIndex
 } from '../js/utils.js';
 
 test('escapeHtml encodes HTML metacharacters and tolerates empty values', () => {
@@ -109,4 +110,31 @@ test('pickNextEpisode handles empty, single, list wrap, and non-repeating shuffl
   assert.equal(pickNextEpisode(eps, 'b', 'shuffle', () => 1), eps[2]);
   assert.equal(pickNextEpisode(eps, 'missing', 'shuffle', () => 0.5), eps[1]);
   assert.equal(pickNextEpisode(eps, 'a', 'shuffle', () => NaN), eps[1]);
+});
+
+test('getLineDistanceBucket returns distance tiers or none', () => {
+  assert.equal(getLineDistanceBucket(0, -1), 'none');
+  assert.equal(getLineDistanceBucket(0, 0), '0');
+  assert.equal(getLineDistanceBucket(1, 0), '1');
+  assert.equal(getLineDistanceBucket(3, 5), '2');
+  assert.equal(getLineDistanceBucket(8, 5), '3');
+  assert.equal(getLineDistanceBucket(9, 5), 'far');
+  assert.equal(getLineDistanceBucket(0, 5), 'far');
+});
+
+test('findClosestIndex locates nearest center with binary search', () => {
+  assert.equal(findClosestIndex([], 100), -1);
+  assert.equal(findClosestIndex([10, 20], NaN), -1);
+  assert.equal(findClosestIndex([50], 0), 0);
+  assert.equal(findClosestIndex([50], 999), 0);
+  const centers = [100, 200, 300, 450, 700];
+  assert.equal(findClosestIndex(centers, 50), 0);
+  assert.equal(findClosestIndex(centers, 150), 0);
+  assert.equal(findClosestIndex(centers, 151), 1);
+  assert.equal(findClosestIndex(centers, 300), 2);
+  assert.equal(findClosestIndex(centers, 574), 3);
+  assert.equal(findClosestIndex(centers, 580), 4);
+  assert.equal(findClosestIndex(centers, 999), 4);
+  const big = Array.from({ length: 400 }, (_, i) => i * 64);
+  assert.equal(findClosestIndex(big, 12800), 200);
 });

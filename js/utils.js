@@ -84,3 +84,22 @@ export function pickNextEpisode(episodes, currentSlug, playMode, randomFn = Math
   const pick = Math.min(candidates.length - 1, Math.max(0, Math.floor((Number.isFinite(r) ? r : 0) * candidates.length)));
   return candidates[pick];
 }
+
+export function getLineDistanceBucket(index, activeIndex) {
+  if (!Number.isInteger(index) || !Number.isInteger(activeIndex) || activeIndex < 0) return 'none';
+  const d = Math.abs(index - activeIndex);
+  return d <= 3 ? String(d) : 'far';
+}
+
+export function findClosestIndex(centers, target) {
+  if (!Array.isArray(centers) || centers.length === 0 || !Number.isFinite(target)) return -1;
+  let lo = 0;
+  let hi = centers.length - 1;
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1;
+    if (centers[mid] < target) lo = mid + 1;
+    else hi = mid;
+  }
+  if (lo > 0 && Math.abs(centers[lo - 1] - target) <= Math.abs(centers[lo] - target)) return lo - 1;
+  return lo;
+}

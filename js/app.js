@@ -1,7 +1,7 @@
 import {
-  filterEpisodes, findActiveSentenceIndex, formatTime, getSentenceLoopRange,
-  hasTiming, isExternalUrl, matchShadowingSentence, nextPlayMode,
-  normalizePlayMode, pickNextEpisode, resolveAssetUrl
+  filterEpisodes, findActiveSentenceIndex, findClosestIndex, formatTime,
+  getLineDistanceBucket, getSentenceLoopRange, hasTiming, isExternalUrl,
+  matchShadowingSentence, nextPlayMode, normalizePlayMode, pickNextEpisode, resolveAssetUrl
 } from './utils.js';
 import { getChecks, getPreferences, getProgress, saveChecks, savePreferences, saveProgress } from './storage.js';
 
@@ -36,6 +36,17 @@ let frame;
 let toastTimer;
 let routeId = 0;
 let localBlob;
+let scroller = null;
+let guide = null;
+let guideBtn = null;
+let guideTime = null;
+let leadDots = null;
+let lineNodes = [];
+let timedEntries = [];
+let browseIndex = -1;
+let browseTimer = null;
+let scrollRaf = 0;
+let ignoreScrollUntil = 0;
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -215,10 +226,33 @@ $('#back').onclick = () => {
 };
 window.addEventListener('popstate', () => route());
 
+$('#info-toggle').onclick = () => {
+  const open = $('#intro').hidden;
+  $('#intro').hidden = !open;
+  $('#info-toggle').setAttribute('aria-expanded', String(open));
+};
+
+function clearBrowsing(refollow = false) {
+  clearTimeout(browseTimer);
+  browseTimer = null;
+  if (browseIndex >= 0) {
+    lineNodes[browseIndex]?.removeAttribute('data-browsing-focus');
+    browseIndex = -1;
+  }
+  guide?.classList.remove('visible');
+  if (refollow && prefs.autoScroll && !audio.paused && active >= 0) follow();
+}
+
 async function route(autoplay = false, restart = false) {
   const id = ++routeId;
   clearTimeout(toastTimer);
   $('#mode-toast').hidden = true;
+  clearBrowsing(false);
+  cancelAnimationFrame(scrollRaf);
+  scrollRaf = 0;
+  scroller = guide = guideBtn = guideTime = leadDots = null;
+  lineNodes = [];
+  timedEntries = [];
   if (episode) {
     persist();
     audio.pause();
@@ -244,7 +278,9 @@ async function route(autoplay = false, restart = false) {
   }
   $('#now-title').textContent = '正在加载…';
   $('#episode-number').textContent = '';
-  $('#intro').hidden = $('.tabs').hidden = $('.dock').hidden = true;
+  $('#intro').hidden = true;
+  $('#info-toggle').setAttribute('aria-expanded', 'false');
+  $('.tabs').hidden = $('.dock').hidden = true;
   $('#panel').replaceChildren();
   message($('#player-error'));
   try {
@@ -278,7 +314,9 @@ function setupPlayer(source, cover, sample, autoplay, restart = false) {
   lastSaved = 0;
   tab = 'dialogue';
   quiz = false;
-  $('#intro').hidden = $('.tabs').hidden = $('.dock').hidden = false;
+  $('#intro').hidden = true;
+  $('#info-toggle').setAttribute('aria-expanded', 'false');
+  $('.tabs').hidden = $('.dock').hidden = false;
   document.title = episode.title + ' · 每日英语对话';
   $('#now-title').textContent = episode.title;
   $('#episode-number').textContent = number(episode);
@@ -375,7 +413,6 @@ for (const item of document.querySelectorAll('[data-tab]')) {
   item.onclick = () => {
     tab = item.dataset.tab;
     renderPanel();
-    $('.tabs').scrollIntoView({ block: 'nearest' });
   };
 }
 
@@ -390,86 +427,188 @@ function translation(text, masked) {
   return node;
 }
 
+function applyDistances() {
+  lineNodes.forEach((node, i) => {
+    const bucket = getLineDistanceBucket(i, active);
+    if (node.dataset.dist !== bucket) node.dataset.dist = bucket;
+  });
+}
+
+function updateLeadDots() {
+  if (!leadDots) return;
+  const waiting = !audio.paused && active < 0 && timedEntries.length > 0 && audio.currentTime < timedEntries[0].start;
+  leadDots.classList.toggle('waiting', waiting);
+}
+
 function dialogue(panel) {
-  if (!episode.sentences.some(hasTiming)) {
-    panel.append(element('p', 'notice', '本期未提供句子时间，可听完整音频并对照阅读。'));
+  const stage = element('div', 'lyrics-stage');
+  const scroll = element('div', 'lyrics-scroll');
+  const inner = element('div', 'lyrics-inner');
+  const hasTimed = episode.sentences.some(hasTiming);
+  lineNodes = [];
+  timedEntries = [];
+  leadDots = null;
+  if (!hasTimed) {
+    inner.append(element('p', 'notice', '本期未提供句子时间，可听完整音频并对照阅读。'));
+  } else {
+    leadDots = element('div', 'lead-dots');
+    leadDots.setAttribute('aria-hidden', 'true');
+    leadDots.append(element('span'), element('span'), element('span'));
+    inner.append(leadDots);
   }
   episode.sentences.forEach((s, i) => {
     const timed = hasTiming(s);
-    const card = element('article', 'line card');
-    card.id = 'line-' + i;
-    const head = element('div', 'line-head');
-    head.append(element('span', s.speaker === 'Lily' ? 'speaker lily' : 'speaker', s.speaker || '#' + (i + 1)));
+    const line = element('article', 'lyric-line');
+    line.id = 'line-' + i;
+    line.dataset.speaker = (s.speaker || '').toLowerCase() === 'lily' ? 'lily' : 'emma';
+    line.dataset.dist = getLineDistanceBucket(i, active);
+    const en = timed ? button(s.en, 'en', () => listen(i)) : element('p', 'en', s.en);
+    en.lang = 'en';
+    line.append(en);
+    if (s.zh) line.append(translation(s.zh, prefs.displayMode === 'blind'));
     if (timed) {
       const loop = button('', 'line-loop', () => toggleLoop(i), 'loop');
       loop.ariaLabel = '单句复读 #' + (i + 1);
       pressed(loop, i === loopIndex);
-      head.append(element('span', 'stamp', formatTime(s.start)), loop);
-      card.classList.add('timed');
-      card.onclick = event => {
+      line.classList.add('timed');
+      line.onclick = event => {
         if (!event.target.closest('button')) listen(i);
       };
+      line.append(loop);
+      timedEntries.push({ index: i, node: line, start: s.start });
     }
-    const en = timed ? button(s.en, 'en', () => listen(i)) : element('p', 'en', s.en);
-    en.lang = 'en';
-    card.append(head, en);
-    if (s.zh) card.append(translation(s.zh, prefs.displayMode === 'blind'));
-    card.classList.toggle('active', i === active);
-    panel.append(card);
+    line.classList.toggle('looping', i === loopIndex);
+    lineNodes.push(line);
+    inner.append(line);
   });
+  scroll.append(inner);
+  stage.append(scroll);
+  scroller = scroll;
+  guide = guideBtn = guideTime = null;
+
+  if (hasTimed) {
+    guide = element('div', 'lyrics-guide');
+    const guideInner = element('div', 'lyrics-guide-inner');
+    guideTime = element('span', 'guide-time', formatTime(timedEntries[0].start));
+    guideBtn = button('', 'guide-jump', () => {
+      if (browseIndex < 0) return;
+      const idx = browseIndex;
+      clearBrowsing(false);
+      listen(idx);
+    }, 'play');
+    guideBtn.append(guideTime);
+    guideInner.append(element('span', 'guide-line'), guideBtn);
+    guide.append(guideInner);
+    stage.append(guide);
+
+    const releaseAutoScroll = () => { ignoreScrollUntil = 0; };
+    scroll.addEventListener('wheel', releaseAutoScroll, { passive: true });
+    scroll.addEventListener('touchstart', releaseAutoScroll, { passive: true });
+    scroll.addEventListener('pointerdown', releaseAutoScroll, { passive: true });
+    scroll.addEventListener('scroll', () => {
+      if (performance.now() < ignoreScrollUntil) return;
+      if (scrollRaf) return;
+      scrollRaf = requestAnimationFrame(() => {
+        scrollRaf = 0;
+        if (!scroller || !timedEntries.length) return;
+        const targetY = scroller.scrollTop + scroller.clientHeight / 2;
+        const centers = timedEntries.map(e => e.node.offsetTop + e.node.offsetHeight / 2);
+        const pos = findClosestIndex(centers, targetY);
+        if (pos < 0) return;
+        const picked = timedEntries[pos];
+        if (browseIndex !== picked.index) {
+          if (browseIndex >= 0) lineNodes[browseIndex]?.removeAttribute('data-browsing-focus');
+          browseIndex = picked.index;
+          picked.node.dataset.browsingFocus = 'true';
+        }
+        const label = formatTime(picked.start);
+        guideTime.textContent = label;
+        guideBtn.ariaLabel = '从 ' + label + ' 开始播放';
+        guide.classList.add('visible');
+        clearTimeout(browseTimer);
+        browseTimer = setTimeout(() => clearBrowsing(true), 2400);
+      });
+    }, { passive: true });
+  }
+  panel.append(stage);
+  updateLeadDots();
+}
+
+function studyWrap(panel, build) {
+  const scroll = element('div', 'study-scroll');
+  const inner = element('div', 'study-inner');
+  build(inner);
+  if (!inner.childElementCount) return;
+  scroll.append(inner);
+  panel.append(scroll);
 }
 
 function expressions(panel) {
   const items = episode.expressions || [];
   if (!items.length) return;
-  const toggle = button('遮住释义自测', 'pill', () => {
-    quiz = !quiz;
-    renderPanel();
+  studyWrap(panel, container => {
+    const toggle = button('遮住释义自测', 'pill', () => {
+      quiz = !quiz;
+      renderPanel();
+    });
+    pressed(toggle, quiz);
+    container.append(toggle);
+    for (const item of items) {
+      const card = element('article', 'expression card');
+      card.append(element('h3', '', item.phrase));
+      if (item.meaning_zh) card.append(translation(item.meaning_zh, quiz));
+      if (item.example_en) card.append(element('p', 'example', item.example_en));
+      if (item.example_zh) card.append(translation(item.example_zh, quiz));
+      container.append(card);
+    }
   });
-  pressed(toggle, quiz);
-  panel.append(toggle);
-  for (const item of items) {
-    const card = element('article', 'expression card');
-    card.append(element('h3', '', item.phrase));
-    if (item.meaning_zh) card.append(translation(item.meaning_zh, quiz));
-    if (item.example_en) card.append(element('p', 'example', item.example_en));
-    if (item.example_zh) card.append(translation(item.example_zh, quiz));
-    panel.append(card);
-  }
 }
 
 function shadowing(panel) {
+  const items = episode.shadowing || [];
+  if (!items.length) return;
   const checks = getChecks(key);
-  (episode.shadowing || []).forEach((item, i) => {
-    const card = element('article', 'practice card');
-    const check = element('input');
-    check.type = 'checkbox';
-    check.checked = checks.has(i);
-    check.onchange = () => {
-      if (check.checked) checks.add(i);
-      else checks.delete(i);
-      saveChecks(key, checks);
-    };
-    const title = element('label');
-    title.append(check, element('span', '', typeof item === 'string' ? item : item.text));
-    card.append(title);
-    const match = matchShadowingSentence(item, episode.sentences);
-    if (hasTiming(match)) {
-      const index = episode.sentences.indexOf(match);
-      const loop = button('单句跟读', 'pill', () => toggleLoop(index), 'loop');
-      loop.dataset.loop = index;
-      pressed(loop, loopIndex === index);
-      card.append(button('听原声', 'pill', () => listen(index), 'play'), loop);
-    }
-    panel.append(card);
+  studyWrap(panel, container => {
+    items.forEach((item, i) => {
+      const card = element('article', 'practice card');
+      const check = element('input');
+      check.type = 'checkbox';
+      check.checked = checks.has(i);
+      check.onchange = () => {
+        if (check.checked) checks.add(i);
+        else checks.delete(i);
+        saveChecks(key, checks);
+      };
+      const title = element('label');
+      title.append(check, element('span', '', typeof item === 'string' ? item : item.text));
+      card.append(title);
+      const match = matchShadowingSentence(item, episode.sentences);
+      if (hasTiming(match)) {
+        const index = episode.sentences.indexOf(match);
+        const loop = button('单句跟读', 'pill', () => toggleLoop(index), 'loop');
+        loop.dataset.loop = index;
+        pressed(loop, loopIndex === index);
+        card.append(button('听原声', 'pill', () => listen(index), 'play'), loop);
+      }
+      container.append(card);
+    });
   });
 }
 
 function renderPanel() {
   for (const item of document.querySelectorAll('[data-tab]')) pressed(item, item.dataset.tab === tab);
+  clearBrowsing(false);
+  cancelAnimationFrame(scrollRaf);
+  scrollRaf = 0;
+  scroller = guide = guideBtn = guideTime = leadDots = null;
+  lineNodes = [];
+  timedEntries = [];
   const panel = $('#panel');
   panel.replaceChildren();
-  if (tab === 'dialogue') dialogue(panel);
+  if (tab === 'dialogue') {
+    dialogue(panel);
+    if (active >= 0) requestAnimationFrame(() => follow(true));
+  }
   if (tab === 'expressions') expressions(panel);
   if (tab === 'shadowing') shadowing(panel);
   if (!panel.childElementCount) panel.append(element('p', 'center', '本期暂无相关内容。'));
@@ -488,12 +627,13 @@ function persist() {
   lastSaved = Date.now();
 }
 
-function follow() {
-  if (tab === 'dialogue' && active !== -1 && prefs.autoScroll) {
-    const card = $('#line-' + active);
-    if (active === 0 && card.getBoundingClientRect().bottom <= $('.dock').getBoundingClientRect().top && !window.scrollY) return;
-    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  }
+function follow(instant = false) {
+  if (tab !== 'dialogue' || active < 0 || !prefs.autoScroll || !scroller || browseIndex >= 0) return;
+  const node = lineNodes[active];
+  if (!node) return;
+  const targetTop = Math.max(0, node.offsetTop + node.offsetHeight / 2 - scroller.clientHeight / 2);
+  ignoreScrollUntil = performance.now() + (instant ? 120 : 650);
+  scroller.scrollTo({ top: targetTop, behavior: instant ? 'auto' : 'smooth' });
 }
 
 function sync() {
@@ -506,11 +646,11 @@ function sync() {
   const time = audio.currentTime;
   const next = findActiveSentenceIndex(episode.sentences, time);
   if (next !== active) {
-    $('#line-' + active)?.classList.remove('active');
     active = next;
-    $('#line-' + active)?.classList.add('active');
-    if (!audio.paused) follow();
+    applyDistances();
+    if (!audio.paused && browseIndex < 0) follow();
   }
+  updateLeadDots();
   $('#time').textContent = formatTime(time);
   $('#total').textContent = formatTime(total);
   $('#scrub').max = total;
@@ -528,6 +668,7 @@ function showLoop() {
     $('#loop-banner span').textContent = '单句复读中：#' + (loopIndex + 1) + ' · ' +
       formatTime(line.start) + '–' + formatTime(line.end);
   }
+  lineNodes.forEach((node, i) => node.classList.toggle('looping', i === loopIndex));
   for (const node of document.querySelectorAll('.line-loop')) {
     pressed(node, node.closest('article').id === 'line-' + loopIndex);
   }
