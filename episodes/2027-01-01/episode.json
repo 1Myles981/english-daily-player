@@ -1,0 +1,1447 @@
+{
+ "date": "2027-01-01",
+ "episode": 20,
+ "title": "Can Shipping Go Green Without Slowing Trade?",
+ "topic": "environment, trade and shipyard discussion",
+ "level": "upper-intermediate",
+ "duration_sec": 986,
+ "audio": "audio.mp3",
+ "summary_zh": "航运能不能在不拖慢全球贸易的情况下实现绿色转型？Emma 和 Lily 用七个高阶表达讨论淘汰旧船、加装改造、前期成本与公平规则，并角色扮演向持怀疑态度的船东解释改造方案。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Welcome back, everyone, and happy New Year.",
+   "zh": "欢迎回来，大家新年好。",
+   "start": 0.0,
+   "end": 1.9
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma, and today Lily and I are starting the year with a question that connects the environment, global trade, and the shipyard.",
+   "zh": "我是 Emma，今天 Lily 和我用一个把环境、全球贸易和船厂联系起来的问题开启新的一年。",
+   "start": 2.2,
+   "end": 9.8
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "I am Lily, and the question is this.",
+   "zh": "我是 Lily，问题是这样的。",
+   "start": 10.0,
+   "end": 12.1
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "Can shipping go green without slowing down the trade that the whole world depends on?",
+   "zh": "航运能不能在不拖慢全球所依赖的贸易的情况下实现绿色转型？",
+   "start": 12.5,
+   "end": 17.1
+  },
+  {
+   "id": 5,
+   "speaker": "Emma",
+   "en": "It is a serious question, because ships carry most of the goods that move between countries, from grain and fuel to cars, clothes, and electronic equipment.",
+   "zh": "这是一个严肃的问题，因为船舶运载了国家之间流动的大部分货物，从粮食和燃料到汽车、衣服和电子设备。",
+   "start": 17.3,
+   "end": 25.7
+  },
+  {
+   "id": 6,
+   "speaker": "Lily",
+   "en": "At the same time, the industry is under growing pressure to cut its emissions, even though a large vessel cannot simply be replaced in the way that a family might replace an old car.",
+   "zh": "与此同时，整个行业面临越来越大的减排压力，尽管一艘大型船舶不可能像一个家庭换旧车那样简单地被替换掉。",
+   "start": 26.0,
+   "end": 37.5
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "确实如此。",
+   "start": 37.8,
+   "end": 38.1
+  },
+  {
+   "id": 8,
+   "speaker": "Emma",
+   "en": "A ship is a huge, expensive machine that may stay in service for decades, so every decision about fuel, design, and repair has consequences that last far into the future.",
+   "zh": "船舶是一台巨大而昂贵的机器，可能服役几十年，因此关于燃料、设计和维修的每一个决定都会产生影响深远的后果。",
+   "start": 38.6,
+   "end": 48.4
+  },
+  {
+   "id": 9,
+   "speaker": "Lily",
+   "en": "Today we will use seven expressions that will help you discuss that problem clearly, whether you are talking about shipping, energy, transport, or any industry that has to change.",
+   "zh": "今天我们会使用七个表达，帮助你把这个问题讨论清楚，无论你谈的是航运、能源、交通，还是任何必须改变的行业。",
+   "start": 48.6,
+   "end": 59.2
+  },
+  {
+   "id": 10,
+   "speaker": "Emma",
+   "en": "And as always, we will not only explain the expressions.",
+   "zh": "和往常一样，我们不只是解释这些表达。",
+   "start": 59.6,
+   "end": 62.2
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "We will argue about the choices, because this is a topic where reasonable people can look at the same facts and still disagree.",
+   "zh": "我们还会就各种选择展开争论，因为在这个话题上，理性的人即使面对同样的事实，也可能得出不同的结论。",
+   "start": 62.7,
+   "end": 69.8
+  },
+  {
+   "id": 12,
+   "speaker": "Lily",
+   "en": "Let us begin with expression number one, to account for.",
+   "zh": "我们从第一个表达开始，to account for。",
+   "start": 70.1,
+   "end": 73.5
+  },
+  {
+   "id": 13,
+   "speaker": "Lily",
+   "en": "This phrase has two common uses, and the difference between them is worth understanding.",
+   "zh": "这个短语有两种常见用法，理解它们之间的区别很有价值。",
+   "start": 74.0,
+   "end": 79.0
+  },
+  {
+   "id": 14,
+   "speaker": "Emma",
+   "en": "In the first use, something accounts for a proportion of a total.",
+   "zh": "第一种用法中，某物 accounts for 总量的一部分。",
+   "start": 79.3,
+   "end": 82.4
+  },
+  {
+   "id": 15,
+   "speaker": "Emma",
+   "en": "For example, shipping accounts for a significant share of global transport emissions, although the exact figure depends on how the calculation is done.",
+   "zh": "例如，航运在全球交通排放中占有相当大的份额，尽管确切数字取决于计算方式。",
+   "start": 82.8,
+   "end": 90.5
+  },
+  {
+   "id": 16,
+   "speaker": "Lily",
+   "en": "In the second use, to account for something means to explain it.",
+   "zh": "第二种用法中，to account for something 意思是解释某事。",
+   "start": 90.7,
+   "end": 94.5
+  },
+  {
+   "id": 17,
+   "speaker": "Lily",
+   "en": "If a project is delayed, a manager may have to account for the delay, which means giving a clear and honest explanation.",
+   "zh": "如果一个项目延期，经理可能必须为延期作出解释，也就是给出清楚而诚实的说明。",
+   "start": 94.9,
+   "end": 101.9
+  },
+  {
+   "id": 18,
+   "speaker": "Emma",
+   "en": "That is a very professional pattern, and it sounds much more precise than simply saying that something is a big part, or that somebody must explain.",
+   "zh": "这是一种非常专业的表达方式，比简单地说某事占了很大一部分、或某人必须解释，要精确得多。",
+   "start": 102.2,
+   "end": 110.3
+  },
+  {
+   "id": 19,
+   "speaker": "Lily",
+   "en": "Our second expression is to phase out.",
+   "zh": "我们的第二个表达是 to phase out。",
+   "start": 110.5,
+   "end": 113.1
+  },
+  {
+   "id": 20,
+   "speaker": "Lily",
+   "en": "To phase out something means to stop using it gradually, in planned stages, rather than removing it all at once.",
+   "zh": "To phase out something 意思是逐步停止使用某物，按计划分阶段进行，而不是一下子全部取消。",
+   "start": 113.5,
+   "end": 120.5
+  },
+  {
+   "id": 21,
+   "speaker": "Emma",
+   "en": "For instance, a shipping company might phase out its oldest and least efficient vessels over several years, while newer ships with cleaner technology gradually take their place.",
+   "zh": "例如，一家航运公司可能在几年内逐步淘汰最老、效率最低的船舶，同时让采用更清洁技术的新船逐渐取而代之。",
+   "start": 120.9,
+   "end": 130.2
+  },
+  {
+   "id": 22,
+   "speaker": "Lily",
+   "en": "The opposite expression is to phase in, which means to introduce something gradually.",
+   "zh": "相反的表达是 to phase in，意思是逐步引入某物。",
+   "start": 130.4,
+   "end": 135.1
+  },
+  {
+   "id": 23,
+   "speaker": "Lily",
+   "en": "A new fuel, a new safety system, or a new reporting rule can all be phased in.",
+   "zh": "一种新燃料、一个新的安全系统或一条新的报告规则，都可以被逐步引入。",
+   "start": 135.6,
+   "end": 141.0
+  },
+  {
+   "id": 24,
+   "speaker": "Emma",
+   "en": "Notice how useful this pair is when a change is too large or too expensive to make overnight.",
+   "zh": "请注意，当一项改变太大或太昂贵、无法一夜之间完成时，这一对表达多么有用。",
+   "start": 141.0,
+   "end": 145.9
+  },
+  {
+   "id": 25,
+   "speaker": "Emma",
+   "en": "It allows you to talk about direction and timing, not just about the final result.",
+   "zh": "它让你能够谈论方向和时机，而不只是最终结果。",
+   "start": 146.4,
+   "end": 150.5
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "In the green shipping debate, people often argue about pace.",
+   "zh": "在绿色航运的争论中，人们常常争论速度。",
+   "start": 150.7,
+   "end": 153.9
+  },
+  {
+   "id": 27,
+   "speaker": "Lily",
+   "en": "Should older technology be phased out quickly because the climate problem is urgent, or slowly because the industry needs time to adapt?",
+   "zh": "旧技术应该因为气候问题紧迫而快速淘汰，还是应该因为行业需要时间适应而缓慢淘汰？",
+   "start": 154.3,
+   "end": 162.6
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "That is where our third expression becomes practical.",
+   "zh": "这正是我们的第三个表达派上用场的地方。",
+   "start": 162.9,
+   "end": 165.2
+  },
+  {
+   "id": 29,
+   "speaker": "Emma",
+   "en": "The verb is to retrofit, and it means to add new equipment or technology to an existing ship, building, or machine.",
+   "zh": "这个动词是 to retrofit，意思是给一艘现有的船、一栋建筑或一台机器加装新设备或新技术。",
+   "start": 165.8,
+   "end": 172.4
+  },
+  {
+   "id": 30,
+   "speaker": "Lily",
+   "en": "Instead of building a completely new vessel, an owner might retrofit an older one with a more efficient engine system, better insulation, or equipment that reduces waste heat.",
+   "zh": "船东不必建造一艘全新的船，而是可以给旧船加装更高效的发动机系统、更好的隔热材料，或减少废热的设备。",
+   "start": 172.7,
+   "end": 183.5
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "Retrofitting can be attractive because it extends the useful life of an asset that has already been built, which avoids some of the cost and material use involved in starting again.",
+   "zh": "加装改造很有吸引力，因为它延长了一项已经建成的资产的使用寿命，避免了从头再来所涉及的一部分成本和材料消耗。",
+   "start": 183.7,
+   "end": 193.1
+  },
+  {
+   "id": 32,
+   "speaker": "Lily",
+   "en": "But it is not a magic solution.",
+   "zh": "但它不是灵丹妙药。",
+   "start": 193.3,
+   "end": 195.2
+  },
+  {
+   "id": 33,
+   "speaker": "Lily",
+   "en": "The new equipment has to fit into a design that was created for a different purpose, and the work may keep the vessel out of service while it is being installed.",
+   "zh": "新设备必须装进一个原本为不同目的而设计的结构里，而且在安装期间，这艘船可能无法投入运营。",
+   "start": 195.8,
+   "end": 203.9
+  },
+  {
+   "id": 34,
+   "speaker": "Emma",
+   "en": "In a repair yard, that timing matters enormously.",
+   "zh": "在修船厂里，这个时机极其重要。",
+   "start": 204.2,
+   "end": 207.0
+  },
+  {
+   "id": 35,
+   "speaker": "Emma",
+   "en": "Every extra day in dry dock is a day when the ship is not earning money, so the technical plan and the commercial plan have to be considered together.",
+   "zh": "在干船坞里多待一天，船就少赚一天钱，因此技术方案和商业方案必须放在一起考虑。",
+   "start": 207.7,
+   "end": 215.3
+  },
+  {
+   "id": 36,
+   "speaker": "Lily",
+   "en": "Which brings us to expression number four, upfront cost.",
+   "zh": "这就引出了第四个表达，upfront cost，前期成本。",
+   "start": 215.5,
+   "end": 219.1
+  },
+  {
+   "id": 37,
+   "speaker": "Lily",
+   "en": "The upfront cost is the money you have to pay at the beginning, before you receive any benefit.",
+   "zh": "前期成本是你一开始就必须支付的钱，在你获得任何收益之前。",
+   "start": 219.7,
+   "end": 225.2
+  },
+  {
+   "id": 38,
+   "speaker": "Emma",
+   "en": "We also use a related phrase, to pay for itself.",
+   "zh": "我们还使用一个相关短语，to pay for itself，回本。",
+   "start": 225.5,
+   "end": 228.3
+  },
+  {
+   "id": 39,
+   "speaker": "Emma",
+   "en": "If an investment pays for itself, the savings it creates eventually cover the original cost.",
+   "zh": "如果一项投资能够回本，它创造的节省最终会覆盖最初的成本。",
+   "start": 228.8,
+   "end": 234.0
+  },
+  {
+   "id": 40,
+   "speaker": "Lily",
+   "en": "So a manager might ask, how long will this retrofit take to pay for itself?",
+   "zh": "因此经理可能会问，这次加装改造需要多久才能回本？",
+   "start": 234.2,
+   "end": 239.3
+  },
+  {
+   "id": 41,
+   "speaker": "Lily",
+   "en": "In other words, when will the fuel savings become larger than the money spent at the start?",
+   "zh": "换句话说，燃料方面的节省什么时候会超过一开始花掉的钱？",
+   "start": 239.9,
+   "end": 244.8
+  },
+  {
+   "id": 42,
+   "speaker": "Emma",
+   "en": "That question sounds simple, but the answer depends on future fuel prices, how often the ship is used, and whether regulations become stricter during the vessel's remaining life.",
+   "zh": "这个问题听起来简单，但答案取决于未来的燃料价格、船舶的使用频率，以及在船舶剩余寿命期间法规是否会变得更严格。",
+   "start": 245.2,
+   "end": 255.2
+  },
+  {
+   "id": 43,
+   "speaker": "Lily",
+   "en": "In other words, the decision is not only technical.",
+   "zh": "换句话说，这个决定不只是技术问题。",
+   "start": 255.2,
+   "end": 258.0
+  },
+  {
+   "id": 44,
+   "speaker": "Lily",
+   "en": "It is a judgment about uncertainty, and different companies will make different judgments even when they are given identical data.",
+   "zh": "它是对不确定性的判断，不同的公司即使得到完全相同的数据，也可能作出不同的判断。",
+   "start": 258.6,
+   "end": 266.3
+  },
+  {
+   "id": 45,
+   "speaker": "Emma",
+   "en": "Our fifth expression is viable.",
+   "zh": "我们的第五个表达是 viable。",
+   "start": 266.6,
+   "end": 268.3
+  },
+  {
+   "id": 46,
+   "speaker": "Emma",
+   "en": "Something is viable if it can work successfully in practice, not just in theory.",
+   "zh": "如果某物是 viable，它就能够在实践中成功运作，而不只是在理论上可行。",
+   "start": 268.9,
+   "end": 273.5
+  },
+  {
+   "id": 47,
+   "speaker": "Lily",
+   "en": "A new fuel might work beautifully in a laboratory, but it is not yet viable for global shipping if ports cannot supply it, crews cannot be trained safely, or the price makes every voyage unprofitable.",
+   "zh": "一种新燃料在实验室里可能表现得非常出色，但如果港口无法供应它、船员无法得到安全培训，或者价格让每次航行都无利可图，它对全球航运来说就还不可行。",
+   "start": 273.8,
+   "end": 286.4
+  },
+  {
+   "id": 48,
+   "speaker": "Emma",
+   "en": "Some ships may become more efficient through better hull design and slower speeds, while others may use alternative fuels, wind assistance, or new systems that capture and store energy more effectively.",
+   "zh": "有些船可能通过更好的船体设计和更慢的速度变得更高效，另一些船则可能使用替代燃料、风力辅助，或能更有效地捕获和储存能量的新系统。",
+   "start": 286.6,
+   "end": 297.7
+  },
+  {
+   "id": 49,
+   "speaker": "Lily",
+   "en": "The challenge is that each option creates new demands.",
+   "zh": "挑战在于，每一种选择都会带来新的要求。",
+   "start": 298.0,
+   "end": 300.7
+  },
+  {
+   "id": 50,
+   "speaker": "Lily",
+   "en": "Ports need storage and safety procedures, crews need training, and regulators need standards that inspectors can actually apply in different countries.",
+   "zh": "港口需要储存设施和安全程序，船员需要培训，监管机构需要各国检查人员真正能够执行的标准。",
+   "start": 301.3,
+   "end": 310.0
+  },
+  {
+   "id": 51,
+   "speaker": "Emma",
+   "en": "And shipyards sit right in the middle of that transition, because they build the new vessels, repair the existing fleet, and install the equipment that owners decide to adopt.",
+   "zh": "而船厂正处在这场转型的中心，因为它们建造新船、维修现有船队，并安装船东决定采用的设备。",
+   "start": 310.0,
+   "end": 319.7
+  },
+  {
+   "id": 52,
+   "speaker": "Lily",
+   "en": "You just used our sixth expression naturally.",
+   "zh": "你刚刚很自然地用到了我们的第六个表达。",
+   "start": 319.9,
+   "end": 322.1
+  },
+  {
+   "id": 53,
+   "speaker": "Lily",
+   "en": "A transition is a process of changing from one state or system to another, and we often talk about making the transition, or being in transition.",
+   "zh": "Transition 是从一种状态或系统转变为另一种状态或系统的过程，我们常说 make the transition（实现转型），或 be in transition（处于转型之中）。",
+   "start": 322.7,
+   "end": 331.9
+  },
+  {
+   "id": 54,
+   "speaker": "Emma",
+   "en": "The energy transition, for example, does not mean that fossil fuels disappear tomorrow.",
+   "zh": "例如，能源转型并不意味着化石燃料明天就会消失。",
+   "start": 332.3,
+   "end": 336.4
+  },
+  {
+   "id": 55,
+   "speaker": "Emma",
+   "en": "It means that cleaner sources gradually become more important while the old system is still operating.",
+   "zh": "它的意思是，更清洁的能源逐渐变得更重要，而旧系统仍在运行。",
+   "start": 336.7,
+   "end": 342.2
+  },
+  {
+   "id": 56,
+   "speaker": "Lily",
+   "en": "That is why the word transition is more realistic than a word like switch in many discussions.",
+   "zh": "这就是为什么在许多讨论中，transition 这个词比 switch（切换）更现实。",
+   "start": 342.6,
+   "end": 348.2
+  },
+  {
+   "id": 57,
+   "speaker": "Lily",
+   "en": "A switch sounds instant, whereas a transition involves overlap, compromise, and sometimes confusion.",
+   "zh": "切换听起来是瞬间完成的，而转型则涉及重叠、妥协，有时还有混乱。",
+   "start": 348.8,
+   "end": 355.1
+  },
+  {
+   "id": 58,
+   "speaker": "Emma",
+   "en": "Clear language matters there.",
+   "zh": "在那里，清楚的语言很重要。",
+   "start": 355.5,
+   "end": 356.7
+  },
+  {
+   "id": 59,
+   "speaker": "Emma",
+   "en": "If you can explain upfront cost, payback period, and operational risk without exaggerating the benefits, you build trust even when the customer does not like the price.",
+   "zh": "如果你能解释前期成本、回本周期和运营风险，又不夸大收益，即使客户不喜欢价格，你也能建立信任。",
+   "start": 357.0,
+   "end": 366.6
+  },
+  {
+   "id": 60,
+   "speaker": "Lily",
+   "en": "Our final expression is a level playing field.",
+   "zh": "我们的最后一个表达是 a level playing field，公平的竞争环境。",
+   "start": 366.8,
+   "end": 369.6
+  },
+  {
+   "id": 61,
+   "speaker": "Lily",
+   "en": "This means a situation in which everyone competes under the same rules, so no one has an unfair advantage.",
+   "zh": "它的意思是，所有人在同样的规则下竞争，因此没有人拥有不公平的优势。",
+   "start": 369.9,
+   "end": 376.3
+  },
+  {
+   "id": 62,
+   "speaker": "Emma",
+   "en": "In international shipping, this is a major concern.",
+   "zh": "在国际航运中，这是一个重大关切。",
+   "start": 376.7,
+   "end": 379.2
+  },
+  {
+   "id": 63,
+   "speaker": "Emma",
+   "en": "If one country imposes strict environmental rules while another allows much cheaper and dirtier operation, business may move to the place with weaker standards.",
+   "zh": "如果一个国家实行严格的环境规则，而另一个国家允许便宜得多、污染也严重得多的运营方式，业务就可能转移到标准较弱的地方。",
+   "start": 379.7,
+   "end": 388.4
+  },
+  {
+   "id": 64,
+   "speaker": "Lily",
+   "en": "That does not necessarily mean that rules are a bad idea.",
+   "zh": "这并不必然意味着规则是坏事。",
+   "start": 388.8,
+   "end": 392.1
+  },
+  {
+   "id": 65,
+   "speaker": "Lily",
+   "en": "It means that the rules need to be coordinated, otherwise the emissions may simply move somewhere else instead of disappearing.",
+   "zh": "它的意思是，规则需要相互协调，否则排放可能只是转移到别处，而不是消失。",
+   "start": 392.1,
+   "end": 399.0
+  },
+  {
+   "id": 66,
+   "speaker": "Emma",
+   "en": "Or in sport, if one team has far better equipment and facilities, people may argue that the competition is not taking place on a level playing field.",
+   "zh": "或者在体育比赛中，如果一支队伍拥有好得多的设备和设施，人们可能会说，这场比赛不是在公平的竞争环境中进行的。",
+   "start": 399.3,
+   "end": 407.7
+  },
+  {
+   "id": 67,
+   "speaker": "Lily",
+   "en": "So we now have our seven expressions.",
+   "zh": "这样我们就有了七个表达。",
+   "start": 407.9,
+   "end": 410.0
+  },
+  {
+   "id": 68,
+   "speaker": "Lily",
+   "en": "Let us test them in a discussion, because the real question is not whether change is desirable in the abstract, but how fast it should happen and who should pay.",
+   "zh": "让我们在讨论中检验它们，因为真正的问题不是改变在抽象意义上是否可取，而是改变应该多快发生，以及应该由谁来付钱。",
+   "start": 410.5,
+   "end": 419.6
+  },
+  {
+   "id": 69,
+   "speaker": "Emma",
+   "en": "I will take the faster position first.",
+   "zh": "我先采取主张更快推进的立场。",
+   "start": 419.8,
+   "end": 421.4
+  },
+  {
+   "id": 70,
+   "speaker": "Emma",
+   "en": "If shipping accounts for a meaningful share of emissions, and ships built today may operate for decades, then waiting for perfect technology risks locking in pollution for a generation.",
+   "zh": "如果航运在排放中占有可观的份额，而今天建造的船可能运行几十年，那么等待完美的技术，就有把污染锁定一整代人的风险。",
+   "start": 421.4,
+   "end": 432.2
+  },
+  {
+   "id": 71,
+   "speaker": "Lily",
+   "en": "That is a strong argument, but I would push back on the word perfect.",
+   "zh": "这是一个有力的论点，但我会对“完美”这个词提出质疑。",
+   "start": 432.5,
+   "end": 437.2
+  },
+  {
+   "id": 72,
+   "speaker": "Lily",
+   "en": "The issue is not perfection.",
+   "zh": "问题不在于完美。",
+   "start": 437.8,
+   "end": 439.5
+  },
+  {
+   "id": 73,
+   "speaker": "Lily",
+   "en": "The issue is whether an alternative is viable enough that owners can invest without gambling the survival of their companies.",
+   "zh": "问题在于，一种替代方案是否足够可行，让船东能够投资，而不必拿公司的生存去赌博。",
+   "start": 439.8,
+   "end": 447.2
+  },
+  {
+   "id": 74,
+   "speaker": "Emma",
+   "en": "But if everyone waits for someone else to move first, the infrastructure never develops.",
+   "zh": "但如果每个人都等别人先行动，基础设施就永远发展不起来。",
+   "start": 447.5,
+   "end": 451.5
+  },
+  {
+   "id": 75,
+   "speaker": "Emma",
+   "en": "Ports will not build fuel facilities without ships that need them, and owners will not order ships without ports that can supply them.",
+   "zh": "港口不会在没有需要这些设施的船舶时建造燃料设施，船东也不会在没有港口能够供应的情况下订造船舶。",
+   "start": 452.1,
+   "end": 458.6
+  },
+  {
+   "id": 76,
+   "speaker": "Lily",
+   "en": "That is the classic chicken-and-egg problem, and it is real.",
+   "zh": "这就是经典的“先有鸡还是先有蛋”的问题，而且它确实存在。",
+   "start": 458.8,
+   "end": 462.1
+  },
+  {
+   "id": 77,
+   "speaker": "Lily",
+   "en": "However, governments can break that deadlock by setting a clear timetable, so that both sides know what will be required and when.",
+   "zh": "不过，政府可以通过制定明确的时间表来打破僵局，这样双方都知道将来需要什么、什么时候需要。",
+   "start": 462.6,
+   "end": 470.0
+  },
+  {
+   "id": 78,
+   "speaker": "Emma",
+   "en": "A timetable also helps shipyards plan.",
+   "zh": "时间表也有助于船厂做规划。",
+   "start": 470.3,
+   "end": 472.3
+  },
+  {
+   "id": 79,
+   "speaker": "Emma",
+   "en": "If a yard knows that demand for retrofits will rise, it can train workers, order equipment, and organize dock space before the rush begins.",
+   "zh": "如果一家船厂知道加装改造的需求将上升，它就可以在高峰到来之前培训工人、订购设备并安排坞位空间。",
+   "start": 472.9,
+   "end": 480.7
+  },
+  {
+   "id": 80,
+   "speaker": "Lily",
+   "en": "On the other hand, a timetable that is too ambitious can create bottlenecks.",
+   "zh": "另一方面，过于雄心勃勃的时间表可能造成瓶颈。",
+   "start": 481.0,
+   "end": 485.8
+  },
+  {
+   "id": 81,
+   "speaker": "Lily",
+   "en": "If every owner wants the same conversion at the same time, prices rise, schedules slip, and smaller companies may be squeezed out.",
+   "zh": "如果每个船东都想在同一时间进行同样的改造，价格就会上涨，进度就会推迟，小公司可能被挤出局。",
+   "start": 486.1,
+   "end": 494.9
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "That is true, although a bottleneck is sometimes a sign that policy is working.",
+   "zh": "这是真的，尽管瓶颈有时是政策正在发挥作用的迹象。",
+   "start": 495.2,
+   "end": 499.2
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "The question is whether the system can expand capacity quickly enough to meet the new demand.",
+   "zh": "问题在于，系统能否足够快地扩大产能，以满足新的需求。",
+   "start": 499.9,
+   "end": 504.4
+  },
+  {
+   "id": 84,
+   "speaker": "Lily",
+   "en": "Let us talk about cost, because that is where the argument becomes concrete.",
+   "zh": "我们来谈谈成本，因为争论正是在这一点上变得具体。",
+   "start": 504.7,
+   "end": 509.0
+  },
+  {
+   "id": 85,
+   "speaker": "Lily",
+   "en": "Who should bear the upfront cost of cleaner ships?",
+   "zh": "谁应该承担更清洁船舶的前期成本？",
+   "start": 509.6,
+   "end": 513.0
+  },
+  {
+   "id": 86,
+   "speaker": "Emma",
+   "en": "Ideally, the cost should be shared across the chain.",
+   "zh": "理想情况下，成本应该在整个链条中分担。",
+   "start": 513.2,
+   "end": 515.8
+  },
+  {
+   "id": 87,
+   "speaker": "Emma",
+   "en": "Shipowners invest in vessels, cargo owners accept somewhat higher freight rates, and consumers ultimately pay a little more for transported goods.",
+   "zh": "船东投资船舶，货主接受略高一些的运费，消费者最终为运输的商品多付一点钱。",
+   "start": 516.2,
+   "end": 524.3
+  },
+  {
+   "id": 88,
+   "speaker": "Lily",
+   "en": "But that sharing is easier to describe than to achieve.",
+   "zh": "但这种分担说起来容易，做起来难。",
+   "start": 524.6,
+   "end": 528.2
+  },
+  {
+   "id": 89,
+   "speaker": "Lily",
+   "en": "A cargo owner choosing between two carriers will usually notice the price immediately, while the environmental benefit is distant and shared by everyone.",
+   "zh": "货主在两家承运商之间选择时，通常会立刻注意到价格，而环境收益却遥远且由所有人共享。",
+   "start": 528.8,
+   "end": 539.0
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "Which is why regulation matters.",
+   "zh": "这正是法规重要的原因。",
+   "start": 539.3,
+   "end": 540.6
+  },
+  {
+   "id": 91,
+   "speaker": "Emma",
+   "en": "If cleaner operation becomes the normal requirement, then no single company is punished for doing the right thing while a competitor cuts corners.",
+   "zh": "如果更清洁的运营成为正常要求，那么就不会有任何一家公司因为做了正确的事而受到惩罚，而竞争对手却在偷工减料。",
+   "start": 541.2,
+   "end": 548.9
+  },
+  {
+   "id": 92,
+   "speaker": "Lily",
+   "en": "Again, that brings us back to a level playing field.",
+   "zh": "这又把我们带回公平竞争环境的问题。",
+   "start": 549.3,
+   "end": 552.0
+  },
+  {
+   "id": 93,
+   "speaker": "Lily",
+   "en": "Rules have to apply broadly enough that responsible companies are not placed at a competitive disadvantage.",
+   "zh": "规则必须足够广泛地适用，这样负责任的公司才不会处于竞争劣势。",
+   "start": 552.4,
+   "end": 558.3
+  },
+  {
+   "id": 94,
+   "speaker": "Emma",
+   "en": "Imagine that an owner brings a vessel into dry dock for routine maintenance.",
+   "zh": "想象一下，船东把一艘船送进干船坞进行常规维护。",
+   "start": 558.7,
+   "end": 562.4
+  },
+  {
+   "id": 95,
+   "speaker": "Emma",
+   "en": "The yard discovers that a retrofit could improve efficiency, but it would extend the schedule by several days.",
+   "zh": "船厂发现，一项加装改造可以提高效率，但会让工期延长几天。",
+   "start": 562.4,
+   "end": 569.2
+  },
+  {
+   "id": 96,
+   "speaker": "Lily",
+   "en": "The production team then has to coordinate steel work, electrical work, inspection, and testing, while also explaining the delay to an owner who is losing revenue every day.",
+   "zh": "生产团队随后必须协调钢结构工作、电气工作、检验和测试，同时还要向一位每天都在损失收入的船东解释延误。",
+   "start": 569.5,
+   "end": 580.3
+  },
+  {
+   "id": 97,
+   "speaker": "Emma",
+   "en": "In that conversation, vague promises are not enough.",
+   "zh": "在那场对话中，含糊的承诺是不够的。",
+   "start": 580.5,
+   "end": 583.3
+  },
+  {
+   "id": 98,
+   "speaker": "Emma",
+   "en": "The owner will want to know what the equipment does, how reliable it is, how long the payback period might be, and what could go wrong during installation.",
+   "zh": "船东会想知道设备的作用、它的可靠性、回本周期可能有多长，以及安装过程中可能出现什么问题。",
+   "start": 583.6,
+   "end": 591.3
+  },
+  {
+   "id": 99,
+   "speaker": "Lily",
+   "en": "And the yard has to be honest about uncertainty.",
+   "zh": "而船厂必须对不确定性保持诚实。",
+   "start": 591.3,
+   "end": 594.3
+  },
+  {
+   "id": 100,
+   "speaker": "Lily",
+   "en": "If the team oversells the benefit and the savings do not appear, the damage to trust may be greater than the value of one contract.",
+   "zh": "如果团队夸大收益，而节省最终没有出现，对信任的损害可能比一份合同的价值还要大。",
+   "start": 594.8,
+   "end": 602.8
+  },
+  {
+   "id": 101,
+   "speaker": "Emma",
+   "en": "Let us consider speed, because it is one of the simplest ways to reduce fuel use.",
+   "zh": "我们来考虑速度，因为它是减少燃料使用最简单的方法之一。",
+   "start": 603.2,
+   "end": 607.3
+  },
+  {
+   "id": 102,
+   "speaker": "Emma",
+   "en": "If a ship travels more slowly, it generally burns less fuel, although the exact saving depends on the vessel and the route.",
+   "zh": "如果一艘船航行得更慢，它通常会燃烧更少的燃料，尽管确切的节省取决于船舶和航线。",
+   "start": 607.8,
+   "end": 614.7
+  },
+  {
+   "id": 103,
+   "speaker": "Lily",
+   "en": "But slower travel means that goods arrive later, and it may require more ships to carry the same volume of trade.",
+   "zh": "但航行更慢意味着货物到达得更晚，而且可能需要更多船舶来运载同样数量的贸易货物。",
+   "start": 614.9,
+   "end": 621.6
+  },
+  {
+   "id": 104,
+   "speaker": "Lily",
+   "en": "So the system-wide effect is more complicated than the saving on one voyage.",
+   "zh": "因此，整个系统层面的影响比一次航行的节省要复杂得多。",
+   "start": 622.0,
+   "end": 626.9
+  },
+  {
+   "id": 105,
+   "speaker": "Emma",
+   "en": "That is a perfect example of why discussion language needs hedging.",
+   "zh": "这正是讨论语言为什么需要限定语气的绝佳例子。",
+   "start": 627.2,
+   "end": 630.5
+  },
+  {
+   "id": 106,
+   "speaker": "Emma",
+   "en": "We can say that slower speeds tend to reduce fuel consumption, rather than claiming that they always solve the problem.",
+   "zh": "我们可以说，更慢的速度往往会减少燃料消耗，而不是声称它总能解决问题。",
+   "start": 631.1,
+   "end": 637.1
+  },
+  {
+   "id": 107,
+   "speaker": "Lily",
+   "en": "Hedging is not weakness.",
+   "zh": "限定语气不是软弱。",
+   "start": 637.3,
+   "end": 638.4
+  },
+  {
+   "id": 108,
+   "speaker": "Lily",
+   "en": "Words like tend to, may, and in many cases make your argument more accurate, and they show that you understand the limits of your claim.",
+   "zh": "像 tend to（往往）、may（可能）和 in many cases（在许多情况下）这样的词，会让你的论点更准确，也表明你理解自己主张的局限。",
+   "start": 638.9,
+   "end": 647.3
+  },
+  {
+   "id": 109,
+   "speaker": "Emma",
+   "en": "Similarly, we should be careful with the phrase green shipping itself.",
+   "zh": "同样，我们应该谨慎使用“绿色航运”这个说法本身。",
+   "start": 647.3,
+   "end": 650.9
+  },
+  {
+   "id": 110,
+   "speaker": "Emma",
+   "en": "A ship may produce fewer emissions in operation, but the fuel still has to be produced, transported, and stored somewhere.",
+   "zh": "一艘船在运营中可能产生更少的排放，但燃料仍然必须在某个地方生产、运输和储存。",
+   "start": 651.5,
+   "end": 658.3
+  },
+  {
+   "id": 111,
+   "speaker": "Lily",
+   "en": "So we need to look at the whole life cycle, not just the moment when the vessel leaves the port.",
+   "zh": "因此我们需要看整个生命周期，而不只是船舶离开港口的那一刻。",
+   "start": 658.5,
+   "end": 663.5
+  },
+  {
+   "id": 112,
+   "speaker": "Lily",
+   "en": "Otherwise, we might celebrate a saving in one place while creating a larger cost somewhere else.",
+   "zh": "否则，我们可能在庆祝一个地方的节省时，在另一个地方造成更大的成本。",
+   "start": 664.0,
+   "end": 669.7
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "That life-cycle thinking is valuable far beyond shipping.",
+   "zh": "这种生命周期思维的价值远远超出航运。",
+   "start": 670.0,
+   "end": 672.7
+  },
+  {
+   "id": 114,
+   "speaker": "Emma",
+   "en": "It applies to electric vehicles, buildings, food, and even the phone in your pocket.",
+   "zh": "它适用于电动汽车、建筑、食物，甚至你口袋里的手机。",
+   "start": 673.0,
+   "end": 677.5
+  },
+  {
+   "id": 115,
+   "speaker": "Lily",
+   "en": "It also helps us ask better questions.",
+   "zh": "它也帮助我们提出更好的问题。",
+   "start": 677.7,
+   "end": 679.7
+  },
+  {
+   "id": 116,
+   "speaker": "Lily",
+   "en": "Instead of asking whether something is simply green or not green, we can ask compared with what, over what period, and under which assumptions.",
+   "zh": "我们与其问某物是简单地绿色还是不绿色，不如问：与什么相比、在多长时间内、基于哪些假设？",
+   "start": 680.4,
+   "end": 688.7
+  },
+  {
+   "id": 117,
+   "speaker": "Emma",
+   "en": "Those three questions would improve many public debates.",
+   "zh": "这三个问题会改善许多公共辩论。",
+   "start": 689.2,
+   "end": 691.7
+  },
+  {
+   "id": 118,
+   "speaker": "Emma",
+   "en": "Compared with what, over what period, and under which assumptions.",
+   "zh": "与什么相比、在多长时间内、基于哪些假设。",
+   "start": 692.3,
+   "end": 695.8
+  },
+  {
+   "id": 119,
+   "speaker": "Lily",
+   "en": "Let us now imagine that you are in a meeting and your manager asks for your opinion.",
+   "zh": "现在想象你正在开会，经理征求你的意见。",
+   "start": 696.1,
+   "end": 701.1
+  },
+  {
+   "id": 120,
+   "speaker": "Lily",
+   "en": "How could you use today's expressions in a short, professional answer?",
+   "zh": "你如何用简短而专业的回答使用今天的表达？",
+   "start": 701.6,
+   "end": 705.9
+  },
+  {
+   "id": 121,
+   "speaker": "Emma",
+   "en": "You could say, in my view, we should phase out the least efficient equipment gradually, but we need a timetable that keeps the operation viable.",
+   "zh": "你可以说，在我看来，我们应该逐步淘汰效率最低的设备，但我们需要一个能让运营保持可行的时间表。",
+   "start": 706.1,
+   "end": 713.6
+  },
+  {
+   "id": 122,
+   "speaker": "Lily",
+   "en": "Or you could say, the upfront cost is high, although the retrofit should pay for itself if fuel prices remain at their current level.",
+   "zh": "或者你可以说，前期成本很高，尽管如果燃料价格保持在当前水平，这次加装改造应该能够回本。",
+   "start": 713.9,
+   "end": 721.8
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "You might add, we also need consistent rules, because without a level playing field, companies that invest early may lose business to competitors that delay.",
+   "zh": "你还可以补充说，我们也需要一致的规则，因为如果没有公平的竞争环境，率先投资的公司可能会把业务输给拖延的竞争对手。",
+   "start": 722.1,
+   "end": 730.0
+  },
+  {
+   "id": 124,
+   "speaker": "Lily",
+   "en": "Let us do a quick role-play.",
+   "zh": "我们来做一个简短的角色扮演。",
+   "start": 730.3,
+   "end": 731.8
+  },
+  {
+   "id": 125,
+   "speaker": "Lily",
+   "en": "I will be a shipowner who is skeptical about a proposed retrofit, and Emma will be the production manager explaining the option.",
+   "zh": "我来扮演一位对拟议的加装改造持怀疑态度的船东，Emma 来扮演解释这一方案的生产经理。",
+   "start": 731.8,
+   "end": 740.0
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "Before we start, I should say that my goal is not to pressure the owner.",
+   "zh": "开始之前，我应该说明，我的目标不是向船东施压。",
+   "start": 740.3,
+   "end": 743.7
+  },
+  {
+   "id": 127,
+   "speaker": "Emma",
+   "en": "My goal is to present the evidence clearly enough that the owner can make an informed decision.",
+   "zh": "我的目标是足够清楚地呈现证据，让船东能够作出知情的决定。",
+   "start": 744.2,
+   "end": 748.9
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "All right, here is my first question as the owner.",
+   "zh": "好，这是我作为船东的第一个问题。",
+   "start": 749.2,
+   "end": 751.8
+  },
+  {
+   "id": 129,
+   "speaker": "Lily",
+   "en": "This equipment is expensive, and my vessel is already fifteen years old.",
+   "zh": "这台设备很贵，而且我的船已经有十五年了。",
+   "start": 752.4,
+   "end": 757.0
+  },
+  {
+   "id": 130,
+   "speaker": "Lily",
+   "en": "Why should I invest in it now?",
+   "zh": "为什么我现在应该投资它？",
+   "start": 757.4,
+   "end": 759.0
+  },
+  {
+   "id": 131,
+   "speaker": "Emma",
+   "en": "That is a fair challenge.",
+   "zh": "这是一个合理的质疑。",
+   "start": 759.3,
+   "end": 760.4
+  },
+  {
+   "id": 132,
+   "speaker": "Emma",
+   "en": "The main reason is that the retrofit should reduce fuel consumption for the remaining life of the vessel, but the case depends on how long you plan to keep her in service.",
+   "zh": "主要原因是，这次加装改造应该能在船舶的剩余寿命期间减少燃料消耗，但是否划算取决于你计划让她继续服役多久。",
+   "start": 760.4,
+   "end": 768.7
+  },
+  {
+   "id": 133,
+   "speaker": "Lily",
+   "en": "Suppose I keep her for another eight years.",
+   "zh": "假设我再保留她八年。",
+   "start": 769.1,
+   "end": 771.6
+  },
+  {
+   "id": 134,
+   "speaker": "Lily",
+   "en": "Will the investment pay for itself?",
+   "zh": "这项投资能回本吗？",
+   "start": 772.0,
+   "end": 773.7
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "On our current assumptions, yes, although I would not promise an exact date.",
+   "zh": "根据我们目前的假设，可以，尽管我不会承诺一个确切的日期。",
+   "start": 774.0,
+   "end": 778.5
+  },
+  {
+   "id": 136,
+   "speaker": "Emma",
+   "en": "If fuel becomes cheaper, the payback period will be longer, and if regulations become stricter, the value of compliance will increase.",
+   "zh": "如果燃料变得更便宜，回本周期会更长；如果法规变得更严格，合规的价值会增加。",
+   "start": 779.1,
+   "end": 786.7
+  },
+  {
+   "id": 137,
+   "speaker": "Lily",
+   "en": "What about the schedule?",
+   "zh": "工期方面怎么样？",
+   "start": 787.0,
+   "end": 788.0
+  },
+  {
+   "id": 138,
+   "speaker": "Lily",
+   "en": "I cannot afford an open-ended delay while the yard experiments with new equipment.",
+   "zh": "我承担不起在船厂试验新设备时无限期延误的代价。",
+   "start": 788.0,
+   "end": 792.9
+  },
+  {
+   "id": 139,
+   "speaker": "Emma",
+   "en": "Neither can we, which is why we would phase in the work during the planned dry-dock period and complete the highest-risk tasks first.",
+   "zh": "我们也承担不起，这正是为什么我们会在计划好的干船坞期间分阶段推进这项工作，并先完成风险最高的任务。",
+   "start": 793.3,
+   "end": 799.5
+  },
+  {
+   "id": 140,
+   "speaker": "Emma",
+   "en": "If inspection reveals unexpected damage, we will tell you immediately rather than hiding it in a revised plan.",
+   "zh": "如果检验发现意外的损坏，我们会立刻告诉你，而不是把它藏在一份修改后的计划里。",
+   "start": 800.1,
+   "end": 805.7
+  },
+  {
+   "id": 141,
+   "speaker": "Lily",
+   "en": "That last point matters to me.",
+   "zh": "最后这一点对我很重要。",
+   "start": 805.9,
+   "end": 807.8
+  },
+  {
+   "id": 142,
+   "speaker": "Lily",
+   "en": "I can accept bad news if I hear it early, but I cannot plan around surprises that appear at the last minute.",
+   "zh": "如果我能早点听到坏消息，我可以接受；但我无法围绕最后一刻才出现的意外做计划。",
+   "start": 808.1,
+   "end": 814.6
+  },
+  {
+   "id": 143,
+   "speaker": "Emma",
+   "en": "I agree, and that is why we would agree on reporting points before the work begins.",
+   "zh": "我同意，这正是为什么我们会在工作开始之前商定汇报节点。",
+   "start": 814.8,
+   "end": 819.1
+  },
+  {
+   "id": 144,
+   "speaker": "Emma",
+   "en": "You would know what has been completed, what is waiting for inspection, and where the schedule is most vulnerable.",
+   "zh": "你会知道哪些工作已经完成、哪些在等待检验，以及工期在哪里最容易受到影响。",
+   "start": 819.7,
+   "end": 825.3
+  },
+  {
+   "id": 145,
+   "speaker": "Lily",
+   "en": "Let us step out of the role-play.",
+   "zh": "我们跳出角色扮演。",
+   "start": 825.7,
+   "end": 827.3
+  },
+  {
+   "id": 146,
+   "speaker": "Lily",
+   "en": "What did Emma do well in that exchange?",
+   "zh": "Emma 在那场交流中做得好的地方是什么？",
+   "start": 827.7,
+   "end": 830.0
+  },
+  {
+   "id": 147,
+   "speaker": "Emma",
+   "en": "I tried to avoid absolute promises, I separated the technical benefit from the financial uncertainty, and I treated the owner's concern about delay as legitimate rather than as an obstacle.",
+   "zh": "我尽量避免绝对的承诺，把技术收益与财务不确定性分开，并把船东对延误的担忧视为合理关切，而不是障碍。",
+   "start": 830.4,
+   "end": 841.4
+  },
+  {
+   "id": 148,
+   "speaker": "Lily",
+   "en": "So, to return to our opening question, can shipping go green without slowing trade?",
+   "zh": "那么，回到我们开场的问题：航运能不能在不拖慢贸易的情况下实现绿色转型？",
+   "start": 841.8,
+   "end": 847.1
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "My answer is yes, but not painlessly, and not through one invention.",
+   "zh": "我的答案是能，但不会毫无代价，也不会靠一项发明实现。",
+   "start": 847.4,
+   "end": 851.9
+  },
+  {
+   "id": 150,
+   "speaker": "Emma",
+   "en": "It will require better design, cleaner fuels, coordinated rules, trained crews, and yards that can deliver complex work on schedule.",
+   "zh": "它将需要更好的设计、更清洁的燃料、协调一致的规则、训练有素的船员，以及能够按期交付复杂工作的船厂。",
+   "start": 852.4,
+   "end": 860.2
+  },
+  {
+   "id": 151,
+   "speaker": "Lily",
+   "en": "My answer is also yes, with a condition.",
+   "zh": "我的答案也是能，但有一个条件。",
+   "start": 860.6,
+   "end": 863.5
+  },
+  {
+   "id": 152,
+   "speaker": "Lily",
+   "en": "The transition has to remain viable for the companies and countries that keep trade moving, otherwise the political support for change will collapse.",
+   "zh": "转型必须对维持贸易运转的公司和国家保持可行，否则变革的政治支持就会崩塌。",
+   "start": 864.1,
+   "end": 872.5
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "That may be the central tension.",
+   "zh": "这也许是核心的张力所在。",
+   "start": 872.5,
+   "end": 874.2
+  },
+  {
+   "id": 154,
+   "speaker": "Emma",
+   "en": "Move too slowly, and the environmental cost accumulates.",
+   "zh": "行动太慢，环境成本就会累积。",
+   "start": 874.7,
+   "end": 877.5
+  },
+  {
+   "id": 155,
+   "speaker": "Emma",
+   "en": "Move too quickly without a workable plan, and the economic disruption creates resistance that delays change even further.",
+   "zh": "在没有可行计划的情况下行动太快，经济扰动就会引发抵制，反而进一步推迟变革。",
+   "start": 878.0,
+   "end": 884.6
+  },
+  {
+   "id": 156,
+   "speaker": "Lily",
+   "en": "In other words, pace matters as much as direction.",
+   "zh": "换句话说，节奏和方向同样重要。",
+   "start": 884.9,
+   "end": 887.6
+  },
+  {
+   "id": 157,
+   "speaker": "Lily",
+   "en": "A good transition is not only ambitious.",
+   "zh": "一场好的转型不只是雄心勃勃。",
+   "start": 888.2,
+   "end": 890.5
+  },
+  {
+   "id": 158,
+   "speaker": "Lily",
+   "en": "It is sequenced in a way that people can actually follow.",
+   "zh": "它的顺序安排要让人们真正能够跟上。",
+   "start": 891.1,
+   "end": 894.1
+  },
+  {
+   "id": 159,
+   "speaker": "Emma",
+   "en": "Before we finish, let us recap the seven expressions in the order we met them.",
+   "zh": "在结束之前，我们按遇到的顺序回顾这七个表达。",
+   "start": 894.4,
+   "end": 898.6
+  },
+  {
+   "id": 160,
+   "speaker": "Lily",
+   "en": "First, to account for.",
+   "zh": "第一，to account for。",
+   "start": 898.8,
+   "end": 900.2
+  },
+  {
+   "id": 161,
+   "speaker": "Lily",
+   "en": "It can mean to make up a proportion of a total, or to explain a decision or a problem.",
+   "zh": "它可以表示占总量的一部分，也可以表示解释一个决定或一个问题。",
+   "start": 900.2,
+   "end": 906.2
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "Second, to phase out, which means to stop using something gradually, and its opposite, to phase in, which means to introduce something gradually.",
+   "zh": "第二，to phase out，意思是逐步停止使用某物；它的反义表达是 to phase in，意思是逐步引入某物。",
+   "start": 906.5,
+   "end": 914.0
+  },
+  {
+   "id": 163,
+   "speaker": "Lily",
+   "en": "Third, to retrofit, which means to add new technology to an existing ship, building, or machine.",
+   "zh": "第三，to retrofit，意思是给一艘现有的船、一栋建筑或一台机器加装新技术。",
+   "start": 914.4,
+   "end": 920.6
+  },
+  {
+   "id": 164,
+   "speaker": "Emma",
+   "en": "Fourth, upfront cost, the money paid at the beginning, together with the related idea that an investment may pay for itself over time.",
+   "zh": "第四，upfront cost，前期成本，即一开始支付的钱，以及与之相关的概念：一项投资可能随着时间推移而回本。",
+   "start": 920.9,
+   "end": 928.3
+  },
+  {
+   "id": 165,
+   "speaker": "Lily",
+   "en": "Fifth, viable, meaning able to work successfully in practice, under real conditions and at a realistic cost.",
+   "zh": "第五，viable，意思是在真实条件下、以现实的成本能够在实践中成功运作。",
+   "start": 928.3,
+   "end": 935.7
+  },
+  {
+   "id": 166,
+   "speaker": "Emma",
+   "en": "Sixth, transition, the process of changing from one system to another, often over a long period with old and new methods operating side by side.",
+   "zh": "第六，transition，转型，即从一个系统转变为另一个系统的过程，常常历时很长，新旧方法并行运作。",
+   "start": 936.1,
+   "end": 944.4
+  },
+  {
+   "id": 167,
+   "speaker": "Lily",
+   "en": "And seventh, a level playing field, a situation in which competitors follow the same rules and no one gains an unfair advantage.",
+   "zh": "第七，a level playing field，公平的竞争环境，即竞争者遵循同样的规则，没有人获得不公平的优势。",
+   "start": 944.6,
+   "end": 952.3
+  },
+  {
+   "id": 168,
+   "speaker": "Emma",
+   "en": "If you remember only one sentence from today, make it this one.",
+   "zh": "如果你只记住今天的一句话，就记住这一句。",
+   "start": 952.6,
+   "end": 956.0
+  },
+  {
+   "id": 169,
+   "speaker": "Emma",
+   "en": "A successful transition must be ambitious enough to matter, but viable enough for people to sustain.",
+   "zh": "一场成功的转型必须足够雄心勃勃、足以产生实际影响，但又必须足够可行，让人们能够坚持下去。",
+   "start": 956.0,
+   "end": 961.9
+  },
+  {
+   "id": 170,
+   "speaker": "Lily",
+   "en": "That sentence works for shipping, but it also works for studying English, changing careers, or improving a workplace.",
+   "zh": "这句话适用于航运，也适用于学习英语、转行，或改善一个工作场所。",
+   "start": 962.2,
+   "end": 968.7
+  },
+  {
+   "id": 171,
+   "speaker": "Lily",
+   "en": "Direction is important, but so is a pace that you can maintain.",
+   "zh": "方向很重要，但你能够维持的节奏同样重要。",
+   "start": 969.4,
+   "end": 972.7
+  },
+  {
+   "id": 172,
+   "speaker": "Emma",
+   "en": "On that note, thank you for listening, and we will see you tomorrow with a fresh topic and a new set of expressions.",
+   "zh": "说到这里，感谢你的收听，明天我们会带来一个新话题和一组新的表达。",
+   "start": 973.0,
+   "end": 978.7
+  },
+  {
+   "id": 173,
+   "speaker": "Lily",
+   "en": "Until then, keep listening, keep asking compared with what, and have a very good start to the year.",
+   "zh": "在那之前，继续听下去，继续追问“与什么相比”，并祝你新年有一个非常好的开始。",
+   "start": 979.0,
+   "end": 984.9
+  }
+ ],
+ "expressions": [
+  {
+   "example_en": "Fuel accounts for a large part of operating costs.",
+   "example_zh": "燃料占运营成本的很大一部分。",
+   "meaning_zh": "占（总量）的一部分；也指解释、说明（决定或问题）",
+   "phrase": "account for"
+  },
+  {
+   "example_en": "We should phase out the least efficient equipment gradually.",
+   "example_zh": "我们应该逐步淘汰效率最低的设备。",
+   "meaning_zh": "逐步淘汰 / 逐步引入（分阶段，而非一下子完成）",
+   "phrase": "phase out / phase in"
+  },
+  {
+   "example_en": "The yard can retrofit the vessel during the planned dry-dock period.",
+   "example_zh": "船厂可以在计划好的干船坞期间给这艘船加装改造。",
+   "meaning_zh": "给现有的船、建筑或机器加装新技术/设备",
+   "phrase": "retrofit"
+  },
+  {
+   "example_en": "The upfront cost is high, although the retrofit should pay for itself.",
+   "example_zh": "前期成本很高，尽管这次加装改造应该能够回本。",
+   "meaning_zh": "前期成本（一开始就要付的钱）/ 回本（节省覆盖最初成本）",
+   "phrase": "upfront cost / pay for itself"
+  },
+  {
+   "example_en": "The alternative is not yet viable for global shipping.",
+   "example_zh": "这种替代方案对全球航运来说还不可行。",
+   "meaning_zh": "可行的：能在真实条件下、以现实成本成功运作",
+   "phrase": "viable"
+  },
+  {
+   "example_en": "Shipyards sit right in the middle of that transition.",
+   "example_zh": "船厂正处在这场转型的中心。",
+   "meaning_zh": "转型：从一个系统转变为另一个系统的过程，常历时较长",
+   "phrase": "transition"
+  },
+  {
+   "example_en": "Without a level playing field, companies that invest early may lose business.",
+   "example_zh": "如果没有公平的竞争环境，率先投资的公司可能会失去业务。",
+   "meaning_zh": "公平的竞争环境：所有人遵循同样的规则",
+   "phrase": "a level playing field"
+  }
+ ],
+ "shadowing": [
+  "A successful transition must be ambitious enough to matter, but viable enough for people to sustain.",
+  "The upfront cost is high, although the retrofit should pay for itself if fuel prices remain at their current level.",
+  "In my view, we should phase out the least efficient equipment gradually, but we need a timetable that keeps the operation viable.",
+  "I can accept bad news if I hear it early, but I cannot plan around surprises that appear at the last minute.",
+  "Compared with what, over what period, and under which assumptions?"
+ ]
+}
