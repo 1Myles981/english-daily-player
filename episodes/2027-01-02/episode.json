@@ -1,0 +1,1543 @@
+{
+ "date": "2027-01-02",
+ "episode": 21,
+ "title": "Why We Keep Paying for Things We Barely Use",
+ "topic": "money, subscriptions and consumer behaviour",
+ "level": "upper-intermediate",
+ "duration_sec": 991,
+ "audio": "audio.mp3",
+ "summary_zh": "为什么我们会一直为很少使用的订阅付钱？Emma 和 Lily 用七个高阶表达讨论小额累积、默认续费、沉没成本与物有所值，并角色扮演审查三项订阅。",
+ "sentences": [
+  {
+   "id": 1,
+   "speaker": "Emma",
+   "en": "Welcome back, everyone.",
+   "zh": "欢迎回来，大家好。",
+   "start": 0.0,
+   "end": 0.7
+  },
+  {
+   "id": 2,
+   "speaker": "Emma",
+   "en": "I am Emma, and today Lily and I are going to talk about a quiet kind of spending that almost everyone recognizes.",
+   "zh": "我是 Emma，今天我和 Lily 要聊一种几乎人人都熟悉的、悄无声息的支出。",
+   "start": 1.1,
+   "end": 7.7
+  },
+  {
+   "id": 3,
+   "speaker": "Lily",
+   "en": "I am Lily, and here is the question.",
+   "zh": "我是 Lily，今天的问题是这样的。",
+   "start": 8.2,
+   "end": 10.2
+  },
+  {
+   "id": 4,
+   "speaker": "Lily",
+   "en": "Why do we keep paying for things that we barely use?",
+   "zh": "为什么我们会一直为很少使用的东西付钱？",
+   "start": 10.8,
+   "end": 13.9
+  },
+  {
+   "id": 5,
+   "speaker": "Emma",
+   "en": "A streaming service you opened twice last month.",
+   "zh": "一个上个月只打开过两次的流媒体服务。",
+   "start": 14.1,
+   "end": 16.3
+  },
+  {
+   "id": 6,
+   "speaker": "Emma",
+   "en": "A fitness app you promised yourself you would use every morning.",
+   "zh": "一个你曾承诺自己每天早上都会用的健身应用。",
+   "start": 16.7,
+   "end": 19.3
+  },
+  {
+   "id": 7,
+   "speaker": "Emma",
+   "en": "A storage plan that keeps growing because deleting old files feels strangely risky.",
+   "zh": "一个不断变大的存储套餐，因为删除旧文件感觉莫名地有风险。",
+   "start": 19.8,
+   "end": 24.5
+  },
+  {
+   "id": 8,
+   "speaker": "Lily",
+   "en": "None of these charges looks dramatic on its own, which is exactly why they are so easy to ignore for months at a time.",
+   "zh": "这些扣款单独看都不惊人，而这正是它们很容易被忽视好几个月的原因。",
+   "start": 24.7,
+   "end": 31.8
+  },
+  {
+   "id": 9,
+   "speaker": "Emma",
+   "en": "Today we will learn seven expressions that help you discuss money, habits, and consumer choices with much more precision.",
+   "zh": "今天我们会学七个表达，帮助你更精确地讨论金钱、习惯和消费选择。",
+   "start": 32.0,
+   "end": 38.3
+  },
+  {
+   "id": 10,
+   "speaker": "Lily",
+   "en": "And we will also argue about the bigger question, because the issue is not simply whether people are careless with money.",
+   "zh": "我们也会讨论一个更大的问题，因为这件事并不只是人们对钱粗心大意那么简单。",
+   "start": 38.7,
+   "end": 45.8
+  },
+  {
+   "id": 11,
+   "speaker": "Emma",
+   "en": "Companies design these systems very carefully, so we need to ask how much responsibility belongs to the customer and how much belongs to the design.",
+   "zh": "公司会非常精心地设计这些系统，所以我们需要问：多少责任在顾客，多少责任在设计本身？",
+   "start": 45.9,
+   "end": 53.4
+  },
+  {
+   "id": 12,
+   "speaker": "Lily",
+   "en": "Let us start with our first expression, to add up.",
+   "zh": "先看第一个表达，to add up。",
+   "start": 53.6,
+   "end": 56.5
+  },
+  {
+   "id": 13,
+   "speaker": "Lily",
+   "en": "When small amounts add up, they gradually become a large total.",
+   "zh": "当小额的钱 add up 时，它们会逐渐累积成一个大数目。",
+   "start": 57.0,
+   "end": 60.9
+  },
+  {
+   "id": 14,
+   "speaker": "Emma",
+   "en": "Ten dollars here and fifteen dollars there may sound harmless, but over a year those small monthly charges can add up to several hundred dollars.",
+   "zh": "这里十美元、那里十五美元，听起来似乎无害，但一年下来，这些小额月费可以累积到几百美元。",
+   "start": 61.0,
+   "end": 68.4
+  },
+  {
+   "id": 15,
+   "speaker": "Lily",
+   "en": "The phrase also has a second meaning.",
+   "zh": "这个短语还有第二个意思。",
+   "start": 68.7,
+   "end": 70.3
+  },
+  {
+   "id": 16,
+   "speaker": "Lily",
+   "en": "If evidence or an explanation adds up, it makes sense and fits together logically.",
+   "zh": "如果证据或解释 adds up，就意味着它说得通、逻辑上自洽。",
+   "start": 70.8,
+   "end": 76.1
+  },
+  {
+   "id": 17,
+   "speaker": "Emma",
+   "en": "For example, she said she had cancelled the subscription in March, but the charges continued through June, so her story does not quite add up.",
+   "zh": "例如，她说自己三月已经取消了订阅，但扣款一直持续到六月，所以她的说法有点对不上。",
+   "start": 76.4,
+   "end": 83.8
+  },
+  {
+   "id": 18,
+   "speaker": "Lily",
+   "en": "That second use is very common in discussions about mistakes, delays, and investigations, because it lets you express doubt without directly accusing someone of lying.",
+   "zh": "第二种用法在讨论错误、延误和调查时非常常见，因为它能表达怀疑，又不必直接指控对方撒谎。",
+   "start": 84.0,
+   "end": 94.2
+  },
+  {
+   "id": 19,
+   "speaker": "Emma",
+   "en": "Our second expression is the default option.",
+   "zh": "第二个表达是 the default option。",
+   "start": 94.5,
+   "end": 97.0
+  },
+  {
+   "id": 20,
+   "speaker": "Emma",
+   "en": "A default option is the choice that happens automatically if you do nothing.",
+   "zh": "默认选项就是你什么都不做时自动发生的那个选择。",
+   "start": 97.5,
+   "end": 101.4
+  },
+  {
+   "id": 21,
+   "speaker": "Lily",
+   "en": "When you start a free trial, the default option is often automatic renewal, which means the company will charge you unless you actively cancel before the trial ends.",
+   "zh": "当你开始免费试用时，默认选项往往是自动续费，也就是说，除非你在试用结束前主动取消，否则公司就会扣款。",
+   "start": 101.6,
+   "end": 111.7
+  },
+  {
+   "id": 22,
+   "speaker": "Emma",
+   "en": "Defaults are powerful because doing nothing requires no effort, whereas changing the setting requires attention, time, and sometimes a surprising amount of patience.",
+   "zh": "默认设置之所以强大，是因为什么都不做不需要任何力气，而修改设置需要注意力、时间，有时还需要出人意料的耐心。",
+   "start": 111.9,
+   "end": 121.8
+  },
+  {
+   "id": 23,
+   "speaker": "Lily",
+   "en": "That is why researchers talk about the power of defaults in everything from retirement savings to organ donation, where the automatic choice can shape behaviour on a huge scale.",
+   "zh": "这就是为什么研究者会谈论默认设置的威力，从退休储蓄到器官捐献，自动选择都能在大规模上塑造行为。",
+   "start": 122.2,
+   "end": 133.2
+  },
+  {
+   "id": 24,
+   "speaker": "Emma",
+   "en": "In a subscription, though, the default usually benefits the company, because the customer has to notice the charge and then find the cancellation page.",
+   "zh": "不过在订阅里，默认设置通常让公司受益，因为顾客得先注意到扣款，再找到取消页面。",
+   "start": 133.4,
+   "end": 140.4
+  },
+  {
+   "id": 25,
+   "speaker": "Lily",
+   "en": "Which brings us to expression number three, to opt out.",
+   "zh": "这就引出了第三个表达，to opt out。",
+   "start": 140.7,
+   "end": 144.0
+  },
+  {
+   "id": 26,
+   "speaker": "Lily",
+   "en": "To opt out means to choose not to participate in something that you were included in automatically.",
+   "zh": "Opt out 意味着选择不参与一件你被自动纳入的事情。",
+   "start": 144.5,
+   "end": 149.6
+  },
+  {
+   "id": 27,
+   "speaker": "Emma",
+   "en": "The opposite is to opt in, which means you actively choose to join.",
+   "zh": "相反的是 opt in，意味着你主动选择加入。",
+   "start": 150.1,
+   "end": 154.2
+  },
+  {
+   "id": 28,
+   "speaker": "Emma",
+   "en": "A well-designed system might ask you to opt in before charging you, rather than forcing you to opt out later.",
+   "zh": "一个设计良好的系统可能会在扣款前请你主动 opt in，而不是事后逼你 opt out。",
+   "start": 154.6,
+   "end": 160.7
+  },
+  {
+   "id": 29,
+   "speaker": "Lily",
+   "en": "Notice the grammar.",
+   "zh": "注意它的语法搭配。",
+   "start": 161.0,
+   "end": 161.8
+  },
+  {
+   "id": 30,
+   "speaker": "Lily",
+   "en": "You opt out of a service, opt out of marketing emails, or opt out of automatic renewal.",
+   "zh": "你可以 opt out of 一项服务、营销邮件，或自动续费。",
+   "start": 162.0,
+   "end": 168.2
+  },
+  {
+   "id": 31,
+   "speaker": "Emma",
+   "en": "And in everyday conversation, people also use it more loosely.",
+   "zh": "在日常对话里，人们也会更宽泛地使用它。",
+   "start": 168.4,
+   "end": 171.5
+  },
+  {
+   "id": 32,
+   "speaker": "Emma",
+   "en": "If a group is planning an expensive dinner and you would rather stay home, you might say that you are going to opt out this time.",
+   "zh": "如果一群人在计划一顿昂贵的晚餐，而你宁愿待在家里，你可以说这次你打算 opt out。",
+   "start": 172.1,
+   "end": 178.4
+  },
+  {
+   "id": 33,
+   "speaker": "Lily",
+   "en": "Our fourth expression is on autopilot.",
+   "zh": "第四个表达是 on autopilot。",
+   "start": 178.5,
+   "end": 181.3
+  },
+  {
+   "id": 34,
+   "speaker": "Lily",
+   "en": "If you do something on autopilot, you do it automatically, without really thinking about it.",
+   "zh": "如果你 on autopilot 地做某事，你就是自动地做，并没有真正去思考。",
+   "start": 181.7,
+   "end": 186.9
+  },
+  {
+   "id": 35,
+   "speaker": "Emma",
+   "en": "Many people check their bank statements on autopilot.",
+   "zh": "很多人 on autopilot 地查看银行账单。",
+   "start": 187.0,
+   "end": 189.6
+  },
+  {
+   "id": 36,
+   "speaker": "Emma",
+   "en": "They glance at the total, see nothing obviously alarming, and move on to the next task.",
+   "zh": "他们瞥一眼总额，没看到什么明显值得警惕的东西，就转去做下一件事了。",
+   "start": 190.1,
+   "end": 194.7
+  },
+  {
+   "id": 37,
+   "speaker": "Lily",
+   "en": "That is not necessarily laziness.",
+   "zh": "这不一定是懒惰。",
+   "start": 194.9,
+   "end": 196.9
+  },
+  {
+   "id": 38,
+   "speaker": "Lily",
+   "en": "Modern life asks us to make hundreds of small decisions every day, so our brains naturally save energy by turning repeated actions into routines.",
+   "zh": "现代生活要求我们每天做几百个小决定，所以大脑自然会把重复的动作变成习惯，以节省精力。",
+   "start": 197.4,
+   "end": 207.0
+  },
+  {
+   "id": 39,
+   "speaker": "Emma",
+   "en": "The problem is that companies know this.",
+   "zh": "问题在于，公司很清楚这一点。",
+   "start": 207.4,
+   "end": 209.2
+  },
+  {
+   "id": 40,
+   "speaker": "Emma",
+   "en": "A charge that is small enough to escape attention can survive for years, even when the customer receives almost no value from it.",
+   "zh": "一笔小到不会引起注意的扣款，可以存活很多年，哪怕顾客几乎没从中得到任何价值。",
+   "start": 209.5,
+   "end": 216.2
+  },
+  {
+   "id": 41,
+   "speaker": "Lily",
+   "en": "That leads directly to our fifth expression, to get your money's worth.",
+   "zh": "这直接引出了第五个表达，to get your money's worth。",
+   "start": 216.4,
+   "end": 220.1
+  },
+  {
+   "id": 42,
+   "speaker": "Lily",
+   "en": "You get your money's worth when the benefit you receive feels equal to, or greater than, the price you paid.",
+   "zh": "当你获得的收益感觉等于或大于你付的价格时，你就是 get your money's worth，物有所值。",
+   "start": 220.6,
+   "end": 226.3
+  },
+  {
+   "id": 43,
+   "speaker": "Emma",
+   "en": "If you pay for a gym membership and go four times a week, you are probably getting your money's worth.",
+   "zh": "如果你付了健身房会员费，每周去四次，你多半是物有所值的。",
+   "start": 226.6,
+   "end": 231.4
+  },
+  {
+   "id": 44,
+   "speaker": "Emma",
+   "en": "If you go twice a year, you almost certainly are not.",
+   "zh": "如果你一年只去两次，你几乎肯定不是。",
+   "start": 231.8,
+   "end": 234.7
+  },
+  {
+   "id": 45,
+   "speaker": "Lily",
+   "en": "A closely related phrase is value for money, which describes whether something is worth its price compared with the alternatives.",
+   "zh": "一个密切相关的短语是 value for money，它描述某样东西与替代选择相比是否值它的价格。",
+   "start": 235.0,
+   "end": 241.9
+  },
+  {
+   "id": 46,
+   "speaker": "Emma",
+   "en": "So a service can be cheap but still offer poor value for money, while an expensive service can be good value if it saves you time or prevents a costly mistake.",
+   "zh": "所以一项服务可以很便宜，但性价比仍然很差；而一项昂贵的服务如果能为你节省时间或避免代价高昂的错误，反而可能很划算。",
+   "start": 242.5,
+   "end": 250.9
+  },
+  {
+   "id": 47,
+   "speaker": "Lily",
+   "en": "That distinction matters, because the goal is not always to spend as little as possible.",
+   "zh": "这个区别很重要，因为目标并不总是尽可能少花钱。",
+   "start": 251.3,
+   "end": 256.3
+  },
+  {
+   "id": 48,
+   "speaker": "Lily",
+   "en": "Sometimes paying more is the sensible decision, provided that you actually use what you are paying for.",
+   "zh": "有时候多花一点才是明智的决定，前提是你真的会用你付费买的东西。",
+   "start": 256.7,
+   "end": 262.6
+  },
+  {
+   "id": 49,
+   "speaker": "Emma",
+   "en": "Our sixth expression is a little more psychological.",
+   "zh": "第六个表达更偏心理层面。",
+   "start": 262.9,
+   "end": 265.3
+  },
+  {
+   "id": 50,
+   "speaker": "Emma",
+   "en": "A sunk cost is money, time, or effort that you have already spent and cannot get back.",
+   "zh": "沉没成本是你已经花掉、无法收回的钱、时间或精力。",
+   "start": 266.1,
+   "end": 271.6
+  },
+  {
+   "id": 51,
+   "speaker": "Lily",
+   "en": "The sunk cost trap happens when you keep paying for something mainly because you have already paid so much for it in the past.",
+   "zh": "沉没成本陷阱指的是，你继续为某样东西付钱，主要是因为你过去已经为它付了那么多。",
+   "start": 271.8,
+   "end": 279.0
+  },
+  {
+   "id": 52,
+   "speaker": "Emma",
+   "en": "Imagine that you bought an expensive language course, completed two lessons, and then realized that the teaching style does not suit you at all.",
+   "zh": "想象一下，你买了一门昂贵的语言课程，上了两节课，然后意识到这种教学风格完全不适合你。",
+   "start": 279.3,
+   "end": 287.3
+  },
+  {
+   "id": 53,
+   "speaker": "Lily",
+   "en": "Logically, the money is gone either way, so the only useful question is whether continuing will help you from today onward.",
+   "zh": "从逻辑上讲，那笔钱无论如何都已经没了，所以唯一有用的问题是：从今天起继续下去对你有没有帮助？",
+   "start": 287.5,
+   "end": 295.2
+  },
+  {
+   "id": 54,
+   "speaker": "Emma",
+   "en": "But emotionally, cancelling feels like admitting that the original purchase was a mistake, so people keep the subscription alive in order to protect a story about themselves.",
+   "zh": "但从情感上讲，取消感觉就像承认最初的购买是个错误，所以人们让订阅继续活着，以维护一个关于自己的故事。",
+   "start": 295.2,
+   "end": 303.9
+  },
+  {
+   "id": 55,
+   "speaker": "Lily",
+   "en": "I think that is especially true with fitness and learning, because cancelling can feel like giving up on the healthier or more disciplined person you intended to become.",
+   "zh": "我觉得这在健身和学习上尤其如此，因为取消会感觉像放弃了那个你原本打算成为的、更健康或更自律的人。",
+   "start": 304.3,
+   "end": 313.8
+  },
+  {
+   "id": 56,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 314.1,
+   "end": 314.5
+  },
+  {
+   "id": 57,
+   "speaker": "Emma",
+   "en": "You are not only buying a service.",
+   "zh": "你买的不只是一项服务。",
+   "start": 314.9,
+   "end": 316.3
+  },
+  {
+   "id": 58,
+   "speaker": "Emma",
+   "en": "In your imagination, you are buying a future version of yourself, and that makes the decision much harder to judge objectively.",
+   "zh": "在你的想象中，你买的是未来的自己，而这让这个决定很难客观判断。",
+   "start": 316.9,
+   "end": 323.5
+  },
+  {
+   "id": 59,
+   "speaker": "Lily",
+   "en": "Our final expression is to cut back on something.",
+   "zh": "最后一个表达是 to cut back on something。",
+   "start": 323.5,
+   "end": 326.6
+  },
+  {
+   "id": 60,
+   "speaker": "Lily",
+   "en": "To cut back on spending means to reduce it, usually gradually and deliberately.",
+   "zh": "Cut back on spending 意味着减少支出，通常是逐步地、有意识地减少。",
+   "start": 327.2,
+   "end": 331.8
+  },
+  {
+   "id": 61,
+   "speaker": "Emma",
+   "en": "You can cut back on eating out, cut back on subscriptions, or cut back on the number of meetings that fill your calendar every week.",
+   "zh": "你可以 cut back on 外出就餐、cut back on 订阅，或 cut back on 每周填满日程的会议数量。",
+   "start": 332.3,
+   "end": 338.7
+  },
+  {
+   "id": 62,
+   "speaker": "Lily",
+   "en": "Notice that cut back on is softer than stop completely.",
+   "zh": "注意，cut back on 比完全停止更温和。",
+   "start": 338.8,
+   "end": 342.5
+  },
+  {
+   "id": 63,
+   "speaker": "Lily",
+   "en": "It suggests a realistic reduction rather than a dramatic promise that you may abandon within a month.",
+   "zh": "它暗示的是切合实际的减少，而不是一个你可能在一个月内就放弃的戏剧性承诺。",
+   "start": 343.0,
+   "end": 348.7
+  },
+  {
+   "id": 64,
+   "speaker": "Emma",
+   "en": "So now we have our seven expressions.",
+   "zh": "现在我们有了七个表达。",
+   "start": 348.7,
+   "end": 350.8
+  },
+  {
+   "id": 65,
+   "speaker": "Emma",
+   "en": "Small charges add up, default options keep us paying, opting out takes effort, and much of our spending happens on autopilot.",
+   "zh": "小额扣款会累积起来，默认选项让我们持续付钱，退出需要付出努力，而我们的许多支出都发生在自动驾驶状态下。",
+   "start": 351.2,
+   "end": 358.1
+  },
+  {
+   "id": 66,
+   "speaker": "Lily",
+   "en": "We ask whether we are getting our money's worth, we fall into the sunk cost trap, and eventually we decide what to cut back on.",
+   "zh": "我们会问自己是否物有所值，我们会掉进沉没成本陷阱，最后我们决定要削减什么。",
+   "start": 358.3,
+   "end": 366.2
+  },
+  {
+   "id": 67,
+   "speaker": "Emma",
+   "en": "Let us test those ideas in a real discussion.",
+   "zh": "让我们在一个真实的讨论中检验这些想法。",
+   "start": 366.4,
+   "end": 368.4
+  },
+  {
+   "id": 68,
+   "speaker": "Emma",
+   "en": "Lily, I will take the position that most unused subscriptions are a design problem rather than a personal failure.",
+   "zh": "Lily，我的立场是：大多数未被使用的订阅是设计问题，而不是个人失败。",
+   "start": 369.1,
+   "end": 375.3
+  },
+  {
+   "id": 69,
+   "speaker": "Lily",
+   "en": "And I will push back a little, because adults do sign contracts, and at some point we have to accept responsibility for checking what we agreed to.",
+   "zh": "我会稍微反驳一下，因为成年人确实签了合同，在某个时点，我们必须为检查自己同意了什么承担责任。",
+   "start": 375.3,
+   "end": 383.8
+  },
+  {
+   "id": 70,
+   "speaker": "Emma",
+   "en": "That is fair, but consider how the process is designed.",
+   "zh": "这很公平，但请考虑这个过程是如何设计的。",
+   "start": 384.1,
+   "end": 386.7
+  },
+  {
+   "id": 71,
+   "speaker": "Emma",
+   "en": "Signing up takes one tap and a friendly message, whereas cancelling sometimes means searching through menus, answering survey questions, and declining three special offers.",
+   "zh": "注册只需要点一下，加上一条友好的消息；而取消有时意味着在菜单里四处寻找、回答调查问题，并拒绝三个特别优惠。",
+   "start": 387.4,
+   "end": 396.2
+  },
+  {
+   "id": 72,
+   "speaker": "Lily",
+   "en": "That imbalance is real, and I would support rules that require cancellation to be as easy as registration.",
+   "zh": "这种不平衡是真实存在的，我会支持要求取消与注册一样容易的规则。",
+   "start": 396.5,
+   "end": 402.6
+  },
+  {
+   "id": 73,
+   "speaker": "Lily",
+   "en": "If a company can take your money in ten seconds, it should not need ten minutes to let you leave.",
+   "zh": "如果一家公司能在十秒内拿走你的钱，它就不应该需要十分钟才让你离开。",
+   "start": 403.4,
+   "end": 408.7
+  },
+  {
+   "id": 74,
+   "speaker": "Emma",
+   "en": "That is a strong principle.",
+   "zh": "这是一个有力的原则。",
+   "start": 408.9,
+   "end": 410.1
+  },
+  {
+   "id": 75,
+   "speaker": "Emma",
+   "en": "It does not ban subscriptions, which can be genuinely convenient, but it removes the friction that exists mainly to trap people.",
+   "zh": "它并不禁止订阅，订阅确实可以很方便；它只是移除了那种主要为了困住人而存在的摩擦。",
+   "start": 410.5,
+   "end": 417.5
+  },
+  {
+   "id": 76,
+   "speaker": "Lily",
+   "en": "Still, I worry that we sometimes blame design for choices that are really about avoidance.",
+   "zh": "不过，我担心我们有时会把本属逃避的选择归咎于设计。",
+   "start": 417.8,
+   "end": 423.1
+  },
+  {
+   "id": 77,
+   "speaker": "Lily",
+   "en": "People know the gym membership is unused, but they do not cancel because they enjoy believing that they might go next week.",
+   "zh": "人们知道健身房会员没在用，但他们不取消，因为他们喜欢相信自己下周可能会去。",
+   "start": 423.5,
+   "end": 430.9
+  },
+  {
+   "id": 78,
+   "speaker": "Emma",
+   "en": "I agree that hope plays a role, although I would not call that irrational in every case.",
+   "zh": "我同意希望在其中起了作用，尽管我不会说这在每种情况下都不理性。",
+   "start": 430.9,
+   "end": 436.3
+  },
+  {
+   "id": 79,
+   "speaker": "Emma",
+   "en": "Keeping an option open has some value, especially if your schedule is unpredictable.",
+   "zh": "保留一个选项是有一定价值的，尤其当你的日程难以预测时。",
+   "start": 436.8,
+   "end": 441.0
+  },
+  {
+   "id": 80,
+   "speaker": "Lily",
+   "en": "True, but the option should be priced honestly.",
+   "zh": "没错，但这个选项应该被诚实地定价。",
+   "start": 441.3,
+   "end": 443.7
+  },
+  {
+   "id": 81,
+   "speaker": "Lily",
+   "en": "If you use a service twice a year, paying every month for the possibility of using it is probably poor value for money.",
+   "zh": "如果你一年只用两次某项服务，却每个月都为使用它的可能性付钱，那多半性价比很差。",
+   "start": 444.3,
+   "end": 451.2
+  },
+  {
+   "id": 82,
+   "speaker": "Emma",
+   "en": "Unless the service provides peace of mind, which is another useful phrase.",
+   "zh": "除非这项服务能带来 peace of mind，这也是一个有用的短语。",
+   "start": 451.5,
+   "end": 455.2
+  },
+  {
+   "id": 83,
+   "speaker": "Emma",
+   "en": "Peace of mind means a feeling of calm because you know that a risk is covered.",
+   "zh": "Peace of mind 意味着一种安心的感觉，因为你知道某种风险已被覆盖。",
+   "start": 455.8,
+   "end": 460.0
+  },
+  {
+   "id": 84,
+   "speaker": "Lily",
+   "en": "Insurance is the clearest example.",
+   "zh": "保险是最清楚的例子。",
+   "start": 460.0,
+   "end": 462.3
+  },
+  {
+   "id": 85,
+   "speaker": "Lily",
+   "en": "You may never make a claim, but the payment still buys you protection against a disaster that would be far more expensive.",
+   "zh": "你可能永远不会索赔，但这笔付款仍然为你买到了针对一场代价远高得多的灾难的保障。",
+   "start": 462.6,
+   "end": 469.9
+  },
+  {
+   "id": 86,
+   "speaker": "Emma",
+   "en": "So low usage does not automatically mean low value.",
+   "zh": "所以使用率低并不自动意味着价值低。",
+   "start": 470.2,
+   "end": 473.3
+  },
+  {
+   "id": 87,
+   "speaker": "Emma",
+   "en": "A backup system, an emergency fund, and an insurance policy are all valuable precisely because you hope not to need them.",
+   "zh": "备份系统、应急基金和保险单，恰恰因为你希望用不上它们才有价值。",
+   "start": 473.7,
+   "end": 480.2
+  },
+  {
+   "id": 88,
+   "speaker": "Lily",
+   "en": "That is an important qualification.",
+   "zh": "这是一个重要的限定。",
+   "start": 480.4,
+   "end": 482.0
+  },
+  {
+   "id": 89,
+   "speaker": "Lily",
+   "en": "The right question is not, how often did I use it, but rather, what would happen if I did not have it when I needed it?",
+   "zh": "正确的问题不是我用了多少次，而是如果我在需要时没有它，会发生什么？",
+   "start": 482.7,
+   "end": 489.6
+  },
+  {
+   "id": 90,
+   "speaker": "Emma",
+   "en": "And for entertainment or fitness apps, the answer is usually, not very much.",
+   "zh": "而对于娱乐或健身应用，答案通常是：不会有什么大不了。",
+   "start": 489.6,
+   "end": 493.7
+  },
+  {
+   "id": 91,
+   "speaker": "Emma",
+   "en": "You could subscribe again later, often within a minute, so keeping the membership alive just in case rarely makes financial sense.",
+   "zh": "你之后可以重新订阅，往往一分钟内就能完成，所以为了以防万一而保留会员，在财务上很少说得通。",
+   "start": 494.2,
+   "end": 501.6
+  },
+  {
+   "id": 92,
+   "speaker": "Lily",
+   "en": "Let us make this practical with a role-play.",
+   "zh": "让我们通过角色扮演把这件事变得实际一些。",
+   "start": 501.8,
+   "end": 504.5
+  },
+  {
+   "id": 93,
+   "speaker": "Lily",
+   "en": "I will be someone who has three subscriptions and feels guilty about all of them.",
+   "zh": "我来扮演一个有三项订阅、并为每一项都感到内疚的人。",
+   "start": 504.8,
+   "end": 509.6
+  },
+  {
+   "id": 94,
+   "speaker": "Emma",
+   "en": "And I will be a friend who asks questions instead of simply telling you to cancel everything.",
+   "zh": "我来扮演一个提问的朋友，而不是简单地叫你把一切都取消。",
+   "start": 509.7,
+   "end": 514.4
+  },
+  {
+   "id": 95,
+   "speaker": "Lily",
+   "en": "All right.",
+   "zh": "好吧。",
+   "start": 514.4,
+   "end": 514.9
+  },
+  {
+   "id": 96,
+   "speaker": "Lily",
+   "en": "I pay for a music service, a video service, and a language app.",
+   "zh": "我为一个音乐服务、一个视频服务和一个语言应用付费。",
+   "start": 515.1,
+   "end": 519.1
+  },
+  {
+   "id": 97,
+   "speaker": "Lily",
+   "en": "I use the music every day, the video service maybe twice a month, and the language app almost never.",
+   "zh": "音乐我每天都用，视频服务大概每月两次，语言应用几乎从来不用。",
+   "start": 519.6,
+   "end": 526.0
+  },
+  {
+   "id": 98,
+   "speaker": "Emma",
+   "en": "Let us start with the easy one.",
+   "zh": "先从简单的开始。",
+   "start": 526.4,
+   "end": 527.7
+  },
+  {
+   "id": 99,
+   "speaker": "Emma",
+   "en": "If you use the music service every day and it replaces purchases you would otherwise make, you are clearly getting your money's worth.",
+   "zh": "如果你每天都用音乐服务，而且它替代了你本来会发生的购买，你显然是物有所值的。",
+   "start": 528.0,
+   "end": 534.9
+  },
+  {
+   "id": 100,
+   "speaker": "Lily",
+   "en": "Agreed.",
+   "zh": "同意。",
+   "start": 535.1,
+   "end": 535.6
+  },
+  {
+   "id": 101,
+   "speaker": "Lily",
+   "en": "The video service is harder, because there is one series I love, but I could probably finish it in two weekends and then cancel.",
+   "zh": "视频服务更难决定，因为有一部我很喜欢的剧，但我大概两个周末就能看完，然后取消。",
+   "start": 535.8,
+   "end": 543.4
+  },
+  {
+   "id": 102,
+   "speaker": "Emma",
+   "en": "Then the sensible plan might be to subscribe for one month, watch what you genuinely want, and opt out of automatic renewal immediately, before you forget.",
+   "zh": "那么明智的计划可能是订阅一个月，看你真正想看的，并立即退出自动续费，免得忘记。",
+   "start": 543.4,
+   "end": 552.9
+  },
+  {
+   "id": 103,
+   "speaker": "Lily",
+   "en": "That sounds almost too simple.",
+   "zh": "这听起来几乎太简单了。",
+   "start": 553.1,
+   "end": 555.0
+  },
+  {
+   "id": 104,
+   "speaker": "Lily",
+   "en": "What about the language app, which I bought during a period of great optimism in January?",
+   "zh": "那语言应用呢？那是我一月满怀乐观时买的。",
+   "start": 555.5,
+   "end": 560.7
+  },
+  {
+   "id": 105,
+   "speaker": "Emma",
+   "en": "Ask yourself the sunk cost question.",
+   "zh": "问自己那个沉没成本问题。",
+   "start": 561.1,
+   "end": 562.9
+  },
+  {
+   "id": 106,
+   "speaker": "Emma",
+   "en": "If the app were free starting today, would you open it tomorrow morning?",
+   "zh": "如果这个应用从今天起免费，你明天早上会打开它吗？",
+   "start": 563.5,
+   "end": 566.8
+  },
+  {
+   "id": 107,
+   "speaker": "Lily",
+   "en": "Honestly, no.",
+   "zh": "老实说，不会。",
+   "start": 567.1,
+   "end": 567.8
+  },
+  {
+   "id": 108,
+   "speaker": "Lily",
+   "en": "The lessons are too slow, and I prefer learning by listening to conversations while I walk.",
+   "zh": "课程太慢了，我更喜欢散步时听对话来学习。",
+   "start": 568.2,
+   "end": 573.2
+  },
+  {
+   "id": 109,
+   "speaker": "Emma",
+   "en": "Then the money you already spent should not control the next decision.",
+   "zh": "那么你已经花掉的钱不应该控制下一个决定。",
+   "start": 573.5,
+   "end": 577.0
+  },
+  {
+   "id": 110,
+   "speaker": "Emma",
+   "en": "Cancelling does not erase what you learned, and it does not prevent you from choosing a better method.",
+   "zh": "取消不会抹去你学到的东西，也不会阻止你选择更好的方法。",
+   "start": 577.5,
+   "end": 582.4
+  },
+  {
+   "id": 111,
+   "speaker": "Lily",
+   "en": "But part of me feels that if I cancel, I am giving up on the language completely.",
+   "zh": "但我心里有一部分觉得，如果我取消，我就是完全放弃这门语言了。",
+   "start": 582.6,
+   "end": 587.8
+  },
+  {
+   "id": 112,
+   "speaker": "Emma",
+   "en": "That feeling is understandable, although it confuses a tool with a goal.",
+   "zh": "这种感觉可以理解，尽管它把工具和目标混为一谈了。",
+   "start": 588.2,
+   "end": 592.2
+  },
+  {
+   "id": 113,
+   "speaker": "Emma",
+   "en": "You can abandon an unsuitable app while still taking the goal seriously, and in fact that may be the more disciplined choice.",
+   "zh": "你可以放弃一个不合适的应用，同时仍然认真对待目标，事实上那可能是更自律的选择。",
+   "start": 592.7,
+   "end": 599.2
+  },
+  {
+   "id": 114,
+   "speaker": "Lily",
+   "en": "So the audit is not really about punishment.",
+   "zh": "所以这次审查其实不是惩罚。",
+   "start": 599.8,
+   "end": 602.5
+  },
+  {
+   "id": 115,
+   "speaker": "Lily",
+   "en": "It is about matching your spending to your actual behaviour rather than your imagined behaviour.",
+   "zh": "它是让你的支出与你的实际行为相匹配，而不是与你想象中的行为相匹配。",
+   "start": 602.5,
+   "end": 609.3
+  },
+  {
+   "id": 116,
+   "speaker": "Emma",
+   "en": "That is a sentence worth remembering.",
+   "zh": "这句话值得记住。",
+   "start": 609.6,
+   "end": 611.1
+  },
+  {
+   "id": 117,
+   "speaker": "Emma",
+   "en": "Match your spending to your actual behaviour, not your imagined behaviour.",
+   "zh": "让你的支出匹配你的实际行为，而不是你想象中的行为。",
+   "start": 611.6,
+   "end": 615.8
+  },
+  {
+   "id": 118,
+   "speaker": "Lily",
+   "en": "The same principle applies at work, and I think this is where the topic becomes relevant far beyond personal finance.",
+   "zh": "同样的原则也适用于工作，我认为这正是这个话题的意义远超个人理财之处。",
+   "start": 616.0,
+   "end": 622.5
+  },
+  {
+   "id": 119,
+   "speaker": "Emma",
+   "en": "Absolutely.",
+   "zh": "当然。",
+   "start": 622.5,
+   "end": 623.2
+  },
+  {
+   "id": 120,
+   "speaker": "Emma",
+   "en": "A company may pay for software licences that nobody uses, rent equipment that sits idle, or keep producing reports that no manager actually reads.",
+   "zh": "一家公司可能为没人使用的软件许可付费，租用闲置的设备，或持续制作没有经理真正阅读的报告。",
+   "start": 623.8,
+   "end": 632.3
+  },
+  {
+   "id": 121,
+   "speaker": "Lily",
+   "en": "In a shipyard, for example, unused equipment still needs storage, maintenance, and inspection, so the real cost is higher than the rental fee alone.",
+   "zh": "例如在船厂，未使用的设备仍然需要存放、维护和检验，所以真实成本高于租金本身。",
+   "start": 632.5,
+   "end": 641.2
+  },
+  {
+   "id": 122,
+   "speaker": "Emma",
+   "en": "And the sunk cost trap appears there too.",
+   "zh": "沉没成本陷阱在那里也会出现。",
+   "start": 641.5,
+   "end": 643.4
+  },
+  {
+   "id": 123,
+   "speaker": "Emma",
+   "en": "A project may continue because so much money has already been invested, even when new information suggests that the original plan is no longer viable.",
+   "zh": "一个项目可能因为已经投入了那么多钱而继续下去，哪怕新信息表明最初的计划已不再可行。",
+   "start": 643.9,
+   "end": 652.0
+  },
+  {
+   "id": 124,
+   "speaker": "Lily",
+   "en": "That is why good managers separate two questions.",
+   "zh": "这就是为什么优秀的管理者会把两个问题分开。",
+   "start": 652.0,
+   "end": 655.0
+  },
+  {
+   "id": 125,
+   "speaker": "Lily",
+   "en": "What have we already spent, and what is the best decision from this point forward?",
+   "zh": "我们已经花了多少？从现在起，最好的决定是什么？",
+   "start": 655.5,
+   "end": 660.0
+  },
+  {
+   "id": 126,
+   "speaker": "Emma",
+   "en": "The first question matters for accountability, because organizations should learn from their mistakes, but it should not automatically determine the second answer.",
+   "zh": "第一个问题对问责很重要，因为组织应该从错误中学习，但它不应该自动决定第二个答案。",
+   "start": 660.3,
+   "end": 668.5
+  },
+  {
+   "id": 127,
+   "speaker": "Lily",
+   "en": "There is also a social side to subscriptions that we have not mentioned.",
+   "zh": "订阅还有一个我们尚未提到的社交层面。",
+   "start": 668.7,
+   "end": 672.7
+  },
+  {
+   "id": 128,
+   "speaker": "Lily",
+   "en": "Sometimes people keep a service because their family or friends share it, so cancelling affects other people as well.",
+   "zh": "有时人们保留一项服务，是因为家人或朋友在共享它，所以取消也会影响其他人。",
+   "start": 673.1,
+   "end": 679.8
+  },
+  {
+   "id": 129,
+   "speaker": "Emma",
+   "en": "That can be a perfectly good reason, provided that everyone understands the arrangement.",
+   "zh": "这完全可以是一个很好的理由，前提是每个人都理解这个安排。",
+   "start": 679.8,
+   "end": 684.1
+  },
+  {
+   "id": 130,
+   "speaker": "Emma",
+   "en": "The problem begins when nobody remembers who is paying, or why.",
+   "zh": "问题始于没人记得是谁在付钱，或者为什么付钱。",
+   "start": 684.8,
+   "end": 688.6
+  },
+  {
+   "id": 131,
+   "speaker": "Lily",
+   "en": "Shared accounts can also create a strange kind of politeness, where each person assumes that someone else is using the service enough to justify the cost.",
+   "zh": "共享账户还可能造成一种奇怪的礼貌：每个人都假设别人在足够多地使用这项服务，足以证明这笔费用合理。",
+   "start": 688.9,
+   "end": 697.8
+  },
+  {
+   "id": 132,
+   "speaker": "Emma",
+   "en": "Which is another reason to review these things openly once or twice a year, rather than treating every small charge as too trivial to discuss.",
+   "zh": "这也是另一个理由，说明为什么应该每年公开审查一两次这些事情，而不是把每一笔小额扣款都当作微不足道、不值得讨论。",
+   "start": 698.1,
+   "end": 705.5
+  },
+  {
+   "id": 133,
+   "speaker": "Lily",
+   "en": "Let us talk about practical strategies, then.",
+   "zh": "那么让我们谈谈实际策略。",
+   "start": 705.8,
+   "end": 708.2
+  },
+  {
+   "id": 134,
+   "speaker": "Lily",
+   "en": "What would you actually recommend to someone who suspects that small charges are quietly adding up?",
+   "zh": "对于怀疑小额扣款正在悄悄累积的人，你实际上会推荐什么？",
+   "start": 708.2,
+   "end": 714.3
+  },
+  {
+   "id": 135,
+   "speaker": "Emma",
+   "en": "First, look at three months of bank or card statements, not just one, because annual renewals and irregular charges are easy to miss in a single month.",
+   "zh": "首先，看三个月的银行或信用卡账单，而不只是一个月，因为年度续费和不规律扣款在单个月里很容易被漏掉。",
+   "start": 714.5,
+   "end": 723.0
+  },
+  {
+   "id": 136,
+   "speaker": "Lily",
+   "en": "Second, write down the annual cost, not only the monthly cost.",
+   "zh": "其次，写下年成本，而不只是月成本。",
+   "start": 723.2,
+   "end": 727.2
+  },
+  {
+   "id": 137,
+   "speaker": "Lily",
+   "en": "Fifteen dollars a month sounds minor, whereas one hundred and eighty dollars a year forces a clearer comparison.",
+   "zh": "每月十五美元听起来微不足道，而每年一百八十美元则迫使你做出更清楚的比较。",
+   "start": 727.5,
+   "end": 734.5
+  },
+  {
+   "id": 138,
+   "speaker": "Emma",
+   "en": "Third, ask when you last used the service and what you would do if it disappeared tomorrow.",
+   "zh": "第三，问问你上次使用这项服务是什么时候，以及如果它明天消失你会怎么做。",
+   "start": 734.5,
+   "end": 739.0
+  },
+  {
+   "id": 139,
+   "speaker": "Emma",
+   "en": "If the honest answer is that you would barely notice, that tells you a great deal.",
+   "zh": "如果诚实的答案是你几乎不会注意到，那就能说明很多问题。",
+   "start": 739.5,
+   "end": 743.7
+  },
+  {
+   "id": 140,
+   "speaker": "Lily",
+   "en": "Fourth, when you start a free trial, set a reminder for two days before it ends, or cancel the automatic renewal immediately if the service allows you to keep the trial.",
+   "zh": "第四，当你开始免费试用时，设置一个在试用结束前两天的提醒；或者如果服务允许你在保留试用的同时取消自动续费，就立即取消。",
+   "start": 743.9,
+   "end": 754.7
+  },
+  {
+   "id": 141,
+   "speaker": "Emma",
+   "en": "And fifth, choose a regular review date.",
+   "zh": "第五，选择一个固定的审查日期。",
+   "start": 755.0,
+   "end": 757.1
+  },
+  {
+   "id": 142,
+   "speaker": "Emma",
+   "en": "The beginning of a new year is popular, but any date works as long as the review actually happens.",
+   "zh": "新年伊始很受欢迎，但任何日期都可以，只要审查真的会发生。",
+   "start": 757.4,
+   "end": 762.3
+  },
+  {
+   "id": 143,
+   "speaker": "Lily",
+   "en": "I would add one more strategy.",
+   "zh": "我再加一个策略。",
+   "start": 762.3,
+   "end": 763.9
+  },
+  {
+   "id": 144,
+   "speaker": "Lily",
+   "en": "Before buying a subscription, ask whether you are solving a present problem or purchasing an imagined identity.",
+   "zh": "在购买订阅之前，问问你是在解决一个当前的问题，还是在购买一个想象中的身份。",
+   "start": 764.3,
+   "end": 770.9
+  },
+  {
+   "id": 145,
+   "speaker": "Emma",
+   "en": "That is a sharp question.",
+   "zh": "这是个犀利的问题。",
+   "start": 771.2,
+   "end": 772.6
+  },
+  {
+   "id": 146,
+   "speaker": "Emma",
+   "en": "A present problem sounds like, I need this software for a project that starts on Monday.",
+   "zh": "当前的问题听起来像：我需要这个软件来做周一开始的项目。",
+   "start": 773.1,
+   "end": 777.6
+  },
+  {
+   "id": 147,
+   "speaker": "Lily",
+   "en": "Whereas an imagined identity sounds like, people who are serious about photography probably own this editing package, so perhaps I should buy it too.",
+   "zh": "而想象中的身份听起来像：认真对待摄影的人大概都拥有这个编辑套件，所以也许我也应该买。",
+   "start": 777.8,
+   "end": 787.0
+  },
+  {
+   "id": 148,
+   "speaker": "Emma",
+   "en": "Neither motivation is shameful, but they deserve different standards of evidence.",
+   "zh": "这两种动机都不丢人，但它们值得不同的证据标准。",
+   "start": 787.2,
+   "end": 790.8
+  },
+  {
+   "id": 149,
+   "speaker": "Emma",
+   "en": "A tool for a current task can be judged quickly, while an identity purchase often survives on hope.",
+   "zh": "用于当前任务的工具可以很快判断，而身份型购买往往靠希望存活。",
+   "start": 790.8,
+   "end": 796.8
+  },
+  {
+   "id": 150,
+   "speaker": "Lily",
+   "en": "There is a wider economic question here as well.",
+   "zh": "这里还有一个更广泛的经济问题。",
+   "start": 797.0,
+   "end": 799.6
+  },
+  {
+   "id": 151,
+   "speaker": "Lily",
+   "en": "Subscriptions give companies predictable income, which can support better products and more stable employment.",
+   "zh": "订阅给公司带来可预测的收入，这可以支持更好的产品和更稳定的就业。",
+   "start": 800.2,
+   "end": 806.4
+  },
+  {
+   "id": 152,
+   "speaker": "Emma",
+   "en": "That is true, and it is why I would not describe the whole model as a trick.",
+   "zh": "没错，这就是为什么我不会把整个模式描述为一个陷阱。",
+   "start": 806.6,
+   "end": 810.6
+  },
+  {
+   "id": 153,
+   "speaker": "Emma",
+   "en": "A fair subscription can align the company's income with continuing value for the customer.",
+   "zh": "公平的订阅可以让公司的收入与顾客持续获得的价值保持一致。",
+   "start": 811.2,
+   "end": 815.6
+  },
+  {
+   "id": 154,
+   "speaker": "Lily",
+   "en": "The word fair is doing a lot of work in that sentence.",
+   "zh": "Fair 这个词在这句话里承担了很大的分量。",
+   "start": 815.7,
+   "end": 818.6
+  },
+  {
+   "id": 155,
+   "speaker": "Lily",
+   "en": "A fair model requires clear prices, honest reminders before renewal, and a cancellation process that respects the customer's time.",
+   "zh": "公平的模式要求价格清晰、续费前有诚实的提醒，以及尊重顾客时间的取消流程。",
+   "start": 818.6,
+   "end": 827.3
+  },
+  {
+   "id": 156,
+   "speaker": "Emma",
+   "en": "When those conditions are met, the customer is making a real choice.",
+   "zh": "当这些条件得到满足时，顾客做的是真正的选择。",
+   "start": 827.6,
+   "end": 831.0
+  },
+  {
+   "id": 157,
+   "speaker": "Emma",
+   "en": "When they are not, the company may be profiting from confusion and inertia rather than from quality.",
+   "zh": "当这些条件不满足时，公司可能是在从困惑和惯性中获利，而不是从质量中获利。",
+   "start": 831.4,
+   "end": 836.5
+  },
+  {
+   "id": 158,
+   "speaker": "Lily",
+   "en": "Inertia is a useful word here.",
+   "zh": "Inertia 在这里是个有用的词。",
+   "start": 836.7,
+   "end": 838.6
+  },
+  {
+   "id": 159,
+   "speaker": "Lily",
+   "en": "In physics it means resistance to change, and in everyday life it describes our tendency to keep doing whatever we were already doing.",
+   "zh": "在物理学中它意味着抗拒改变，在日常生活中，它描述我们倾向于继续做我们一直在做的事情。",
+   "start": 839.0,
+   "end": 847.1
+  },
+  {
+   "id": 160,
+   "speaker": "Emma",
+   "en": "So perhaps the healthiest attitude is neither guilt nor suspicion.",
+   "zh": "所以最健康的态度既不是内疚，也不是怀疑。",
+   "start": 847.1,
+   "end": 850.8
+  },
+  {
+   "id": 161,
+   "speaker": "Emma",
+   "en": "It is periodic attention.",
+   "zh": "而是定期的关注。",
+   "start": 851.5,
+   "end": 852.8
+  },
+  {
+   "id": 162,
+   "speaker": "Emma",
+   "en": "Most of the time you can live on autopilot, but occasionally you should check where the autopilot is taking you.",
+   "zh": "大多数时候你可以活在自动驾驶状态下，但偶尔你应该检查自动驾驶正把你带向何方。",
+   "start": 853.4,
+   "end": 858.9
+  },
+  {
+   "id": 163,
+   "speaker": "Lily",
+   "en": "I like that, because constant vigilance is exhausting and probably counterproductive.",
+   "zh": "我喜欢这个说法，因为持续的警惕令人疲惫，而且可能适得其反。",
+   "start": 859.1,
+   "end": 864.0
+  },
+  {
+   "id": 164,
+   "speaker": "Lily",
+   "en": "If you review every tiny purchase every day, you may save money while losing a great deal of mental energy.",
+   "zh": "如果你每天审查每一笔小额购买，你可能省了钱，却损失了大量精力。",
+   "start": 864.4,
+   "end": 871.0
+  },
+  {
+   "id": 165,
+   "speaker": "Emma",
+   "en": "Exactly.",
+   "zh": "没错。",
+   "start": 871.2,
+   "end": 871.6
+  },
+  {
+   "id": 166,
+   "speaker": "Emma",
+   "en": "The aim is a system that works without requiring heroic self-control.",
+   "zh": "目标是一个不需要英雄式自制力的系统。",
+   "start": 872.2,
+   "end": 876.0
+  },
+  {
+   "id": 167,
+   "speaker": "Emma",
+   "en": "Automatic payments for essential bills, clear reminders for trials, and a twice-yearly review for everything else.",
+   "zh": "必需账单自动付款，试用有清晰的提醒，其余一切每年审查两次。",
+   "start": 876.0,
+   "end": 882.8
+  },
+  {
+   "id": 168,
+   "speaker": "Lily",
+   "en": "Let us do a quick recap before we finish.",
+   "zh": "在结束前让我们快速回顾一下。",
+   "start": 883.1,
+   "end": 885.6
+  },
+  {
+   "id": 169,
+   "speaker": "Lily",
+   "en": "First, small amounts add up, so judge a subscription by its annual cost rather than its monthly appearance.",
+   "zh": "首先，小额会累积起来，所以要按年成本而不是月度表象来判断一项订阅。",
+   "start": 886.2,
+   "end": 893.0
+  },
+  {
+   "id": 170,
+   "speaker": "Emma",
+   "en": "Second, notice the default option, because automatic renewal means that doing nothing is still a financial decision.",
+   "zh": "其次，注意默认选项，因为自动续费意味着什么都不做仍然是一个财务决定。",
+   "start": 893.4,
+   "end": 899.8
+  },
+  {
+   "id": 171,
+   "speaker": "Lily",
+   "en": "Third, opt out when a service no longer serves you, and remember that you can usually opt in again later if your needs change.",
+   "zh": "第三，当一项服务不再对你有用时就退出，并记住，如果需求变化，你通常可以之后再重新加入。",
+   "start": 900.0,
+   "end": 907.0
+  },
+  {
+   "id": 172,
+   "speaker": "Emma",
+   "en": "Fourth, beware of spending on autopilot, especially when a company benefits from your lack of attention.",
+   "zh": "第四，警惕自动驾驶式的支出，尤其当一家公司从你的疏忽中受益时。",
+   "start": 907.5,
+   "end": 912.6
+  },
+  {
+   "id": 173,
+   "speaker": "Lily",
+   "en": "Fifth, ask whether you are getting your money's worth, while remembering that insurance and backup systems may provide value through peace of mind.",
+   "zh": "第五，问问你是否物有所值，同时记住保险和备份系统可能通过安心感提供价值。",
+   "start": 912.9,
+   "end": 921.0
+  },
+  {
+   "id": 174,
+   "speaker": "Emma",
+   "en": "Sixth, do not let a sunk cost trap you into paying for a tool, a course, or a project that no longer makes sense from today onward.",
+   "zh": "第六，不要让沉没成本把你困在为一个从今天起已不再说得通的工具、课程或项目付费上。",
+   "start": 921.3,
+   "end": 929.9
+  },
+  {
+   "id": 175,
+   "speaker": "Lily",
+   "en": "And seventh, cut back on the subscriptions that match your imagined behaviour, so that you can keep the ones that genuinely improve your daily life.",
+   "zh": "第七，削减那些与你想象中行为相匹配的订阅，这样你就能保留那些真正改善你日常生活的订阅。",
+   "start": 929.9,
+   "end": 938.4
+  },
+  {
+   "id": 176,
+   "speaker": "Emma",
+   "en": "Here is a small challenge for this week.",
+   "zh": "这是本周的一个小挑战。",
+   "start": 938.6,
+   "end": 940.1
+  },
+  {
+   "id": 177,
+   "speaker": "Emma",
+   "en": "Choose one recurring charge and write down three numbers: the monthly cost, the annual cost, and the number of times you used the service last month.",
+   "zh": "选择一笔周期性扣款，写下三个数字：月成本、年成本，以及你上个月使用这项服务的次数。",
+   "start": 940.6,
+   "end": 949.2
+  },
+  {
+   "id": 178,
+   "speaker": "Lily",
+   "en": "Then ask the simplest question of all.",
+   "zh": "然后问那个最简单的问题。",
+   "start": 949.4,
+   "end": 951.8
+  },
+  {
+   "id": 179,
+   "speaker": "Lily",
+   "en": "Knowing those numbers, would I buy this again today?",
+   "zh": "知道这些数字后，我今天还会再买它吗？",
+   "start": 952.2,
+   "end": 955.2
+  },
+  {
+   "id": 180,
+   "speaker": "Emma",
+   "en": "If the answer is yes, keep it without guilt and enjoy it.",
+   "zh": "如果答案是会，就毫无内疚地保留它并享受它。",
+   "start": 955.5,
+   "end": 958.9
+  },
+  {
+   "id": 181,
+   "speaker": "Emma",
+   "en": "If the answer is no, cancel it, opt out of renewal, and let that money serve a better purpose.",
+   "zh": "如果答案是不会，就取消它、退出续费，让那笔钱服务于更好的目的。",
+   "start": 958.9,
+   "end": 964.1
+  },
+  {
+   "id": 182,
+   "speaker": "Lily",
+   "en": "And if the answer is, I am not sure, set a date to decide, because an undecided subscription is still a decision, just one that somebody else made for you.",
+   "zh": "如果答案是我不确定，就定一个日期来决定，因为一项未决定的订阅仍然是一个决定，只不过是别人替你做的决定。",
+   "start": 964.3,
+   "end": 974.9
+  },
+  {
+   "id": 183,
+   "speaker": "Emma",
+   "en": "That is a good place to end.",
+   "zh": "这是一个很好的结束之处。",
+   "start": 975.1,
+   "end": 976.3
+  },
+  {
+   "id": 184,
+   "speaker": "Emma",
+   "en": "Thank you for listening, everyone, and we will see you tomorrow for another conversation.",
+   "zh": "感谢大家收听，我们明天再见，继续另一场对话。",
+   "start": 976.7,
+   "end": 980.3
+  },
+  {
+   "id": 185,
+   "speaker": "Lily",
+   "en": "Until then, keep listening, keep questioning the defaults, and remember that attention, used occasionally and wisely, is one of the most valuable currencies you own.",
+   "zh": "在此之前，继续倾听，继续质疑默认设置，并记住：偶尔而明智地使用的注意力，是你拥有的最宝贵的货币之一。",
+   "start": 980.6,
+   "end": 990.0
+  }
+ ],
+ "expressions": [
+  {
+   "example_en": "Small monthly charges can add up to several hundred dollars over a year.",
+   "example_zh": "小额月费一年下来可以累积到几百美元。",
+   "meaning_zh": "（小额）累积成大数目；也指说得通、逻辑自洽",
+   "phrase": "add up"
+  },
+  {
+   "example_en": "The default option is automatic renewal unless you cancel.",
+   "example_zh": "默认选项是自动续费，除非你取消。",
+   "meaning_zh": "默认选项（什么都不做时自动发生的选择）",
+   "phrase": "the default option"
+  },
+  {
+   "example_en": "You can opt out of automatic renewal at any time.",
+   "example_zh": "你可以随时退出自动续费。",
+   "meaning_zh": "选择退出 / 主动选择加入",
+   "phrase": "opt out / opt in"
+  },
+  {
+   "example_en": "Many people check their bank statements on autopilot.",
+   "example_zh": "很多人不假思索地查看银行账单。",
+   "meaning_zh": "自动驾驶状态地，不假思索地按习惯做",
+   "phrase": "on autopilot"
+  },
+  {
+   "example_en": "If you use it every day, you are getting your money's worth.",
+   "example_zh": "如果你每天都用，你就是物有所值的。",
+   "meaning_zh": "物有所值 / 性价比",
+   "phrase": "get your money's worth / value for money"
+  },
+  {
+   "example_en": "Do not let a sunk cost control the next decision.",
+   "example_zh": "不要让沉没成本控制下一个决定。",
+   "meaning_zh": "沉没成本（已花掉、无法收回的钱、时间或精力）",
+   "phrase": "sunk cost"
+  },
+  {
+   "example_en": "We should cut back on subscriptions we barely use.",
+   "example_zh": "我们应该削减那些很少使用的订阅。",
+   "meaning_zh": "削减、减少（通常逐步、有意识地）",
+   "phrase": "cut back on"
+  }
+ ],
+ "shadowing": [
+  "Match your spending to your actual behaviour, not your imagined behaviour.",
+  "If a company can take your money in ten seconds, it should not need ten minutes to let you leave.",
+  "Knowing those numbers, would I buy this again today?",
+  "Most of the time you can live on autopilot, but occasionally you should check where the autopilot is taking you.",
+  "An undecided subscription is still a decision, just one that somebody else made for you."
+ ]
+}
